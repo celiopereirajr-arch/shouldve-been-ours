@@ -1,4 +1,4 @@
-from aplica import *
+from ov5 import *
 import glob
 DD='/home/claude/shouldve-been-ours/dados/';N1=50000+3617-sum(1 for _ in open('../extras2.txt'))
 fx={int(i):v[3] for i,v in json.load(open('fxnasc.json')).items()}
@@ -17,7 +17,14 @@ for i,p in J.items():
         else:
             k=p.get('forca') or p.get('auge');a=y-p['nasc']
             if k and p.get('mesmo') is None:d[str(y)]=clip(k+cur(a)-(9 if a>=32 else 7 if a<=21 else 4));sem_+=1
-    if d:NOT[i]=d
+    for y in(1998,2002):
+        if y in cops.get(i,{}) or not p['nasc'] or not 16<=y-p['nasc']<=41:continue
+        f,q=fonte(i,y)
+        if f and q>=.55:
+            k=p.get('forca') or p.get('auge');x=jogo(f)
+            if k:x=.6*x+.4*(k+cur(y-p['nasc'])-2)
+            d[str(y)]=clip(x)
+    if d:NOT[i]=dict(sorted(d.items()))
 print('notas de época fora dos convocados',nn,'jogadores',len(NOT),'fora das bases',sem_)
 def grava(f,d):open(f,'w').write('{\n"pais":'+json.dumps(d['pais'],ensure_ascii=False)+',\n"jogadores":[\n'+',\n'.join(json.dumps(p,ensure_ascii=False,separators=(',',':')) for p in d['jogadores'])+'\n]\n}\n')
 NG=9374

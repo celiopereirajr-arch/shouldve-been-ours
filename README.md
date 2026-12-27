@@ -39,7 +39,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |
-| `notas` | Força em Copas (2006 em diante) para as quais não foi convocado na vida real |
+| `notas` | Força em Copas (1998 em diante) para as quais não foi convocado na vida real |
 | `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
 
 A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
@@ -72,9 +72,17 @@ Jogo original de fãs, sem ligação à FIFA nem às federações.
 
 - **2006 em diante:** nota do jogo FIFA/EA FC da época (70%) e valor de mercado no Transfermarkt antes da
   Copa (30%), postas na mesma régua. Quando não há nenhuma, a última nota conhecida, com a idade descontada.
-- **Antes de 2006:** nível da seleção até à véspera da Copa (Elo com todos os jogos de seleções desde 1872),
-  titularidade, gols pela seleção, Copas anteriores e idade. As estrelas têm um auge posto à mão.
-- O resultado da própria Copa **não** entra na conta.
+- **1998 e 2002:** o anterior, mais as notas dos jogos da época: Championship Manager 97/98 (`baskeyx/cm9798`) e, para
+  2002, a lista publicada dos melhores do Championship Manager 01/02 (boss0102.com). Quem não está nessa lista fica entre
+  o CM 97/98 e a primeira nota FIFA, com a idade descontada. Só as forças calculadas estão aqui, não as bases dos jogos.
+- **1930 a 1994:** nível da seleção até à véspera (Elo com todos os jogos, amistosos e eliminatórias incluídos),
+  titularidade, jogos e gols pela seleção, força do clube (Elo com as ligas europeias e a Taça dos Campeões,
+  `jalapic/engsoccerdata`), Copas anteriores e idade. As estrelas têm um auge posto à mão.
+- **Prémios até 2002:** votos da Bola de Ouro desde 1956 (`matiasandina/ballon-d-ata`), Rei da América desde 1971,
+  eleição do século da IFFHS (RSSSF) e as seleções da Copa feitas pela imprensa e pela FIFA (Wikipédia).
+- Quem não tem prémio, nota da época nem auge posto à mão não passa à frente dos craques.
+- O resultado da Copa **não** entra na conta, mas os prémios individuais dessa Copa entram.
+- Sem ligas abertas: América do Sul, África, Ásia e Europa de Leste. Aí o clube não conta.
 
 Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
 Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.
