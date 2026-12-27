@@ -96,3 +96,12 @@ Jogo original de fãs, sem ligação à FIFA nem às federações.
 
 Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
 Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.
+
+## Línguas
+
+O jogo é escrito em português e traduzido na hora de aparecer no ecrã, para 15 línguas. As carreiras guardam-se sempre em português, por isso dá para trocar de língua a meio.
+
+- `dados/idiomas/pt.json`: a lista das frases do jogo.
+- `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.
+
+Para corrigir uma tradução, muda só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm de ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
