@@ -23,8 +23,8 @@
 {"id":3326,"nome":"Abdulaziz Al-Buloushi","nasc":1962,"linha":"A"},
 {"id":3327,"nome":"Adam Marjam","nasc":1957,"linha":"G"},
 {"id":3328,"nome":"Jasem Bahman","nasc":1958,"linha":"G"},
-{"id":52856,"nome":"Salah Al-Hasawi","nasc":1958,"linha":"A","forca":69,"de":1976,"ate":1993},
-{"id":52857,"nome":"Abdulnabi Al-Khaldi","nasc":null,"linha":"G","forca":66,"de":1982,"ate":1982},
-{"id":52858,"nome":"Ali Boudustor","nasc":null,"linha":"M","forca":66,"de":1982,"ate":1982}
+{"id":52856,"nome":"Salah Al-Hasawi","nasc":1958,"linha":"A","forca":72,"de":1976,"ate":1993},
+{"id":52857,"nome":"Abdulnabi Al-Khaldi","nasc":null,"linha":"G","forca":69,"de":1982,"ate":1982},
+{"id":52858,"nome":"Ali Boudustor","nasc":null,"linha":"M","forca":69,"de":1982,"ate":1982}
 ]
 }

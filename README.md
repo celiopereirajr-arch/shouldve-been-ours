@@ -39,6 +39,8 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |
+| `notas` | Força em Copas (2006 em diante) para as quais não foi convocado na vida real |
+| `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
 
 A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
 
@@ -64,4 +66,15 @@ do computador onde foram escritos).
 
 Jogo original de fãs, sem ligação à FIFA nem às federações.
 
-As forças dos jogadores são estimativas.
+
+
+## De onde vêm as forças
+
+- **2006 em diante:** nota do jogo FIFA/EA FC da época (70%) e valor de mercado no Transfermarkt antes da
+  Copa (30%), postas na mesma régua. Quando não há nenhuma, a última nota conhecida, com a idade descontada.
+- **Antes de 2006:** nível da seleção até à véspera da Copa (Elo com todos os jogos de seleções desde 1872),
+  titularidade, gols pela seleção, Copas anteriores e idade. As estrelas têm um auge posto à mão.
+- O resultado da própria Copa **não** entra na conta.
+
+Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
+Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.

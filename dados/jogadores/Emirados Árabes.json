@@ -23,10 +23,10 @@
 {"id":4253,"nome":"Yousuf Hussain","nasc":1965,"linha":"D"},
 {"id":4254,"nome":"Abdulrahman Al-Haddad","nasc":1966,"linha":"D"},
 {"id":4255,"nome":"Abdulqadir Hassan","nasc":1962,"linha":"G"},
-{"id":53095,"nome":"Mohamed Obaid","nasc":1967,"linha":"D","forca":64,"de":1987,"ate":2000},
-{"id":53096,"nome":"Hassan Mubarak","nasc":1968,"linha":"D","forca":65,"de":1988,"ate":2001},
-{"id":53097,"nome":"Mahdi Ali","nasc":1965,"linha":"M","forca":62,"de":1985,"ate":1998},
-{"id":53098,"nome":"Saad Bakhit Mubarak","nasc":1970,"linha":"M","forca":62,"de":1990,"ate":2003},
-{"id":53099,"nome":"Khamees Saad Mubarak","nasc":1970,"linha":"A","forca":68,"de":1990,"ate":2003}
+{"id":53095,"nome":"Mohamed Obaid","nasc":1967,"linha":"D","forca":63,"de":1987,"ate":2000},
+{"id":53096,"nome":"Hassan Mubarak","nasc":1968,"linha":"D","forca":64,"de":1988,"ate":2001},
+{"id":53097,"nome":"Mahdi Ali","nasc":1965,"linha":"M","forca":61,"de":1985,"ate":1998},
+{"id":53098,"nome":"Saad Bakhit Mubarak","nasc":1970,"linha":"M","forca":61,"de":1990,"ate":2003},
+{"id":53099,"nome":"Khamees Saad Mubarak","nasc":1970,"linha":"A","forca":67,"de":1990,"ate":2003}
 ]
 }
