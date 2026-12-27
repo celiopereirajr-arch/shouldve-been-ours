@@ -38,7 +38,7 @@
 {"id":3363,"nome":"Sammy Nelson","nasc":1949,"linha":"D"},
 {"id":3364,"nome":"Tommy Cassidy","nasc":1950,"linha":"M","posicao":"MC"},
 {"id":3365,"nome":"Tommy Finney","nasc":1952,"linha":"M"},
-{"id":3366,"nome":"Norman Whiteside","nasc":1965,"linha":"A","posicao":"SA","auge":85},
+{"id":3366,"nome":"Norman Whiteside","nasc":1965,"linha":"A","posicao":"SA","auge":85,"notas":{"2006":61}},
 {"id":3367,"nome":"Jim Platt","nasc":1952,"linha":"G"},
 {"id":3368,"nome":"Johnny Jameson","nasc":1958,"linha":"M"},
 {"id":3369,"nome":"Felix Healy","nasc":1955,"linha":"A"},
@@ -73,7 +73,7 @@
 {"id":52220,"nome":"Danny Wilson","nasc":1960,"linha":"M","posicao":"MC","forca":78,"de":1978,"ate":1995},
 {"id":52221,"nome":"Kevin Wilson","nasc":1961,"linha":"A","forca":79,"de":1979,"ate":1996},
 {"id":52222,"nome":"Robbie Dennison","nasc":1963,"linha":"A","forca":78,"de":1981,"ate":1998},
-{"id":52223,"nome":"Anton Rogan","nasc":1966,"linha":"D","forca":80,"de":1984,"ate":2001},
+{"id":52223,"nome":"Anton Rogan","nasc":1966,"linha":"D","forca":80,"de":1984,"ate":2001,"notas":{"2006":58}},
 {"id":52224,"nome":"Tommy Wright","nasc":1963,"linha":"G","forca":78,"de":1981,"ate":2001}
 ]
 }

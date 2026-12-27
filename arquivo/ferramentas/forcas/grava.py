@@ -7,17 +7,22 @@ SH={}
 for y in CO:
     if y<2006:
         for s in CO[y]['selecoes']:SH[nac(s['nome']),y]=med(NEW,y,s['nome'])-med(OLD,y,s['nome'])
-nn=0;sh=0;NOT={}
+nn=0;sem_=0;sh=0;NOT={}
 for i,p in J.items():
     d={}
     for y in ED:
-        if y in cops.get(i,{}) or not p['nasc'] or not 16<=y-p['nasc']<=41 or i not in ME and i not in MT:continue
-        x=est(i,y)
+        if y in cops.get(i,{}) or not p['nasc'] or not 16<=y-p['nasc']<=41:continue
+        x=est(i,y) if i in ME or i in MT else None
         if x:d[str(y)]=clip(jogo(x));nn+=1
+        else:
+            k=p.get('forca') or p.get('auge');a=y-p['nasc']
+            if k and p.get('mesmo') is None:d[str(y)]=clip(k+cur(a)-(9 if a>=32 else 7 if a<=21 else 4));sem_+=1
     if d:NOT[i]=d
-print('notas de época fora dos convocados',nn,'jogadores',len(NOT))
+print('notas de época fora dos convocados',nn,'jogadores',len(NOT),'fora das bases',sem_)
 def grava(f,d):open(f,'w').write('{\n"pais":'+json.dumps(d['pais'],ensure_ascii=False)+',\n"jogadores":[\n'+',\n'.join(json.dumps(p,ensure_ascii=False,separators=(',',':')) for p in d['jogadores'])+'\n]\n}\n')
 NG=9374
+FO={p['id']:p['forca'] for f in glob.glob('dados_antes/jogadores/*.json') for p in json.load(open(f))['jogadores'] if p['id']>=50000}
+J.pop(NG,None);cops.pop(NG,None)
 for f in glob.glob(DD+'jogadores/*.json'):
     d=json.load(open(f))
     for p in d['jogadores']:
@@ -25,7 +30,8 @@ for f in glob.glob(DD+'jogadores/*.json'):
         if i in fx:p['nasc']=fx[i]
         p.pop('notas',None)
         if i in NOT:p['notas']=NOT[i]
-        if i>=N1 and p['forca']<84:
+        if i>=N1 and FO[i]<84:
+            p['forca']=FO[i]
             v=[SH[d['pais'],y] for y in CO if y<2006 and (d['pais'],y) in SH and p.get('de',0)<=y<=(p.get('ate') or 9999)]
             if v:
                 k=max(-6,min(6,sum(v)/len(v)));p['forca']=int(max(58,min(87,round(p['forca']+k))));sh+=1

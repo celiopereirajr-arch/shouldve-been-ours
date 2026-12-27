@@ -27,7 +27,7 @@
 {"id":9308,"nome":"Bekhruz Karimov","nasc":2007,"linha":"D"},
 {"id":9309,"nome":"Avazbek Ulmasaliev","nasc":2000,"linha":"D","posicao":"ZAG"},
 {"id":9310,"nome":"Jakhongir Urozov","nasc":2004,"linha":"D","posicao":"ZAG"},
-{"id":53615,"nome":"Jaloliddin Masharipov","nasc":1993,"linha":"A","posicao":"PE","forca":69,"de":2013,"ate":2027,"notas":{"2014":63,"2018":69,"2022":74,"2026":73}},
-{"id":53616,"nome":"Bobur Abdikholikov","nasc":1997,"linha":"A","posicao":"CA","forca":65,"de":2016,"ate":2027,"notas":{"2018":65,"2022":68,"2026":69}}
+{"id":53615,"nome":"Jaloliddin Masharipov","nasc":1993,"linha":"A","posicao":"PE","forca":69,"de":2013,"ate":2027,"notas":{"2010":58,"2014":63,"2018":69,"2022":74,"2026":73}},
+{"id":53616,"nome":"Bobur Abdikholikov","nasc":1997,"linha":"A","posicao":"CA","forca":65,"de":2016,"ate":2027,"notas":{"2014":58,"2018":65,"2022":67,"2026":69}}
 ]
 }

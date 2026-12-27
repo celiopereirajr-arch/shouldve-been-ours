@@ -12,6 +12,12 @@ def unico(M,B):
             for i in l:
                 if s[i]<m-.03:M.pop(i)
 unico(ME,EA);unico(MT,TM)
+# lendas: nota numa edição recente sem ter estado nas anteriores, já com idade de retirado
+for p in EA.values():
+    r=p['r'];b=min(p['anos']) if p['anos'] else None
+    if not b:continue
+    for e,ant in((18,(15,14)),(19,(18,15)),(20,(19,18)),(22,(20,19)),(23,(22,20)),(26,(23,22))):
+        if e in r and 2000+e-1-b>=33 and not any(q in r for q in ant):r.pop(e)
 # ---------- Elo com todos os jogos de seleções até à véspera
 ALN={'German DR':'East Germany','Russia':'Soviet Union','Serbia':'Yugoslavia','Czech Republic':'Czechoslovakia','DR Congo':'Zaire'}
 el=collections.defaultdict(lambda:1500.);jogos=sorted(csv.DictReader(open('../pos/dl/intl/results.csv')),key=lambda r:r['date']);PRE={};dt=sorted((d,y) for y,d in DATA.items());n=collections.Counter();k0=0
@@ -67,7 +73,7 @@ def junta(i,y):
     if e and m and abs(e-m)>9 and 21<=y-J[i]['nasc']<33:return max(e,m),1
     if e and m:w=.92 if y-J[i]['nasc']>=33 else .7 if abs(e-m)<8 else .5;return w*e+(1-w)*m,2
     if e:return e,1
-    if m:return m,1
+    if m:return (min(m,74) if y-J[i]['nasc']>=34 and i not in ME else m),1
     return None,0
 # ---------- idade: quanto muda a nota de um Cup para o outro
 dif=collections.defaultdict(list);

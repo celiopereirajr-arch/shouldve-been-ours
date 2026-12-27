@@ -190,7 +190,7 @@
 {"id":51409,"nome":"László Szabó","nasc":1934,"linha":"M","forca":80,"de":1954,"ate":1967},
 {"id":51410,"nome":"Steve Herczeg","nasc":1944,"linha":"M","forca":80,"de":1964,"ate":1977},
 {"id":51411,"nome":"István Juhász","nasc":1945,"linha":"M","forca":80,"de":1965,"ate":1978},
-{"id":51412,"nome":"Zoltán Váczi","nasc":1966,"linha":"M","posicao":"MO","forca":74,"de":1985,"ate":2000},
+{"id":51412,"nome":"Zoltán Váczi","nasc":1966,"linha":"M","posicao":"MO","forca":74,"de":1985,"ate":2000,"notas":{"2006":58}},
 {"id":51413,"nome":"Tamás Preszeller","nasc":1958,"linha":"D","forca":76,"de":1978,"ate":1991},
 {"id":51414,"nome":"Gyula Csonka","nasc":1958,"linha":"D","forca":74,"de":1978,"ate":1991},
 {"id":51415,"nome":"Gábor Híres","nasc":1958,"linha":"D","forca":74,"de":1978,"ate":1991},

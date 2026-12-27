@@ -6,16 +6,17 @@ CH={'DR Congo':'Zaire','West Germany':'Germany','Russia':'Soviet Union','Czech R
 N2={'USA':'United States','Bosnia Herzegovina':'Bosnia and Herzegovina','Bosnia & Herzegovina':'Bosnia and Herzegovina','Bosnia-Herzegovina':'Bosnia and Herzegovina','Korea Republic':'South Korea','Korea, South':'South Korea','Korea DPR':'North Korea','Korea, North':'North Korea',"Côte d'Ivoire":'Ivory Coast',"Cote d'Ivoire":'Ivory Coast','Cape Verde Islands':'Cape Verde','Cabo Verde':'Cape Verde','Congo DR':'DR Congo','Ireland':'Republic of Ireland','China PR':'China','Serbia & Montenegro':'Serbia and Montenegro','Trinidad & Tobago':'Trinidad and Tobago','Türkiye':'Turkey','Czechia':'Czech Republic','Curacao':'Curaçao','Iran, Islamic Rep.':'Iran'}
 nac=lambda t:(lambda u:CH.get(u,u))(N2.get(t.strip(),t.strip()))
 J={}
-for f in glob.glob(D+'jogadores/*.json'):
+for f in glob.glob('dados_antes/jogadores/*.json'):
     d=json.load(open(f))
     for p in d['jogadores']:J[p['id']]=dict(p,pais=d['pais'])
 CO={};DATA={}
-for f in glob.glob(D+'copas/*.json'):
+for f in glob.glob('dados_antes/copas/*.json'):
     c=json.load(open(f));CO[c['ano']]=c;DATA[c['ano']]=f"{c['ano']}-{c['jogos'][0]['data']}"
+J.pop(9374,None) #NGX
 cops=collections.defaultdict(dict)
 for y,c in CO.items():
     for s in c['selecoes']:
-        for i,n,v in s['convocados']:cops[i][y]=(s['nome'],v)
+        for i,n,v in [q for q in s['convocados'] if q[0]!=9374]:cops[i][y]=(s['nome'],v)
 EA=pickle.load(open('ea.pkl','rb'))
 def ind(base):
     ix=collections.defaultdict(list)

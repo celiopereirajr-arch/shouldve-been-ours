@@ -17,7 +17,7 @@ def est(i,y):
     if v:return v
     b=J[i]['nasc'];r=EA[ME[i]]['r'] if i in ME else {}
     l=[(2000+e-1,reg(e,x)) for e,x in r.items() if 2000+e-1<y]
-    if l:a,x=max(l);return x+deriva(a-b,y-b)
+    if l:a,x=max(l);return x+deriva(a-b,y-b)-(5 if y-b>=34 and y-a>=1 else 0)
     return None
 OLD={}
 for i in cops:
