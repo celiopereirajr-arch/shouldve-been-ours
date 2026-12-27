@@ -1,4 +1,4 @@
-from ov5 import *
+from ov7 import *
 import glob
 DD='/home/claude/shouldve-been-ours/dados/';N1=50000+3617-sum(1 for _ in open('../extras2.txt'))
 fx={int(i):v[3] for i,v in json.load(open('fxnasc.json')).items()}
@@ -7,7 +7,7 @@ SH={}
 for y in CO:
     if y<2006:
         for s in CO[y]['selecoes']:SH[nac(s['nome']),y]=med(NEW,y,s['nome'])-med(OLD,y,s['nome'])
-nn=0;sem_=0;sh=0;NOT={}
+nn=0;sem_=0;sh=0;NOT={};pz=[]
 for i,p in J.items():
     d={}
     for y in ED:
@@ -24,8 +24,17 @@ for i,p in J.items():
             k=p.get('forca') or p.get('auge');x=jogo(f)
             if k:x=.6*x+.4*(k+cur(y-p['nasc'])-2)
             d[str(y)]=clip(x)
+    for y in CO:
+        if y>2002 or str(y) in d or y in cops.get(i,{}) or p.get('mesmo') is not None or not p['nasc'] or not 17<=y-p['nasc']<=38:continue
+        if not any(abs(a-y)<=2 for a,_,o in EV.get(i,[]) if o!='seleção'):continue
+        a=y-p['nasc'];k=p.get('forca') or p.get('auge')
+        if k:bs=k+cur(a)
+        elif cops.get(i):q=min(cops[i],key=lambda q:abs(q-y));bs=NEW[i,q]-cur(q-p['nasc'])+cur(a)
+        else:continue
+        e=prova(i,y)
+        if e and e>bs+1:d[str(y)]=clip(bs+.65*(e-bs));pz.append((p['nome'],y,round(bs),d[str(y)]))
     if d:NOT[i]=dict(sorted(d.items()))
-print('notas de época fora dos convocados',nn,'jogadores',len(NOT),'fora das bases',sem_)
+print('prémios fora dos convocados',len(pz),pz[:40]);print('notas de época fora dos convocados',nn,'jogadores',len(NOT),'fora das bases',sem_)
 def grava(f,d):open(f,'w').write('{\n"pais":'+json.dumps(d['pais'],ensure_ascii=False)+',\n"jogadores":[\n'+',\n'.join(json.dumps(p,ensure_ascii=False,separators=(',',':')) for p in d['jogadores'])+'\n]\n}\n')
 NG=9374
 FO={p['id']:p['forca'] for f in glob.glob('dados_antes/jogadores/*.json') for p in json.load(open(f))['jogadores'] if p['id']>=50000}

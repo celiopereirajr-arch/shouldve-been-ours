@@ -1,7 +1,7 @@
 {
 "pais":"Bulgaria",
 "jogadores":[
-{"id":1705,"nome":"Georgi Naydenov","nasc":1931,"linha":"G"},
+{"id":1705,"nome":"Georgi Naydenov","nasc":1931,"linha":"G","notas":{"1958":84}},
 {"id":1706,"nome":"Kiril Rakarov","nasc":1932,"linha":"D","posicao":"ZAG"},
 {"id":1707,"nome":"Ivan Dimitrov","nasc":1935,"linha":"D"},
 {"id":1708,"nome":"Stoyan Kitov","nasc":1938,"linha":"M"},
@@ -10,7 +10,7 @@
 {"id":1711,"nome":"Todor Diev","nasc":1934,"linha":"M"},
 {"id":1712,"nome":"Dimitar Dimov","nasc":1937,"linha":"D"},
 {"id":1713,"nome":"Hristo Iliev","nasc":1936,"linha":"A"},
-{"id":1714,"nome":"Ivan Kolev","nasc":1930,"linha":"A","posicao":"PE"},
+{"id":1714,"nome":"Ivan Kolev","nasc":1930,"linha":"A","posicao":"PE","notas":{"1954":85,"1958":85}},
 {"id":1715,"nome":"Dimitar Yakimov","nasc":1941,"linha":"A","posicao":"SA"},
 {"id":1716,"nome":"Dobromir Zhechev","nasc":1942,"linha":"D"},
 {"id":1717,"nome":"Petar Velichkov","nasc":1940,"linha":"A"},
@@ -71,7 +71,7 @@
 {"id":3550,"nome":"Andrey Zhelyazkov","nasc":1952,"linha":"A"},
 {"id":3551,"nome":"Bozhidar Iskrenov","nasc":1962,"linha":"M","posicao":"ME"},
 {"id":3552,"nome":"Ayan Sadakov","nasc":1961,"linha":"M","posicao":"MC"},
-{"id":3553,"nome":"Stoycho Mladenov","nasc":1957,"linha":"A","posicao":"SA"},
+{"id":3553,"nome":"Stoycho Mladenov","nasc":1957,"linha":"A","posicao":"SA","notas":{"1982":84}},
 {"id":3554,"nome":"Zhivko Gospodinov","nasc":1957,"linha":"M"},
 {"id":3555,"nome":"Plamen Getov","nasc":1959,"linha":"M","posicao":"MO"},
 {"id":3556,"nome":"Radoslav Zdravkov","nasc":1956,"linha":"M"},

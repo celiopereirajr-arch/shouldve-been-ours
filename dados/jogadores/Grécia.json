@@ -7,7 +7,7 @@
 {"id":4444,"nome":"Stelios Manolas","nasc":1961,"linha":"D","posicao":"ZAG","notas":{"1998":75,"2002":69}},
 {"id":4445,"nome":"Ioannis Kalitzakis","nasc":1966,"linha":"D","posicao":"ZAG","notas":{"1998":73,"2002":67}},
 {"id":4446,"nome":"Panagiotis Tsalouchidis","nasc":1963,"linha":"M","posicao":"VOL","notas":{"1998":71,"2002":65}},
-{"id":4447,"nome":"Dimitris Saravakos","nasc":1961,"linha":"M","posicao":"MO","notas":{"1998":79,"2002":73}},
+{"id":4447,"nome":"Dimitris Saravakos","nasc":1961,"linha":"M","posicao":"MO","notas":{"1986":84,"1990":84,"1998":79,"2002":73}},
 {"id":4448,"nome":"Nikos Nioplias","nasc":1965,"linha":"M","posicao":"MC","notas":{"1998":71,"2002":65}},
 {"id":4449,"nome":"Nikos Machlas","nasc":1973,"linha":"A","posicao":"CA","notas":{"1998":76,"2002":75}},
 {"id":4450,"nome":"Tasos Mitropoulos","nasc":1957,"linha":"M","posicao":"MO"},

@@ -39,7 +39,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |
-| `notas` | Força em Copas (1998 em diante) para as quais não foi convocado na vida real |
+| `notas` | Força em Copas para as quais não foi convocado na vida real |
 | `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
 
 A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
@@ -76,13 +76,18 @@ Jogo original de fãs, sem ligação à FIFA nem às federações.
   2002, a lista publicada dos melhores do Championship Manager 01/02 (boss0102.com). Quem não está nessa lista fica entre
   o CM 97/98 e a primeira nota FIFA, com a idade descontada. Só as forças calculadas estão aqui, não as bases dos jogos.
 - **1930 a 1994:** nível da seleção até à véspera (Elo com todos os jogos, amistosos e eliminatórias incluídos),
-  titularidade, jogos e gols pela seleção, força do clube (Elo com as ligas europeias e a Taça dos Campeões,
-  `jalapic/engsoccerdata`), Copas anteriores e idade. As estrelas têm um auge posto à mão.
+  titularidade, jogos e gols pela seleção, força do clube, Copas anteriores e idade. As estrelas têm um auge posto à mão.
 - **Prémios até 2002:** votos da Bola de Ouro desde 1956 (`matiasandina/ballon-d-ata`), Rei da América desde 1971,
   eleição do século da IFFHS (RSSSF) e as seleções da Copa feitas pela imprensa e pela FIFA (Wikipédia).
 - Quem não tem prémio, nota da época nem auge posto à mão não passa à frente dos craques.
 - O resultado da Copa **não** entra na conta, mas os prémios individuais dessa Copa entram.
-- Sem ligas abertas: América do Sul, África, Ásia e Europa de Leste. Aí o clube não conta.
+- **Clubes:** Elo com as ligas europeias e a Taça dos Campeões (`jalapic/engsoccerdata`) e, com ele, os títulos e vices
+  dos anos anteriores à Copa: Paulista, Carioca, Mineiro, Gaúcho, Argentina, Uruguai, Libertadores, URSS, Hungria,
+  Checoslováquia, Jugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia). Listas em
+  `arquivo/ferramentas/forcas/ligas.py`. Fora destes países o clube só conta se tiver resultados europeus.
+- **Bola de Prata da Placar**, de 1970 a 2002.
+- **Segunda opinião (1950 a 2002):** os overalls do jogo 7 a 0, catalogados em `msthephano-png/7a0_overall`, puxam a força
+  de cada um até um terço da diferença. As notas desse jogo não são copiadas para aqui.
 
 Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
 Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.

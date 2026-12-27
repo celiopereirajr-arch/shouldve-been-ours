@@ -75,15 +75,15 @@
 {"id":50422,"nome":"Armando Tapia","nasc":1922,"linha":"A","forca":69,"de":1946,"ate":1958},
 {"id":50423,"nome":"Mario Mena","nasc":1923,"linha":"A","forca":66,"de":1943,"ate":1956},
 {"id":50424,"nome":"Nemesio Rojas","nasc":null,"linha":"A","forca":69,"de":1950,"ate":1950},
-{"id":50425,"nome":"Mauricio Soria","nasc":1966,"linha":"G","forca":64,"de":1986,"ate":2002,"notas":{"1998":70,"2002":64,"2006":58}},
-{"id":50426,"nome":"Víctor Aragón","nasc":1966,"linha":"G","forca":64,"de":1986,"ate":2002,"notas":{"2006":58}},
-{"id":50427,"nome":"Eduardo Terrazas","nasc":1962,"linha":"G","forca":64,"de":1982,"ate":1998},
-{"id":50428,"nome":"Demetrio Angola","nasc":1965,"linha":"A","forca":66,"de":1985,"ate":1998,"notas":{"2006":58}},
-{"id":50429,"nome":"Roly Paniagua","nasc":1966,"linha":"A","forca":66,"de":1986,"ate":1999,"notas":{"2006":58}},
-{"id":50430,"nome":"Arturo García Yale","nasc":1965,"linha":"A","forca":64,"de":1985,"ate":1998,"notas":{"2006":58}},
-{"id":50431,"nome":"Juan Berthy Suárez","nasc":1969,"linha":"A","forca":64,"de":1989,"ate":2002,"notas":{"2006":58,"2010":58}},
-{"id":50432,"nome":"Modesto Molina Menacho","nasc":1967,"linha":"A","forca":64,"de":1987,"ate":2000,"notas":{"2006":58}},
-{"id":50433,"nome":"Víctor Hugo Antelo","nasc":1964,"linha":"A","forca":64,"de":1984,"ate":1997},
-{"id":50434,"nome":"Oscar Ramírez Amaral","nasc":1961,"linha":"A","forca":64,"de":1981,"ate":1994}
+{"id":50425,"nome":"Mauricio Soria","nasc":1966,"linha":"G","forca":65,"de":1986,"ate":2002,"notas":{"1998":70,"2002":64,"2006":58}},
+{"id":50426,"nome":"Víctor Aragón","nasc":1966,"linha":"G","forca":65,"de":1986,"ate":2002,"notas":{"2006":58}},
+{"id":50427,"nome":"Eduardo Terrazas","nasc":1962,"linha":"G","forca":65,"de":1982,"ate":1998},
+{"id":50428,"nome":"Demetrio Angola","nasc":1965,"linha":"A","forca":67,"de":1985,"ate":1998,"notas":{"2006":58}},
+{"id":50429,"nome":"Roly Paniagua","nasc":1966,"linha":"A","forca":67,"de":1986,"ate":1999,"notas":{"2006":58}},
+{"id":50430,"nome":"Arturo García Yale","nasc":1965,"linha":"A","forca":65,"de":1985,"ate":1998,"notas":{"2006":58}},
+{"id":50431,"nome":"Juan Berthy Suárez","nasc":1969,"linha":"A","forca":65,"de":1989,"ate":2002,"notas":{"2006":58,"2010":58}},
+{"id":50432,"nome":"Modesto Molina Menacho","nasc":1967,"linha":"A","forca":65,"de":1987,"ate":2000,"notas":{"2006":58}},
+{"id":50433,"nome":"Víctor Hugo Antelo","nasc":1964,"linha":"A","forca":65,"de":1984,"ate":1997},
+{"id":50434,"nome":"Oscar Ramírez Amaral","nasc":1961,"linha":"A","forca":65,"de":1981,"ate":1994}
 ]
 }
