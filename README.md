@@ -83,7 +83,7 @@ Jogo original de fãs, sem ligação à FIFA nem às federações.
 - O resultado da Copa **não** entra na conta, mas os prémios individuais dessa Copa entram.
 - **Clubes:** Elo com as ligas europeias e a Taça dos Campeões (`jalapic/engsoccerdata`) e, com ele, os títulos e vices
   dos anos anteriores à Copa: Paulista, Carioca, Mineiro, Gaúcho, Argentina, Uruguai, Libertadores, URSS, Hungria,
-  Checoslováquia, Jugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia). Listas em
+  Checoslováquia, Jugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia; o Uruguai, da RSSSF e campeoesdofutebol.com.br). Listas em
   `arquivo/ferramentas/forcas/ligas.py`. Fora destes países o clube só conta se tiver resultados europeus.
 - **Bola de Prata da Placar**, de 1970 a 2002.
 - **Segunda opinião (1950 a 2002):** os overalls do jogo 7 a 0, catalogados em `msthephano-png/7a0_overall`, puxam a força
