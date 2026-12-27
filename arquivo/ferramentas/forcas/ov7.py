@@ -16,6 +16,18 @@ for y in CO:
     if y>=2006:continue
     T={x['nome']:np.mean([M6[i,y] for i,_,_ in x['convocados']]) for x in CO[y]['selecoes']};g=np.mean(list(T.values()));k=min(1.9,4.3/np.std(list(T.values())));g0=np.mean([modelo(i,y,cops[i][y][0]) for i in EMC[y]])
     for t,v in T.items():MB6[y,t]=(k-1)*(v-g)-.6+(g0-g)
+from antigas import *
+DEST={};fa=[]
+for q in P30.split(';'):
+    n,p=q.rsplit(' ',1);i=acha(n,1930,lim=.9)
+    if i is None:fa.append(n)
+    else:DEST[i,1930]=78+12*(float(p)/41.6)**.45
+for y,l in NIV.items():
+    for q in l.split(';'):
+        n,p=q.rsplit(' ',1);i=acha(n,y,lim=.9)
+        if i is None:fa.append((y,n))
+        else:DEST[i,y]=float(p)
+print('antigas sem par',fa,len(DEST))
 X={};W7={}
 for i in cops:
     p=J[i]
@@ -50,7 +62,14 @@ for (i,y),x in X.items():
         if y==1934 and t=='Argentina':x-=9
         l=90 if 'jogo da época' in w else 86.5 if (i,y) in Z7 and Z7[i,y]>=84 else 84.5
         if x>l:x=l+(x-l)*.42
-    if i in AUG:x=min(x,AUG[i]+1.4)
+    if y<=1950:
+        e=DEST.get((i,y));est_=i in AUG or 'prémio' in w
+        if e:
+            d=e-x;x+=d*(.6 if d>0 else (.5 if y==1930 and not est_ else .25));w.append('destaque da época')
+        else:
+            l=83 if y==1930 else 85
+            if x>l and not est_:x=l+(x-l)*.5
+    if i in AUG:x=min(x,max(AUG[i]+1.4,DEST.get((i,y),0)))
     NEW[i,y]=clip(x)
 if __name__=='__main__':
     print('viés 7a0',{y:round(v,1) for y,v in B7.items()});print(collections.Counter(q for w in W7.values() for q in w),'clube por títulos/resultados',sum(1 for i,y in X if cl(i,y)[1] or ts(i,y) is not None),'de',len(X))

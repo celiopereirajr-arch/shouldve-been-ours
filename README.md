@@ -86,6 +86,11 @@ Jogo original de fãs, sem ligação à FIFA nem às federações.
   Checoslováquia, Jugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia; o Uruguai, da RSSSF e campeoesdofutebol.com.br). Listas em
   `arquivo/ferramentas/forcas/ligas.py`. Fora destes países o clube só conta se tiver resultados europeus.
 - **Bola de Prata da Placar**, de 1970 a 2002.
+- **1930 a 1950:** quem a imprensa e os historiadores destacaram. Em 1930, o levantamento de seleções publicadas feito por
+  wim04 no BigSoccer; em 1934, 1938 e 1950, as equipas de L'Auto, Marca/Il Tifone e Nick Holt e as notas reunidas por Rob
+  Fielder. Os níveis de 1934 a 1950 são interpretação nossa dessas listas (`antigas.py`).
+- **Campeões conferidos** em duas fontes: Wikipédia e RSSSF (URSS, Hungria, Jugoslávia, Áustria, Alemanha, Argentina,
+  Uruguai e Libertadores), campeonato.net, campeoesdofutebol.com.br, itatiaia e esportelandia (estaduais).
 - **Segunda opinião (1950 a 2002):** os overalls do jogo 7 a 0, catalogados em `msthephano-png/7a0_overall`, puxam a força
   de cada um até um terço da diferença. As notas desse jogo não são copiadas para aqui.
 
