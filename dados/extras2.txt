@@ -1,0 +1,3375 @@
+Argentina|Bernabé Ferreyra|1909|A|.|90|1927|1944
+Argentina|Antonio Sastre|1911|M|.|91|1929|1946
+Argentina|Enrique García|1912|A|.|87|1930|1947
+Argentina|Carlos Bianchi|1949|A|.|90|1967|1984
+Argentina|Rubén Suñé|1947|M|.|83|1965|1982
+Argentina|Juan Ramón Rocha|1954|M|.|82|1972|1989
+Argentina|Roberto Mouzo|1953|D|z|83|1971|1988
+Argentina|Américo Tesoriere|1899|G|.|77|1919|1935
+Argentina|Carlos Isola|1897|G|.|78|1917|1933
+Argentina|Segundo Luna|1902|D|.|81|1922|1935
+Argentina|Humberto Recanatini|1898|D|.|81|1918|1931
+Argentina|Ludovico Bidoglio|1900|D|.|78|1920|1933
+Argentina|Juan Carlos Iribarren|1901|D|.|77|1921|1934
+Argentina|Gabino Sosa|1899|M|.|83|1919|1932
+Argentina|Alfredo Carricaberry|1900|M|.|82|1920|1933
+Argentina|Alberto Cuello|1909|D|.|77|1929|1942
+Argentina|Cesáreo Onzari|1903|M|.|79|1923|1936
+Argentina|Andrés Stagnaro|1907|M|.|77|1927|1940
+Argentina|José María Minella|1909|M|.|77|1929|1942
+Argentina|Arnaldo Balay|1928|M|.|75|1948|1961
+Argentina|Raúl Bernao|1941|M|.|80|1961|1974
+Argentina|Darío Franco|1969|M|v|83|1988|2003
+Argentina|Eduardo Berizzo|1969|D|z|82|1988|2003
+Argentina|Diego Latorre|1969|A|s|80|1988|2003
+Argentina|Hernán Cristante|1969|G|.|80|1988|2007
+Argentina|Gabriel Schürrer|1971|D|z|82|1990|2005
+Argentina|Mauricio Pellegrino|1971|D|z|79|1990|2005
+Argentina|Nacho González|1971|G|.|79|1990|2008
+Argentina|Hugo Ibarra|1974|D|d|82|1993|2008
+Argentina|Eduardo Tuzzio|1974|D|z|77|1993|2008
+Argentina|Santiago Solari|1976|M|l|82|1995|2009
+Argentina|Facundo Quiroga|1978|D|z|82|1997|2012
+Argentina|Lucas Bernardi|1977|M|c|81|1996|2011
+Argentina|Aldo Duscher|1979|M|v|82|1998|2012
+Argentina|Andrés D'Alessandro|1981|M|o|85|2000|2015
+Argentina|Cata Díaz|1979|D|z|82|1998|2013
+Argentina|Federico Insúa|1980|M|o|83|1999|2014
+Argentina|Luciano Galletti|1980|A|q|83|1999|2014
+Argentina|Germán Denis|1981|A|a|82|2000|2015
+Argentina|Luciano Figueroa|1981|A|a|82|2000|2015
+Argentina|Sebastián Battaglia|1980|M|v|82|1999|2012
+Argentina|José Sosa|1985|M|o|84|2007|2019
+Argentina|Gonzalo Rodríguez|1984|D|z|83|2003|2018
+Argentina|Juan Pablo Carrizo|1984|G|.|83|2003|2020
+Argentina|Lisandro López|1983|A|a|83|2002|2017
+Argentina|Fernando Belluschi|1983|M|o|82|2002|2017
+Argentina|Nico Gaitán|1988|M|o|85|2008|2022
+Argentina|Diego Perotti|1988|A|p|83|2007|2022
+Argentina|Erik Lamela|1992|A|q|86|2011|2026
+Argentina|Roberto Pereyra|1991|M|c|84|2010|2025
+Argentina|Fabián Monzón|1987|D|e|82|2008|2021
+Argentina|Joaquín Correa|1994|A|s|85|2013|2027
+Argentina|Lucas Ocampos|1994|A|p|84|2013|2027
+Argentina|Lucas Alario|1992|A|a|83|2013|2026
+Argentina|Facundo Roncaglia|1987|D|z|82|2007|2021
+Argentina|Manuel Lanzini|1993|M|o|82|2012|2027
+Argentina|Giovanni Simeone|1995|A|a|83|2014|2027
+Argentina|Nicolás Domínguez|1998|M|c|83|2017|2027
+Argentina|Lucas Martínez Quarta|1996|D|z|82|2017|2027
+Argentina|Santiago Ascacíbar|1997|M|v|82|2016|2027
+Argentina|Fabricio Bustos|1996|D|d|81|2017|2027
+Argentina|Matías Vargas|1997|A|p|80|2016|2027
+Argentina|Nehuén Pérez|2000|D|z|80|2019|2027
+Argentina|Matías Kranevitter|1993|M|v|81|2013|2027
+Argentina|Valentín Carboni|2005|M|o|80|2024|2027
+Belgium|Jef Jurion|1937|M|.|80|1955|1972
+Belgium|Jacques Stockman|1938|A|.|78|1956|1973
+Belgium|André Vanderstappen|1934|G|.|75|1952|1972
+Belgium|Henri Meert|1920|G|.|76|1938|1958
+Belgium|Victor Lemberechts|1924|A|.|75|1942|1959
+Belgium|Albert De Hert|1921|A|.|75|1939|1956
+Belgium|Jean Mathonet|1925|M|.|74|1943|1960
+Belgium|René Thirifays|1920|A|.|74|1938|1955
+Belgium|Freddy Chaves|1918|A|.|76|1936|1953
+Belgium|Jan Van der Auwera|1924|M|.|74|1942|1959
+Belgium|Pierre Hanon|1936|D|.|77|1954|1971
+Belgium|Paul Vandenberg|1936|A|.|78|1954|1971
+Belgium|Johny Thio|1944|A|.|78|1962|1979
+Belgium|Julien Cools|1947|M|.|81|1965|1982
+Belgium|Fernand Boone|1934|G|.|76|1952|1972
+Belgium|Roger Claessen|1941|A|.|80|1959|1976
+Belgium|Jean Cornelis|1941|D|.|77|1959|1976
+Belgium|Yves Baré|1938|D|.|76|1956|1973
+Belgium|Gilbert Van Binst|1951|D|.|81|1969|1986
+Belgium|Gérard Sulon|1938|M|.|75|1956|1973
+Belgium|Henri Depireux|1944|M|.|75|1962|1979
+Belgium|Louis Vandenbergh|1903|G|.|65|1923|1939
+Belgium|Albert Van Coile|1900|D|.|66|1920|1933
+Belgium|Auguste Pelsmaeker|1899|D|.|66|1919|1932
+Belgium|Henri Van Averbeke|1901|D|.|66|1921|1934
+Belgium|Louis Somers|1909|G|.|65|1929|1945
+Belgium|Frans Van Dessel|1911|D|.|65|1931|1944
+Belgium|Louis Verboven|1909|D|.|65|1929|1942
+Belgium|Armand Van De Kerkhove|1915|D|.|65|1935|1948
+Belgium|Leon Aernaudts|1918|D|.|65|1938|1951
+Belgium|Fernand Blaise|1925|D|.|65|1945|1958
+Belgium|Jean Nelissen|1924|D|.|65|1944|1957
+Belgium|Jean Valet|1923|D|.|65|1943|1956
+Belgium|Martin Schroyens|1930|D|.|65|1950|1963
+Belgium|Rik Matthys|1925|D|.|65|1945|1958
+Belgium|Willy Saeren|1926|D|.|65|1946|1959
+Belgium|Gilbert Marnette|1931|D|.|65|1951|1964
+Belgium|Richard Orlans|1931|M|.|68|1951|1964
+Belgium|Firmin De Coster|1930|M|.|65|1950|1963
+Belgium|Frans Reyniers|1928|M|.|65|1948|1961
+Belgium|François Degelas|1928|M|.|65|1948|1961
+Belgium|François Sermon|1923|M|.|65|1943|1956
+Belgium|Georges Mordant|1927|M|.|65|1947|1960
+Belgium|Maurice Willems|1929|A|.|69|1949|1962
+Belgium|Mathieu Bollen|1928|A|.|68|1948|1961
+Belgium|André Piters|1931|A|.|67|1951|1964
+Belgium|Luc Sanders|1945|G|.|67|1965|1981
+Belgium|Léon Dolmans|1945|D|.|70|1965|1978
+Belgium|Florent Bohez|1941|D|.|67|1961|1974
+Belgium|Jean Plaskie|1941|D|.|67|1961|1974
+Belgium|Laurent Verbiest|1939|D|.|67|1959|1972
+Belgium|Jacques Teugels|1946|M|.|69|1966|1979
+Belgium|Albert Michiels|1939|M|.|67|1959|1972
+Belgium|Alfons Haagdoren|1943|M|.|67|1963|1976
+Belgium|Francis Nicolay|1944|M|.|67|1964|1977
+Belgium|André De Nul|1946|A|.|69|1966|1979
+Belgium|Jean Janssens|1944|A|.|69|1964|1977
+Belgium|Frans Vermeyen|1943|A|.|67|1963|1976
+Belgium|Pier Janssen|1956|A|.|74|1976|1989
+Belgium|Eddy Voordeckers|1960|A|.|76|1980|1993
+Belgium|Hubert Cordiez|1954|A|.|72|1974|1987
+Belgium|Emmanuel Karagiannis|1966|M|v|75|1985|2000
+Belgium|Francis Severeyns|1968|A|a|74|1987|2002
+Belgium|Ronny Gaspercic|1969|G|.|75|1988|2007
+Belgium|Didier Dheedene|1972|D|e|76|1991|2006
+Belgium|Stefaan Tanghe|1972|M|o|75|1991|2006
+Belgium|Gunther Schepens|1973|M|o|76|1992|2005
+Belgium|Roberto Bisconti|1973|M|v|76|1992|2007
+Belgium|Philippe Léonard|1974|D|e|77|1993|2008
+Belgium|Tjörven De Brul|1973|D|z|75|1992|2007
+Belgium|Toni Brogno|1973|A|s|74|1992|2007
+Belgium|Joos Valgaeren|1976|D|z|77|1995|2009
+Belgium|Thomas Buffel|1981|A|q|81|2000|2015
+Belgium|Jean-François Gillet|1979|G|.|77|1998|2017
+Belgium|Gaby Mudingayi|1981|M|v|79|2000|2015
+Belgium|Jurgen Cavens|1978|A|a|73|1997|2012
+Belgium|Christian Benteke|1990|A|a|85|2009|2024
+Belgium|Radja Nainggolan|1988|M|c|85|2007|2022
+Belgium|Guillaume Gillet|1984|M|v|82|2003|2018
+Belgium|Jelle Vossen|1989|A|a|81|2008|2023
+Belgium|Sébastien Pocognoli|1987|D|e|81|2006|2021
+Belgium|Maarten Martens|1984|M|o|80|2003|2015
+Belgium|Faris Haroun|1985|M|c|79|2004|2019
+Belgium|Jonathan Blondel|1984|M|v|79|2003|2015
+Belgium|Björn Vleminckx|1985|A|a|78|2004|2019
+Belgium|Ilombe Mboyo|1987|A|a|78|2009|2021
+Belgium|Christian Kabasele|1991|D|z|78|2010|2025
+Belgium|Olivier Deschacht|1981|D|z|79|2000|2015
+Belgium|Ritchie De Laet|1988|D|d|76|2007|2022
+Belgium|Sepp De Roover|1984|D|d|76|2003|2015
+Belgium|Dennis Praet|1994|M|c|83|2013|2027
+Belgium|Matz Sels|1992|G|.|80|2011|2027
+Belgium|Thomas Foket|1994|D|d|79|2013|2027
+Belgium|Jonathan Legear|1987|A|q|78|2006|2019
+Belgium|Albert Sambi Lokonga|1999|M|c|79|2018|2027
+Belgium|Sebastiaan Bornauw|1999|D|z|79|2018|2027
+Belgium|Luis Pedro Cavanda|1991|D|d|77|2010|2024
+Belgium|Zakaria Bakkali|1996|A|p|77|2015|2027
+Belgium|Mike Tresor|1999|A|p|78|2019|2027
+Belgium|Aster Vranckx|2002|M|c|80|2021|2027
+Belgium|Yari Verschaeren|2001|M|o|80|2020|2027
+Belgium|Ameen Al-Dakhil|2002|D|z|79|2021|2027
+Belgium|Arne Engels|2003|M|c|78|2022|2027
+Belgium|Joris Kayembe|1994|D|e|76|2014|2027
+Belgium|Malick Fofana|2005|A|p|79|2024|2027
+Bolivia|Hernán Araníbar|0|G|.|64|1930|1930
+Bolivia|Alberto Urriolagoitía|0|D|.|64|1930|1930
+Bolivia|Jorge Soto|0|D|.|64|1930|1930
+Bolivia|Carlos Soto|0|M|.|64|1930|1930
+Bolivia|Eliseo Angulo|0|M|.|64|1930|1930
+Bolivia|Teófilo Aguilar|0|A|.|64|1930|1930
+Bolivia|Armando Delgadillo|0|D|.|65|1950|1950
+Bolivia|Zenón Gonzáles|1919|M|.|62|1939|1952
+Bolivia|Carlos Arias|0|M|.|65|1950|1950
+Bolivia|Humberto Montaño|0|M|.|65|1950|1950
+Bolivia|Armando Tapia|1922|A|.|65|1946|1958
+Bolivia|Mario Mena|1923|A|.|62|1943|1956
+Bolivia|Nemesio Rojas|0|A|.|65|1950|1950
+Bolivia|Mauricio Soria|1966|G|.|63|1986|2002
+Bolivia|Víctor Aragón|1966|G|.|63|1986|2002
+Bolivia|Eduardo Terrazas|1962|G|.|63|1982|1998
+Bolivia|Demetrio Angola|1965|A|.|65|1985|1998
+Bolivia|Roly Paniagua|1966|A|.|65|1986|1999
+Bolivia|Arturo García Yale|1965|A|.|63|1985|1998
+Bolivia|Juan Berthy Suárez|1969|A|.|63|1989|2002
+Bolivia|Modesto Molina Menacho|1967|A|.|63|1987|2000
+Bolivia|Víctor Hugo Antelo|1964|A|.|63|1984|1997
+Bolivia|Oscar Ramírez Amaral|1961|A|.|63|1981|1994
+Chile|Raúl Toro|1911|A|.|76|1929|1946
+Chile|Enrique Hormazábal|1931|M|.|83|1949|1966
+Chile|Ted Robledo|1928|M|.|78|1946|1963
+Chile|René Meléndez|1928|A|.|80|1946|1963
+Chile|Ramiro Cortés|1931|M|.|81|1949|1966
+Chile|Francisco Molina|1930|A|.|80|1948|1965
+Chile|Iván Mayo|1910|A|.|75|1928|1945
+Chile|Alfonso Domínguez|1916|A|.|76|1934|1951
+Chile|Carlos Hill|1906|G|.|63|1926|1942
+Chile|Juan Ibacache|1903|G|.|63|1923|1939
+Chile|Manuel Guerrero|1896|G|.|63|1916|1932
+Chile|Jorge Linford|1902|D|.|63|1922|1935
+Chile|Conrado Welch|1908|D|.|63|1928|1941
+Chile|Carlos García|1902|M|.|63|1922|1935
+Chile|Luis Ponce|1910|M|.|63|1930|1943
+Chile|Francisco Sánchez|0|M|.|66|1930|1930
+Chile|Víctor Toro|0|M|.|66|1930|1930
+Chile|Alejandro Carbonell|1905|A|.|65|1925|1938
+Chile|Carlos Giudice|1906|A|.|65|1926|1939
+Chile|Humberto Moreno|1903|A|.|65|1923|1936
+Chile|Óscar Alfaro|1904|A|.|65|1924|1937
+Chile|Hernán Fernández|1921|G|.|66|1941|1957
+Chile|Carlos Espinoza|1928|G|.|68|1948|1964
+Chile|Raúl Coloma|1928|G|.|68|1948|1964
+Chile|Francisco Hormazábal|1920|D|.|68|1940|1953
+Chile|Domingo Pino|1922|D|.|66|1942|1955
+Chile|Fernando Roldán|1921|D|.|66|1941|1954
+Chile|Juan Negri|1925|D|.|66|1945|1958
+Chile|Manuel Arriagada|1925|D|.|66|1945|1958
+Chile|Guillermo Fuenzalida|1918|D|.|66|1938|1951
+Chile|Rogelio Núñez|1927|D|.|66|1947|1960
+Chile|Isaac Carrasco|1928|D|.|66|1948|1961
+Chile|Antonio Valjalo|1926|M|.|66|1946|1959
+Chile|Armando Contreras Reyes|1919|M|.|66|1939|1952
+Chile|Gilberto Muñoz|1923|M|.|66|1943|1956
+Chile|Augusto Arenas|1929|M|.|68|1949|1962
+Chile|Carlos Cubillos|1929|M|.|68|1949|1962
+Chile|Luis López|1924|A|.|69|1946|1958
+Chile|Mario Castro|1923|A|.|69|1946|1958
+Chile|José Fernández|1928|A|.|71|1948|1961
+Chile|Ulises Ramos|1919|A|.|68|1939|1952
+Chile|Fernando Navarro Navarro|1935|D|.|72|1955|1968
+Chile|Julio Gallardo|1942|A|.|76|1962|1975
+Chile|Juan Soto Mura|1937|A|.|75|1957|1970
+Chile|Luis Silvio Rojas|1954|D|.|71|1974|1987
+Chile|Nelson Sanhueza|1952|D|.|71|1972|1985
+Chile|Edgardo Fuentes|1958|D|.|70|1978|1991
+Chile|Eduardo Gómez|1958|D|.|70|1978|1991
+Chile|Fernando Astengo|1960|D|.|73|1980|1993
+Chile|Luis Araneda|1953|M|.|74|1973|1986
+Chile|Héctor Puebla|1955|M|.|72|1975|1988
+Chile|Alejandro Trujillo|1952|M|.|71|1972|1985
+Chile|Claudio Toro|1954|M|.|71|1974|1987
+Chile|Hugo Solís|1951|M|.|71|1971|1984
+Chile|Jorge Orlando Aravena Plaza|1958|A|.|75|1978|1991
+Chile|Jorge Peredo|1953|A|.|75|1973|1986
+Chile|Julio Crisosto|1950|A|.|74|1970|1983
+Chile|Juan Carlos Orellana|1955|A|.|72|1975|1988
+Chile|Sergio Salgado|1958|A|.|72|1978|1991
+Chile|David Pizarro|1979|M|c|80|1998|2013
+Chile|Reinaldo Navia|1978|A|a|76|1997|2011
+Chile|Fernando Martel|1975|A|q|70|1994|2009
+Chile|Ricardo Queraltó|1976|A|a|71|1995|2010
+Chile|Sebastián González|1978|A|a|74|1997|2010
+Chile|Rafael Olarra|1978|D|z|73|1997|2011
+Chile|Patricio Galaz|1976|A|a|69|1995|2010
+Chile|Francisco Arrué|1977|M|o|68|1996|2011
+Chile|Julio Gutiérrez|1979|A|a|71|1998|2010
+Chile|Patricio Toledo|1962|G|.|70|1982|1998
+Chile|Luis Jiménez|1984|M|o|80|2003|2018
+Chile|Héctor Mancilla|1980|A|a|77|1999|2014
+Chile|Manuel Iturra|1984|M|v|77|2003|2018
+Chile|Pedro Morales|1985|M|o|77|2008|2019
+Chile|Hugo Droguett|1982|M|o|76|2001|2016
+Chile|Cristián Álvarez|1980|D|z|75|1999|2014
+Chile|Júnior Fernándes|1988|A|p|77|2009|2022
+Chile|José Luis Villanueva|1981|A|a|73|2000|2012
+Chile|Enzo Roco|1992|D|z|77|2011|2026
+Chile|Cristóbal Jorquera|1988|M|o|73|2009|2022
+Chile|César Pinares|1991|M|o|74|2010|2025
+Chile|Nicolás Castillo|1993|A|a|77|2012|2027
+Chile|Christian Vilches|1983|D|z|71|2002|2017
+Chile|Matías Catalán|1992|D|z|74|2013|2026
+Chile|Igor Lichnovsky|1994|D|z|75|2013|2027
+Chile|Felipe Flores|1987|A|a|71|2011|2021
+Chile|Ángelo Henríquez|1994|A|a|77|2013|2027
+France|Mustapha Zitouni|1928|D|.|87|1958|1958
+France|Rachid Mekhloufi|1936|A|.|88|1958|1958
+France|Jean Baratte|1923|A|.|86|1941|1958
+France|Hervé Revelli|1946|A|.|85|1964|1981
+France|Aimé Durbec|1902|D|.|70|1922|1935
+France|André Chardar|1906|D|.|70|1926|1939
+France|André Rollet|1905|D|.|70|1925|1938
+France|Bernard Lenoble|1902|D|.|70|1922|1935
+France|Robert Dauphin|1905|M|.|72|1925|1938
+France|Charles Zehren|1910|D|.|70|1930|1943
+France|Fritz Jucker|1923|G|.|72|1943|1959
+France|Jean-Pierre Kress|1930|G|.|72|1950|1966
+France|Daniel Carpentier|1927|D|.|72|1947|1960
+France|François Ludo|1930|D|.|72|1950|1963
+France|Manuel Garriga|1926|D|.|72|1946|1959
+France|René Pleimelding|1925|D|.|72|1945|1958
+France|Robert Lemaître|1929|D|.|72|1949|1962
+France|Roger Lamy|1926|D|.|72|1946|1959
+France|Raymond Cicci|1929|M|.|74|1949|1962
+France|Charles Heiné|1927|M|.|72|1947|1960
+France|Ferenc Kocsur|1930|M|.|72|1950|1963
+France|Joseph Ujlaki|1929|A|.|78|1949|1962
+France|Alain Cornu|1936|D|.|73|1956|1969
+France|Bruno Rodzik|1935|D|.|73|1955|1968
+France|Claudel Legros|1935|D|.|73|1955|1968
+France|Gilbert Le Chenadec|1938|D|.|73|1958|1971
+France|Jean-Claude Lavaud|1938|D|.|73|1958|1971
+France|Jean-Claude Suaudeau|1938|M|.|73|1958|1971
+France|Marcel Loncle|1936|M|.|73|1956|1969
+France|René Ferrier|1936|M|.|73|1956|1969
+France|Roland Guillas|1936|M|.|73|1956|1969
+France|Carlos Curbelo|1954|D|.|77|1974|1987
+France|Francis Meynieu|1953|D|.|77|1973|1986
+France|Gilles Rampillon|1953|M|.|79|1973|1986
+France|Albert Emon|1953|A|.|79|1973|1986
+France|Franck Sauzée|1965|M|c|86|1984|1999
+France|Jean-François Domergue|1957|D|.|80|1977|1990
+France|Jean-Philippe Durand|1960|M|.|80|1980|1993
+France|Bernard Pardo|1960|M|.|78|1980|1993
+France|Olivier Dacourt|1974|M|v|85|1993|2008
+France|Bruno Ngotty|1971|D|z|83|1990|2005
+France|Ibrahim Ba|1973|M|r|83|1992|2007
+France|Marc Keller|1968|M|r|83|1987|2002
+France|Pierre Laigle|1970|M|l|83|1989|2004
+France|Laurent Robert|1975|A|p|84|1994|2008
+France|Frédéric Déhu|1972|D|z|82|1991|2004
+France|Lionel Letizi|1973|G|.|81|1992|2011
+France|Patrick Blondeau|1968|D|d|80|1987|2002
+France|Julien Escudé|1979|D|z|83|1998|2013
+France|Ousmane Dabo|1977|M|v|81|1996|2010
+France|Jérémie Bréchet|1979|D|z|82|1998|2013
+France|Philippe Mexès|1982|D|z|85|2001|2016
+France|Olivier Kapo|1980|M|o|82|1999|2014
+France|Lassana Diarra|1985|M|v|86|2005|2018
+France|Bernard Mendy|1981|D|d|81|2000|2015
+France|Camel Meriem|1979|M|o|81|1998|2013
+France|Jérémy Ménez|1987|A|a|84|2006|2021
+France|Christophe Jallet|1983|D|d|82|2002|2017
+France|Guillaume Hoarau|1984|A|a|82|2003|2018
+France|Jérémy Mathieu|1983|D|e|82|2002|2017
+France|Younes Kaboul|1986|D|z|82|2005|2018
+France|Wissam Ben Yedder|1990|A|a|85|2010|2024
+France|Yann M'Vila|1990|M|v|85|2009|2024
+France|Kevin Gameiro|1987|A|a|83|2007|2021
+France|Marvin Martin|1988|M|o|83|2008|2021
+France|Anthony Martial|1995|A|a|86|2014|2027
+France|Kurt Zouma|1994|D|z|84|2013|2027
+France|Clément Lenglet|1995|D|z|85|2014|2027
+France|Geoffrey Kondogbia|1993|M|v|83|2012|2027
+France|Jonathan Clauss|1992|D|d|83|2017|2026
+France|Christopher Nkunku|1997|A|a|86|2016|2027
+France|Tanguy Ndombele|1996|M|c|85|2017|2027
+France|Ferland Mendy|1995|D|e|84|2015|2027
+France|Boubacar Kamara|1999|M|v|83|2018|2027
+France|Jonathan Ikoné|1998|A|q|83|2017|2027
+France|Benoît Badiashile|2001|D|z|82|2020|2027
+France|Hugo Ekitike|2002|A|a|82|2021|2027
+Mexico|Luis de la Fuente|1914|A|.|74|1930|1934
+Mexico|Alberto Onofre|1947|M|.|79|1965|1982
+Mexico|Gregorio Blasco|1909|G|.|62|1929|1945
+Mexico|Ignacio de la Garza|0|G|.|64|1930|1930
+Mexico|Agustín Ojeda|1898|D|.|64|1926|1934
+Mexico|Rafael Garza Gutiérrez|1902|D|.|62|1922|1935
+Mexico|Hesiquio Cerilla|0|D|.|64|1930|1930
+Mexico|Emmanuel Guevara|1902|M|.|64|1926|1938
+Mexico|Luis Cerrilla|1906|M|.|64|1926|1938
+Mexico|Nieves Hernández|1901|M|.|64|1926|1937
+Mexico|Pedro Suinaga|1907|M|.|64|1926|1938
+Mexico|José Ruvalcaba|1908|M|.|63|1928|1941
+Mexico|Fernando Rojas|0|M|.|64|1930|1930
+Mexico|Adeodato López|1906|A|.|64|1926|1938
+Mexico|Benito Contreras|1905|A|.|64|1926|1938
+Mexico|Carlos Garcés|1900|A|.|64|1926|1936
+Mexico|Ernesto Sota|1896|A|.|64|1926|1932
+Mexico|Juan Terrazas|1909|A|.|64|1927|1938
+Mexico|Luis Luna|1920|M|.|65|1940|1953
+Mexico|Octavio Muciño|1950|A|.|74|1970|1983
+Mexico|Luis Estrada|1948|A|.|72|1968|1981
+Mexico|Guadalupe Castañeda|1965|D|.|73|1984|1999
+Mexico|Francisco Gómez|1967|D|.|73|1986|2001
+Mexico|José Luis González|1966|M|.|70|1985|2000
+Mexico|Camilo Romero|1970|D|e|76|1989|2004
+Mexico|Marco Antonio Ruiz|1969|M|.|76|1988|2003
+Mexico|José Manuel Abundis|1973|A|a|79|1992|2007
+Mexico|David Rangel|1969|M|.|74|1988|2003
+Mexico|Octavio Valdez|1973|M|r|78|1992|2007
+Mexico|Adrián Martínez|1970|G|.|73|1989|2008
+Mexico|Israel López|1974|M|c|78|1993|2008
+Mexico|David Oteo|1973|D|.|76|1992|2007
+Mexico|Nicolás Ramírez|1974|M|v|77|1993|2008
+Mexico|Javier Saavedra|1973|M|r|75|1992|2007
+Mexico|Jaime Lozano|1978|M|l|77|1997|2012
+Mexico|Juan Pablo Rodríguez|1979|M|c|78|1998|2013
+Mexico|Emilio Mora|1978|A|.|76|1997|2012
+Mexico|Daniel Osorno|1979|A|p|77|1998|2012
+Mexico|Carlos Ochoa|1978|A|a|75|1997|2012
+Mexico|Fernando Arce|1980|M|c|78|1999|2014
+Mexico|Aarón Galindo|1982|D|z|77|2001|2016
+Mexico|Carlos Esquivel|1982|A|q|77|2001|2016
+Mexico|Matías Vuoso|1981|A|a|77|2000|2015
+Mexico|Moisés Muñoz|1980|G|.|77|1999|2018
+Mexico|Óscar Rojas|1981|D|d|77|2000|2015
+Mexico|Aldo de Nigris|1983|A|a|77|2002|2016
+Mexico|Fausto Pinto|1983|D|e|77|2002|2017
+Mexico|Juan Carlos Valenzuela|1984|D|z|77|2003|2018
+Mexico|Luis Montes|1986|M|o|77|2007|2020
+Mexico|Jesús Molina|1988|M|v|78|2008|2022
+Mexico|Adrián Aldrete|1988|D|e|77|2008|2022
+Mexico|Elías Hernández|1988|A|q|77|2008|2022
+Mexico|Jesús Dueñas|1989|M|v|77|2010|2023
+Mexico|Jesús Zavala|1987|M|v|77|2008|2021
+Mexico|Julio Domínguez|1987|D|z|77|2008|2021
+Mexico|Rodolfo Pizarro|1994|M|o|80|2013|2027
+Mexico|Jürgen Damm|1992|A|q|77|2013|2026
+Mexico|Luis Rodríguez|1991|D|d|77|2010|2025
+Mexico|Arturo González|1994|A|p|76|2013|2027
+Mexico|Jesús Angulo|1998|D|e|78|2018|2027
+Mexico|Sebastián Córdova|1997|M|o|78|2018|2027
+Mexico|Diego Lainez|2000|A|q|80|2019|2027
+Mexico|Fernando Beltrán|1998|M|c|77|2019|2027
+Mexico|Víctor Guzmán|1995|M|o|77|2014|2027
+Mexico|Érick Aguirre|1997|D|d|77|2016|2027
+Mexico|Julián Araujo|2001|D|d|78|2020|2027
+Mexico|Jesús Orozco|2002|D|z|77|2022|2027
+Mexico|José Juan Macías|1999|A|a|77|2019|2027
+Mexico|Raúl Gudiño|1996|G|.|74|2015|2027
+Mexico|Antonio Rodríguez|1992|G|.|73|2012|2027
+Paraguay|Manuel Fleitas Solich|1900|M|.|85|1930|1930
+Paraguay|Arsenio Erico|1915|A|.|85|1950|1950
+Paraguay|Heriberto Herrera|1926|D|.|77|1944|1961
+Paraguay|Sinforiano García|1924|G|.|76|1942|1962
+Paraguay|Eulogio Martínez|1935|A|.|87|1958|1958
+Paraguay|Máximo Rolón|1934|A|.|76|1952|1969
+Paraguay|Rubén Fernández|1931|A|.|74|1949|1966
+Paraguay|Raúl Vicente Amarilla|1960|A|.|81|1978|1995
+Paraguay|Carlos Kiese|1957|M|.|79|1975|1992
+Paraguay|Alicio Solalinde|1952|D|.|78|1970|1987
+Paraguay|Gustavo Benítez|1953|D|.|79|1971|1988
+Paraguay|Juan Battaglia|1957|A|.|78|1975|1992
+Paraguay|Milciades Morel|1953|A|.|77|1971|1988
+Paraguay|Manuel Recalde|0|G|.|67|1930|1930
+Paraguay|Axel Sirvent|0|D|.|67|1930|1930
+Paraguay|Gerardo Rivas|1903|A|.|69|1923|1936
+Paraguay|Attila Sallustro|1908|A|.|64|1928|1941
+Paraguay|Bartolomé Brizuela|0|A|.|67|1930|1930
+Paraguay|Gaspar Nessi|0|A|.|67|1930|1930
+Paraguay|Ildefonso López|0|A|.|67|1930|1930
+Paraguay|Luis Fretes|0|A|.|67|1930|1930
+Paraguay|Adolfo Riquelme|1928|G|.|65|1948|1964
+Paraguay|Pedro Nardelli|1926|M|.|67|1946|1958
+Paraguay|Ireneo Hermosilla|1928|M|.|67|1948|1961
+Paraguay|César Santomé|0|M|.|67|1950|1950
+Paraguay|Estanislao Romero|0|M|.|67|1950|1950
+Paraguay|Francisco Calonga|0|M|.|67|1950|1950
+Paraguay|Rogelio Negri|0|M|.|67|1950|1950
+Paraguay|Dionisio Arce|1927|A|.|71|1947|1960
+Paraguay|Jorge Duilio Benitez|1927|A|.|71|1947|1960
+Paraguay|Marcial Barrios|1919|A|.|67|1946|1955
+Paraguay|Vicente Bobadilla|1938|D|.|66|1958|1971
+Paraguay|Enrique Jara Saguier|1934|M|.|69|1954|1967
+Paraguay|Silvio Parodi Ramos|1931|M|.|66|1951|1964
+Paraguay|Ángel Jara Saguier|1936|M|.|69|1956|1969
+Paraguay|Alfredo Vega|1935|M|.|66|1955|1968
+Paraguay|Hermes González|1935|M|.|66|1955|1968
+Paraguay|Justo Meza|1967|M|o|72|1986|2001
+Paraguay|Gabino Román|1955|G|.|68|1975|1991
+Paraguay|Jacinto Rodríguez|1958|G|.|68|1978|1994
+Paraguay|José De la Cruz|1952|G|.|68|1972|1988
+Paraguay|Justo Jacquet|1961|D|.|70|1981|1994
+Paraguay|Alejandrino Arce|1955|D|.|68|1975|1988
+Paraguay|Cristín Cibils|1956|D|.|68|1976|1989
+Paraguay|Darío Figueredo|1957|D|.|68|1977|1990
+Paraguay|Oscar Surián|1959|D|.|68|1979|1992
+Paraguay|Rubén Roberto Paredes Vera|1955|D|.|68|1975|1988
+Paraguay|Carlos Guirland|1961|M|.|70|1981|1994
+Paraguay|Hugo Kiesse|1954|M|.|71|1974|1987
+Paraguay|Aldo Florentín|1957|M|.|68|1977|1990
+Paraguay|Carlos Olmedo|1960|M|.|68|1980|1993
+Paraguay|Felipe Peralta|1962|M|.|68|1982|1995
+Paraguay|Fermín Balbuena|1962|M|.|68|1982|1995
+Paraguay|Félix Ricardo Torres|1962|A|.|70|1982|1995
+Paraguay|Adriano Samaniego|1963|A|.|70|1983|1996
+Paraguay|Amado Pérez|1959|A|.|68|1979|1992
+Paraguay|Carlos Melanio Espínola|1955|A|.|68|1975|1988
+Paraguay|Luis Romero|1973|D|e|72|1992|2007
+Paraguay|Rubén Maldonado|1979|D|z|73|1998|2010
+Paraguay|Blas Romero|1966|M|.|68|1986|1999
+Paraguay|Adolfo Jara|1965|M|.|68|1985|1998
+Paraguay|Jorge Achucarro|1981|A|a|74|2000|2015
+Paraguay|Santiago Salcedo|1981|A|a|74|2000|2015
+Paraguay|José Devaca|1982|D|z|72|2001|2016
+Paraguay|Fabio Escobar|1982|A|a|71|2001|2016
+Paraguay|Antony Silva|1984|G|.|74|2003|2022
+Paraguay|Osvaldo Martínez|1986|M|c|76|2008|2020
+Paraguay|Marcelo Estigarribia|1987|M|c|75|2008|2021
+Paraguay|Pablo Aguilar|1987|D|z|75|2008|2021
+Paraguay|Raúl Bobadilla|1987|A|a|75|2007|2021
+Paraguay|Hernán Pérez|1989|A|q|76|2009|2023
+Paraguay|Richard Sánchez|1996|M|c|76|2019|2027
+Paraguay|Matías Rojas|1995|M|o|75|2017|2027
+Paraguay|Robert Rojas|1996|D|z|75|2017|2027
+Paraguay|Juan Iturbe|1993|A|q|77|2012|2027
+Paraguay|Adam Bareiro|1996|A|a|73|2019|2027
+Paraguay|Jesús Medina|1997|A|q|73|2017|2027
+Paraguay|Juan Escobar|1995|D|z|73|2017|2027
+Paraguay|Cecilio Domínguez|1994|A|p|74|2017|2027
+Paraguay|Óscar Romero|1992|M|o|77|2015|2026
+Paraguay|Blás Riveros|1998|D|e|72|2017|2027
+Paraguay|Saúl Salcedo|1997|D|z|71|2017|2027
+Paraguay|Bruno Valdez|1992|D|z|75|2016|2026
+Paraguay|Mateo Gamarra|2000|D|z|70|2020|2027
+Paraguay|Danilo Ortiz|1992|D|z|69|2015|2026
+Paraguay|Cristhian Paredes|1998|M|c|71|2017|2027
+Paraguay|Piris da Motta|1994|M|v|71|2016|2027
+Paraguay|Ramón Martínez|1996|M|v|69|2019|2027
+Paraguay|Carlos González|1993|A|a|74|2016|2027
+Paraguay|Josué Colmán|1998|A|p|69|2017|2027
+Peru|Teodoro Fernández|1913|A|.|83|1930|1930
+Peru|Adelfo Magallanes|1910|A|.|72|1928|1945
+Peru|Jorge Pardon|1905|G|.|62|1925|1941
+Peru|Alfonso Saldarriaga|1902|D|.|62|1922|1935
+Peru|Eduardo Astengo|1909|M|.|62|1929|1942
+Peru|Alberto Montellanos|1899|A|.|65|1919|1932
+Peru|José María Lavalle|1902|A|.|64|1922|1935
+Peru|Miguel Rostaing La Torre|1900|A|.|62|1920|1933
+Peru|Luis de Souza Ferreira|1908|A|.|62|1928|1941
+Peru|César Socarraz|1910|A|.|64|1930|1943
+Peru|Fernando Cuéllar|1945|D|.|69|1965|1978
+Peru|Luis La Fuente|1947|D|.|69|1967|1980
+Peru|Fernando Mellán|1942|D|.|67|1962|1975
+Peru|Julio Meléndez|1942|D|.|67|1962|1975
+Peru|Roberto Elías|1940|D|.|67|1960|1973
+Peru|Miguel Ángel Loayza|1940|M|.|72|1960|1973
+Peru|Víctor Zegarra|1940|M|.|69|1960|1973
+Peru|Pedro Ruiz La Rosa|1947|M|.|69|1967|1980
+Peru|Manuel Mayorga|1943|M|.|67|1963|1976
+Peru|Enrique Casaretto|1945|A|.|72|1965|1978
+Peru|Héctor Bailetti|1947|A|.|71|1967|1980
+Peru|Carlos Gonzáles Pajuelo|1945|A|.|69|1965|1978
+Peru|Alejandro Guzmán|1942|A|.|67|1962|1975
+Peru|Antonio Trigueros|1948|D|.|69|1968|1981
+Peru|Jorge Nelson Ramírez|1955|D|.|70|1975|1988
+Peru|José Aguayo|1955|D|.|70|1975|1988
+Peru|Cedric Vásquez|1959|D|.|69|1979|1992
+Peru|Raúl García|1959|D|.|69|1979|1992
+Peru|Pedro Requena|1960|D|.|69|1980|1993
+Peru|Genaro Neyra|1956|M|.|70|1976|1989
+Peru|Pedro Bonelli|1956|M|.|70|1976|1989
+Peru|Jorge Hirano|1956|A|.|75|1976|1989
+Peru|Abel Lobatón Vesgas|1957|A|.|70|1977|1990
+Peru|Gianluca Lapadula|1990|A|a|75|2009|2024
+Peru|Alexander Callens|1992|D|z|72|2015|2026
+Peru|Yordy Reyna|1993|A|a|72|2013|2027
+Peru|Santiago Ormeño|1994|A|a|71|2018|2027
+Peru|Sergio Peña|1995|M|c|72|2015|2027
+Peru|Damián Ísmodes|1989|A|q|70|2008|2023
+Peru|Carlos Ascues|1992|D|z|69|2012|2026
+Peru|Alexi Gómez|1993|D|e|67|2015|2027
+Peru|Marcos López|1999|D|e|73|2018|2027
+Peru|Iván Bulos|1993|A|a|65|2012|2020
+Peru|Willy Rivas|1985|D|z|65|2008|2019
+Romania|Constantin Frățilă|1942|A|.|77|1960|1977
+Romania|Ion Ionescu|1938|A|.|77|1956|1973
+Romania|Mircea Sasu|1939|A|.|76|1957|1974
+Romania|Ilie Datcu|1937|G|.|78|1955|1975
+Romania|Narcis Coman|1946|G|.|76|1964|1984
+Romania|Viorel Kraus|1940|A|.|76|1958|1975
+Romania|Florea Voinea|1941|A|.|77|1959|1976
+Romania|Costică Ștefănescu|1951|D|.|78|1969|1986
+Romania|Anghel Iordănescu|1950|A|.|79|1968|1985
+Romania|Ion Pârcălab|1941|A|.|78|1959|1976
+Romania|Carol Creiniceanu|1939|A|.|76|1957|1974
+Romania|Bujor Hălmăgeanu|1941|D|.|76|1959|1976
+Romania|Dudu Georgescu|1950|A|.|79|1968|1985
+Romania|Ion Barbu|1938|D|.|76|1956|1973
+Romania|Sorin Avram|1943|A|.|76|1961|1978
+Romania|Mircea Sandu|1952|A|.|76|1970|1987
+Romania|Zoltan Crișan|1955|A|q|81|1973|1990
+Romania|Ștefan Sameș|1951|D|.|77|1969|1986
+Romania|Atanasie Protopopesco|1900|D|.|62|1920|1933
+Romania|Balázs Hoksary|1902|D|.|62|1922|1935
+Romania|Iosif Bartha|1902|D|.|62|1922|1935
+Romania|Svetozar Popović|1902|D|.|62|1922|1935
+Romania|Alexandru Kozovits|1899|M|.|62|1919|1932
+Romania|Alexandru Borbely|1910|M|.|62|1930|1943
+Romania|Carol Haidu|1942|G|.|66|1962|1978
+Romania|Iosif Vigu|1946|D|.|68|1966|1979
+Romania|Alexandru Boc|1946|D|.|66|1966|1979
+Romania|Dumitru Antonescu|1945|D|.|66|1965|1978
+Romania|Mircea Petescu|1943|D|.|66|1963|1976
+Romania|Nicolae Pantea|1946|M|.|68|1966|1979
+Romania|Constantin Koszka|1939|M|.|66|1959|1972
+Romania|Dumitru Dumitriu|1945|M|.|66|1965|1978
+Romania|Emil Petru|1939|M|.|66|1959|1972
+Romania|Iuliu Năftănăilă|1942|M|.|66|1962|1975
+Romania|Simion Surdan|1940|M|.|66|1960|1973
+Romania|Teofil Codreanu|1941|M|.|66|1961|1974
+Romania|Tiberiu Kallo|1943|M|.|66|1963|1976
+Romania|Sebastian Moga|1971|M|r|74|1990|2005
+Romania|Cosmin Contra|1975|D|d|79|1994|2009
+Romania|Dennis Șerban|1976|M|c|76|1995|2007
+Romania|Ionel Dănciulescu|1976|A|a|76|1995|2010
+Romania|Adrian Mihalcea|1976|A|a|75|1995|2010
+Romania|Giani Kiriță|1977|M|v|76|1996|2011
+Romania|Mihai Tararache|1977|M|v|76|1996|2011
+Romania|Bogdan Mara|1977|M|o|75|1996|2011
+Romania|Marian Aliuță|1978|M|o|75|1997|2009
+Romania|Cătălin Munteanu|1979|M|o|76|1998|2013
+Romania|Bogdan Vintilă|1972|G|.|74|1992|2008
+Romania|Dumitru Mitriță|1971|D|.|74|1991|2004
+United States|Jack Hynes|1920|A|.|76|1938|1955
+United States|George Athineos|1923|A|.|73|1941|1958
+United States|Ruben Mendoza|1931|A|.|73|1949|1966
+United States|Archie Stark|1897|A|.|86|1930|1930
+United States|Davey Brown|1898|A|.|77|1930|1930
+United States|Ernő Schwarz|1904|M|.|65|1924|1937
+United States|Cecil Moore|1926|G|.|66|1946|1962
+United States|Archie Strimel|1918|G|.|66|1938|1954
+United States|Joseph Rego-Costa|1919|D|.|66|1939|1952
+United States|Bob Kehoe|1928|D|.|66|1948|1961
+United States|Manuel Martin|1917|D|.|66|1937|1950
+United States|Jimmy Walker|1925|M|.|66|1945|1958
+United States|Raymond Beckman|1925|M|.|66|1945|1958
+United States|Cornelius Casey|1929|M|.|68|1949|1962
+United States|Bill Bertani|1919|A|.|66|1939|1952
+United States|Steve Grivnow|1922|A|.|66|1942|1955
+United States|Ed Murphy|1930|A|.|70|1950|1963
+United States|Benny McLaughlin|1928|A|.|66|1948|1961
+United States|Robin Fraser|1966|D|z|73|1985|2000
+United States|Dante Washington|1970|A|a|70|1989|2004
+United States|Troy Dayak|1971|D|z|71|1990|2005
+United States|Dario Brose|1970|M|o|69|1989|2004
+United States|Michael Mason|1971|M|r|69|1990|2005
+United States|Manny Lagos|1971|M|l|68|1990|2005
+United States|Mark Dodd|1965|G|.|67|1985|2001
+United States|Mark Peterson|1960|A|.|68|1980|1993
+United States|Brent Goulet|1964|A|.|67|1984|1997
+United States|Chris Armas|1972|M|v|76|1991|2006
+United States|Steve Ralston|1974|M|r|75|1993|2008
+United States|Ante Razov|1974|A|a|74|1993|2008
+United States|Kerry Zavagnin|1974|M|v|73|1993|2005
+United States|Zach Thornton|1973|G|.|71|1992|2004
+United States|Kevin Hartman|1974|G|.|70|1993|2012
+United States|Chris Klein|1976|M|r|72|1995|2010
+United States|Jeff Cunningham|1976|A|a|72|1995|2010
+United States|Taylor Twellman|1980|A|a|75|1999|2011
+United States|Danny Califf|1980|D|z|74|1999|2011
+United States|Conor Casey|1981|A|a|72|2000|2015
+United States|Heath Pearce|1984|D|e|75|2003|2015
+United States|Kyle Martino|1981|M|l|71|2000|2012
+United States|Sacha Kljestan|1985|M|o|75|2008|2019
+United States|Edgar Castillo|1986|D|e|74|2008|2020
+United States|Michael Orozco|1986|D|z|74|2008|2020
+United States|Brad Evans|1985|D|z|72|2009|2018
+United States|Kenny Cooper|1984|A|a|72|2003|2015
+United States|Michael Parkhurst|1984|D|z|72|2003|2018
+United States|Brek Shea|1990|M|l|75|2009|2022
+United States|Danny Williams|1989|M|v|74|2008|2020
+United States|Darlington Nagbe|1990|M|c|74|2011|2024
+United States|Gyasi Zardes|1991|A|a|75|2013|2025
+United States|Freddy Adu|1989|M|o|73|2008|2018
+United States|Joe Corona|1990|M|c|73|2011|2024
+United States|Zack Steffen|1995|G|.|77|2015|2027
+United States|Brandon Vazquez|1998|A|a|75|2017|2027
+United States|Jordan|1996|A|a|75|2015|2027
+United States|Matt Miazga|1995|D|z|75|2015|2027
+United States|Paul Arriola|1995|A|q|75|2014|2027
+United States|Reggie Cannon|1998|D|d|75|2017|2027
+United States|Sebastian Lletget|1992|M|c|75|2016|2026
+United States|Wil Trapp|1993|M|v|74|2013|2027
+United States|Johnny Cardoso|2001|M|c|78|2020|2027
+United States|Daryl Dike|2000|A|a|75|2020|2027
+United States|Bryan Reynolds|2001|D|d|74|2020|2027
+United States|James Sands|2000|M|v|74|2019|2027
+Uruguay|Andrés Mazali|1902|G|.|90|1920|1940
+Uruguay|Pedro Arispe|1900|D|.|87|1918|1935
+Uruguay|Roberto Figueroa|1906|A|.|84|1924|1941
+Uruguay|René Borjas|1897|A|.|85|1915|1932
+Uruguay|Ángel Romano|1894|A|.|85|1930|1930
+Uruguay|Aníbal Ciocca|1915|A|.|84|1933|1950
+Uruguay|Enrique Fernández|1912|A|.|85|1930|1947
+Uruguay|Juan Píriz|1902|M|.|83|1920|1937
+Uruguay|José Vidal|1896|M|.|82|1930|1930
+Uruguay|Atilio García|1914|A|.|90|1950|1950
+Uruguay|Raúl Schiaffino|1923|A|.|84|1941|1958
+Uruguay|Fausto Batignani|1903|G|.|80|1923|1939
+Uruguay|Héctor Macchiavello|1903|G|.|80|1923|1939
+Uruguay|Antonio Urdinarán|1898|D|.|83|1918|1931
+Uruguay|Adhemar Canavesi|1903|D|.|80|1923|1936
+Uruguay|Alfredo Granja|1900|D|.|80|1920|1933
+Uruguay|Fermín Uriarte|1902|D|.|80|1922|1935
+Uruguay|Humberto Tomasina|1898|D|.|80|1918|1931
+Uruguay|Agenor Muñiz|1910|D|.|80|1930|1943
+Uruguay|Pedro Zingone|1899|M|.|82|1919|1932
+Uruguay|Antonio Campolo|1897|M|.|83|1917|1930
+Uruguay|Juan Carlos Corazzo|1907|M|.|80|1927|1940
+Uruguay|Juan Arremón|1899|A|.|82|1919|1932
+Uruguay|Isabelino Gradín|1897|A|.|84|1917|1930
+Uruguay|José Pérez|1897|A|.|84|1917|1930
+Uruguay|Luis Radiche|1927|G|.|80|1947|1963
+Uruguay|Pedro Rodríguez|1928|G|.|80|1948|1964
+Uruguay|Raúl Pini|1923|D|.|81|1943|1956
+Uruguay|Avelino Cadilla|1918|D|.|81|1938|1951
+Uruguay|Ladislao Brazionis|1929|D|.|80|1949|1962
+Uruguay|José García|1926|M|.|84|1946|1959
+Uruguay|Galileo Chanes|1919|M|.|81|1939|1952
+Uruguay|Alcides Mañay|1927|M|.|81|1947|1960
+Uruguay|Washington Manghini|1931|M|.|80|1951|1964
+Uruguay|Alcides Silveira|1938|M|.|81|1958|1971
+Uruguay|Beethoven Javier|1947|M|.|76|1967|1980
+Uruguay|Juan Carlos Paz|1944|M|.|76|1964|1977
+Uruguay|Gustavo Poyet|1967|M|o|77|1986|2001
+Uruguay|Alfredo de los Santos|1956|D|.|72|1976|1989
+Uruguay|Carlos Peruena|1955|D|.|72|1975|1988
+Uruguay|Alberto Bica|1958|A|.|74|1978|1991
+Uruguay|Víctor López|1971|A|p|74|1990|2005
+Uruguay|Josemir Lujambio|1971|A|a|73|1990|2005
+Uruguay|Freddy Clavijo|1962|G|.|72|1982|1998
+Uruguay|Fernando Kanapkis|1966|D|.|77|1986|1999
+Uruguay|Cesilio de los Santos|1965|D|.|72|1985|1998
+Uruguay|Arsenio Luzardo|1959|M|.|74|1979|1992
+Uruguay|Ramón Víctor Castro|1964|M|.|74|1984|1997
+Uruguay|Adolfo Barán|1961|A|.|72|1981|1994
+Uruguay|Marcelo Zalayeta|1978|A|a|80|1997|2012
+Uruguay|Diego López|1974|D|z|78|1993|2008
+Uruguay|Walter Pandiani|1976|A|a|78|1995|2010
+Uruguay|Antonio Pacheco|1976|A|s|77|1995|2010
+Uruguay|Christian Callejas|1978|M|v|77|1997|2012
+Uruguay|Javier Chevantón|1980|A|a|80|1999|2013
+Uruguay|Vicente Sánchez|1979|A|p|78|1998|2013
+Uruguay|Bruno Silva|1980|D|d|78|1999|2014
+Uruguay|Carlos Bueno|1980|A|a|78|1999|2014
+Uruguay|Rodrigo Lemos|1973|M|o|74|1992|2007
+Uruguay|Carlos Diogo|1983|D|d|79|2002|2015
+Uruguay|Rubén Olivera|1983|M|c|80|2002|2017
+Uruguay|Fabián Estoyanoff|1982|M|r|79|2001|2016
+Uruguay|Jorge Martínez|1983|A|q|79|2002|2017
+Uruguay|Chory Castro|1984|A|p|78|2003|2018
+Uruguay|Guillermo Rodríguez|1984|D|z|78|2003|2018
+Uruguay|Diego Arismendi|1988|M|v|76|2008|2022
+Uruguay|Jorge Rodríguez|1985|M|l|76|2008|2019
+Uruguay|Matías Aguirregaray|1989|D|d|76|2010|2023
+Uruguay|Jonathan Rodríguez|1993|A|a|79|2013|2027
+Uruguay|Gastón Pereiro|1995|M|o|80|2014|2027
+Uruguay|Mauro Arambarri|1995|M|c|80|2014|2027
+Uruguay|Fernando Gorriarán|1994|M|c|77|2014|2027
+Uruguay|Giovanni González|1994|D|d|76|2015|2027
+Uruguay|Lucas Olaza|1994|D|e|76|2013|2027
+Uruguay|David Terans|1994|M|o|75|2013|2027
+Uruguay|Michael Santos|1993|A|a|75|2012|2027
+Uruguay|Diego Rossi|1998|M|o|79|2017|2027
+Uruguay|Bruno Méndez|1999|D|z|76|2018|2027
+Uruguay|Cristian Olivera|2002|A|q|77|2021|2027
+Uruguay|Agustín Álvarez|2001|A|a|76|2020|2027
+Uruguay|Matías Arezo|2002|A|a|76|2021|2027
+Yugoslavia|Ljubo Benčić|1905|A|.|82|1923|1940
+Yugoslavia|Leo Lemešić|1908|A|.|82|1926|1943
+Yugoslavia|Slavko Kodrnja|1911|A|.|81|1929|1946
+Yugoslavia|Maksimilijan Mihelčič|1905|G|.|82|1923|1943
+Yugoslavia|Mirko Bonačić|1903|A|.|80|1921|1938
+Yugoslavia|Aleksandar Živković|1912|A|.|82|1930|1947
+Yugoslavia|Vladimir Kragić|1910|A|.|80|1928|1945
+Yugoslavia|Franjo Glaser|1913|G|.|86|1931|1951
+Yugoslavia|Ivan Hitrec|1911|A|.|83|1929|1946
+Yugoslavia|Franjo Giler|1907|M|.|79|1925|1942
+Yugoslavia|Franjo Wölfl|1918|A|.|85|1936|1953
+Yugoslavia|Dragutin Babić|1898|A|.|79|1916|1933
+Yugoslavia|Franjo Šoštarić|1919|G|.|82|1937|1957
+Yugoslavia|Bartol Čulić|1907|G|.|71|1927|1943
+Yugoslavia|Geza Šifliš|1907|G|.|71|1927|1943
+Yugoslavia|Andrija Kujundžić|1899|D|.|71|1919|1932
+Yugoslavia|Boško Ralić|1904|D|.|71|1924|1937
+Yugoslavia|Branimir Porobić|1901|D|.|71|1921|1934
+Yugoslavia|Daniel Paškvan|1900|D|.|71|1920|1933
+Yugoslavia|Janko Rodin|1900|D|.|71|1920|1933
+Yugoslavia|Mare Marjanović|1904|D|.|71|1924|1937
+Yugoslavia|Marko Rajković|1905|D|.|71|1925|1938
+Yugoslavia|Miloš Beleslin|1901|D|.|71|1921|1934
+Yugoslavia|Antun Bonačić|1905|M|.|71|1925|1938
+Yugoslavia|Branko Kunst|1904|M|.|71|1924|1937
+Yugoslavia|Danijel Premerl|1904|M|.|71|1924|1937
+Yugoslavia|Dragutin Vragović|1901|M|.|71|1921|1934
+Yugoslavia|Dušan Petković|1903|M|.|71|1923|1936
+Yugoslavia|Janoš Horvat|1901|M|.|71|1921|1934
+Yugoslavia|Ljubiša Đorđević|1906|M|.|71|1926|1939
+Yugoslavia|Božidar Drenovac|1922|D|.|76|1942|1955
+Yugoslavia|Božidar Senčar|1927|M|.|78|1947|1960
+Yugoslavia|Franjo Rupnik|1921|M|.|76|1941|1954
+Yugoslavia|Slavko Luštica|1923|M|.|76|1943|1956
+Yugoslavia|Velibor Vasović|1939|D|.|77|1959|1972
+Yugoslavia|Bora Kostić|1930|M|.|80|1950|1963
+Yugoslavia|Ante Žanetić|1936|M|.|77|1956|1969
+Yugoslavia|Blagoje Bratić|1946|D|.|74|1966|1979
+Yugoslavia|Blagoje Paunović|1947|D|.|74|1967|1980
+Yugoslavia|Metodije Spasovski|1946|M|.|77|1966|1979
+Yugoslavia|Denijal Pirić|1946|M|.|76|1966|1979
+Yugoslavia|Momčilo Vukotić|1950|M|.|76|1970|1983
+Yugoslavia|Bora Milutinović|1944|M|.|74|1964|1977
+Yugoslavia|Vahidin Musemić|1946|A|.|80|1966|1979
+Yugoslavia|Josip Bukal|1945|A|.|79|1965|1978
+Yugoslavia|Edin Sprečo|1947|A|.|77|1967|1980
+Yugoslavia|Miodrag Ješić|1958|A|.|76|1978|1991
+Yugoslavia|Zlatko Kranjčar|1956|A|.|76|1976|1989
+Yugoslavia|Dejan Petković|1972|M|o|76|1991|2006
+Yugoslavia|Vladan Lukić|1970|A|.|78|1990|2003
+Yugoslavia|Admir Hasančić|1970|A|.|76|1990|2003
+Yugoslavia|Nenad Kovačević|1980|M|v|78|1999|2014
+Yugoslavia|Marjan Marković|1981|M|r|75|2000|2014
+Yugoslavia|Milan Stepanov|1983|D|z|76|2002|2016
+Yugoslavia|Marko Lomić|1983|D|e|74|2002|2016
+Yugoslavia|Aleksandar Trišović|1983|M|l|73|2002|2015
+Yugoslavia|Ranko Despotović|1983|A|a|73|2002|2016
+Yugoslavia|Dejan Milovanović|1984|M|c|73|2003|2015
+Yugoslavia|Jovan Damjanović|1982|A|a|70|2001|2016
+Yugoslavia|Milan Smiljanić|1986|M|v|76|2006|2020
+Yugoslavia|Dejan Lekić|1985|A|a|75|2008|2019
+Yugoslavia|Ljubomir Fejsa|1988|M|v|78|2007|2022
+Yugoslavia|Miralem Sulejmani|1988|M|l|78|2007|2022
+Yugoslavia|Pavle Ninkov|1985|D|d|75|2007|2017
+Yugoslavia|Filip Đorđević|1987|A|a|76|2007|2021
+Yugoslavia|Lazar Marković|1994|A|q|79|2013|2027
+Yugoslavia|Matija Nastasić|1993|D|z|79|2012|2027
+Yugoslavia|Nikola Maksimović|1991|D|z|78|2010|2025
+Yugoslavia|Mijat Gaćinović|1995|M|o|77|2014|2027
+Yugoslavia|Aleksandar Ignjovski|1991|M|v|75|2010|2023
+Yugoslavia|Slobodan Rajković|1989|D|z|75|2008|2022
+Yugoslavia|Veljko Birmančević|1998|A|p|75|2017|2027
+Yugoslavia|Đorđe Petrović|1999|G|.|76|2018|2027
+Yugoslavia|Erhan Mašović|1998|D|z|74|2017|2027
+Yugoslavia|Miloš Jojić|1992|M|c|74|2012|2026
+Yugoslavia|Srđan Mijailović|1993|M|v|74|2012|2027
+Yugoslavia|Alen Stevanović|1991|A|p|73|2010|2025
+Yugoslavia|Marko Šćepović|1991|A|a|73|2010|2025
+Yugoslavia|Dejan Joveljić|1999|A|a|74|2018|2027
+Yugoslavia|Đorđe Jovanović|1999|A|a|72|2018|2027
+Austria|Rudolf Hiden|1909|G|.|90|1927|1947
+Austria|Franz Binder|1911|A|.|91|1929|1946
+Austria|Walter Nausch|1907|M|.|88|1925|1942
+Austria|Adolf Vogl|1910|A|.|86|1928|1945
+Austria|Karl Gall|1905|A|.|84|1923|1940
+Austria|Friedrich Gschweidl|1901|A|.|86|1919|1936
+Austria|Roman Schramseis|1906|D|.|84|1924|1941
+Austria|Karl Rainer|1901|D|.|82|1919|1936
+Austria|Camillo Jerusalem|1914|A|.|84|1932|1949
+Austria|Hans Mock|1906|M|.|85|1924|1941
+Austria|Heinrich Müller|1909|A|.|83|1927|1944
+Austria|Josef Adelbrecht|1910|A|.|82|1928|1945
+Austria|Stefan Skoumal|1909|M|.|83|1927|1944
+Austria|Ernst Melchior|1920|A|.|86|1938|1955
+Austria|Karl Decker|1921|A|.|86|1939|1956
+Austria|Horst Nemec|1939|A|.|83|1957|1974
+Austria|Anton Koch|1903|G|.|77|1923|1939
+Austria|Heinrich Lebensaft|1905|G|.|77|1925|1941
+Austria|Josef Chloupek|1908|D|.|77|1928|1941
+Austria|Karl Schott|1906|D|.|77|1926|1939
+Austria|Karl Adamek|1911|D|.|77|1931|1944
+Austria|Karl Schneider|1902|D|.|77|1922|1935
+Austria|Franz Jellinek|1901|D|.|77|1921|1934
+Austria|Johann Tandler|1901|D|.|77|1921|1934
+Austria|Anton Bilek|1903|M|.|77|1923|1936
+Austria|Josef Frühwirth|1907|M|.|77|1927|1940
+Austria|Karl Humenberger|1906|M|.|77|1926|1939
+Austria|Karl Rappan|1905|M|.|77|1925|1938
+Austria|Karl Szoldatics|1906|M|.|77|1926|1939
+Austria|Paul Schweda|1930|G|.|77|1950|1966
+Austria|Ernst Foreth|1925|D|.|77|1945|1958
+Austria|Karl Kowanz|1926|D|.|77|1946|1959
+Austria|Rudolf Röckl|1927|D|.|77|1947|1960
+Austria|Franz Golobic|1922|D|.|78|1942|1955
+Austria|Gustav Gerhart|1922|D|.|78|1942|1955
+Austria|Karl Nickerl|1931|D|.|77|1951|1964
+Austria|Adalbert Kaubek|1926|M|.|77|1946|1959
+Austria|Rudi Strittich|1922|M|.|78|1942|1955
+Austria|Rudolf Oslansky|1931|M|.|77|1951|1964
+Austria|Theodor Brinek Jr.|1921|M|.|78|1941|1954
+Austria|Otto Hofbauer|1932|M|.|77|1952|1965
+Austria|Rudolf Sabetzer|1934|M|.|77|1954|1967
+Austria|Erich Hasenkopf|1935|D|.|76|1955|1968
+Austria|Franz Viehböck|1938|D|.|76|1958|1971
+Austria|Johann Frank|1938|D|.|76|1958|1971
+Austria|Erich Hof|1936|A|.|82|1956|1969
+Austria|Rudolf Pichler|1930|A|.|79|1950|1963
+Austria|Mike Winter|1952|G|.|77|1972|1988
+Austria|Dieter Mirnegg|1954|D|.|77|1974|1987
+Austria|Egon Pajenk|1950|D|.|77|1970|1983
+Austria|Hannes Winklbauer|1949|D|.|77|1969|1982
+Austria|Josef Stering|1949|M|.|81|1969|1982
+Austria|August Starek|1945|M|.|82|1965|1978
+Austria|Felix Gasselich|1955|M|.|80|1975|1988
+Austria|Martin Gisinger|1955|M|.|79|1975|1988
+Austria|Geza Gallos|1948|M|.|77|1968|1981
+Austria|Heinz Schilcher|1947|M|.|77|1967|1980
+Austria|Thomas Parits|1946|A|.|82|1966|1979
+Austria|Helmut Köglberger|1946|A|.|80|1966|1979
+Austria|Alfred Riedl|1949|A|.|77|1969|1982
+Austria|Gerald Haider|1955|A|.|77|1975|1988
+Austria|Markus Weissenberger|1975|M|o|77|1994|2009
+Austria|Alexander Manninger|1977|G|.|78|1996|2015
+Austria|Roland Kollmann|1976|A|a|76|1995|2008
+Austria|Jürgen Macho|1977|G|.|76|1996|2013
+Austria|Jürgen Kauz|1974|M|o|71|1993|2005
+Austria|Stefan Lexa|1976|A|q|73|1995|2010
+Austria|Robert Ibertsberger|1977|D|d|74|1996|2011
+Austria|Gerd Wimmer|1977|D|d|73|1996|2008
+Austria|Ferdinand Feldhofer|1979|D|z|75|1998|2013
+Austria|Thomas Höller|1976|M|l|70|1995|2008
+Austria|Eduard Glieder|1969|A|.|77|1989|2002
+Austria|Ernst Ogris|1967|A|.|75|1987|2000
+Austria|Herfried Sabitzer|1969|A|.|75|1989|2002
+Austria|Christoph Baumgartner|1999|M|o|78|2018|2027
+Austria|Valentino Lazaro|1996|D|d|78|2015|2027
+Austria|Maximilian Wöber|1998|D|z|77|2017|2027
+Austria|Adrian Grbić|1996|A|a|75|2015|2027
+Austria|Martin Hinteregger|1992|D|z|79|2011|2026
+Austria|Louis Schaub|1994|M|r|75|2013|2027
+Austria|Yusuf Demir|2003|A|q|74|2022|2027
+Austria|Ercan Kara|1996|A|a|72|2019|2027
+Austria|Flavius Daniliuc|2001|D|z|72|2020|2027
+Austria|Matthias Seidl|2001|M|o|72|2021|2027
+Austria|Daniel Bachmann|1994|G|.|73|2016|2027
+Austria|Heinz Lindner|1990|G|.|75|2009|2027
+Austria|Kevin Wimmer|1992|D|z|75|2011|2026
+Austria|Gernot Trauner|1992|D|z|74|2011|2026
+Austria|Florian Kainz|1992|M|o|76|2011|2026
+Austria|Peter Žulj|1993|M|c|74|2012|2027
+Austria|Kevin Stöger|1993|M|o|73|2012|2027
+Austria|Raphael Holzhauser|1993|M|o|72|2012|2027
+Austria|Karim Onisiwo|1992|A|a|75|2014|2026
+Austria|Marco Djuricin|1992|A|a|70|2011|2026
+Czechoslovakia|František Hochmann|1904|G|.|77|1924|1940
+Czechoslovakia|Vladimír Bělík|1904|G|.|77|1924|1940
+Czechoslovakia|Antonín Novák|1907|D|.|77|1927|1940
+Czechoslovakia|František Nejedlý|1907|D|.|77|1927|1940
+Czechoslovakia|Leopold Šťastný|1911|D|.|77|1931|1944
+Czechoslovakia|Jiří Zástěra|1913|D|.|77|1933|1946
+Czechoslovakia|Jan Knobloch|1905|M|.|77|1925|1938
+Czechoslovakia|Jaromír Skála|1907|M|.|77|1927|1940
+Czechoslovakia|Stefan Pospichal|1910|M|.|77|1930|1943
+Czechoslovakia|Sámuel Silinger|1903|M|.|77|1923|1936
+Czechoslovakia|Viliam König|1903|M|.|77|1923|1936
+Czechoslovakia|Václav Bouška|1910|M|.|77|1930|1943
+Czechoslovakia|Alois Jonák|1925|G|.|75|1945|1961
+Czechoslovakia|Emil Folta|1924|G|.|75|1944|1960
+Czechoslovakia|Anton Kopčan|1929|D|.|75|1949|1962
+Czechoslovakia|František Ipser|1927|D|.|75|1947|1960
+Czechoslovakia|Vojtech Jankovič|1928|D|.|75|1948|1961
+Czechoslovakia|Ladislav Pavlovič|1926|M|.|78|1946|1959
+Czechoslovakia|Arnošt Pazdera|1929|M|.|75|1949|1962
+Czechoslovakia|Ladislav Putyera|1926|M|.|75|1946|1959
+Czechoslovakia|Vlastimil Pokorný|1926|M|.|75|1946|1959
+Czechoslovakia|Jozef Marko|1923|M|.|74|1943|1956
+Czechoslovakia|Vladimír Táborský|1944|D|.|76|1964|1977
+Czechoslovakia|František Plass|1944|D|.|74|1964|1977
+Czechoslovakia|Ivan Novák|1942|D|.|74|1962|1975
+Czechoslovakia|Jiří Novák|1945|D|.|74|1965|1978
+Czechoslovakia|Dušan Kabát|1944|M|.|77|1964|1977
+Czechoslovakia|Jozef Móder|1947|M|.|78|1967|1980
+Czechoslovakia|Anton Hrušecký|1942|M|.|74|1962|1975
+Czechoslovakia|Dušan Bartovič|1944|M|.|74|1964|1977
+Czechoslovakia|Ján Geleta|1943|M|.|74|1963|1976
+Czechoslovakia|Pavel Srniček|1968|G|.|79|1987|2006
+Czechoslovakia|Petr Vrabec|1962|D|.|74|1982|1995
+Czechoslovakia|Dušan Tittel|1966|D|.|72|1986|1999
+Czechoslovakia|Dušan Vrťo|1965|D|.|72|1985|1998
+Czechoslovakia|Ivan Čabala|1960|D|.|72|1980|1993
+Czechoslovakia|Karel Kula|1963|M|.|74|1983|1996
+Czechoslovakia|Ľudovít Lancz|1964|M|.|74|1984|1997
+Czechoslovakia|Petr Rada|1958|M|.|75|1978|1991
+Czechoslovakia|Alois Grussmann|1964|M|.|72|1984|1997
+Czechoslovakia|Bartolomej Juraško|1962|M|.|72|1982|1995
+Czechoslovakia|Václav Daněk|1960|A|.|77|1980|1993
+Czechoslovakia|Radek Drulák|1962|A|.|76|1982|1995
+Czechoslovakia|Pavel Kuka|1968|A|.|78|1988|2001
+Czechoslovakia|Horst Siegl|1969|A|.|78|1989|2002
+Czechoslovakia|Jiří Jarošík|1977|D|z|80|1996|2011
+Czechoslovakia|Tomáš Hübschman|1981|M|v|80|2000|2015
+Czechoslovakia|Tomáš Sivok|1983|D|z|80|2002|2017
+Czechoslovakia|Tomáš Řepka|1974|D|z|80|1993|2008
+Czechoslovakia|Vladimír Šmicer|1973|M|o|81|1992|2007
+Czechoslovakia|Štěpán Vachoušek|1979|M|l|78|1998|2013
+Czechoslovakia|René Bolf|1974|D|z|79|1993|2008
+Czechoslovakia|Jaroslav Drobný|1979|G|.|77|1998|2017
+Czechoslovakia|Michal Kadlec|1984|D|z|80|2003|2018
+Czechoslovakia|Patrik Berger|1973|M|o|80|1992|2007
+Czechoslovakia|Radek Černý|1974|G|.|73|1993|2012
+Czechoslovakia|David Limberský|1983|D|e|77|2002|2017
+Czechoslovakia|Tomáš Votava|1974|D|z|77|1993|2007
+Czechoslovakia|Marek Nikl|1976|D|z|74|1995|2010
+Czechoslovakia|Marek Matějovský|1981|M|c|76|2000|2015
+Czechoslovakia|Rudi Skácel|1979|M|l|76|1998|2013
+Czechoslovakia|Miroslav Baranek|1973|M|o|78|1992|2007
+Czechoslovakia|Václav Koloušek|1976|M|.|75|1995|2010
+Czechoslovakia|Tomáš Jun|1983|A|s|78|2002|2014
+Czechoslovakia|Jan Rezek|1982|A|s|75|2001|2016
+Czechoslovakia|Roman Bednář|1983|A|a|76|2002|2015
+Czechoslovakia|Miroslav Slepička|1981|A|a|74|2000|2015
+Czechoslovakia|Michal Kolomazník|1976|A|a|73|1995|2008
+Czechoslovakia|Michal Papadopulos|1985|A|a|75|2004|2019
+Czechoslovakia|Jakub Jankto|1996|M|l|77|2015|2027
+Czechoslovakia|Alex Král|1998|M|c|76|2017|2027
+Czechoslovakia|Antonín Barák|1994|M|o|77|2013|2027
+Czechoslovakia|Václav Černý|1997|A|q|74|2016|2027
+Czechoslovakia|Tomáš Čvančara|2000|A|a|73|2019|2027
+Czechoslovakia|Pavel Kadeřábek|1992|D|d|77|2011|2026
+Czechoslovakia|Aleš Matějů|1996|D|z|72|2015|2027
+Czechoslovakia|Tomáš Kalas|1993|D|z|75|2012|2027
+Czechoslovakia|Martin Vitík|2003|D|z|73|2022|2027
+Czechoslovakia|Matěj Vydra|1992|A|a|76|2011|2026
+Czechoslovakia|Tomáš Koubek|1992|G|.|74|2011|2027
+Czechoslovakia|Tomáš Vaclík|1989|G|.|77|2008|2027
+Czechoslovakia|Aleš Mandous|1992|G|.|70|2012|2027
+Czechoslovakia|Václav Jemelka|1995|D|z|71|2016|2027
+Czechoslovakia|Stefan Simič|1995|D|z|68|2014|2027
+Czechoslovakia|Milan Havel|1994|D|d|69|2013|2027
+Czechoslovakia|Patrizio Stronati|1994|D|z|69|2014|2027
+Czechoslovakia|Petr Ševčík|1994|M|c|73|2015|2027
+Czechoslovakia|Lukáš Kalvach|1995|M|v|71|2016|2027
+Czechoslovakia|Lukáš Masopust|1993|M|r|74|2012|2027
+Czechoslovakia|Jaromír Zmrhal|1993|M|l|73|2012|2027
+Czechoslovakia|Michal Trávník|1994|M|c|71|2013|2027
+Czechoslovakia|Michael Krmenčík|1993|A|a|74|2012|2027
+Czechoslovakia|Vasil Kušej|2000|A|p|70|2019|2027
+Czechoslovakia|Jan Sýkora|1993|A|p|72|2012|2027
+Czechoslovakia|Václav Jurečka|1994|A|a|70|2013|2027
+Egypt|Mahmoud El Khatib|1954|A|.|86|1990|1990
+Egypt|Ikramy El-Shahat|1954|G|.|76|1972|1992
+Egypt|Emad Soliman|1959|A|.|73|1977|1994
+Egypt|Shawky Gharieb|1959|M|.|75|1977|1994
+Egypt|Mohamed Ramadan|1963|A|.|73|1981|1998
+Egypt|Yasser Rayyan|1970|M|.|73|1988|2005
+Egypt|Hady Khashaba|1972|M|.|73|1990|2007
+Egypt|Abdel Hamid Hamdi|0|G|.|65|1934|1934
+Egypt|Mohamed Ali Rostam|0|G|.|65|1934|1934
+Egypt|Ahmed Salem|0|D|.|65|1934|1934
+Egypt|Mohamed Gamal|0|D|.|65|1934|1934
+Egypt|Sayed Abaza|0|D|.|65|1934|1934
+Egypt|Abdel Halim Hassan|0|M|.|65|1934|1934
+Egypt|Ahmed Mansour|0|M|.|65|1934|1934
+Egypt|Ahmed Soliman|0|M|.|65|1934|1934
+Egypt|Gaber El-Soury|0|M|.|65|1934|1934
+Egypt|Ali Riad|1904|A|.|65|1930|1940
+Egypt|Gamil El-Zobair|0|A|.|65|1934|1934
+Egypt|Mahmoud Salem|0|A|.|65|1934|1934
+Egypt|Mohamed Shemais|0|A|.|65|1934|1934
+Egypt|Moussa El-Ezam|0|A|.|65|1934|1934
+Egypt|Mohamed Youssef|1970|M|l|71|1989|2004
+Egypt|Hussein El-Sayed|1964|G|.|65|1984|2000
+Egypt|Ahmed Saber|1968|G|.|65|1988|2004
+Egypt|Ali Shehata|1959|D|.|65|1979|1992
+Egypt|El-Sayed Eid|1966|D|.|65|1986|1999
+Egypt|Fawzi Gamal|1966|D|.|65|1986|1999
+Egypt|Hamada Sedki|1961|D|.|65|1981|1994
+Egypt|Hussein Abd El-Latif|1965|D|.|65|1985|1998
+Egypt|Ibrahim Youssef|1959|D|.|65|1979|1992
+Egypt|Youssef Ashraf|1965|D|.|65|1985|1998
+Egypt|Hamza El-Gamal|1970|D|.|67|1990|2003
+Egypt|Ayman Younes|1964|M|.|67|1984|1997
+Egypt|Effat Nassar|1964|M|.|65|1984|1997
+Egypt|Hossam El Badry|1960|M|.|65|1980|1993
+Egypt|Reda Abdel Aal|1965|M|.|65|1985|1998
+Egypt|Ayman Mansour|1963|A|.|68|1983|1996
+Egypt|Bashir Abdel Samad|1966|A|.|68|1986|1999
+Egypt|Ahmed Sary|1968|A|.|65|1988|2001
+Egypt|Mohamed Salah Abo Greisha|1970|A|.|67|1990|2003
+Egypt|Ahmed Hassan|1993|A|a|73|2012|2027
+Egypt|Mostafa Mohamed|1997|A|a|73|2016|2027
+Egypt|Dodo Elgabas|1988|A|a|67|2008|2022
+Egypt|Amro Tarek|1992|D|z|65|2011|2026
+Egypt|Hossam Hassan|1989|M|v|63|2009|2018
+Germany|Richard Hofmann|1906|A|.|89|1924|1941
+Germany|Emil Görlitz|1903|G|.|75|1923|1939
+Germany|Ludwig Wenz|1906|G|.|75|1926|1942
+Germany|Paul Gehlhaar|1905|G|.|75|1925|1941
+Germany|Andreas Munkert|1908|D|.|75|1928|1941
+Germany|Conrad Heidkamp|1905|D|.|75|1925|1938
+Germany|Eduard Hundt|1909|D|.|75|1929|1942
+Germany|Emil Krause|1908|D|.|75|1928|1941
+Germany|Hans Brunke|1904|D|.|75|1924|1937
+Germany|Hans Stubb|1906|D|.|75|1926|1939
+Germany|Carl-Heinz Mahlmann|1907|M|.|75|1927|1940
+Germany|Erich Kauer|1908|M|.|75|1928|1941
+Germany|Ernst Blum|1904|M|.|75|1924|1937
+Germany|Fritz Eiberle|1904|M|.|75|1924|1937
+Germany|Josef Hornauer|1908|A|.|77|1928|1941
+Germany|Josef Rasselnberg|1912|A|.|80|1932|1945
+Germany|Albert Sukop|1912|M|.|75|1932|1945
+Germany|Erich Retter|1925|D|.|78|1945|1958
+Germany|Elwin Schlebrowski|1925|M|.|78|1945|1958
+Germany|Richard Kress|1925|A|.|80|1945|1958
+Germany|Bruno Labbadia|1966|A|a|79|1985|2000
+Germany|Stephan Paßlack|1970|D|z|81|1989|2004
+Germany|Horst Heldt|1969|M|o|79|1988|2003
+Germany|Marco Haber|1971|M|v|79|1990|2004
+Germany|Paulo Rink|1973|A|a|83|1992|2004
+Germany|Alexander Zickler|1974|A|a|83|1993|2008
+Germany|Frank Rost|1973|G|.|81|1992|2011
+Germany|Heiko Gerber|1972|D|e|79|1991|2006
+Germany|Ronald Maul|1973|D|e|79|1992|2007
+Germany|Thomas Brdarić|1975|A|a|82|1994|2008
+Germany|Paul Freier|1979|M|r|84|1998|2013
+Germany|Robert Enke|1977|G|.|82|1996|2008
+Germany|Clemens Fritz|1980|D|d|84|1999|2014
+Germany|Kevin Kurányi|1982|A|a|86|2001|2016
+Germany|Christian Rahn|1979|D|e|81|1998|2013
+Germany|Andreas Hinkel|1982|D|d|85|2001|2013
+Germany|Simon Rolfes|1982|M|v|85|2001|2015
+Germany|Tobias Rau|1981|D|e|81|2000|2012
+Germany|Marcel Schäfer|1984|D|e|83|2003|2017
+Germany|Roberto Hilbert|1984|D|d|83|2003|2018
+Germany|Christian Gentner|1985|M|c|82|2004|2019
+Germany|Andreas Beck|1987|D|d|83|2006|2021
+Germany|Lars Bender|1989|M|v|86|2008|2021
+Germany|Sandro Wagner|1987|A|a|83|2006|2020
+Germany|Karim Bellarabi|1990|A|q|84|2010|2023
+Germany|Lars Stindl|1988|M|o|84|2007|2022
+Germany|Max Kruse|1988|A|s|84|2007|2022
+Germany|Emre Can|1994|D|z|87|2013|2027
+Germany|Kevin Volland|1992|M|o|85|2011|2026
+Germany|Robin Gosens|1994|D|e|85|2014|2027
+Germany|Bernd Leno|1992|G|.|84|2011|2027
+Germany|Marcel Halstenberg|1991|D|z|84|2010|2025
+Germany|Benjamin Henrichs|1997|D|d|84|2016|2027
+Germany|Robin Koch|1996|D|z|83|2015|2027
+Germany|Luca Waldschmidt|1996|A|a|82|2015|2027
+Germany|Lukas Nmecha|1998|A|a|82|2018|2027
+Germany|Max Meyer|1995|M|o|82|2014|2027
+Germany|Ridle Baku|1998|D|d|82|2017|2027
+Germany|Suat Serdar|1997|M|c|82|2016|2027
+Germany|Jonathan Burkardt|2000|A|a|81|2019|2027
+Hungary|Ferenc Deák|1922|A|.|90|1940|1957
+Hungary|Ferenc Szusza|1923|A|.|88|1941|1958
+Hungary|Béla Egresi|1922|A|.|82|1940|1957
+Hungary|Sándor Zámbó|1944|A|.|84|1962|1979
+Hungary|Ferenc Weinhardt|1903|G|.|76|1923|1939
+Hungary|István Beneda|1904|G|.|76|1924|1940
+Hungary|Antal Szemere|1910|D|.|76|1930|1943
+Hungary|István Miklósi|1909|D|.|76|1929|1942
+Hungary|István Tőrös|1908|D|.|76|1928|1941
+Hungary|Jenő Fekete|1910|D|.|76|1930|1943
+Hungary|Jenő Ligeti|1905|D|.|76|1925|1938
+Hungary|János Gyarmati|1910|D|.|76|1930|1943
+Hungary|József Győri|1910|D|.|76|1930|1943
+Hungary|Antal Lyka|1908|M|.|76|1928|1941
+Hungary|Béla Volentik|1907|M|.|76|1927|1940
+Hungary|Elemér Berkessy|1905|M|.|76|1925|1938
+Hungary|Ferenc Magyar|1910|M|.|76|1930|1943
+Hungary|Gusztáv Sebes|1906|M|.|76|1926|1939
+Hungary|Gyula Király|1908|M|.|76|1928|1941
+Hungary|Ferenc Hirzer|1902|A|.|79|1922|1935
+Hungary|Ferenc Sziklai|1914|G|.|76|1934|1950
+Hungary|József Nemes|1914|A|.|80|1934|1947
+Hungary|Géza Oláh|1925|G|.|81|1945|1961
+Hungary|István Turai|1925|G|.|81|1945|1961
+Hungary|György Takács|1924|D|.|82|1944|1957
+Hungary|József Kovács|1923|D|.|82|1943|1956
+Hungary|Ferenc Tóth|1925|D|.|81|1945|1958
+Hungary|Gyula Teleki|1928|D|.|81|1948|1961
+Hungary|István Sipos|1928|D|.|81|1948|1961
+Hungary|György Marik|1924|M|.|82|1944|1957
+Hungary|Zoltán Józsa|1924|M|.|82|1944|1957
+Hungary|Ervin Kirádi|1925|M|.|81|1945|1958
+Hungary|Nándor Bányai|1928|M|.|81|1948|1961
+Hungary|György Borsányi|1933|M|.|80|1953|1966
+Hungary|István Szimcsák|1933|M|.|80|1953|1966
+Hungary|Dezső Novák|1939|D|.|82|1959|1972
+Hungary|Ferenc Kovács|1934|D|.|80|1954|1967
+Hungary|Lajos Szűcs|1943|D|.|81|1963|1976
+Hungary|Károly Rajna|1934|D|.|80|1954|1967
+Hungary|László Szabó|1934|M|.|80|1954|1967
+Hungary|Steve Herczeg|1944|M|.|78|1964|1977
+Hungary|István Juhász|1945|M|.|79|1965|1978
+Hungary|Zoltán Váczi|1966|M|o|70|1985|2000
+Hungary|Tamás Preszeller|1958|D|.|76|1978|1991
+Hungary|Gyula Csonka|1958|D|.|74|1978|1991
+Hungary|Gábor Híres|1958|D|.|74|1978|1991
+Hungary|Gábor Kőhalmi|1955|D|.|74|1975|1988
+Italy|Fulvio Bernardini|1905|M|.|90|1923|1940
+Italy|Adolfo Baloncieri|1897|A|.|87|1934|1934
+Italy|Vincenzo D'Amico|1954|M|.|84|1972|1989
+Italy|Evaristo Beccalossi|1956|M|o|86|1974|1991
+Italy|Ezio Sclavi|1903|G|.|80|1923|1939
+Italy|Giovanni Vincenzi|1905|D|.|80|1925|1938
+Italy|Felice Gasperi|1903|D|.|79|1923|1936
+Italy|Mario Zanello|1903|D|.|79|1923|1936
+Italy|Silvio Pietroboni|1904|D|.|79|1924|1937
+Italy|Achille Piccini|1911|D|.|80|1931|1944
+Italy|Mario Pagotto|1911|D|.|80|1931|1944
+Italy|Secondo Ricci|1913|D|.|80|1933|1946
+Italy|Annibale Frossi|1911|M|.|80|1931|1944
+Italy|Bruno Neri|1910|M|.|80|1930|1943
+Italy|Nereo Rocco|1912|A|.|80|1932|1945
+Italy|Sergio Marchi|1920|D|.|80|1940|1953
+Italy|Adone Stellin|1921|D|.|79|1941|1954
+Italy|Alberto Bertuccelli|1924|D|.|79|1944|1957
+Italy|Ermando Malinverni|1919|M|.|80|1939|1952
+Italy|Adriano Bassetto|1925|M|.|79|1945|1958
+Italy|Alberto Piccinini|1923|M|.|79|1943|1956
+Italy|Angelo Turconi|1923|M|.|79|1943|1956
+Italy|Aredio Gimona|1924|M|.|79|1944|1957
+Italy|Bruno Mazza|1924|M|.|79|1944|1957
+Italy|Gianluigi Lentini|1969|A|q|85|1988|2003
+Italy|Giuseppe Pancaro|1971|D|d|86|1990|2005
+Italy|Sergio Porrini|1968|D|d|81|1987|2002
+Italy|Alessio Tacchinardi|1975|M|v|85|1994|2008
+Italy|Cristiano Lucarelli|1975|A|a|85|1994|2009
+Italy|Valerio Bertotto|1973|D|z|82|1992|2007
+Italy|Alessandro Birindelli|1974|D|d|83|1993|2008
+Italy|Arturo Di Napoli|1974|A|a|82|1993|2008
+Italy|Giuliano Giannichedda|1974|M|v|82|1993|2008
+Italy|Flavio Roma|1974|G|.|81|1993|2012
+Italy|Marco Di Vaio|1976|A|a|86|1995|2010
+Italy|Bernardo Corradi|1976|A|a|84|1995|2010
+Italy|Nicola Legrottaglie|1976|D|z|84|1995|2010
+Italy|Fabrizio Miccoli|1979|A|a|85|1998|2013
+Italy|David Di Michele|1976|A|a|83|1995|2010
+Italy|Luciano Zauri|1978|D|d|83|1997|2012
+Italy|Daniele Bonera|1981|D|z|84|2000|2015
+Italy|Mauro Esposito|1979|A|q|84|1998|2011
+Italy|Alessandro Gamberini|1981|D|z|83|2000|2015
+Italy|Andrea Dossena|1981|M|l|83|2000|2015
+Italy|Giuseppe Rossi|1987|A|a|86|2006|2021
+Italy|Éder|1986|A|a|84|2006|2020
+Italy|Alessandro Diamanti|1983|M|o|83|2002|2017
+Italy|Antonio Nocerino|1985|M|c|83|2006|2019
+Italy|Daniel Osvaldo|1986|A|a|83|2006|2016
+Italy|Sebastian Giovinco|1987|A|s|84|2007|2021
+Italy|Jorginho|1991|M|v|85|2011|2025
+Italy|Andrea Ranocchia|1988|D|z|83|2007|2022
+Italy|Francesco Acerbi|1988|D|z|83|2010|2022
+Italy|Giacomo Bonaventura|1989|M|o|83|2008|2023
+Netherlands|Willy van der Kuijlen|1946|A|.|88|1964|1981
+Netherlands|Jan Mulder|1945|A|.|85|1963|1980
+Netherlands|Simon Tahamata|1956|A|.|84|1974|1991
+Netherlands|Gerrit Keizer|1910|G|.|69|1930|1946
+Netherlands|Kees Quax|1905|G|.|69|1925|1941
+Netherlands|Hans van Kesteren|1908|D|.|69|1928|1941
+Netherlands|Huub de Leeuw|1910|D|.|69|1930|1943
+Netherlands|Kees Slot|1909|D|.|69|1929|1942
+Netherlands|Dolf van Kol|1902|D|.|69|1922|1935
+Netherlands|Jan Hassink|1902|D|.|69|1922|1935
+Netherlands|Albert Snouck Hurgronje|1903|M|.|69|1923|1936
+Netherlands|Cor Kools|1907|M|.|69|1927|1940
+Netherlands|Cor van Nus|1905|M|.|69|1925|1938
+Netherlands|Frits Schipper|1904|M|.|69|1924|1937
+Netherlands|Gerrit Nagels|1906|M|.|69|1926|1939
+Netherlands|Jaap Paauwe|1909|M|.|69|1929|1942
+Netherlands|Jan Schubert|1910|M|.|69|1930|1943
+Netherlands|Felix Smeets|1904|A|.|72|1924|1937
+Netherlands|Wim Tap|1903|A|.|71|1923|1936
+Netherlands|Herman Choufoer|1916|D|.|68|1936|1949
+Netherlands|Gerard van Leur|1917|D|.|68|1937|1950
+Netherlands|Joop van der Heide|1917|D|.|68|1937|1950
+Netherlands|Charles de Bock|1914|M|.|69|1934|1947
+Netherlands|Hans Venneker|1945|G|.|80|1965|1981
+Netherlands|Barry Hulshoff|1946|D|.|84|1966|1979
+Netherlands|Dick Schneider|1948|D|.|82|1968|1981
+Netherlands|Aad Mansveld|1944|D|.|80|1964|1977
+Netherlands|Arnold Mühren|1951|M|.|84|1971|1984
+Netherlands|Wietse Veenstra|1946|M|.|82|1966|1979
+Netherlands|Frans Thijssen|1952|M|.|84|1972|1985
+Netherlands|Addy Brouwers|1946|M|.|80|1966|1979
+Netherlands|Dick Advocaat|1947|M|.|80|1967|1980
+Netherlands|Epi Drost|1945|M|.|80|1965|1978
+Netherlands|Theo Pahlplatz|1947|A|.|84|1967|1980
+Netherlands|Willy Brokamp|1946|A|.|84|1966|1979
+Netherlands|Huub Stevens|1953|D|.|82|1973|1986
+Netherlands|Ronald Spelbos|1954|D|.|82|1974|1987
+Netherlands|Kees Kist|1952|A|.|84|1972|1985
+Netherlands|Bert Konterman|1971|D|z|82|1990|2005
+Netherlands|Michael Mols|1970|A|a|80|1989|2004
+Netherlands|Rob de Wit|1963|M|.|82|1983|1996
+Netherlands|John Metgod|1958|M|.|83|1978|1991
+Netherlands|André Hoekstra|1962|M|.|79|1982|1995
+Netherlands|Roy Makaay|1975|A|a|86|1994|2009
+Netherlands|Jean-Paul van Gastel|1972|M|v|80|1991|2006
+Netherlands|George Boateng|1975|M|v|81|1994|2009
+Netherlands|Patrick Paauwe|1975|D|z|79|1994|2009
+Netherlands|Fernando Ricksen|1976|D|d|82|1995|2010
+Netherlands|Mario Melchiot|1976|D|d|82|1995|2010
+Netherlands|Barry Opdam|1976|D|z|80|1995|2010
+Netherlands|Wilfred Bouma|1978|D|e|83|1997|2012
+Netherlands|Andy van der Meyde|1979|A|q|84|1998|2010
+Netherlands|Orlando Engelaar|1979|M|v|82|1998|2013
+Netherlands|Romeo Castelen|1983|A|q|83|2002|2017
+Netherlands|David Mendes da Silva|1982|M|v|81|2001|2016
+Netherlands|Theo Janssen|1981|M|c|81|2000|2014
+Netherlands|Urby Emanuelson|1986|M|c|83|2005|2020
+Netherlands|Erik Pieters|1988|D|e|83|2007|2022
+Netherlands|Kenneth Vermeer|1986|G|.|80|2005|2024
+Netherlands|Kevin Strootman|1990|M|c|86|2009|2024
+Netherlands|Bas Dost|1989|A|a|84|2008|2023
+Netherlands|Luciano Narsingh|1990|A|q|83|2009|2024
+Netherlands|Patrick van Aanholt|1990|D|e|83|2010|2024
+Netherlands|Quincy Promes|1992|A|p|86|2012|2023
+Netherlands|Siem de Jong|1989|M|o|82|2008|2022
+Netherlands|Davy Pröpper|1991|M|c|83|2010|2024
+Netherlands|Donny van de Beek|1997|M|c|86|2016|2027
+Netherlands|Jerdy Schouten|1997|M|v|84|2016|2027
+Netherlands|Jetro Willems|1994|D|z|84|2013|2027
+Netherlands|Arnaut Danjuma|1997|A|p|83|2016|2027
+Netherlands|Hans Hateboer|1994|D|d|83|2013|2027
+Netherlands|Kenny Tete|1995|D|d|83|2014|2027
+Netherlands|Tonny Vilhena|1995|M|c|83|2014|2027
+Netherlands|Joshua Zirkzee|2001|A|a|83|2020|2027
+Netherlands|Owen Wijndal|1999|D|e|83|2018|2027
+Netherlands|Riechedly Bazoer|1996|D|z|82|2015|2027
+Netherlands|Anwar El Ghazi|1995|A|q|80|2014|2027
+Netherlands|Bart Ramselaar|1996|A|p|80|2015|2027
+Spain|Josep Samitier|1902|M|.|90|1920|1937
+Spain|Gaspar Rubio|1907|A|.|86|1925|1942
+Spain|Severino Goiburu|1906|A|.|84|1924|1941
+Spain|Josep Escolà|1914|A|.|86|1932|1949
+Spain|Victorio Unamuno|1909|A|.|85|1927|1944
+Spain|Bata|1908|A|.|87|1926|1943
+Spain|Manuel Olivares|1909|A|.|84|1927|1944
+Spain|Josep Raich|1913|M|.|83|1931|1948
+Spain|Guillermo Eizaguirre|1909|G|.|84|1927|1947
+Spain|Gregorio Blasco|1909|G|.|84|1927|1947
+Spain|Serafín Aedo|1908|D|.|83|1926|1943
+Spain|Pedro Areso|1911|D|.|82|1929|1946
+Spain|Pahiño|1923|A|.|90|1941|1958
+Spain|Juan Arza|1923|A|.|87|1941|1958
+Spain|Mariano Martín|1919|A|.|87|1937|1954
+Spain|Edmundo Suárez|1916|A|.|87|1934|1951
+Spain|José Bañón|1922|G|.|84|1940|1960
+Spain|Adrián Escudero|1927|A|.|86|1945|1962
+Spain|Sabino Barinaga|1922|A|.|84|1940|1957
+Spain|Venancio Pérez|1921|A|.|84|1939|1956
+Spain|Alfonso Aparicio|1919|D|.|84|1937|1954
+Spain|Joaquín Navarro|1921|D|.|84|1939|1956
+Spain|Jesús Narro|1922|A|.|81|1940|1957
+Spain|José Pérez García|1909|G|.|76|1929|1945
+Spain|Domingo Zaldúa|1903|D|.|78|1923|1936
+Spain|Alfonso Olaso|1905|D|.|76|1925|1938
+Spain|Esteve Pedrol i Albareda|1909|D|.|76|1929|1942
+Spain|Miguel Ayestarán|1910|D|.|76|1930|1943
+Spain|Félix Quesada|1902|D|.|76|1922|1935
+Spain|Luis Pasarín|1902|D|.|76|1922|1935
+Spain|Amadeo Labarta|1905|M|.|76|1925|1938
+Spain|Antonio León Amador|1909|M|.|76|1929|1942
+Spain|Cristóbal Martí|1903|M|.|76|1923|1936
+Spain|Jaime Lazcano Escolá|1909|M|.|76|1929|1942
+Spain|Josep Obiols Navarro|1908|M|.|76|1928|1941
+Spain|Josep Sastre i Perciba|1908|M|.|76|1928|1941
+Spain|Fernando Argila|1920|G|.|76|1940|1956
+Spain|Josep Trias i Solé|1921|G|.|76|1941|1957
+Spain|Clemente Fernández López|1919|D|.|76|1939|1952
+Spain|Curta|1922|D|.|76|1942|1955
+Spain|Diego Lozano|1924|D|.|76|1944|1957
+Spain|Francisco Calvet|1922|D|.|76|1942|1955
+Spain|Francisco Lesmes|1924|D|.|76|1944|1957
+Spain|Josep Seguer|1923|D|.|76|1943|1956
+Spain|Bernardino Pérez Elizarán|1925|M|.|76|1945|1958
+Spain|Josep Artigas Morraja|1923|M|.|76|1943|1956
+Spain|José Iglesias Fernández|1926|M|.|76|1946|1959
+Spain|Juan Sans Alsina|1920|M|.|76|1940|1953
+Spain|Miguel Muñoz|1922|M|.|76|1942|1955
+Spain|Pedro Alconero|1919|M|.|76|1939|1952
+Spain|Sebastián Ontoria|1920|M|.|76|1940|1953
+Spain|Ángel Zubieta|1918|M|.|76|1938|1951
+Spain|Enric Gensana|1936|D|.|78|1956|1969
+Spain|Alberto Callejo|1932|D|.|77|1952|1965
+Spain|Antonio Valero Yubero|1932|D|.|77|1952|1965
+Spain|Francisco García Gómez|1938|M|.|76|1958|1971
+Spain|Jesús María Pereda|1938|M|.|76|1958|1971
+Spain|José Luis Veloso|1937|A|.|79|1957|1970
+Spain|Pedro Zaballa|1938|A|.|79|1958|1971
+Spain|Alfonso Rodríguez Salas|1939|D|.|78|1959|1972
+Spain|Antonio González Álvarez|1940|D|.|76|1960|1973
+Spain|José Luis Violeta|1941|M|.|78|1961|1974
+Spain|Manuel Velázquez|1943|M|.|78|1963|1976
+Spain|Eleuterio Santos|1940|M|.|76|1960|1973
+Spain|Fernando Serena|1941|M|.|76|1961|1974
+Spain|Félix Ruiz|1940|M|.|76|1960|1973
+Spain|Vicente Guillot|1941|A|.|80|1961|1974
+Spain|José María García Lavilla|1942|A|.|78|1962|1975
+Spain|Luis Aragonés|1938|A|.|78|1958|1971
+Spain|Alfredo Megido|1952|A|.|77|1972|1985
+Spain|Francisco Javier Aguilar García|1949|A|.|77|1969|1982
+Spain|José Francisco Rojo|1947|A|.|77|1967|1980
+Spain|Cristóbal Parralo|1967|D|d|78|1986|2001
+Spain|Paco Jémez|1970|D|z|82|1989|2004
+Spain|Fernando|1971|M|l|76|1990|2005
+Spain|Pedro Munitis|1975|A|s|82|1994|2009
+Spain|Catanha|1972|A|a|77|1991|2005
+Spain|Dani García|1974|A|a|79|1993|2008
+Spain|Javi Moreno|1974|A|a|79|1993|2008
+Spain|Javi Navarro|1974|D|z|79|1993|2008
+Spain|García Calvo|1975|D|z|80|1994|2009
+Spain|Salva Ballesta|1975|A|a|80|1994|2009
+Spain|Manuel Pablo|1976|D|d|83|1995|2010
+Spain|Francisco Rufete|1976|A|q|82|1995|2010
+Spain|Dani Güiza|1980|A|a|85|1999|2014
+Spain|José Mari|1978|A|a|81|1997|2012
+Spain|Mista|1978|A|a|81|1997|2010
+Spain|Capi|1977|M|o|80|1996|2011
+Spain|César Martín|1977|D|z|80|1996|2010
+Spain|Albert Riera|1982|M|l|85|2001|2016
+Spain|Asier del Horno|1981|D|e|84|2000|2012
+Spain|Andoni Iraola|1982|D|d|83|2001|2016
+Spain|Aritz Aduriz|1981|A|a|83|2000|2015
+Spain|Raúl Bravo|1981|D|z|82|2000|2015
+Spain|Fernando Navarro|1982|D|e|81|2001|2016
+Spain|Roberto Soldado|1985|A|a|85|2006|2019
+Spain|Álvaro Negredo|1985|A|a|85|2006|2019
+Spain|Nolito|1986|A|p|84|2010|2020
+Spain|Bruno Soriano|1984|M|v|83|2003|2018
+Spain|Pablo Hernández|1985|A|q|83|2007|2019
+Spain|Marcos Alonso|1990|D|e|84|2010|2024
+Spain|Vitolo|1989|A|p|84|2010|2023
+Spain|Joselu|1990|A|a|83|2009|2024
+Spain|José Callejón|1987|A|q|83|2007|2021
+Spain|Paco Alcácer|1993|A|a|85|2012|2027
+Spain|Sergi Roberto|1992|M|c|85|2011|2026
+Spain|Iñigo Martínez|1991|D|z|84|2011|2025
+Spain|José Gayà|1995|D|e|85|2014|2027
+Spain|Diego Llorente|1993|D|z|83|2013|2027
+Spain|Marc Bartra|1991|D|z|83|2010|2025
+Spain|Dani Ceballos|1996|M|c|84|2015|2027
+Spain|Robin Le Normand|1996|D|z|84|2016|2027
+Spain|Adama Traoré|1996|A|q|83|2015|2027
+Spain|Sergio Canales|1991|M|o|83|2010|2025
+Spain|Dani Vivian|1999|D|z|82|2018|2027
+Spain|Héctor Bellerín|1995|D|d|82|2014|2027
+Spain|Mario Hermoso|1995|D|z|82|2014|2027
+Spain|Oihan Sancet|2000|M|o|82|2019|2027
+Spain|Pablo Fornals|1996|M|c|82|2015|2027
+Sweden|Axel Olausson|1910|G|.|70|1930|1946
+Sweden|Arne Johansson|1907|D|.|70|1927|1940
+Sweden|Erik Källström|1908|D|.|70|1928|1941
+Sweden|Folke Andersson|1903|D|.|70|1923|1936
+Sweden|Helge Zachrisson|1906|D|.|70|1926|1939
+Sweden|Andreas Nilsson|1910|M|.|70|1930|1943
+Sweden|Einar Snitt|1905|M|.|70|1925|1938
+Sweden|Georg Johansson|1910|M|.|70|1930|1943
+Sweden|Bengt Essman|1913|D|.|70|1933|1946
+Sweden|Valter Sköld|1910|D|.|70|1930|1943
+Sweden|Karl-Erik Andersson|1927|D|.|73|1947|1960
+Sweden|Gösta Lindh|1924|D|.|71|1944|1957
+Sweden|Hans Malmström|1921|D|.|71|1941|1954
+Sweden|Arne Arvidsson|1929|G|.|73|1949|1965
+Sweden|Bengt Nyholm|1930|G|.|73|1950|1966
+Sweden|Lars Henriksson|1930|D|.|73|1950|1963
+Sweden|Lennart Carlsson|1929|D|.|73|1949|1962
+Sweden|Sune Sandbring|1928|D|.|73|1948|1961
+Sweden|Hans Rosander|1937|D|.|76|1957|1970
+Sweden|Torbjörn Jonsson|1936|M|.|79|1956|1969
+Sweden|Rune Börjesson|1937|M|.|80|1957|1970
+Sweden|Bengt Anlert|1934|M|.|75|1954|1967
+Sweden|Charles Gustafsson|1932|M|.|75|1952|1965
+Sweden|Lars Broström|1931|M|.|75|1951|1964
+Sweden|Lennart Backman|1934|M|.|75|1954|1967
+Sweden|Lennart Svensson|1934|M|.|75|1954|1967
+Sweden|Sven Tumba|1931|M|.|75|1951|1964
+Sweden|Nils Hult|1939|G|.|77|1959|1975
+Sweden|Dag Szepanski|1943|A|.|79|1963|1976
+Sweden|Thomas Wernerson|1955|G|.|74|1975|1991
+Sweden|Conny Karlsson|1953|D|.|76|1973|1986
+Sweden|Anders Grönhagen|1953|A|.|80|1973|1986
+Sweden|Dan Brzokoupil|1947|A|.|78|1967|1980
+Sweden|Rutger Backe|1951|A|.|78|1971|1984
+Sweden|Peter Wibrån|1969|M|v|77|1988|2003
+Sweden|Jonny Rödlund|1971|M|c|73|1990|2004
+Sweden|Robert Prytz|1960|M|.|78|1980|1993
+Sweden|Ulf Eriksson|1958|M|.|76|1978|1991
+Sweden|Jens Fjellström|1966|M|.|74|1986|1999
+Sweden|Dan Corneliusson|1961|A|.|79|1981|1994
+Sweden|Fredrik Söderström|1973|M|c|76|1992|2007
+Sweden|Niklas Skoog|1974|A|a|77|1993|2008
+Sweden|Jörgen Pettersson|1975|A|a|78|1994|2008
+Sweden|Magnus Arvidsson|1973|A|a|74|1992|2007
+Sweden|Marcus Lantz|1975|M|c|77|1994|2009
+Sweden|Mattias Asper|1974|G|.|75|1993|2012
+Sweden|Mikael Rosén|1974|D|d|75|1993|2008
+Sweden|Joakim Persson|1975|D|z|75|1994|2009
+Sweden|Daniel Majstorović|1977|D|z|80|1996|2011
+Sweden|Alexander Arnold Mezan|1978|D|d|78|1997|2009
+Sweden|Christoffer Andersson|1978|D|d|78|1997|2012
+Sweden|Andreas Johansson|1978|M|c|77|1997|2012
+Sweden|Jeffrey Aubynn|1977|M|c|75|1996|2011
+Sweden|Kennedy|1980|M|r|78|1999|2014
+Sweden|Mikael Antonsson|1981|D|z|78|2000|2015
+Sweden|Rade Prica|1980|A|a|78|1999|2014
+Sweden|Jonas Olsson|1983|D|z|79|2002|2017
+Sweden|Fredrik Berglund|1979|A|a|76|1998|2010
+Sweden|Erkan Zengin|1985|A|p|78|2005|2019
+Sweden|Rasmus Elm|1988|M|c|80|2007|2019
+Sweden|Robin Quaison|1993|A|a|80|2012|2027
+Sweden|Alexander Kačaniklić|1991|A|q|77|2011|2025
+Sweden|Emir Bajrami|1988|A|q|77|2007|2018
+Sweden|Pierre Bengtsson|1988|D|e|77|2007|2022
+Sweden|Kristoffer Olsson|1995|M|c|78|2014|2027
+Sweden|Joakim Nilsson|1994|D|z|76|2013|2027
+Sweden|Sam Larsson|1993|A|p|76|2012|2027
+Sweden|Sebastian Andersson|1991|A|a|76|2010|2025
+Sweden|Alexander Milošević|1992|D|z|75|2011|2026
+Sweden|Jiloan Hamad|1990|M|o|75|2009|2024
+Sweden|Dejan Kulusevski|2000|M|o|82|2019|2027
+Sweden|Emil Holm|2000|D|d|78|2019|2027
+Sweden|Jens Cajuste|1999|M|v|78|2018|2027
+Sweden|Jordan Larsson|1997|A|q|77|2016|2027
+Sweden|Niclas Eliasson|1995|M|r|76|2014|2027
+Sweden|Anton Salétros|1996|M|c|75|2015|2027
+Sweden|Linus Wahlqvist|1996|D|d|75|2015|2027
+Sweden|Pontus Dahlberg|1999|G|.|71|2018|2027
+Sweden|Joel Asoro|1999|A|q|73|2018|2027
+Sweden|Mikael Ishak|1993|A|a|75|2012|2027
+Switzerland|Kubilay Türkyilmaz|1967|A|.|80|1985|2002
+Switzerland|Charles Pasche|1903|G|.|66|1923|1939
+Switzerland|Fritz Grüneisen|1906|G|.|66|1926|1942
+Switzerland|Theo Schär|1903|G|.|66|1923|1939
+Switzerland|Eduard Müller|1908|D|.|66|1928|1941
+Switzerland|Gabriele Gilardoni|1903|D|.|65|1923|1936
+Switzerland|Willy Baumgartner|1911|D|.|66|1931|1944
+Switzerland|Edmond de Weck|1901|D|.|65|1921|1934
+Switzerland|Paul Fässler|1901|D|.|65|1921|1934
+Switzerland|Edmond Kramer|1906|M|.|66|1926|1939
+Switzerland|Max Heinrich|1907|M|.|66|1927|1940
+Switzerland|Paul Schaub|1907|M|.|66|1927|1940
+Switzerland|Max Galler|1903|M|.|65|1923|1936
+Switzerland|Franco Andreoli|1915|D|.|67|1935|1948
+Switzerland|André Belli|1916|D|.|67|1936|1949
+Switzerland|Luigi Fornara|1916|D|.|67|1936|1949
+Switzerland|Alfons Weber|1915|M|.|67|1935|1948
+Switzerland|Gilbert Dutoit|1925|D|.|69|1945|1958
+Switzerland|Hannes Schmidhauser|1926|D|.|69|1946|1959
+Switzerland|Josef Zürcher|1925|D|.|69|1945|1958
+Switzerland|Joseph Courtat|1919|D|.|68|1939|1952
+Switzerland|Louis Casali|1927|D|.|69|1947|1960
+Switzerland|August Ibach|1918|D|.|68|1938|1951
+Switzerland|Lucien Pasteur|1921|M|.|69|1941|1954
+Switzerland|Charles Kunz|1928|M|.|69|1948|1961
+Switzerland|Gottlieb Stäuble|1929|M|.|69|1949|1962
+Switzerland|Francesco Chiesa|1931|M|.|70|1951|1964
+Switzerland|Jean-Jacques Maurer|1931|M|.|70|1951|1964
+Switzerland|Rolf Mägerli|1932|D|.|70|1952|1965
+Switzerland|Donato Müller|1934|D|.|69|1954|1967
+Switzerland|Kurt Leuenberger|1933|D|.|69|1953|1966
+Switzerland|Roland Citherlet|1942|D|.|70|1962|1975
+Switzerland|Anton Weibel|1941|D|.|68|1961|1974
+Switzerland|Bruno Michaud|1935|D|.|68|1955|1968
+Switzerland|Peter Wespe|1936|D|.|68|1956|1969
+Switzerland|Rolf Blättler|1942|M|.|74|1962|1975
+Switzerland|Charly Hertig|1939|M|.|68|1959|1972
+Switzerland|Bruno Brizzi|1933|M|.|69|1953|1966
+Switzerland|Peter Ramseier|1944|M|.|67|1964|1977
+Switzerland|Régis Rothenbühler|1970|D|z|72|1989|2004
+Switzerland|Philipp Walker|1967|G|.|71|1986|2005
+Switzerland|Marco Zwyssig|1971|D|z|72|1990|2004
+Switzerland|Stéphane Henchoz|1974|D|z|76|1993|2008
+Switzerland|Giuseppe Mazzarelli|1972|D|d|71|1991|2005
+Switzerland|Murat Yakın|1974|D|z|74|1993|2005
+Switzerland|Massimo Lombardo|1973|M|c|72|1992|2007
+Switzerland|Mario Cantaluppi|1974|M|v|73|1993|2008
+Switzerland|Dario Rota|1971|M|v|68|1990|2005
+Switzerland|Fabrice Borer|1971|G|.|68|1990|2006
+Switzerland|Andreas Hilfiker|1969|G|.|68|1989|2005
+Switzerland|Marco Schällibaum|1962|D|.|70|1982|1995
+Switzerland|Harald Gämperle|1968|D|.|68|1988|2001
+Switzerland|Herbert Baumann|1964|D|.|68|1984|1997
+Switzerland|Antonio Esposito|1972|M|r|68|1991|2006
+Switzerland|Patrick de Napoli|1975|A|a|69|1994|2007
+Switzerland|Bernt Haas|1978|D|d|75|1997|2010
+Switzerland|Bruno Berner|1977|D|e|74|1996|2011
+Switzerland|Alain Nef|1982|D|z|72|2001|2016
+Switzerland|Boris Smiljanić|1976|D|z|72|1995|2010
+Switzerland|Johan Vonlanthen|1986|M|l|78|2005|2018
+Switzerland|Léonard Thurre|1977|A|a|72|1996|2008
+Switzerland|André Muff|1981|A|a|70|2000|2012
+Switzerland|Alberto Regazzoni|1983|A|p|71|2002|2017
+Switzerland|Almen Abdi|1986|M|c|74|2005|2019
+Switzerland|Timm Klose|1988|D|z|77|2009|2022
+Switzerland|Innocent Emeghara|1989|A|a|76|2009|2021
+Switzerland|Marwin Hitz|1987|G|.|73|2008|2025
+Switzerland|Fabian Lustenberger|1988|D|z|74|2007|2022
+Switzerland|Luca Zuffi|1990|M|c|74|2009|2024
+Switzerland|Pajtim Kasami|1992|M|c|77|2011|2026
+Switzerland|Loris Benito|1992|D|z|76|2011|2026
+Switzerland|Moreno Costanzo|1988|M|o|73|2007|2020
+Switzerland|Kevin Mbabu|1995|D|d|79|2014|2027
+Switzerland|Nassim Ben Khalifa|1992|A|s|75|2011|2026
+Switzerland|François Affolter|1991|D|z|74|2010|2025
+Switzerland|Albian Ajeti|1997|A|a|77|2016|2027
+Switzerland|Cédric Zesiger|1998|D|z|76|2017|2027
+Switzerland|Shani Tarashaj|1995|A|s|75|2014|2022
+Switzerland|Ulisses Garcia|1996|D|e|75|2015|2027
+Switzerland|Andi Zeqiri|1999|A|a|76|2018|2027
+Switzerland|Leonidas Stergiou|2002|D|d|76|2021|2027
+Switzerland|Kwadwo Duah|1997|A|a|74|2016|2027
+Switzerland|Simon Sohm|2001|M|c|74|2020|2027
+Switzerland|Isaac Schmidt|1999|D|d|73|2019|2027
+Switzerland|Uran Bislimi|1999|M|c|72|2018|2027
+Cuba|Mario López|1911|M|.|70|1929|1946
+Cuba|Francisco Arencibia|1912|M|.|62|1932|1945
+Dutch East Indies|Frans G. Hukom|1915|D|.|62|1935|1948
+Norway|Fredrik Horn|1916|A|.|71|1934|1951
+Norway|Tom Blohm|1920|G|.|70|1938|1958
+Norway|Håkon Askerød|1910|G|.|62|1930|1946
+Norway|Håkon Gundersen|1907|G|.|62|1927|1943
+Norway|Bernhard Lund|1910|M|.|62|1930|1943
+Norway|Bjarne Rosén|1909|M|.|62|1929|1942
+Norway|Frithjof Ulleberg|1911|M|.|62|1931|1944
+Norway|Ingolf Olsen|1907|M|.|62|1927|1940
+Norway|Petter Ravn|1908|M|.|62|1928|1941
+Norway|Reidar Olsen|1910|M|.|62|1930|1943
+Norway|Thorleif Hartung|1907|M|.|62|1927|1940
+Norway|Arvid Syrrist|1905|M|.|62|1925|1938
+Norway|Alf Nilsen|1908|A|.|62|1928|1941
+Norway|Arne Børresen|1907|A|.|62|1927|1940
+Norway|Arne Riberg|1909|A|.|62|1929|1942
+Norway|Arne Svendsen|1909|A|.|62|1929|1942
+Norway|Arne Sørensen|1911|A|.|62|1931|1944
+Norway|Birger Pedersen|1910|A|.|62|1930|1943
+Norway|Jan Ove Pedersen|1968|M|c|72|1987|2002
+Norway|Petter Rudi|1973|M|c|74|1992|2006
+Norway|Runar Berg|1970|M|c|69|1989|2004
+Norway|Trond Soltvedt|1967|M|o|68|1986|2001
+Norway|Tommy Svindal Larsen|1973|M|v|72|1992|2007
+Norway|Arild Stavrum|1972|A|a|66|1991|2006
+Norway|Einar Rossbach|1964|G|.|66|1984|2000
+Norway|Per Edmund Mordt|1965|D|.|68|1985|1998
+Norway|Pål Lydersen|1965|D|.|68|1985|1998
+Norway|Arve Seland|1963|D|.|66|1983|1996
+Norway|Bård Borgersen|1972|D|.|69|1992|2005
+Norway|Gunnar Aase|1971|M|.|68|1991|2004
+Norway|Arnfinn Engerbakk|1964|M|.|66|1984|1997
+Norway|Tore André Dahlum|1968|A|.|69|1988|2001
+Norway|Geir Frigård|1970|A|.|68|1990|2003
+Norway|John Carew|1979|A|a|79|1998|2012
+Norway|Eirik Bakke|1977|M|c|75|1996|2011
+Norway|Jarl André Storbæk|1978|D|z|71|1997|2012
+Norway|Alexander Aas|1978|D|z|70|1997|2012
+Norway|Mohamed Elyounoussi|1994|A|q|79|2013|2027
+Norway|Ole Selnæs|1994|M|v|78|2013|2027
+Norway|Mats Møller Dæhli|1995|M|c|76|2014|2027
+Norway|Birger Meling|1994|D|e|77|2014|2027
+Norway|Joshua King|1992|A|a|80|2011|2026
+Norway|Aron Dønnum|1998|M|l|74|2017|2027
+Norway|Iver Fossum|1996|M|c|74|2015|2027
+Norway|Ola Solbakken|1998|A|q|74|2018|2027
+Norway|Markus Henriksen|1992|D|z|78|2011|2026
+Norway|Felix Horn Myhre|1999|M|c|73|2018|2027
+Norway|Sten Grytebust|1989|G|.|72|2008|2027
+Norway|Sigurd Rosted|1994|D|z|73|2015|2027
+Norway|Gustav Valsvik|1993|D|z|72|2012|2027
+Norway|Marius Lode|1993|D|z|70|2012|2027
+Norway|Lasse Berg Johnsen|1999|M|c|72|2019|2027
+Norway|Kristoffer Zachariassen|1994|M|o|72|2014|2027
+Norway|Fredrik Ulvestad|1992|M|v|72|2011|2026
+Norway|Håvard Nielsen|1993|A|a|75|2012|2027
+Norway|Ola Brynhildsen|1999|A|a|72|2018|2027
+Norway|Veton Berisha|1994|A|a|73|2013|2027
+Norway|Bård Finne|1995|A|a|71|2014|2027
+Poland|Józef Nawrot|1906|A|.|82|1924|1941
+Poland|Henryk Martyna|1907|D|.|82|1925|1942
+Poland|Spirydion Albański|1907|G|.|80|1925|1945
+Poland|Józef Kotlarczyk|1907|M|.|80|1925|1942
+Poland|Jan Kotlarczyk|1903|M|.|80|1921|1938
+Poland|Walenty Kisieliński|1907|A|.|79|1925|1942
+Poland|Karol Kossok|1907|A|.|80|1925|1942
+Poland|Adam Knioła|1911|A|.|78|1929|1946
+Poland|Ewald Urban|1913|A|.|79|1931|1948
+Poland|Adolf Krzyk|1907|G|.|70|1927|1943
+Poland|Antoni Keller|1909|G|.|70|1929|1945
+Poland|Antoni Böttcher|1914|D|.|70|1934|1947
+Poland|Emil Skrynkowicz|1907|D|.|70|1927|1940
+Poland|Erwin Michalski|1912|D|.|70|1932|1945
+Poland|Konstanty Haliszka|1913|D|.|70|1933|1946
+Poland|Stefan Doniec|1908|D|.|70|1928|1941
+Poland|Stefan Fliegel|1908|D|.|70|1928|1941
+Poland|Stefan Lasota|1910|D|.|70|1930|1943
+Poland|Aleksander Mysiak|1908|M|.|70|1928|1941
+Poland|Edward Miller|1908|M|.|70|1928|1941
+Poland|Franciszek Sobkowiak|1914|M|.|70|1934|1947
+Poland|Jan Badura|1907|M|.|70|1927|1940
+Poland|Jan Karol Lesiak|1913|M|.|70|1933|1946
+Poland|Józef Żiżka|1913|M|.|70|1933|1946
+Poland|Jerzy Wostal|1914|A|.|72|1934|1947
+Poland|Antoni Komendo-Borowski|1912|A|.|70|1932|1945
+Poland|Jan Banaś|1943|M|.|78|1963|1976
+Poland|Zygfryd Szołtysik|1942|M|.|79|1962|1975
+Poland|Andrzej Drozdowski|1950|M|.|77|1970|1983
+Poland|Antoni Kot|1945|M|.|77|1965|1978
+Poland|Jan Erlich|1947|M|.|77|1967|1980
+Poland|Andrzej Jarosik|1944|A|.|81|1964|1977
+Poland|Bronisław Bula|1946|A|.|80|1966|1979
+Poland|Janusz Żmijewski|1943|A|.|80|1963|1976
+Poland|Piotr Nowak|1964|M|o|80|1983|1998
+Poland|Dariusz Skrzypczak|1967|M|o|78|1986|2001
+Poland|Leszek Lipka|1958|M|.|80|1978|1991
+Poland|Henryk Miłoszewicz|1956|M|.|78|1976|1989
+Poland|Roman Faber|1955|M|.|78|1975|1988
+Poland|Jarosław Nowicki|1961|M|.|77|1981|1994
+Poland|Jerzy Wijas|1959|M|.|77|1979|1992
+Poland|Jerzy Brzęczek|1971|M|c|80|1990|2005
+Poland|Tomasz Frankowski|1974|A|a|77|1993|2008
+Poland|Bartosz Karwan|1976|M|r|76|1995|2010
+Poland|Paweł Kaczorowski|1974|M|r|76|1993|2008
+Poland|Paweł Wojtala|1972|D|z|76|1991|2006
+Poland|Tomasz Zdebel|1973|M|v|76|1992|2007
+Poland|Mariusz Kukiełka|1976|D|z|75|1995|2010
+Poland|Slawomir Szymaszek|1973|G|.|75|1992|2011
+Poland|Tomasz Kiełbowicz|1976|D|e|75|1995|2010
+Poland|Aleksander Kłak|1970|G|.|76|1989|2008
+Poland|Krzysztof Bizacki|1973|A|a|72|1992|2007
+Poland|Radosław Matusiak|1982|A|a|76|2001|2013
+Poland|Rafał Murawski|1981|M|c|78|2000|2015
+Poland|Roger Guerreiro|1982|M|o|78|2001|2013
+Poland|Przemysław Kaźmierczak|1982|M|v|76|2001|2014
+Poland|Jakub Wawrzyniak|1983|D|e|77|2002|2017
+Poland|Jarosław Bieniuk|1979|D|z|75|1998|2013
+Poland|Ludovic Obraniak|1984|M|o|78|2003|2018
+Poland|Maciej Iwański|1981|M|c|75|2000|2015
+Poland|Adrian Mierzejewski|1986|M|o|78|2005|2020
+Poland|Adam Matuszczyk|1989|M|v|76|2008|2023
+Poland|Mateusz Klich|1990|M|c|76|2009|2024
+Poland|Przemysław Tytoń|1987|G|.|76|2006|2025
+Poland|Sebastian Boenisch|1987|D|e|76|2006|2019
+Poland|Ariel Borysiuk|1991|M|v|75|2010|2023
+Poland|Artur Sobiech|1990|A|a|75|2009|2024
+Poland|Bartosz Salamon|1991|D|z|75|2010|2025
+Poland|Krzysztof Mączyński|1987|M|c|75|2007|2021
+Poland|Maciej Sadlok|1989|D|e|75|2008|2023
+Poland|Paweł Olkowski|1990|D|d|75|2010|2024
+Poland|Waldemar Sobota|1987|A|q|75|2010|2021
+Poland|Adam Buksa|1996|A|a|76|2015|2027
+Poland|Jakub Kosecki|1990|A|q|73|2010|2021
+Poland|Bartosz Kapustka|1996|M|o|76|2015|2027
+Poland|Arkadiusz Reca|1995|D|e|75|2015|2027
+Poland|Kamil Jóźwiak|1998|A|p|75|2017|2027
+Poland|Paweł Dawidowicz|1995|D|z|75|2014|2027
+Poland|Paweł Wszołek|1992|D|d|75|2011|2026
+Poland|Rafał Wolski|1992|M|o|75|2011|2026
+Poland|Jakub Świerczok|1992|A|a|73|2011|2026
+Poland|Mariusz Stępiński|1995|A|a|73|2014|2027
+England|Brian Clough|1935|A|.|88|1953|1970
+England|Laurie Cunningham|1956|A|.|85|1974|1991
+England|Alan Hudson|1951|M|o|85|1969|1986
+England|Charlie George|1950|A|.|85|1968|1985
+England|Tony Currie|1950|M|o|86|1968|1985
+England|Frank Worthington|1948|A|.|84|1966|1983
+England|Nigel Winterburn|1963|D|e|78|1982|1997
+England|Geoff Thomas|1964|M|c|82|1983|1998
+England|Dennis Wise|1966|M|v|84|1985|2000
+England|Colin Cooper|1967|D|e|78|1986|2001
+England|Stuart Ripley|1967|M|r|78|1986|2001
+England|Brian Deane|1968|A|a|79|1987|2002
+England|Chris Powell|1969|D|e|80|1988|2003
+England|Dion Dublin|1969|A|a|80|1988|2003
+England|John Salako|1969|M|l|80|1988|2003
+England|Tim Sherwood|1969|M|c|79|1988|2003
+England|Jamie Redknapp|1973|M|c|83|1992|2005
+England|Kevin Phillips|1973|A|a|82|1992|2007
+England|Steve Stone|1971|M|r|81|1990|2004
+England|Phil Neville|1977|D|d|85|1996|2011
+England|Ian Walker|1971|G|.|80|1990|2008
+England|Ugo Ehiogu|1972|D|z|80|1991|2006
+England|Danny Murphy|1977|M|c|82|1996|2011
+England|James Beattie|1978|A|a|82|1997|2012
+England|Jonathan Woodgate|1980|D|z|84|1999|2014
+England|Scott Parker|1980|M|c|84|1999|2014
+England|Alan Smith|1980|M|c|83|1999|2014
+England|Joleon Lescott|1982|D|z|84|2001|2016
+England|Darren Bent|1984|A|a|83|2003|2018
+England|Paul Konchesky|1981|D|e|80|2000|2015
+England|Carlton Cole|1983|A|a|81|2002|2017
+England|David Bentley|1984|M|r|82|2003|2015
+England|Kieran Richardson|1984|D|e|82|2003|2016
+England|Gabriel Agbonlahor|1986|A|a|81|2006|2018
+England|Adam Johnson|1987|A|q|82|2006|2016
+England|Andy Carroll|1989|A|a|82|2008|2023
+England|Micah Richards|1988|D|d|82|2007|2019
+England|Ryan Bertrand|1989|D|e|82|2008|2023
+England|Michael Keane|1993|D|z|82|2012|2027
+England|Nathaniel Clyne|1991|D|d|82|2010|2025
+England|Tyrone Mings|1993|D|z|82|2012|2027
+England|Andros Townsend|1991|A|q|81|2010|2025
+England|James Ward-Prowse|1994|M|c|81|2013|2027
+England|Kieran Gibbs|1989|D|e|81|2008|2022
+England|Tom Cleverley|1989|M|c|81|2009|2023
+England|Jarrod Bowen|1996|A|q|83|2017|2027
+England|Joe Gomez|1997|D|z|83|2016|2027
+England|Tammy Abraham|1997|A|a|83|2016|2027
+England|Dominic Calvert-Lewin|1997|A|a|82|2016|2027
+England|Harry Winks|1996|M|c|82|2016|2027
+England|Fikayo Tomori|1997|D|z|81|2017|2027
+England|Curtis Jones|2001|M|c|82|2020|2027
+England|Callum Hudson-Odoi|2000|A|p|81|2019|2027
+England|Emile Smith Rowe|2000|M|o|81|2019|2027
+England|Morgan Gibbs-White|2000|M|o|81|2019|2027
+Scotland|Lawrie Reilly|1928|A|.|88|1946|1963
+Scotland|Billy Liddell|1922|A|.|90|1940|1957
+Scotland|George Young|1922|D|.|84|1940|1957
+Scotland|Gordon Smith|1924|A|.|88|1942|1959
+Scotland|Billy Steel|1923|A|.|84|1941|1958
+Scotland|Jim Baxter|1939|M|.|90|1974|1974
+Scotland|Bobby Murdoch|1944|M|.|87|1962|1979
+Scotland|Andy Gray|1955|A|.|86|1973|1990
+Scotland|Billy McNeill|1940|D|.|85|1958|1975
+Scotland|Tommy Gemmell|1943|D|.|85|1961|1978
+Scotland|Pat Nevin|1963|A|.|83|1981|1998
+Scotland|Bertie Auld|1938|M|.|81|1956|1973
+Scotland|Brian Irvine|1965|D|z|74|1984|1999
+Scotland|Billy Dodds|1969|A|a|76|1988|2003
+Scotland|John Spencer|1970|A|a|74|1989|2004
+Scotland|Gary McSwegan|1970|A|a|69|1989|2004
+Scotland|Derek McInnes|1971|M|v|69|1990|2005
+Scotland|Neil McCann|1974|A|p|74|1993|2008
+Scotland|Rab Douglas|1972|G|.|74|1991|2010
+Scotland|Stevie Crawford|1974|A|a|74|1993|2008
+Scotland|Allan Johnston|1973|M|r|73|1992|2007
+Scotland|Barry Ferguson|1978|M|v|78|1997|2012
+Scotland|Gary Holt|1973|M|c|72|1992|2004
+Scotland|Paul Dickov|1972|A|a|72|1991|2006
+Scotland|Paul Hartley|1976|M|c|75|1995|2010
+Scotland|Callum Davidson|1976|D|e|73|1995|2010
+Scotland|Graeme Murty|1974|D|d|70|1993|2008
+Scotland|Billy Gilmour|2001|M|v|75|2020|2027
+Scotland|Ryan Fraser|1994|A|p|76|2013|2027
+Scotland|Oli McBurnie|1996|A|a|74|2015|2027
+Scotland|Oliver Burke|1997|A|a|74|2016|2027
+Scotland|Greg Taylor|1997|D|e|72|2017|2027
+Scotland|David Turnbull|1999|M|c|71|2018|2027
+Scotland|Jacob Brown|1998|A|a|71|2019|2027
+Scotland|Kevin Nisbet|1997|A|a|71|2016|2027
+Scotland|Lewis Morgan|1996|A|p|71|2015|2027
+Scotland|Tommy Conway|2002|A|a|71|2021|2027
+Scotland|Zander Clark|1992|G|.|66|2012|2027
+Scotland|Scott Bain|1991|G|.|67|2013|2027
+Scotland|Ryan Porteous|1999|D|z|70|2018|2027
+Scotland|David Bates|1996|D|z|69|2015|2027
+Scotland|Stephen Kingsley|1994|D|e|68|2013|2027
+Scotland|Chris Cadden|1996|D|d|66|2017|2027
+Scotland|Stephen O'Donnell|1992|D|d|70|2011|2026
+Scotland|Mikey Devlin|1993|D|z|66|2012|2027
+Scotland|Nicky Devlin|1993|D|d|65|2012|2027
+Scotland|Stuart Armstrong|1992|M|c|75|2011|2026
+Scotland|Ryan Gauld|1995|M|o|69|2014|2027
+Scotland|Ryan Jack|1992|M|c|72|2011|2026
+Scotland|Dylan McGeouch|1993|M|c|66|2012|2027
+Scotland|Lennon Miller|2006|M|c|69|2025|2027
+South Korea|Park Sang-hoon|1931|G|.|65|1950|1962
+South Korea|Cha Tae-sung|1934|D|.|65|1952|1962
+South Korea|Kim Ji-sup|0|D|.|65|1954|1954
+South Korea|Seok Jin-doo|0|D|.|65|1954|1954
+South Korea|Son Myung-sub|1929|M|.|65|1950|1962
+South Korea|Kim Hong-bok|1935|M|.|65|1953|1962
+South Korea|Kim Jin-woo|0|M|.|65|1954|1954
+South Korea|Kim Young-jin|0|M|.|65|1954|1954
+South Korea|Choi Kwang-seok|1930|A|.|65|1950|1962
+South Korea|Kim Dong-geun|1927|A|.|65|1950|1962
+South Korea|Moon Jung-sik|1930|A|.|65|1950|1963
+South Korea|Park Kyung-ho|1930|A|.|65|1950|1962
+South Korea|Kim Hyun-seok|1967|M|o|70|1986|2001
+South Korea|Lee Kang-jo|1954|M|.|66|1974|1987
+South Korea|Hwang Seok-keun|1960|A|.|66|1980|1993
+South Korea|Lee Jung-il|1956|A|.|66|1976|1989
+South Korea|Oh Seok-jae|1958|A|.|66|1978|1991
+South Korea|Kim Sang-hoon|1973|D|z|72|1992|2007
+South Korea|Gwak Kyung-keun|1972|A|a|70|1991|2006
+South Korea|Woo Sung-yong|1974|A|a|72|1993|2008
+South Korea|Kim Dae-eui|1974|A|a|71|1993|2008
+South Korea|Kim Hyun-soo|1973|D|z|68|1992|2007
+South Korea|Kim Do-kyun|1977|A|q|72|1996|2011
+South Korea|Lee Kwan-woo|1978|M|o|73|1997|2012
+South Korea|Cho Se-kwon|1978|D|e|72|1997|2012
+South Korea|Sim Jae-won|1977|D|z|70|1996|2008
+South Korea|Park Jae-hong|1978|D|z|71|1997|2012
+South Korea|Park Dong-hyuk|1979|D|z|72|1998|2013
+South Korea|Choi Sung-kuk|1983|A|a|74|2002|2014
+South Korea|Park Kyu-seon|1981|D|d|72|2000|2015
+South Korea|Jo Byeong-guk|1981|D|z|71|2000|2015
+South Korea|Kwak Hee-ju|1981|D|z|71|2000|2013
+South Korea|Namkung Do|1982|A|a|71|2001|2013
+South Korea|Shin Hyung-min|1986|M|v|72|2009|2020
+South Korea|Oh Jang-eun|1985|M|c|71|2010|2019
+South Korea|Park Kang-jo|1980|M|r|71|1999|2012
+South Korea|Yoon Bit-garam|1990|M|c|73|2010|2024
+South Korea|Suk Hyun-jun|1991|A|a|74|2010|2022
+South Korea|Kim Kee-hee|1989|D|z|72|2012|2023
+South Korea|Lee Seung-gi|1988|M|o|72|2012|2022
+South Korea|Koh Myong-jin|1988|M|c|71|2009|2022
+South Korea|Cho Dong-geon|1986|A|a|70|2010|2020
+South Korea|Kim Hyeung-bum|1984|A|p|70|2003|2015
+South Korea|Park Yong-woo|1993|M|v|72|2017|2027
+South Korea|Park Ji-su|1994|D|z|71|2013|2027
+South Korea|Yun Il-lok|1992|A|p|71|2011|2026
+South Korea|Joo Min-kyu|1990|A|a|70|2017|2024
+South Korea|Lee Dong-jun|1997|A|q|70|2017|2027
+South Korea|Lee Yong-jae|1991|A|a|70|2010|2025
+South Korea|Won Du-jae|1997|M|v|70|2018|2027
+South Korea|Ko Seung-beom|1994|M|c|69|2017|2027
+South Korea|Um Won-sang|1999|A|q|70|2019|2027
+South Korea|Kim Gun-hee|1995|A|a|67|2017|2027
+South Korea|Mo Jae-hyeon|1996|A|q|67|2017|2027
+South Korea|Lee Myung-jae|1993|D|e|69|2014|2027
+Turkey|Metin Oktay|1936|A|.|81|1954|1970
+Turkey|Can Bartu|1936|M|.|79|1954|1971
+Turkey|Recep Adanır|1929|A|.|79|1947|1964
+Turkey|Şükrü Gülesin|1922|A|.|79|1940|1957
+Turkey|Bülent Eken|1923|M|.|77|1941|1958
+Turkey|Nazmi Bilge|1934|A|.|76|1952|1969
+Turkey|Reha Eken|1925|A|.|76|1943|1960
+Turkey|İsfendiyar Açıksöz|1929|A|.|77|1947|1964
+Turkey|Eşref Özmenç|1930|A|.|76|1948|1965
+Turkey|Halit Deringör|1922|A|.|77|1940|1957
+Turkey|Fahrettin Cansever|1930|A|.|76|1948|1965
+Turkey|Cihat Arman|1915|G|.|77|1954|1954
+Turkey|İsmet Berberoğlu|1926|D|.|68|1946|1959
+Turkey|Coşkun Özarı|1931|D|.|68|1951|1964
+Turkey|Naci Özkaya|1922|D|.|68|1942|1955
+Turkey|Ahmet Erol|1921|D|.|68|1941|1954
+Turkey|Candemir Berkman|1934|D|.|68|1954|1967
+Turkey|Güngör Tetik|1933|M|.|68|1953|1966
+Turkey|Kaya Köstepen|1934|M|.|68|1954|1967
+Turkey|Fatih Tekke|1977|A|a|79|1996|2011
+Turkey|Mehmet Aurélio|1977|M|v|79|1996|2011
+Turkey|İbrahim Üzülmez|1974|D|e|78|1993|2008
+Turkey|Gökdeniz Karadeniz|1980|A|p|80|1999|2014
+Turkey|Tümer Metin|1974|M|o|77|1993|2008
+Turkey|Ümit Karan|1976|A|a|77|1995|2010
+Turkey|Hüseyin Çimşir|1979|M|v|78|1998|2013
+Turkey|Deniz Barış|1977|D|z|76|1996|2011
+Turkey|Necati Ateş|1980|A|a|79|1999|2014
+Turkey|Okan Yılmaz|1978|A|a|76|1997|2012
+Turkey|Volkan Demirel|1981|G|.|80|2000|2019
+Turkey|Metin Aktaş|1977|G|.|73|1996|2012
+Turkey|Tolga Zengin|1983|G|.|76|2002|2019
+Turkey|Servet Çetin|1981|D|z|80|2000|2015
+Turkey|Vedat İnceefe|1974|D|z|74|1993|2005
+Turkey|Gökhan Zan|1981|D|z|78|2000|2015
+Turkey|İbrahim Toraman|1981|D|z|78|2000|2015
+Turkey|Ali Eren Beşerler|1975|D|d|73|1994|2006
+Turkey|Mehmet Polat|1978|D|z|73|1997|2011
+Turkey|Koray Avcı|1978|M|v|75|1997|2012
+Turkey|Ahmet Yıldırım|1974|M|v|73|1993|2008
+Turkey|Halil Altıntop|1982|M|o|79|2001|2016
+Turkey|Selçuk Şahin|1981|M|v|77|2000|2015
+Turkey|Bilal Kısa|1983|M|o|74|2002|2017
+Turkey|Oktay Derelioğlu|1975|A|a|76|1994|2009
+Turkey|Tuncay Şanlı|1982|A|p|81|2001|2015
+Turkey|Enes Ünal|1997|A|a|78|2016|2027
+Turkey|Ozan Tufan|1995|M|c|78|2014|2027
+Turkey|Abdülkadir Ömür|1999|M|o|77|2018|2027
+Turkey|Okay Yokuşlu|1994|M|v|78|2013|2027
+Turkey|Dorukhan Toköz|1996|M|c|75|2016|2027
+Turkey|Emre Mor|1997|A|q|75|2016|2027
+Turkey|Halil Dervişoğlu|1999|A|a|74|2018|2027
+Turkey|Rıdvan Yılmaz|2001|D|e|74|2020|2027
+Turkey|Taylan Antalyalı|1995|M|c|74|2014|2027
+Turkey|Kenan Karaman|1994|M|o|75|2013|2027
+Turkey|Berke Özer|2000|G|.|71|2019|2027
+Turkey|Doğan Alemdar|2002|G|.|71|2021|2027
+Turkey|Volkan Babacan|1988|G|.|77|2007|2026
+Turkey|Cenk Özkacar|2000|D|z|73|2019|2027
+Turkey|Emre Taşdemir|1995|D|e|73|2014|2027
+Turkey|Umut Meraş|1995|D|e|73|2015|2027
+Turkey|Ertuğrul Ersoy|1997|D|z|71|2016|2027
+Turkey|Onur Bulut|1994|D|d|72|2013|2027
+Turkey|Atila Turan|1992|D|e|71|2011|2026
+Turkey|Berat Özdemir|1998|M|v|73|2017|2027
+Turkey|Yunus Mallı|1992|M|o|77|2011|2026
+Turkey|Bertuğ Yıldırım|2002|A|a|73|2021|2027
+Turkey|Doğukan Sinik|1999|A|p|73|2018|2027
+Turkey|Yusuf Sarı|1998|A|q|73|2018|2027
+Turkey|Deniz Türüç|1993|A|q|75|2012|2027
+Northern Ireland|Jackie Blanchflower|1933|D|.|80|1951|1968
+Northern Ireland|Charlie Tully|1924|A|.|80|1958|1958
+Northern Ireland|Eddie McMorran|1923|A|.|77|1941|1958
+Northern Ireland|Norman Lockhart|1924|A|.|76|1942|1959
+Northern Ireland|Jimmy Jones|1928|A|.|78|1946|1963
+Northern Ireland|Johnny Crossan|1938|A|.|78|1956|1973
+Northern Ireland|Tommy Dickson|1929|A|.|77|1947|1964
+Northern Ireland|Jimmy Walker|1932|A|.|75|1950|1967
+Northern Ireland|Pat Rice|1949|D|.|81|1967|1984
+Northern Ireland|Terry Cochrane|1953|A|.|78|1971|1988
+Northern Ireland|Trevor Anderson|1951|A|.|77|1969|1986
+Northern Ireland|Derek Spence|1952|A|.|77|1970|1987
+Northern Ireland|Lawrie Sanchez|1959|M|.|77|1977|1994
+Northern Ireland|Danny Wilson|1960|M|.|77|1978|1995
+Northern Ireland|Kevin Wilson|1961|A|.|78|1979|1996
+Northern Ireland|Robbie Dennison|1963|A|.|77|1981|1998
+Northern Ireland|Anton Rogan|1966|D|.|76|1984|2001
+Northern Ireland|Tommy Wright|1963|G|.|77|1981|2001
+Soviet Union|Boris Batanov|1934|M|.|77|1954|1967
+Soviet Union|Ivan Mozer|1933|M|.|77|1953|1966
+Soviet Union|Yozhef Betsa|1929|M|.|77|1949|1962
+Soviet Union|Viktor Kolotov|1949|M|.|84|1969|1982
+Soviet Union|Anatoliy Konkov|1949|M|.|82|1969|1982
+Soviet Union|Aleksandr Lenev|1944|M|.|77|1964|1977
+Soviet Union|Aleksandr Makhovikov|1951|D|.|78|1971|1984
+Soviet Union|Vitaliy Shevchenko|1951|A|.|81|1971|1984
+Soviet Union|Yuri Chesnokov|1952|A|.|81|1972|1985
+Soviet Union|Fyodor Cherenkov|1959|A|.|82|1979|1992
+Soviet Union|Andrei Kanchelskis|1969|M|r|80|1988|2003
+Soviet Union|Andrey Tikhonov|1970|M|o|80|1989|2004
+Soviet Union|Dmitri Cheryshev|1969|A|a|77|1988|2003
+Soviet Union|Aleksandr Shmarko|1969|D|z|73|1988|2003
+Soviet Union|Valery Yesipov|1971|A|q|75|1990|2005
+Soviet Union|Andrei Fedkov|1971|A|a|73|1990|2005
+Soviet Union|Igor Simutenkov|1973|A|a|78|1992|2004
+Soviet Union|Viktor Bulatov|1972|M|v|75|1991|2006
+Soviet Union|Maksim Bokov|1973|D|z|74|1992|2007
+Soviet Union|Denis Zubko|1974|A|a|74|1993|2008
+Soviet Union|Andrei Karyaka|1978|A|p|78|1997|2012
+Soviet Union|Rolan Gusev|1977|M|r|78|1996|2010
+Soviet Union|Andrey Arshavin|1981|A|p|82|2000|2015
+Soviet Union|Roman Pavlyuchenko|1981|A|a|80|2000|2015
+Soviet Union|Denis Boyarintsev|1978|M|r|75|1997|2012
+Soviet Union|Akaki Devadze|1971|G|.|75|1991|2007
+Soviet Union|Andrei Novosadov|1972|G|.|75|1992|2008
+Soviet Union|Denis Kolodin|1982|D|z|78|2001|2016
+Soviet Union|Oleg Kuzmin|1981|D|d|74|2000|2015
+Soviet Union|Denis Yevsikov|1981|D|e|72|2000|2012
+Soviet Union|Guilherme|1985|G|.|77|2007|2023
+Soviet Union|Ivan Saenko|1983|A|q|77|2002|2014
+Soviet Union|Pavel Mamayev|1988|M|c|77|2007|2022
+Soviet Union|Renat Yanbayev|1984|D|e|76|2003|2018
+Soviet Union|Roman Neustädter|1988|D|z|76|2007|2022
+Soviet Union|Roman Shirokov|1981|M|c|79|2000|2015
+Soviet Union|Aleksandr Ryazantsev|1986|M|c|75|2007|2020
+Soviet Union|Dmitri Poloz|1991|A|p|76|2010|2025
+Soviet Union|Konstantin Rausch|1990|D|e|75|2009|2022
+Soviet Union|Maksim Osipenko|1994|D|z|75|2016|2027
+Soviet Union|Vyacheslav Karavayev|1995|D|d|76|2014|2027
+Soviet Union|Ivan Novoseltsev|1991|D|z|74|2012|2022
+Soviet Union|Viktor Vasin|1988|D|z|74|2007|2022
+Soviet Union|Vladislav Ignatyev|1987|D|d|74|2007|2021
+Soviet Union|Artur Yusupov|1989|M|c|73|2009|2023
+Soviet Union|Zelimkhan Bakayev|1996|A|q|76|2015|2027
+Soviet Union|Ivan Sergeyev|1995|A|a|74|2017|2027
+Wales|Trevor Ford|1923|A|.|81|1941|1958
+Wales|Ray Daniel|1928|D|.|79|1946|1963
+Wales|Alf Sherwood|1923|D|.|79|1941|1958
+Wales|Derek Tapscott|1932|A|.|78|1950|1967
+Wales|Des Palmer|1931|A|.|77|1949|1966
+Wales|Roy Clarke|1925|A|.|76|1943|1960
+Wales|Billy Reed|1928|A|.|76|1946|1963
+Wales|Reg Davies|1929|A|.|76|1947|1964
+Wales|Phil Woosnam|1932|M|.|78|1950|1967
+Wales|Mel Nurse|1937|D|z|77|1955|1972
+Wales|Alan Harrington|1933|D|.|76|1951|1968
+Wales|Noel Kinsey|1925|A|.|76|1943|1960
+Wales|David Brooks|1997|A|q|76|2017|2027
+Wales|Tom Lawrence|1994|M|o|72|2014|2027
+Wales|Adam Matthews|1992|D|d|71|2011|2026
+Wales|Sam Vokes|1989|A|a|74|2008|2023
+Wales|Tyler Roberts|1999|A|s|72|2018|2027
+Wales|Emyr Huws|1993|M|v|70|2014|2023
+Wales|James Chester|1989|D|z|73|2009|2023
+Wales|Jazz Richards|1991|D|d|70|2010|2024
+Wales|Nathan Broadhead|1998|A|p|70|2021|2027
+Wales|Neil Taylor|1989|D|e|73|2010|2022
+Wales|Karl Darlow|1990|G|.|70|2009|2027
+Wales|Paul Dummett|1991|D|e|70|2012|2025
+Wales|James Lawrence|1992|D|z|69|2014|2026
+Wales|Rhys Norrington-Davies|1999|D|e|70|2020|2027
+Wales|Declan John|1995|D|e|67|2014|2027
+Wales|Ben Woodburn|1999|M|o|71|2018|2027
+Wales|Wes Burns|1994|M|r|69|2013|2027
+Wales|Will Vaulks|1993|M|v|69|2013|2027
+Wales|Lee Evans|1994|M|c|67|2013|2027
+Wales|Josh Sheehan|1995|M|c|66|2021|2027
+Wales|George Thomas|1997|M|o|65|2016|2027
+Wales|Rabbi Matondo|2000|A|q|72|2019|2027
+Wales|Tom Bradshaw|1992|A|a|68|2011|2026
+Wales|Liam Cullen|1999|A|a|69|2020|2027
+Bulgaria|Yosif Yosifov|1932|G|.|64|1952|1968
+Bulgaria|Iliya Kirchev|1932|D|.|64|1952|1965
+Bulgaria|Gavril Stoyanov|1929|M|.|64|1949|1962
+Bulgaria|Yoncho Arsov|1929|M|.|64|1949|1962
+Bulgaria|Ivaylo Georgiev|1942|M|.|65|1962|1975
+Bulgaria|Spiro Debarski|1933|A|.|66|1953|1966
+Bulgaria|Aleksandar Vasilev|1936|A|.|64|1956|1969
+Bulgaria|Atanas Gerov|1945|D|.|66|1965|1978
+Bulgaria|Georgi Hristakiev|1944|D|.|66|1964|1977
+Bulgaria|Dimitar Mladenov|1962|D|.|69|1982|1995
+Bulgaria|Krasimir Bezinski|1961|D|.|69|1981|1994
+Bulgaria|Marin Bakalov|1962|D|.|69|1982|1995
+Bulgaria|Zlatomir Zagorčić|1971|D|z|76|1990|2004
+Bulgaria|Georgi Donkov|1970|M|o|74|1989|2004
+Bulgaria|Zoran Janković|1974|A|a|77|1993|2008
+Bulgaria|Aleksandar Aleksandrov|1975|M|o|76|1994|2009
+Bulgaria|Dimitar Popov|1970|G|.|72|1990|2006
+Bulgaria|Zdravko Lazarov|1976|A|p|77|1995|2010
+Bulgaria|Martin Petrov|1979|A|p|80|1998|2013
+Bulgaria|Stiliyan Petrov|1979|M|c|80|1998|2012
+Bulgaria|Svetoslav Todorov|1978|A|a|78|1997|2012
+Bulgaria|Vladimir Manchev|1977|A|a|76|1996|2010
+Bulgaria|Stanislav Angelov|1978|M|v|76|1997|2012
+Bulgaria|Georgi Ivanov|1967|D|.|76|1987|2000
+Colombia|Carlos Arango|1928|A|.|77|1946|1963
+Colombia|Jaime Gutiérrez|1930|A|.|75|1948|1965
+Colombia|Gabriel Ochoa Uribe|1929|G|.|76|1947|1967
+Colombia|Senén Mosquera|1938|G|.|67|1958|1974
+Colombia|Arturo Segovia|1941|D|.|67|1961|1974
+Colombia|Humberto Álvarez|1929|M|.|69|1949|1962
+Colombia|Jorge Ramírez Gallego|1940|A|.|69|1960|1973
+Colombia|Miguel Augusto Prince|1957|D|.|75|1977|1990
+Colombia|Alexander Escobar Gañán|1965|M|.|71|1985|1998
+Colombia|Alexis García|1960|M|.|71|1980|1993
+Colombia|Eduardo Pimentel|1961|M|.|71|1981|1994
+Colombia|Alex Valderrama|1960|A|.|74|1980|1993
+Colombia|Juan Pablo Ángel|1975|A|a|79|1994|2009
+Colombia|Víctor Pacheco|1974|M|o|75|1993|2008
+Colombia|David Ferreira|1979|M|o|75|1998|2013
+Colombia|Andrés Chitiva|1979|M|l|72|1998|2011
+Colombia|Andrés Orozco|1979|D|z|72|1998|2013
+Colombia|Edgar Ramos|1979|M|l|69|1998|2013
+Colombia|Hugo Rodallega|1985|A|a|80|2008|2019
+Colombia|Duván Zapata|1991|A|a|81|2010|2025
+Colombia|Dayro Moreno|1985|A|a|78|2006|2019
+Colombia|Dorlan Pabón|1988|A|q|78|2010|2022
+Colombia|Edixon Perea|1984|A|a|78|2003|2015
+Colombia|Giovanni Moreno|1986|M|o|78|2010|2020
+Colombia|Darwin Quintero|1987|M|o|77|2007|2021
+Colombia|Jeison Murillo|1992|D|z|80|2012|2026
+Colombia|Dani Torres|1989|M|v|76|2010|2023
+Colombia|Fredy Montero|1987|A|a|76|2009|2021
+Colombia|William Tesillo|1990|D|z|76|2012|2024
+Colombia|Aquivaldo Mosquera|1981|D|z|78|2000|2015
+Colombia|Cristian Marrugo|1985|M|o|75|2010|2019
+Colombia|Edwin Valencia|1985|M|v|75|2008|2017
+Colombia|Rafael Borré|1995|A|a|81|2016|2027
+Colombia|Roger Martínez|1994|A|a|78|2014|2027
+Colombia|Gustavo Cuéllar|1992|M|v|77|2011|2026
+Colombia|Stefan Medina|1992|D|d|77|2011|2026
+Colombia|Luis Sinisterra|1999|A|p|80|2018|2027
+Colombia|Alfredo Morelos|1996|A|a|79|2016|2027
+Colombia|Carlos Cuesta|1999|D|z|79|2018|2027
+Colombia|Yairo Moreno|1995|M|l|78|2016|2027
+Colombia|Steven Alzate|1998|M|c|77|2019|2027
+Colombia|Yáser Asprilla|2003|A|q|78|2022|2027
+Colombia|Diego Valoyes|1996|A|q|76|2016|2027
+Colombia|Mateo Cassierra|1997|A|a|76|2016|2027
+Colombia|Yerson|2001|D|z|76|2021|2027
+Colombia|Juan Cabal|2001|D|e|75|2020|2027
+Colombia|Juan Mosquera|2002|D|d|74|2021|2027
+Colombia|Andrés Reyes|1999|D|z|72|2018|2027
+Colombia|Jorman Campuzano|1996|M|v|75|2016|2027
+Colombia|Eduard Atuesta|1997|M|c|74|2016|2027
+North Korea|Jon Kwang-ik|1988|D|.|67|2006|2018
+North Korea|Ryang Yong-gi|1982|M|.|67|2006|2018
+North Korea|Choe Myong-ho|1988|M|.|67|2006|2018
+North Korea|Kim Kuk-jin|1989|M|.|67|2007|2018
+Portugal|Costa Pereira|1929|G|.|86|1947|1967
+Portugal|Cavém|1932|M|.|84|1950|1967
+Portugal|Fernando Mendes|1937|M|.|83|1955|1972
+Portugal|Raul Machado|1937|D|z|83|1955|1972
+Portugal|Artur Jorge|1946|A|.|83|1964|1981
+Portugal|Yaúca|1935|A|.|82|1953|1970
+Portugal|Francisco Nóbrega|1942|A|.|81|1960|1977
+Portugal|Jacinto João|1944|A|.|83|1962|1979
+Portugal|Santana|1936|A|.|84|1954|1971
+Portugal|Serafim Pereira|1943|A|.|81|1961|1978
+Portugal|Pedro Gomes|1941|D|.|81|1959|1976
+Portugal|Rui Rodrigues|1943|M|.|82|1961|1978
+Portugal|Hernâni|1931|A|.|85|1949|1966
+Portugal|Jacinto Santos|1941|D|.|82|1959|1976
+Portugal|Manuel Fernandes|1951|A|a|86|1969|1986
+Portugal|António Oliveira|1952|M|o|87|1970|1987
+Portugal|Néné|1949|A|a|85|1986|1986
+Portugal|António Veloso|1957|D|.|85|1975|1992
+Portugal|Eurico Gomes|1955|D|.|84|1973|1990
+Portugal|António Lima Pereira|1952|D|z|83|1970|1987
+Portugal|Carlos Xavier|1962|M|c|82|1980|1997
+Portugal|Litos|1974|M|v|82|1992|2009
+Portugal|Pedro Venâncio|1963|D|.|82|1981|1998
+Portugal|Vítor Paneira|1966|M|r|84|1984|2001
+Portugal|Rui Barros|1965|M|o|85|1983|2000
+Portugal|Dito|1962|D|.|82|1980|1997
+Portugal|Silvino Louro|1959|G|.|83|1977|1997
+Portugal|Zé Beto|1960|G|.|82|1978|1998
+Portugal|Jorge Plácido|1964|A|a|81|1982|1999
+Portugal|Mário Jorge|1961|M|l|81|1979|1996
+Portugal|Romeu Silva|1954|M|c|82|1972|1989
+Portugal|Vermelhinho|1959|A|p|82|1977|1994
+Portugal|José Manuel Mourinho Félix|1938|G|.|77|1958|1974
+Portugal|José Henrique|1943|G|.|77|1963|1979
+Portugal|Alfredo Moreira|1938|D|.|77|1958|1971
+Portugal|António Henriques Morato|1937|D|.|77|1957|1970
+Portugal|António Paula|1937|D|.|77|1957|1970
+Portugal|Manuel Campos Pinto|1938|D|.|77|1958|1971
+Portugal|Manuel Francisco Serra|1935|D|.|77|1955|1968
+Portugal|Estevão Mansidão|1940|M|.|77|1960|1973
+Portugal|José Ferreira Pinto|1939|M|.|77|1959|1972
+Portugal|José Pérides|1935|M|.|77|1955|1968
+Portugal|Pedras|1941|M|.|77|1961|1974
+Portugal|Carlos Domingos Duarte|1933|M|.|77|1953|1966
+Portugal|Pedro Espinha|1965|G|.|78|1984|2003
+Portugal|Rui Correia|1967|G|.|76|1986|2005
+Portugal|Alberto Fonseca|1956|D|.|79|1976|1989
+Portugal|António Nogueira|1963|D|.|78|1983|1996
+Portugal|Minervino Pietra|1954|D|.|78|1974|1987
+Portugal|José Luís Vidigal|1973|M|v|82|1992|2007
+Portugal|Nélson|1971|D|d|81|1990|2005
+Portugal|Luís Loureiro|1976|M|v|80|1995|2009
+Portugal|Marco Ferreira|1978|A|q|80|1997|2009
+Portugal|Ricardo Rocha|1978|D|z|80|1997|2012
+Portugal|Rogério Matias|1974|D|e|79|1993|2008
+Portugal|José Dominguez|1974|A|p|78|1993|2005
+Portugal|Nuno Assis|1977|M|o|78|1996|2011
+Portugal|Paulo Alves|1969|A|a|81|1988|2003
+Portugal|Romeu|1974|A|a|77|1993|2006
+Portugal|Carlos Martins|1982|M|o|82|2001|2016
+Portugal|Eliseu|1983|D|e|82|2002|2017
+Portugal|Ariza Makukula|1981|A|a|80|2000|2013
+Portugal|João Alves|1980|M|c|79|1999|2013
+Portugal|Custódio|1983|M|v|80|2002|2017
+Portugal|Nélson|1983|D|d|80|2002|2017
+Portugal|Paulo Machado|1986|M|c|79|2005|2020
+Portugal|Antunes|1987|D|e|80|2007|2021
+Portugal|Sílvio|1987|D|d|80|2008|2021
+Portugal|Edinho|1982|A|a|78|2001|2016
+Portugal|Pizzi|1989|M|o|82|2010|2023
+Portugal|André Gomes|1993|M|c|84|2012|2027
+Portugal|Nélson Oliveira|1991|A|a|81|2010|2025
+Portugal|Josué|1990|M|o|79|2010|2024
+Portugal|Diogo Jota|1996|A|p|85|2015|2024
+Portugal|Bruma|1994|A|p|81|2013|2027
+Portugal|Sérgio Oliveira|1992|M|c|81|2011|2026
+Portugal|Renato Sanches|1997|M|c|84|2016|2027
+Portugal|Ivan Cavaleiro|1993|A|p|79|2012|2027
+Portugal|Pedro Gonçalves|1998|A|p|81|2019|2027
+Portugal|Rony Lopes|1995|A|q|80|2014|2027
+Portugal|Paulinho|1992|A|a|79|2012|2026
+Portugal|Gedson Fernandes|1999|M|c|79|2018|2027
+Portugal|João Mário|2000|M|r|79|2019|2027
+Portugal|Nuno Tavares|2000|D|e|79|2019|2027
+Portugal|Toti|1999|D|z|79|2021|2027
+El Salvador|Mauricio Ernesto González|1942|M|.|68|1962|1975
+El Salvador|Armando Chacón|1941|M|.|64|1961|1974
+El Salvador|Manuel Ramos y Ramos|1950|M|.|62|1970|1983
+El Salvador|Joel Estrada|1942|A|.|65|1962|1975
+El Salvador|Víctor Azúcar|1946|A|.|62|1966|1979
+El Salvador|Nicolás Chávez|1959|G|.|62|1979|1995
+El Salvador|Alfredo Rivera|1952|D|.|62|1972|1985
+El Salvador|Salvador Coreas Privado|1960|M|.|62|1980|1993
+El Salvador|Julio Palacios Lozano|1962|M|.|64|1982|1995
+El Salvador|Joaquín Canales|1962|M|.|62|1982|1995
+El Salvador|Miguel González Barillas|1951|A|.|62|1971|1984
+El Salvador|Oscar Gustavo Guerrero|1954|A|.|62|1974|1987
+El Salvador|Wilfredo Huezo|1960|A|.|64|1980|1993
+Israel|Nahum Stelmach|1936|A|.|73|1954|1971
+Israel|Gideon Tish|1939|M|.|72|1957|1974
+Israel|Haim Levin|1937|G|.|71|1955|1975
+Israel|Amatzia Levkovich|1937|D|.|71|1955|1972
+Israel|Moshe Leon|1944|D|.|71|1962|1979
+Israel|Rafi Levi|1938|A|.|71|1956|1973
+Israel|Dan Elkayam|1941|G|.|63|1961|1977
+Israel|Yosef Sorinov|1946|G|.|63|1966|1982
+Israel|Roby Young|1942|D|.|65|1962|1975
+Israel|Tzvi Moisesko|1939|D|.|63|1959|1972
+Israel|Yehezkel Katzav|1945|D|.|63|1965|1978
+Israel|Avraham Lev|1948|D|.|63|1968|1981
+Israel|Shimon Charnuha|1948|D|.|63|1968|1981
+Israel|Israel Hajaj|1950|D|.|63|1970|1983
+Israel|Dror Kashtan|1944|M|.|63|1964|1977
+Israel|Einstein Kalish|1939|M|.|63|1959|1972
+Israel|Gadi Zelniker|1944|M|.|63|1964|1977
+Israel|Shabi Ben Baruch|1944|M|.|63|1964|1977
+Israel|Ya'akov Grundman|1939|M|.|63|1959|1972
+Israel|Ze'ev Seltzer|1944|M|.|63|1964|1977
+Israel|Gabi Rosendoren|1947|M|.|63|1967|1980
+Israel|Shimon Cohen|1942|A|.|63|1962|1975
+Israel|Moshe Onana|1950|A|.|68|1970|1983
+Israel|Israel Fogel|1949|A|.|63|1969|1982
+Morocco|Ahmed Makrouh|1953|D|.|74|1971|1988
+Morocco|Larbi Chicha|1935|M|.|70|1953|1970
+Morocco|Abdelâali Zahraoui|1949|M|.|66|1969|1982
+Morocco|Abdallah Azhar|1939|A|.|66|1959|1972
+Morocco|Mohamed Khalfi|1938|A|.|66|1958|1971
+Morocco|Hassan Amcharrat|1948|A|.|66|1968|1981
+Morocco|Abdallah Ben Barek|1937|A|.|62|1957|1970
+Morocco|Redouane El Guezzar|1950|A|.|62|1970|1983
+Morocco|Larbi Aherdane|1954|D|.|65|1974|1987
+Morocco|Khaled Labied|1955|M|.|65|1975|1988
+Morocco|Hajry Redouane|1964|M|.|66|1984|1997
+Morocco|Hassan Benabicha|1964|M|.|66|1984|1997
+Morocco|Mustapha Khalif|1964|M|.|66|1984|1997
+Morocco|Moulay Hachem El Gharef|1965|M|.|66|1985|1998
+Morocco|Khalid Fouhami|1972|G|.|73|1991|2004
+Morocco|Abdelilah Fahmi|1973|D|z|73|1992|2005
+Morocco|Walid Regragui|1975|D|d|72|1994|2008
+Morocco|Karim Zaza|1975|G|.|70|1994|2012
+Morocco|Samir Boughanem|1975|M|c|69|1994|2008
+Morocco|Driss El-Asmar|1975|G|.|68|1994|2013
+Morocco|Talal El Karkouri|1976|D|z|75|1995|2007
+Morocco|Adil Ramzi|1977|M|l|73|1996|2011
+Morocco|Moha|1977|M|o|72|1996|2011
+Morocco|Abdelaziz Ahanfouf|1978|A|a|72|1997|2009
+Morocco|Faouzi El Brazi|1977|D|z|69|1996|2011
+Morocco|Alami Ahannach|1969|D|.|68|1989|2002
+Morocco|Adel Taarabt|1989|M|c|78|2008|2023
+Morocco|Adam Masina|1994|D|z|77|2013|2027
+Morocco|Youssef El-Arabi|1987|A|a|77|2009|2021
+Morocco|Omar El Kaddouri|1990|M|o|76|2009|2024
+Morocco|Munir El Haddadi|1995|A|q|77|2014|2027
+Morocco|Achraf Lazaar|1992|M|l|75|2011|2023
+Morocco|Rachid Alioui|1992|A|a|75|2011|2026
+Morocco|Zakaria Labyad|1993|M|o|75|2012|2027
+Morocco|Zouhair Feddal|1989|D|z|75|2012|2023
+Morocco|Oussama Tannane|1994|M|o|74|2013|2027
+Morocco|Mohamed Amsif|1989|G|.|73|2008|2027
+Morocco|Amine Adli|2000|A|p|79|2019|2027
+Morocco|Oussama Idrissi|1996|A|p|76|2015|2027
+Morocco|Imrân Louza|1999|M|c|77|2019|2027
+Morocco|Aymen Barkok|1998|M|o|75|2017|2027
+Morocco|Amir Richardson|2002|M|c|76|2021|2027
+Morocco|Eliesse Ben Seghir|2005|A|p|79|2024|2027
+Morocco|Ilias Akhomach|2004|A|q|77|2023|2027
+Morocco|Maroan Sannadi|2001|A|a|74|2022|2027
+Australia|Ray Baartz|1947|M|.|73|1965|1982
+Australia|Ron Corry|1941|G|.|69|1959|1979
+Australia|Stan Ackerley|1942|D|.|69|1960|1977
+Australia|John Kosmina|1956|A|.|72|1974|1991
+Australia|Murray Barnes|1954|M|.|70|1972|1989
+Australia|Billy Vojtek|1943|A|.|69|1961|1978
+Australia|Colin Bennett|1950|D|.|64|1970|1983
+Australia|Ivo Prskalo|1948|D|.|62|1968|1981
+Australia|Tony Henderson|1954|D|.|64|1974|1987
+Australia|Steve O'Connor|1954|D|.|62|1974|1987
+Australia|Ken Boden|1950|M|.|64|1970|1983
+Australia|Agenor Muniz|1949|M|.|62|1969|1982
+Australia|Alan Westwater|1946|M|.|62|1966|1979
+Australia|Gary Byrne|1953|M|.|64|1973|1986
+Australia|Hammy McMeechan|1941|M|.|62|1961|1974
+Australia|Joe Watson|1952|M|.|62|1972|1985
+Australia|Willie Rutherford|1945|A|.|64|1965|1978
+Australia|John Doyle|1946|A|.|62|1966|1979
+Australia|Ted de Lyster|1947|A|.|62|1967|1980
+Australia|John Coyne|1951|A|.|62|1971|1984
+Australia|Peter Boyle|1951|A|.|62|1971|1984
+Australia|Scott McDonald|1983|A|a|75|2002|2017
+Australia|Simon Colosimo|1979|D|z|73|1998|2012
+Australia|Jade North|1982|D|z|72|2001|2016
+Australia|Michael Petkovic|1976|G|.|72|1995|2011
+Australia|Ahmad Elrich|1981|M|r|71|2000|2015
+Australia|Hayden Foxe|1977|D|z|71|1996|2010
+Australia|Jacob Burns|1978|M|v|70|1997|2011
+Australia|Alex Brosque|1983|M|o|71|2002|2017
+Australia|Alvin Ceccoli|1974|D|e|70|1993|2008
+Australia|Adrian Madaschi|1982|D|z|68|2001|2013
+Australia|Joel Griffiths|1979|A|q|68|1998|2012
+Australia|Massimiliano Vieri|1978|A|a|66|1997|2012
+Australia|Sasho Petrovski|1975|A|a|65|1994|2009
+Australia|Neil Kilkenny|1985|M|v|71|2004|2019
+Australia|Bruce Djité|1987|A|a|70|2008|2018
+Australia|Rhys Williams|1988|D|z|71|2008|2022
+Australia|Chris Herd|1989|M|v|70|2010|2020
+Australia|Michael Zullo|1988|D|e|68|2009|2022
+Australia|Mitch Nichols|1989|M|o|68|2009|2020
+Australia|Martin Boyle|1993|A|a|72|2012|2027
+Australia|Brad Smith|1994|D|e|71|2014|2027
+Australia|James Jeggo|1992|M|v|70|2011|2026
+Australia|Rhyan Grant|1991|D|d|69|2010|2025
+Australia|Chris Ikonomidis|1995|A|q|70|2014|2027
+Australia|Joshua Brillante|1993|M|v|68|2012|2027
+Australia|Brandon Borrello|1995|A|a|69|2014|2027
+Australia|Mustafa Amini|1993|M|c|68|2012|2027
+Australia|Alex Gersbach|1997|D|e|67|2016|2027
+Australia|Kenny Dougall|1993|D|z|67|2014|2027
+Australia|Denis Genreau|1999|M|o|68|2018|2027
+Australia|Joe Gauci|2000|G|.|68|2019|2027
+Australia|Kusini Yengi|1999|A|a|68|2020|2027
+Australia|Lewis Miller|2000|D|d|68|2019|2027
+Australia|Patrick Yazbek|2002|M|c|68|2021|2027
+Australia|Sam Silvera|2000|A|p|68|2019|2027
+East Germany|Hans-Jürgen Dörner|1951|D|.|82|1969|1986
+East Germany|Reinhard Häfner|1952|M|.|80|1970|1987
+East Germany|Hartmut Schade|1954|M|.|78|1972|1989
+East Germany|Henning Frenzel|1942|A|.|80|1960|1977
+East Germany|Hans-Ulrich Grapenthin|1943|G|.|80|1961|1981
+East Germany|Axel Tyll|1953|M|.|78|1971|1988
+East Germany|Michael Strempel|1944|D|.|78|1962|1979
+East Germany|Helmut Stein|1942|M|.|78|1960|1977
+East Germany|Manfred Zapf|1946|D|.|80|1964|1981
+East Germany|Rainer Sachse|1950|A|.|78|1968|1985
+East Germany|Gerd Weber|1956|M|.|79|1974|1991
+East Germany|Dieter Riedel|1947|A|.|78|1965|1982
+East Germany|Frank Richter|1952|A|.|77|1970|1987
+East Germany|Klaus Sammer|1942|M|.|79|1960|1977
+East Germany|Gert Heidler|1948|M|.|78|1966|1983
+East Germany|Frank Ganzera|1947|D|.|78|1965|1982
+East Germany|Jürgen Nöldner|1941|M|.|80|1959|1976
+East Germany|Lothar Hause|1955|D|.|77|1973|1990
+East Germany|Frank Terletzki|1950|M|.|78|1968|1985
+East Germany|Otto Fräßdorf|1942|D|.|78|1960|1977
+East Germany|Klaus Lisiewicz|1943|M|.|77|1961|1978
+East Germany|Peter Rock|1941|D|.|78|1959|1976
+East Germany|Dieter Schneider|1949|G|.|69|1969|1985
+East Germany|Ulrich Schulze|1947|G|.|69|1967|1983
+East Germany|Lutz Lindemann|1949|D|.|72|1969|1982
+East Germany|Werner Peter|1950|A|.|71|1970|1983
+East Germany|Jürgen Bähringer|1950|A|.|69|1970|1983
+East Germany|Ralf Schulenberg|1949|A|.|69|1969|1982
+Haiti|Frantz Mathieu|1952|D|.|62|1972|1985
+Haiti|Leintz Domingue|1945|A|.|66|1965|1978
+Haiti|Leverton Pierre|1998|M|v|65|2019|2027
+Haiti|Mondy Prunier|1999|A|a|64|2022|2027
+Haiti|Jeppe Simonsen|1995|D|d|63|2015|2027
+Haiti|Ronaldo Damus|1999|A|a|63|2019|2027
+Haiti|Bryan Labissiere|1997|A|s|62|2023|2027
+Haiti|Christopher Attys|2001|M|c|62|2020|2027
+Haiti|Mikaël Cantave|1996|A|q|62|2021|2027
+Haiti|Zachary Herivaux|1996|M|c|62|2016|2027
+Haiti|Christiano François|1993|A|q|62|2017|2027
+Zaire|Pierre Kalala Mukendi|1939|A|.|73|1957|1974
+Zaire|Ernest Mokili Saio|1945|M|.|71|1963|1980
+Zaire|Julien Kialunda|1940|D|.|72|1958|1975
+Zaire|Léon Mungamuni|1947|M|.|71|1965|1982
+Zaire|Kasango Mpia|1950|G|.|62|1970|1986
+Zaire|Pierre Katumba|1945|D|.|62|1965|1978
+Zaire|Jonas Bahamboula|1949|M|.|62|1969|1982
+Zaire|Paul Moukila|1950|M|.|62|1970|1983
+Zaire|Taty Mbungu|1949|M|.|62|1969|1982
+Zaire|Claude Andrey|1951|M|.|62|1971|1984
+Zaire|François M'Pelé|1947|A|.|62|1967|1980
+Zaire|Léopold Bernard Foundoux Mulélé|1943|A|.|62|1963|1976
+Zaire|Grady Diangana|1998|A|q|70|2018|2027
+Zaire|Merveille Bokadi|1996|D|z|70|2015|2027
+Zaire|Christian Luyindama|1994|D|z|71|2017|2027
+Zaire|Marcel Tisserand|1993|D|z|72|2013|2027
+Zaire|Samuel Bastien|1996|M|c|69|2015|2027
+Zaire|Samuel Essende|1998|A|a|68|2018|2027
+Zaire|Neeskens Kebano|1992|A|p|72|2011|2026
+Zaire|Benik Afobe|1993|A|a|70|2012|2027
+Zaire|William Balikwisha|1999|M|o|67|2018|2027
+Zaire|Britt Assombalonga|1992|A|a|71|2011|2026
+Zaire|Anthony Mossi|1994|G|.|65|2013|2027
+Zaire|Joël Kiassumbua|1992|G|.|67|2011|2027
+Zaire|Parfait Mandanda|1989|G|.|68|2010|2027
+Zaire|Rocky Bushiri|1999|D|z|64|2018|2027
+Zaire|Vital Nsimba|1993|D|e|65|2015|2027
+Zaire|Paul-Jose M'Poku|1992|M|o|71|2012|2026
+Zaire|Giannelli Imbula|1992|M|v|70|2011|2026
+Zaire|Nuke Mfulu|1994|M|v|65|2014|2027
+Zaire|Pelly Ruddock|1994|M|v|65|2016|2027
+Zaire|Rémi Mulumba|1992|M|v|67|2011|2026
+Zaire|Jordan Botaka|1993|A|q|69|2012|2027
+Zaire|Jonathan Okita|1996|A|p|65|2015|2027
+Iran|Parviz Ghelichkhani|1945|M|.|75|1963|1980
+Iran|Gholam Hossein Mazloumi|1950|A|.|73|1968|1985
+Iran|Ali Jabbari|1946|M|.|72|1964|1981
+Iran|Mansour Rashidi|1947|G|.|71|1965|1985
+Iran|Jafar Kashani|1944|D|.|71|1962|1979
+Iran|Akbar Kargarjam|1944|D|.|71|1962|1979
+Iran|Safar Iranpak|1947|A|.|71|1965|1982
+Iran|Hamid Derakhshan|1957|M|.|72|1975|1992
+Iran|Mohammad Panjali|1955|D|.|72|1973|1990
+Iran|Habib Khabiri|1954|M|.|71|1972|1989
+Iran|Bijan Zolfagharnasab|1949|D|.|70|1967|1984
+Iran|Masoud Mojdehi|1951|D|.|69|1969|1986
+Iran|Hossein Kalani|1945|A|.|72|1963|1980
+Iran|Mehdi Asgarkhani|1948|G|.|62|1968|1984
+Iran|Seyed Sajadi|1957|G|.|62|1977|1993
+Iran|Mehdi Monajati|1946|D|.|64|1966|1979
+Iran|Ahmad Sanjari|1953|D|.|62|1973|1986
+Iran|Mahmud Hakikiyan|1954|D|.|62|1974|1987
+Iran|Alireza Azizi|1950|M|.|65|1970|1983
+Iran|Hamid Alidousti|1956|M|.|66|1976|1989
+Iran|Garnik Shahbandari|1954|M|.|62|1974|1987
+Iran|Javad Ghorab|1949|M|.|62|1969|1982
+Iran|Alireza Khorshidi|1952|A|.|65|1972|1985
+Iran|Gholam Vafakhah|1947|A|.|64|1967|1980
+Iran|Ali Niakani|1951|A|.|62|1971|1984
+Iran|Aziz Espandar|1948|A|.|62|1968|1981
+Iran|Alì Lolli|1981|D|d|62|2000|2012
+Iran|Kaveh Rezaei|1992|A|a|71|2012|2026
+Iran|Mohammad Amin Hazbavi|2003|D|z|68|2022|2027
+Tunisia|Moncef Khouini|1951|A|.|72|1969|1986
+Tunisia|Ezzedine Chakroun|1948|A|.|72|1966|1983
+Tunisia|Hédi Bayari|1955|M|.|71|1973|1990
+Tunisia|Faouzi Benzarti|1950|M|.|70|1968|1985
+Tunisia|Jamel Tayech|1950|G|.|64|1970|1986
+Tunisia|Kamel Karia|1950|G|.|64|1970|1986
+Tunisia|Naceur Chouchane|1955|G|.|64|1975|1991
+Tunisia|Abdelhamid Kanzari|1954|D|.|64|1974|1987
+Tunisia|Tahar Chaïbi|1946|M|.|68|1966|1979
+Tunisia|Abdesselam Adhouma|1949|M|.|66|1969|1982
+Tunisia|Kamel Seddik|1953|M|.|64|1973|1986
+Tunisia|Samir Bakaou|1954|M|.|64|1974|1987
+Tunisia|Mohieddine Habita|1953|A|.|67|1973|1986
+Tunisia|Fahid Ben Khalfallah|1982|A|q|72|2001|2016
+Tunisia|Yassin Mikari|1983|D|e|72|2002|2017
+Tunisia|Sofian Chahed|1983|D|d|69|2002|2014
+Tunisia|Aïmen Demai|1982|M|v|66|2001|2016
+Tunisia|Issam Jemâa|1984|A|a|73|2003|2015
+Tunisia|Wissem Ben Yahia|1984|M|c|70|2003|2018
+Tunisia|Sami Allagui|1986|A|a|72|2005|2019
+Tunisia|Fabien Camus|1985|M|o|68|2004|2018
+Tunisia|Amine Chermiti|1987|A|a|72|2008|2021
+Tunisia|Ammar Jemal|1987|D|z|71|2008|2020
+Tunisia|Tijani Belaïd|1987|M|o|70|2007|2021
+Tunisia|Abdelkader Oueslati|1991|M|r|67|2012|2021
+Tunisia|Amor Layouni|1992|A|q|67|2013|2026
+Tunisia|Hamdi Harbaoui|1985|A|a|70|2007|2019
+Tunisia|Lassad Nouioui|1986|A|a|68|2009|2018
+Tunisia|Yoann Touzghar|1986|A|a|68|2011|2020
+Tunisia|Karim Laribi|1991|M|c|66|2010|2025
+Tunisia|Sayfallah Ltaief|2000|A|p|69|2020|2027
+Tunisia|Idris El Mizouni|2000|M|c|64|2022|2027
+Tunisia|Nabil Makni|2001|A|a|64|2020|2027
+Algeria|Omar Betrouni|1949|A|.|75|1967|1984
+Algeria|Benbella Benmiloud|1958|G|.|68|1978|1994
+Algeria|Abdelmalek Ali Messaoud|1955|D|.|68|1975|1988
+Algeria|Habib Benmimoun|1957|D|.|68|1977|1990
+Algeria|Mouloud Iboud|1953|D|.|68|1973|1986
+Algeria|Abdelwahab Zenir|1951|D|.|67|1971|1984
+Algeria|Rabah Gamouh|1952|M|.|70|1972|1985
+Algeria|Hocine Rabet|1953|M|.|68|1973|1986
+Algeria|Nasreddine Akli|1953|M|.|68|1973|1986
+Algeria|Smaïn Slimani|1956|M|.|68|1976|1989
+Algeria|Hocine Benmiloudi|1955|A|.|70|1975|1988
+Algeria|Abdeslam Bousri|1953|A|.|68|1973|1986
+Algeria|Ahmed Aït El Hocine|1957|A|.|68|1977|1990
+Algeria|Houari Ouali|1954|A|.|68|1974|1987
+Algeria|Abdelhafid Bellabès|1959|D|.|68|1979|1992
+Algeria|Abdelhakim Serrar|1961|D|.|68|1981|1994
+Algeria|Chérif Oudjani|1964|A|.|72|1984|1997
+Algeria|Hamer Bouazza|1985|A|q|74|2006|2017
+Algeria|Kamel Ghilas|1984|A|s|72|2003|2015
+Algeria|Mourad Meghni|1984|M|o|72|2003|2017
+Algeria|Salim Arrache|1982|A|p|72|2001|2015
+Algeria|Yacine Bezzaz|1981|M|l|71|2000|2015
+Algeria|Chadli Amri|1984|A|q|70|2003|2018
+Algeria|Samir Beloufa|1979|D|z|70|1998|2010
+Algeria|Laurent Agouazi|1984|M|v|68|2003|2018
+Algeria|Mohamed Benhamou|1979|G|.|67|1998|2010
+Algeria|Alexandre Oukidja|1988|G|.|69|2007|2026
+Algeria|Baghdad Bounedjah|1991|A|a|75|2012|2025
+Algeria|Ishak Belfodil|1992|A|a|75|2011|2026
+Algeria|Sofiane Hanni|1990|M|o|72|2009|2024
+Algeria|Rachid Ghezzal|1992|A|q|74|2012|2026
+Algeria|Youcef Belaïli|1992|A|p|73|2013|2026
+Algeria|Mehdi Zeffane|1992|D|d|71|2012|2026
+Algeria|Ayoub Abdellaoui|1993|D|z|69|2014|2027
+Algeria|Ismaël Bennacer|1997|M|v|77|2016|2027
+Algeria|Saïd Benrahma|1995|A|p|76|2015|2027
+Algeria|Youcef Atal|1996|D|d|76|2016|2027
+Algeria|Adam Ounas|1996|A|q|74|2015|2027
+Algeria|Mohamed Farès|1996|D|e|72|2015|2027
+Algeria|Anthony Mandrea|1996|G|.|70|2017|2027
+Algeria|Bilal Brahimi|2000|A|q|70|2020|2027
+Algeria|Himad Abdelli|1999|M|o|70|2019|2027
+Algeria|Yasser Larouci|2001|D|e|69|2020|2027
+Algeria|Ilyes Chetti|1995|D|e|66|2017|2027
+Algeria|Yassine Benzia|1994|M|o|71|2013|2027
+Algeria|Abdelkahar Kadri|2000|M|o|69|2019|2027
+Algeria|Ahmed Kendouci|1999|M|c|69|2019|2027
+Algeria|Farid Boulaya|1993|M|o|71|2012|2027
+Cameroon|Andre Boe|1962|G|.|69|1982|1998
+Cameroon|Isaac Sinkot|1954|D|.|67|1974|1987
+Cameroon|Michel Bilamo|1950|D|.|67|1970|1983
+Cameroon|Norbert Owona|1951|M|.|70|1971|1984
+Cameroon|Dagobert Dang|1958|A|.|69|1978|1991
+Cameroon|Jean-Paul Akono|1952|A|.|69|1972|1985
+Cameroon|Charles Léa|1951|A|.|67|1971|1984
+Cameroon|Bertin Ollé Ollé|1961|A|.|69|1981|1994
+Cameroon|Alain Eyobo|1962|A|.|69|1982|1995
+Cameroon|Jean-Joël Perrier-Doumbé|1978|D|d|74|1997|2011
+Cameroon|Bertin Tomou|1978|A|a|73|1997|2010
+Cameroon|Hervé Tum|1979|A|a|73|1998|2013
+Cameroon|Gustave Bahoken|1979|D|d|69|1998|2010
+Cameroon|Jean-Jacques Missé-Missé|1968|A|.|72|1988|2001
+Cameroon|Albert Meyong|1980|A|a|75|1999|2014
+Cameroon|Modeste Mbami|1982|M|v|77|2001|2016
+Cameroon|Timothée Atouba|1982|D|e|77|2001|2014
+Cameroon|Jean-Hugues Ateba|1981|D|e|72|2000|2012
+Cameroon|Justice Wamfor|1981|M|v|72|2000|2012
+Cameroon|Somen Tchoyi|1983|M|o|74|2002|2015
+Cameroon|André Bikey|1985|D|z|74|2004|2019
+Cameroon|Gilles Binya|1984|D|z|73|2003|2017
+Cameroon|Paul Alo'o|1983|A|a|73|2002|2017
+Cameroon|Sébastien Siani|1986|M|v|73|2006|2020
+Cameroon|Léonard Kweuke|1987|A|a|74|2008|2018
+Cameroon|Jean Armel Kana Biyik|1989|D|z|73|2008|2022
+Cameroon|Ambroise Oyongo|1991|D|e|74|2013|2025
+Cameroon|Clinton Njie|1993|A|q|76|2013|2027
+Cameroon|Stéphane Bahoken|1992|A|a|73|2012|2026
+Cameroon|Harold Moukoudi|1997|D|z|72|2016|2027
+Cameroon|Paul-Georges Ntep|1992|A|p|72|2011|2026
+Cameroon|Fabrice Ondoa|1995|G|.|71|2014|2027
+Cameroon|James Lea Siliki|1996|M|c|71|2016|2027
+Cameroon|Jérôme Onguéné|1997|D|z|71|2016|2027
+Cameroon|Yvan Neyou|1997|M|v|71|2017|2027
+Cameroon|Adolphe Teikeu|1990|D|z|72|2009|2024
+Cameroon|Franck Kom|1991|M|v|70|2013|2025
+Cameroon|Ignatius Ganago|1999|A|a|72|2018|2027
+Cameroon|Didier Lamkel Zé|1996|A|p|69|2016|2027
+Honduras|Nahúm Espinoza|1964|M|.|71|1982|1999
+Honduras|Belarmino Rivera|1956|G|.|63|1976|1992
+Honduras|Rubén Guifarro|1946|G|.|67|1966|1982
+Honduras|Miguel Ángel Matamoros|1949|D|.|65|1969|1982
+Honduras|Daniel Zapata|1959|D|.|63|1979|1992
+Honduras|Arnulfo Echeverría|1950|M|.|65|1970|1983
+Honduras|Salvador Bernárdez|1954|M|.|63|1974|1987
+Honduras|Mauricio Fúnez|1959|M|.|63|1979|1992
+Honduras|Juan Carlos Espinoza|1962|M|.|65|1982|1995
+Honduras|Jimmy James Bailey|1954|A|.|63|1974|1987
+Honduras|José Enrique Mendoza|1955|A|.|63|1975|1988
+Honduras|Luis Reyes|1958|A|.|63|1978|1991
+Honduras|Reinaldo Rueda|1957|A|.|63|1977|1990
+Honduras|Donaldo Rosales|1959|A|.|63|1979|1992
+Honduras|Júnior Costly|1959|A|.|63|1979|1992
+Honduras|Carlos Alvarado Osorto|1949|A|.|63|1969|1982
+Honduras|Julio de León|1979|M|o|73|1998|2010
+Honduras|Emil Martínez|1982|M|c|69|2001|2013
+Honduras|Ninrod Medina|1976|D|z|71|1995|2010
+Honduras|Saúl Martínez|1976|A|a|70|1995|2010
+Honduras|Luís Ramírez|1977|A|.|67|1996|2011
+Honduras|Mauricio Castro|1981|M|l|62|2000|2012
+Honduras|Alfredo Mejía|1990|M|v|67|2014|2024
+Honduras|Choco Lozano|1993|A|a|70|2012|2027
+Honduras|Jona|1989|A|a|64|2013|2021
+Kuwait|Salah Al-Hasawi|1958|A|.|69|1976|1993
+Kuwait|Abdulnabi Al-Khaldi|0|G|.|66|1982|1982
+Kuwait|Ali Boudustor|0|M|.|66|1982|1982
+New Zealand|Colin Walker|1958|A|.|69|1976|1993
+New Zealand|Keith Nelson|1947|A|.|68|1965|1982
+New Zealand|Clint Gosling|1960|G|.|62|1980|1996
+New Zealand|Tony Sibley|1950|D|.|62|1970|1983
+New Zealand|Noel Barkley|1961|D|.|64|1981|1994
+New Zealand|Tony Levy|1959|M|.|62|1979|1992
+New Zealand|Shane Rufer|1960|M|.|62|1980|1993
+New Zealand|Alan Marley|1951|A|.|66|1971|1984
+New Zealand|Mark Armstrong|1953|A|.|66|1973|1986
+New Zealand|Billy Wright|1962|A|.|68|1982|1995
+New Zealand|Andrew Durante|1982|D|z|66|2001|2016
+New Zealand|Themistoklis Tzimopoulos|1985|D|z|66|2005|2019
+New Zealand|Adrian Webster|1980|A|q|65|1999|2011
+New Zealand|Duncan Oughton|1977|D|.|67|1996|2010
+New Zealand|Craig Henderson|1987|M|v|62|2010|2017
+New Zealand|Michael Fitzgerald|1988|D|z|63|2010|2022
+New Zealand|Stefan Marinovic|1991|G|.|67|2010|2022
+New Zealand|Bill Tuiloma|1995|D|z|69|2016|2027
+New Zealand|Clayton Lewis|1997|M|c|66|2016|2027
+New Zealand|Matthew Garbett|2002|M|c|66|2021|2027
+New Zealand|Tyler Boyd|1994|A|p|67|2013|2027
+New Zealand|Dane Ingham|1999|D|d|65|2018|2027
+New Zealand|Max Mata|2000|A|a|65|2019|2027
+New Zealand|Oliver Sail|1996|G|.|65|2015|2027
+New Zealand|Alex Greive|1999|A|a|64|2021|2027
+New Zealand|Niko Kirwan|1995|D|d|64|2016|2027
+New Zealand|Joe Champness|1997|A|p|63|2017|2027
+New Zealand|Justin Gulley|1993|D|z|63|2012|2027
+New Zealand|Joel Stevens|1995|A|p|63|2014|2027
+Canada|John Catliff|1965|A|.|69|1983|2000
+Canada|Alex Bunbury|1967|A|.|71|1985|2002
+Canada|Craig Forrest|1967|G|.|71|1985|2005
+Canada|Bob Iarusci|1954|D|.|69|1972|1989
+Canada|Peter Roe|1955|M|.|68|1973|1990
+Canada|Lyndon Hooper|1966|M|.|69|1984|2001
+Canada|Nick Dasovic|1968|M|.|69|1986|2003
+Canada|John Limniatis|1967|M|.|68|1985|2002
+Canada|Bruce Twamley|1952|D|.|68|1970|1987
+Canada|John Fitzgerald|1968|D|.|67|1986|2003
+Canada|Jack Brand|1953|G|.|62|1973|1989
+Canada|Tony Chursky|1953|G|.|62|1973|1989
+Canada|Wes McLeod|1957|D|.|64|1977|1990
+Canada|Craig Martin|1957|D|.|62|1977|1990
+Canada|Paul Lee|1961|D|.|62|1981|1994
+Canada|Shaun Lowther|1962|D|.|62|1982|1995
+Canada|Chris Horrocks|1954|D|.|62|1974|1987
+Canada|Charlie Falzon|1961|M|.|62|1981|1994
+Canada|Ed McNally|1962|M|.|62|1982|1995
+Canada|Joseph Majcher|1960|M|.|62|1980|1993
+Canada|Mike Burke|1956|M|.|62|1976|1989
+Canada|Bruce Miller|1957|A|.|62|1977|1990
+Canada|Darren Poole|1962|A|.|62|1982|1995
+Canada|Doug Muirhead|1962|A|.|62|1982|1995
+Canada|Gordon Wallace|1955|A|.|62|1975|1988
+Canada|Ken Garraway|1956|A|.|62|1976|1989
+Canada|Doneil Henry|1993|D|z|69|2012|2027
+Canada|Russell Teibert|1992|M|v|67|2011|2023
+Canada|Tesho Akindele|1992|A|a|67|2015|2022
+Canada|Ashtone Morgan|1991|D|e|66|2011|2023
+Canada|Charles-Andreas Brym|1998|A|a|66|2020|2027
+Canada|Fraser Aird|1995|M|r|66|2014|2027
+Canada|Karl Ouimette|1992|D|z|66|2015|2023
+Canada|Manjrekar James|1993|D|z|66|2014|2027
+Canada|Maxim Tissot|1992|D|e|66|2015|2026
+Canada|Raheem Edwards|1995|D|e|66|2017|2027
+Canada|Simon Thomas|1990|G|.|64|2010|2027
+Canada|Kyle Bekker|1990|M|c|66|2015|2024
+Canada|Scott Arfield|1988|M|c|69|2007|2022
+Canada|Theo Bair|1999|A|a|66|2018|2027
+Canada|Jordan Hamilton|1996|A|a|64|2016|2027
+Canada|Jacen Russell-Rowe|2002|A|a|68|2022|2027
+Canada|Theo Corbeanu|2002|A|q|67|2021|2027
+Canada|Daniel Jebbison|2003|A|a|68|2022|2027
+Canada|Kyle Hiebert|1997|D|z|66|2023|2027
+Canada|Scott Kennedy|1997|D|z|66|2018|2027
+Canada|Marcus Godinho|1997|M|r|64|2018|2027
+Canada|Kianz Froese|1996|M|o|63|2016|2027
+Denmark|Lars Olsen|1961|D|.|84|1979|1996
+Denmark|Kim Vilfort|1962|M|.|83|1980|1997
+Denmark|John Jensen|1965|M|.|82|1983|2000
+Denmark|Claus Nielsen|1964|A|.|82|1982|1999
+Denmark|Lars Elstrup|1963|A|.|82|1981|1998
+Denmark|John Lauridsen|1959|M|.|82|1977|1994
+Denmark|Kenneth Brylle|1959|A|.|82|1977|1994
+Denmark|Ole Kjær|1954|G|.|80|1972|1992
+Denmark|Michael Manniche|1959|A|.|83|1977|1994
+Denmark|Kim Christofte|1960|D|.|82|1978|1995
+Denmark|Bjørn Kristensen|1963|M|.|80|1981|1998
+Denmark|Lars Lunde|1964|A|.|79|1982|1999
+Denmark|Birger Jensen|1951|G|.|82|1969|1989
+Denmark|Carsten Nielsen|1955|M|.|79|1973|1990
+Denmark|Michael Hemmingsen|1967|D|z|76|1986|2001
+Denmark|Per Wind|1955|G|.|76|1975|1991
+Denmark|Bjarne Jensen|1959|D|.|76|1979|1992
+Denmark|Henrik Eigenbrod|1956|D|.|76|1976|1989
+Denmark|John Stampe|1957|D|.|76|1977|1990
+Denmark|Ole Kirketerp Madsen|1958|D|.|76|1978|1991
+Denmark|Niels Tune-Hansen|1953|D|.|78|1973|1986
+Denmark|John Helt|1959|M|.|76|1979|1992
+Denmark|Johnny Jacobsen|1955|M|.|76|1975|1988
+Denmark|Michael Birkedal|1959|M|.|76|1979|1992
+Denmark|Lars Bastrup|1955|A|.|81|1975|1988
+Denmark|Allan Hansen|1956|A|.|79|1976|1989
+Denmark|Søren Andersen|1970|A|a|79|1989|2004
+Denmark|Morten Bisgaard|1974|M|c|78|1993|2008
+Denmark|Per Nielsen|1973|D|z|78|1992|2004
+Denmark|Per Pedersen|1969|A|a|78|1988|2003
+Denmark|Steffen Højer|1973|A|a|76|1992|2006
+Denmark|Kim Daugaard|1974|M|v|74|1993|2008
+Denmark|Steen Nedergaard|1970|D|d|74|1989|2004
+Denmark|Ulrik Laursen|1976|D|z|77|1995|2010
+Denmark|Ulrik Pedersen|1974|D|z|74|1993|2008
+Denmark|Michael Gravgaard|1978|D|z|78|1997|2010
+Denmark|Marc Nygaard|1976|A|a|76|1995|2010
+Denmark|Chris Sørensen|1977|D|z|75|1996|2011
+Denmark|Martin Albrechtsen|1980|D|z|78|1999|2014
+Denmark|Leon Andreasen|1983|M|c|78|2002|2016
+Denmark|Michael Silberbauer|1981|M|c|78|2000|2014
+Denmark|Morten Rasmussen|1985|A|a|77|2007|2019
+Denmark|Niki Zimling|1985|M|v|77|2004|2019
+Denmark|Anders Lindegaard|1984|G|.|76|2003|2022
+Denmark|Bo Svensson|1979|D|z|76|1998|2013
+Denmark|Jan Kristiansen|1981|M|c|76|2000|2015
+Denmark|Jonas Borring|1985|M|l|76|2008|2019
+Denmark|Andreas Bjelland|1988|D|z|78|2008|2022
+Denmark|Riza Durmisi|1994|D|e|78|2013|2027
+Denmark|Jores Okore|1992|D|z|76|2011|2026
+Denmark|Nicolai Boilesen|1992|D|z|76|2011|2026
+Denmark|Peter Ankersen|1990|D|d|76|2010|2024
+Denmark|Casper Sloth|1992|M|c|75|2011|2021
+Denmark|Christian Gytkjær|1990|A|a|75|2009|2024
+Denmark|Lasse Vibe|1987|A|a|75|2007|2021
+Denmark|Mike Jensen|1988|M|c|75|2008|2022
+Denmark|Michael Jakobsen|1986|D|z|76|2005|2020
+Denmark|Kasper Kusk|1991|A|q|74|2010|2025
+Denmark|Simon Makienok|1990|A|a|74|2009|2024
+Denmark|Morten Hjulmand|1999|M|v|80|2018|2027
+Denmark|Jacob Bruun Larsen|1998|A|p|78|2017|2027
+Denmark|Anders Dreyer|1998|A|q|76|2017|2027
+Denmark|Jens Jønsson|1993|M|v|74|2012|2027
+Denmark|Jens Stage|1996|M|c|74|2016|2027
+Denmark|Lucas Andersen|1994|M|o|74|2013|2027
+Iraq|Adnan Dirjal|1960|D|.|73|1978|1995
+Iraq|Falah Hassan|1951|A|.|73|1969|1986
+Iraq|Hadi Ahmed|1951|M|.|71|1969|1986
+Iraq|Emad Jassim|1960|G|.|70|1978|1998
+Iraq|Radhi Shenaishil|1966|D|.|71|1984|2001
+Iraq|Laith Hussein|1968|M|.|72|1986|2003
+Iraq|Habib Jafar|1966|M|.|72|1984|2001
+Iraq|Kadhim Waal|1951|D|.|70|1969|1986
+Iraq|Saad Qais|1967|M|.|70|1985|2002
+Iraq|Hassan Farhan|1953|D|.|70|1971|1988
+Iraq|Mudhafar Jabbar Tawfik|1965|D|.|62|1985|1998
+Iraq|Adel Khudhair|1954|M|.|64|1974|1987
+Iraq|Basim Qasim|1959|M|.|62|1979|1992
+Iraq|Ahmed Daham Karim|1965|M|.|62|1985|1998
+Iraq|Yahya Alwan|1956|A|.|62|1976|1989
+Iraq|Ali Adnan|1993|D|z|70|2013|2027
+Iraq|Danilo Al-Saed|1999|A|p|63|2023|2027
+Iraq|Osama Rashid|1992|M|v|67|2011|2026
+Iraq|Amar Muhsin|1997|A|a|62|2022|2027
+Iraq|Mohamed Al-Taay|2000|M|v|62|2021|2027
+Iraq|Peter Gwargis|2000|A|q|62|2019|2027
+Iraq|Rewan Amin|1996|M|v|62|2015|2027
+Iraq|Pashang Abdulla|1994|A|a|62|2022|2027
+Costa Rica|Evaristo Coronado|1960|A|.|74|1978|1995
+Costa Rica|Luis Diego Arnáez|1967|D|.|74|1985|2002
+Costa Rica|Javier Delgado|1968|D|.|74|1986|2003
+Costa Rica|Leonidas Flores|1965|A|.|72|1983|2000
+Costa Rica|Floyd Guthrie|1966|M|.|72|1984|2001
+Costa Rica|Enrique Díaz|1959|D|.|73|1977|1994
+Costa Rica|Fernando Patterson|1970|G|.|64|1990|2006
+Costa Rica|Víctor Monge|1954|G|.|64|1974|1990
+Costa Rica|Minor Alpízar|1959|D|.|64|1979|1992
+Costa Rica|Freddy Méndez|1957|D|.|64|1977|1990
+Costa Rica|Richard Smith|1967|M|.|68|1987|2000
+Costa Rica|Álvaro Solano|1961|M|.|66|1981|1994
+Costa Rica|Benjamín Mayorga|1966|M|.|64|1986|1999
+Costa Rica|Carlos Luis Castro|1963|M|.|64|1983|1996
+Costa Rica|Luis Galagarza|1963|M|.|64|1983|1996
+Costa Rica|Juan Carlos Arguedas|1970|M|.|68|1990|2003
+Costa Rica|Joaquín Guillén|1968|M|.|64|1988|2001
+Costa Rica|Franklin Williams|1959|A|.|66|1979|1992
+Costa Rica|Gilberto Rhoden|1962|A|.|66|1982|1995
+Costa Rica|Javier Astúa|1968|A|.|69|1988|2001
+Costa Rica|Pastor Fernández|1963|A|.|66|1983|1996
+Costa Rica|Luis Fernández|1960|A|.|64|1980|1993
+Costa Rica|Reynaldo Parks|1974|D|.|73|1993|2008
+Costa Rica|Andy Herron|1978|A|a|71|1997|2012
+Costa Rica|Jafet Soto|1976|M|o|71|1995|2007
+Costa Rica|Óscar Rojas|1979|M|r|72|1998|2013
+Costa Rica|Jonathan Bolaños|1978|M|.|66|1997|2012
+Costa Rica|José Luis López|1981|M|v|69|2000|2014
+Costa Rica|Éric Scott|1981|A|a|69|2000|2015
+Costa Rica|Pablo Gabas|1982|M|o|67|2001|2016
+Costa Rica|Jonathan McDonald|1987|A|a|70|2012|2021
+Costa Rica|Porfirio López|1985|D|z|69|2012|2019
+Costa Rica|Felicio Brown|1991|A|a|69|2010|2025
+Costa Rica|Argenis Fernández|1987|A|q|67|2012|2016
+Costa Rica|Jonathan Moya|1992|A|a|70|2012|2026
+Costa Rica|Joseph Mora|1993|D|e|71|2012|2027
+Costa Rica|Mayron George|1993|A|a|71|2012|2027
+Costa Rica|Ariel Lassiter|1994|A|p|71|2014|2027
+Costa Rica|Ulises Segura|1993|M|o|70|2014|2027
+Costa Rica|Randall Leal|1997|A|p|74|2016|2027
+Costa Rica|Allan Cruz|1996|M|c|72|2015|2027
+Costa Rica|Diego Campos|1995|A|p|68|2018|2027
+Costa Rica|Jimmy Marín|1997|A|p|71|2016|2027
+Costa Rica|Luis Díaz|1998|A|q|71|2018|2027
+Costa Rica|Alexis Gamboa|1999|D|z|69|2018|2027
+Republic of Ireland|Liam Brady|1956|M|c|88|1990|1990
+Republic of Ireland|Mark Lawrenson|1957|D|.|88|1975|1992
+Republic of Ireland|Ashley Grimes|1957|M|l|75|1975|1992
+Republic of Ireland|Gary Waddock|1962|M|c|76|1980|1997
+Republic of Ireland|Mark Kennedy|1976|A|.|79|1994|2011
+Republic of Ireland|Curtis Fleming|1968|D|.|77|1986|2003
+Republic of Ireland|Liam O'Brien|1964|M|c|76|1982|1999
+Republic of Ireland|Jeff Kenna|1970|D|d|74|1989|2004
+Republic of Ireland|Gary Kelly|1966|G|.|70|1986|2002
+Republic of Ireland|Keith Branagan|1966|G|.|68|1986|2002
+Republic of Ireland|Nick Colgan|1973|G|.|72|1992|2011
+Republic of Ireland|Rory Delap|1976|M|c|76|1995|2010
+Republic of Ireland|John O'Shea|1981|D|z|79|2000|2015
+Republic of Ireland|Stephen McPhail|1979|M|l|75|1998|2013
+Republic of Ireland|Gary Doherty|1980|D|z|76|1999|2014
+Republic of Ireland|Stephen Hunt|1981|M|l|77|2000|2015
+Republic of Ireland|Alan Mahon|1978|M|l|72|1997|2011
+Republic of Ireland|Andy Reid|1982|M|l|78|2001|2016
+Republic of Ireland|Dominic Foley|1976|A|a|72|1995|2010
+Republic of Ireland|Keith Andrews|1980|M|c|75|1999|2014
+Republic of Ireland|Stephen Kelly|1983|D|d|76|2002|2017
+Republic of Ireland|Alan Quinn|1979|M|c|72|1998|2010
+Republic of Ireland|Kevin Doyle|1983|A|a|78|2002|2017
+Republic of Ireland|Jonathan Walters|1983|A|q|77|2002|2017
+Republic of Ireland|Daryl Murphy|1983|A|a|75|2002|2017
+Republic of Ireland|Graham Barrett|1981|A|a|72|2000|2012
+United Arab Emirates|Mohamed Obaid|1967|D|.|64|1987|2000
+United Arab Emirates|Hassan Mubarak|1968|D|.|65|1988|2001
+United Arab Emirates|Mahdi Ali|1965|M|.|62|1985|1998
+United Arab Emirates|Saad Bakhit Mubarak|1970|M|.|62|1990|2003
+United Arab Emirates|Khamees Saad Mubarak|1970|A|.|68|1990|2003
+Greece|Georgios Amanatidis|1970|D|z|67|1989|2004
+Greece|Georgios Georgiadis|1972|A|q|70|1991|2006
+Greece|Konstantinos Konstantinidis|1972|D|z|69|1991|2005
+Greece|Nikolaos Michopoulos|1970|G|.|66|1989|2008
+Greece|Thomas Kyparissis|1970|A|a|66|1989|2004
+Greece|Andreas Niniadis|1971|M|o|67|1990|2004
+Greece|Takis Fyssas|1973|D|e|70|1992|2007
+Greece|Zisis Vryzas|1973|A|a|70|1992|2007
+Greece|Grigoris Georgatos|1972|D|e|68|1991|2006
+Greece|Nikolaos Sakellaridis|1970|D|e|64|1989|2004
+Greece|Giorgos Plitsis|1963|G|.|62|1983|1999
+Greece|Ilias Talikriadis|1965|G|.|62|1985|2001
+Greece|Marinos Ouzounidis|1968|D|.|65|1988|2001
+Greece|Kostas Mavridis|1962|D|.|64|1982|1995
+Greece|Georgios Agorogiannis|1966|D|.|62|1986|1999
+Greece|Akis Zikos|1974|M|v|67|1993|2008
+Greece|Takis Gonias|1971|M|r|62|1990|2005
+Greece|Kostas Frantzeskos|1969|M|.|66|1989|2002
+Greece|Stefanos Borbokis|1966|A|.|66|1986|1999
+Greece|Daniel Batista Lima|1964|A|.|65|1984|1997
+Greece|Ioannis Amanatidis|1981|A|a|73|2000|2012
+Greece|Georgios Fotakis|1981|M|c|71|2000|2015
+Greece|Lampros Choutos|1979|A|a|71|1998|2010
+Greece|Angelos Basinas|1976|M|v|75|1995|2010
+Greece|Panagiotis Lagos|1985|M|l|70|2004|2015
+Greece|Vangelis Mantzios|1983|A|a|70|2002|2017
+Greece|Christos Melissis|1982|D|z|68|2001|2016
+Greece|Dimitris Siovas|1988|D|z|71|2007|2022
+Greece|Stefanos Athanasiadis|1988|A|a|71|2007|2022
+Greece|Zeca|1988|M|c|71|2010|2022
+Greece|Vasilis Lampropoulos|1990|D|z|66|2009|2024
+Greece|Georgios Georgiadis|1987|A|q|68|2008|2021
+Greece|Christos Aravidis|1987|A|a|67|2006|2021
+Greece|Kyriakos Papadopoulos|1992|D|z|75|2011|2026
+Greece|Konstantinos Fortounis|1992|M|o|74|2011|2026
+Greece|Petros Mantalos|1991|M|o|72|2010|2025
+Greece|Anastasios Bakasetas|1993|M|o|74|2012|2027
+Greece|Dimitris Pelkas|1993|M|o|73|2012|2027
+Greece|Apostolos Vellios|1992|A|a|70|2011|2026
+Nigeria|Ademola Adeshina|1964|M|.|75|1984|1997
+Nigeria|Henry Nwosu|1963|M|.|75|1983|1996
+Nigeria|Wole Odegbami|1962|A|.|74|1982|1995
+Nigeria|George Abbey|1978|D|.|76|1997|2012
+Nigeria|Teslim Fatusi|1977|M|r|73|1996|2011
+Nigeria|Iyenemi Furo|1978|D|z|73|1997|2012
+Nigeria|Bosun Ayeni|1978|M|v|69|1997|2009
+Nigeria|Chibuike Okeke|1979|M|.|70|1998|2010
+Nigeria|Emmanuel Ekwueme|1979|M|v|70|1998|2010
+Nigeria|Augustine Fregene|1978|D|e|68|1997|2009
+Nigeria|Seyi Olajengbesi|1980|D|z|73|1999|2014
+Nigeria|Joseph Enakarhire|1982|D|z|75|2001|2013
+Nigeria|Stephen Makinwa|1983|A|a|76|2002|2015
+Nigeria|Christian Obodo|1984|M|c|76|2003|2017
+Nigeria|Ikechukwu Uche|1984|A|a|76|2003|2018
+Nigeria|Obinna Nwaneri|1982|D|z|74|2001|2013
+Nigeria|Aliyu Datti|1982|A|a|73|2001|2013
+Nigeria|Joseph Akpala|1986|A|a|73|2006|2020
+Nigeria|Peter Utaka|1984|A|a|73|2003|2018
+Nigeria|Victor Anichebe|1988|A|a|74|2007|2017
+Nigeria|Manasseh Ishiaku|1983|A|a|72|2002|2014
+Nigeria|Raheem Lawal|1990|M|c|72|2012|2023
+Nigeria|Sone Aluko|1989|A|q|72|2008|2023
+Nigeria|Carl Ikeme|1986|G|.|71|2005|2018
+Nigeria|Paul Onuachu|1994|A|a|76|2013|2027
+Nigeria|Moses Simon|1995|A|p|76|2014|2027
+Nigeria|Semi Ajayi|1993|D|z|74|2015|2027
+Nigeria|Jamilu Collins|1994|D|e|73|2013|2027
+Nigeria|Ola Aina|1996|D|d|76|2016|2027
+Nigeria|Ademola Lookman|1997|A|s|77|2016|2027
+Nigeria|Kevin Akpoguma|1995|D|z|74|2014|2027
+Nigeria|Cyriel Dessers|1994|A|a|72|2014|2027
+Nigeria|Joe Aribo|1996|M|c|75|2017|2027
+Saudi Arabia|Saud Al-Otaibi|1969|G|.|67|1989|2005
+Saudi Arabia|Abdulrahman Al-Roomi|1969|D|.|67|1989|2002
+Saudi Arabia|Saeed Al Mowalad|1991|D|d|66|2015|2025
+Croatia|Ivica Mornar|1974|A|a|81|1993|2006
+Croatia|Nenad Bjelica|1971|M|c|80|1990|2005
+Croatia|Miljenko Mumlek|1972|M|c|78|1991|2006
+Croatia|Tomislav Rukavina|1974|M|r|78|1993|2008
+Croatia|Željko Pavlović|1971|G|.|78|1990|2008
+Croatia|Alen Peternac|1972|A|a|77|1991|2006
+Croatia|Vedran Runje|1976|G|.|80|1995|2011
+Croatia|Ivan Jurić|1975|M|c|77|1994|2009
+Croatia|Danijel Štefulj|1973|M|v|75|1992|2007
+Croatia|Igor Bišćan|1978|M|v|81|1997|2012
+Croatia|Tomislav Sokota|1977|A|a|78|1996|2009
+Croatia|Mladen Petrić|1981|A|a|82|2000|2015
+Croatia|Igor Budan|1980|A|a|79|1999|2013
+Croatia|Marijo Marić|1977|A|a|76|1996|2008
+Croatia|Ivica Banović|1980|M|v|75|1999|2014
+Croatia|Duje Čop|1990|A|a|79|2009|2024
+Croatia|Ivo Iličević|1986|A|p|79|2005|2020
+Croatia|Nikola Pokrivač|1985|M|v|79|2007|2017
+Croatia|Domagoj Antolić|1990|M|c|77|2009|2024
+Croatia|Ivan Santini|1989|A|a|77|2009|2023
+Croatia|Marin Leovac|1988|D|e|76|2007|2022
+Croatia|Mato Jajalo|1988|M|v|76|2007|2022
+Croatia|Arijan Ademi|1991|M|v|77|2010|2025
+Croatia|Leon Benko|1983|A|a|75|2002|2017
+Croatia|Matej Mitrović|1993|D|z|78|2012|2027
+Croatia|Alen Halilović|1996|M|o|80|2015|2027
+Croatia|Antonio Čolak|1993|A|a|76|2012|2027
+Croatia|Dario Melnjak|1992|D|e|76|2013|2026
+Croatia|Dino Perić|1994|D|z|76|2014|2027
+Croatia|Josip Brekalo|1998|A|p|82|2017|2027
+Croatia|Luka Ivanušec|1998|M|o|80|2017|2027
+Croatia|Ante Ćorić|1997|M|o|78|2016|2027
+Croatia|Domagoj Bradarić|1999|D|e|77|2019|2027
+Croatia|Franjo Ivanović|2003|A|a|78|2022|2027
+Croatia|Toma Bašić|1996|M|c|76|2015|2027
+Croatia|Dion Beljo|2002|A|a|75|2021|2027
+Croatia|Fran Tudor|1995|M|r|75|2015|2027
+Croatia|Karlo Bartolec|1995|D|d|75|2014|2027
+Jamaica|Hector Wright|1969|M|.|71|1987|2004
+Jamaica|Tyrone Marshall|1974|D|z|71|1993|2008
+Jamaica|Michael Johnson|1973|D|z|67|1992|2007
+Jamaica|Darren Moore|1974|D|z|64|1993|2008
+Jamaica|David Johnson|1976|A|a|64|1995|2010
+Jamaica|Richard Langley|1979|M|o|66|1998|2010
+Jamaica|Trevor Benjamin|1979|A|p|65|1998|2010
+Japan|Kazuyoshi Miura|1967|A|a|72|1986|2001
+Japan|Atsuhiro Miura|1974|M|l|71|1993|2008
+Japan|Hiroshige Yanagimoto|1972|D|d|71|1991|2006
+Japan|Toshiya Fujita|1971|M|c|70|1990|2005
+Japan|Yasuto Honda|1969|M|v|70|1988|2003
+Japan|Shigeyoshi Mochizuki|1973|M|r|69|1992|2007
+Japan|Masahiro Fukuda|1966|A|a|70|1985|2000
+Japan|Kazuaki Tasaka|1971|M|v|67|1990|2005
+Japan|Yoshiyuki Hasegawa|1969|A|a|67|1988|2003
+Japan|Nobuhisa Yamada|1975|M|r|68|1994|2009
+Japan|Masashi Motoyama|1979|M|o|72|1998|2013
+Japan|Naotake Hanyu|1979|M|o|71|1998|2013
+Japan|Takayuki Chano|1976|D|z|69|1995|2010
+Japan|Hideo Hashimoto|1979|M|v|70|1998|2013
+Japan|Keita Suzuki|1981|M|v|73|2000|2015
+Japan|Hisato Sato|1982|A|a|74|2001|2016
+Japan|Tatsuya Tanaka|1982|A|s|72|2001|2016
+Japan|Kazumichi Takagi|1980|D|z|70|1999|2014
+Japan|Takeshi Aoki|1982|D|z|69|2001|2016
+Japan|Hajime Hosogai|1986|M|v|75|2009|2020
+Japan|Shinzō Kōroki|1986|A|a|74|2009|2020
+Japan|Hiroki Mizumoto|1985|D|z|73|2009|2019
+Japan|Tadanari Lee|1985|A|a|73|2009|2019
+Japan|Mike Havenaar|1987|A|a|74|2009|2021
+Japan|Yohei Toyoda|1985|A|a|72|2009|2019
+Japan|Michihiro Yasuda|1987|D|e|73|2008|2021
+Japan|Mū Kanazaki|1989|A|a|73|2009|2023
+Japan|Yosuke Kashiwagi|1987|M|c|73|2009|2021
+Japan|Yu Kobayashi|1987|A|a|73|2010|2021
+Japan|Shoya Nakajima|1994|M|o|78|2013|2027
+Japan|Kyogo Furuhashi|1995|A|a|77|2017|2027
+Japan|Yuya Kubo|1993|M|o|75|2012|2027
+Japan|Kento Hashimoto|1993|M|v|73|2012|2027
+Japan|Ryo Miyaichi|1992|A|q|73|2011|2026
+Japan|Ryota Morioka|1991|M|o|73|2010|2025
+Japan|Kōki Machida|1997|D|z|75|2016|2027
+Japan|Hayao Kawabe|1995|M|c|73|2014|2027
+Japan|Seiya Maikuma|1997|D|d|73|2021|2027
+Japan|Yuki Kobayashi|1992|M|c|73|2011|2026
+Japan|Yuta Nakayama|1997|D|z|73|2016|2027
+Japan|Daiki Hashioka|1999|D|d|72|2018|2027
+Japan|Kento Misao|1996|M|v|72|2016|2027
+Japan|Koji Miyoshi|1997|M|r|72|2016|2027
+South Africa|Eric Tinkler|1970|M|v|71|1989|2004
+South Africa|Glen Salmon|1977|A|a|67|1996|2011
+South Africa|Mbulelo Mabizela|1980|D|z|71|1999|2014
+South Africa|Elrio van Heerden|1983|M|o|72|2002|2014
+South Africa|Dean Furman|1988|M|c|70|2007|2021
+South Africa|Kamohelo Mokotjo|1991|M|v|72|2010|2025
+South Africa|Lebo Mothiba|1996|A|a|73|2017|2027
+South Africa|Luther Singh|1997|A|p|71|2016|2027
+South Africa|Mihlali Mayambela|1996|A|q|68|2015|2027
+South Africa|Yusuf Maart|1995|M|c|68|2017|2027
+South Africa|Gift Links|1998|M|l|67|2017|2027
+South Africa|Luke Le Roux|2000|M|c|67|2019|2027
+South Africa|Cafú Phete|1994|M|v|66|2015|2027
+China|Li Ming|1971|M|r|70|1990|2005
+China|Zheng Zhi|1980|M|v|72|1999|2014
+China|Xiao Zhanbo|1975|M|v|67|1994|2009
+China|Xie Hui|1975|A|a|67|1994|2008
+China|Zhang Yuning|1977|A|a|67|1996|2011
+China|Wang Peng|1978|A|.|66|1997|2012
+China|Qu Shengqing|1975|A|a|65|1994|2009
+China|Shu Chang|1977|D|.|65|1996|2011
+China|Ji Mingyi|1980|D|z|67|1999|2014
+China|Liu Yunfei|1980|G|.|67|1999|2018
+China|Chen Dong|1978|G|.|62|1997|2016
+China|Yu Weiliang|1973|G|.|62|1992|2011
+China|Cheng Liang|1977|D|e|63|1996|2011
+China|Sun Xiang|1982|D|e|69|2001|2016
+China|Zhang Yaokun|1981|D|z|67|2000|2015
+China|Qiang Wang|1982|D|z|64|2001|2016
+China|Jiao Zhe|1981|D|z|62|2000|2015
+China|Liu Jindong|1981|D|d|62|2000|2014
+China|Liu Jun|1970|M|r|65|1989|2004
+China|Li Yao|1977|M|l|62|1996|2011
+China|Jiang Kun|1979|M|v|62|1998|2013
+China|Xu Liang|1981|M|v|63|2000|2015
+China|Hu Zhaojun|1981|M|o|62|2000|2015
+China|Zou Jie|1981|A|.|64|2000|2015
+China|Han Peng|1983|A|a|66|2002|2017
+China|Yan Song|1981|A|p|62|2000|2015
+Ecuador|Eduardo Hurtado|1969|A|a|73|1988|2003
+Ecuador|Rorys Aragón|1982|G|.|69|2001|2014
+Ecuador|Arturo Mina|1990|D|z|74|2013|2023
+Ecuador|Miller Bolaños|1990|M|o|74|2009|2024
+Ecuador|Marcos Caicedo|1991|A|p|72|2013|2023
+Ecuador|Cristian Ramírez|1994|D|e|75|2013|2027
+Ecuador|Luis Caicedo|1992|D|z|72|2013|2026
+Ecuador|Cristian Penilla|1991|A|p|69|2013|2025
+Ecuador|Joao Plata|1992|A|p|70|2012|2024
+Ecuador|Brayan Angulo|1995|A|a|71|2014|2027
+Ecuador|Eryc Castillo|1995|A|q|71|2014|2027
+Ecuador|Juan Cazares|1992|M|o|76|2015|2026
+Ecuador|Jefferson Intriago|1996|M|v|72|2015|2027
+Ecuador|Jhon Espinoza|1999|D|d|68|2018|2027
+Ecuador|Leonardo Campana|2000|A|a|73|2019|2027
+Ecuador|Jhoanner Chávez|2002|D|e|72|2021|2027
+Ecuador|Alexander Alvarado|1999|A|p|71|2018|2027
+Ecuador|José Francisco Cevallos|1995|M|o|70|2014|2027
+Ecuador|Marco Angulo|2002|M|v|70|2021|2023
+Senegal|Diomansy Kamara|1980|A|q|76|1999|2014
+Senegal|Louis Gomis|1974|A|a|72|1993|2005
+Senegal|Mamadou Seck|1979|D|z|72|1998|2010
+Senegal|Lamine Sakho|1977|A|p|70|1996|2008
+Senegal|Miguel Coulibaly|1972|A|a|70|1991|2006
+Senegal|Ibrahima Faye|1979|D|z|71|1998|2010
+Senegal|Frédéric Mendy|1981|A|p|73|2000|2012
+Senegal|Kader Mangane|1983|D|z|74|2002|2017
+Senegal|Pape Hamadou N'Diaye|1977|D|z|66|1996|2011
+Senegal|Ibrahim Tall|1981|D|z|70|2000|2015
+Senegal|Ibrahima Sonko|1981|D|z|69|2000|2015
+Senegal|Nicolas N´Dione|1982|A|.|67|2001|2013
+Senegal|Cheikh M'Bengue|1988|D|e|76|2007|2020
+Senegal|Henri Saivet|1990|M|o|76|2009|2024
+Senegal|Issiar Dia|1987|A|q|76|2006|2020
+Senegal|Lamine Sané|1987|D|z|76|2009|2021
+Senegal|Mohamed Diamé|1987|M|c|76|2008|2021
+Senegal|Oumar Niasse|1990|A|a|76|2012|2023
+Senegal|Pape Souaré|1990|D|e|76|2010|2023
+Senegal|Mbaye Diagne|1991|A|a|75|2013|2025
+Senegal|Papiss Cissé|1985|A|a|78|2005|2019
+Senegal|Papy Djilobodji|1988|D|z|75|2010|2022
+Senegal|Stéphane Badji|1990|M|v|74|2012|2024
+Senegal|Ibrahima Mbaye|1994|D|d|74|2013|2024
+Senegal|Khouma Babacar|1993|A|a|74|2012|2027
+Senegal|Sada Thioub|1995|A|q|74|2016|2027
+Senegal|Abdoulaye Ba|1991|D|z|73|2010|2025
+Senegal|Amath Ndiaye|1996|A|q|73|2016|2027
+Senegal|Assane Dioussé|1997|M|v|73|2016|2027
+Senegal|Abdallah Sima|2001|A|p|75|2020|2027
+Senegal|Alassane Ndao|1996|A|q|72|2020|2027
+Senegal|Cheikh Sabaly|1999|A|p|72|2019|2027
+Senegal|Racine Coly|1995|D|e|72|2014|2027
+Senegal|Sidy Sarr|1996|M|v|72|2015|2027
+Senegal|Bingourou Kamara|1996|G|.|71|2015|2027
+Senegal|Joseph Lopy|1992|M|c|72|2012|2026
+Slovenia|Ermin Šiljak|1973|A|a|69|1992|2007
+Slovenia|Anton Žlogar|1977|M|v|67|1996|2011
+Slovenia|Aleksandar Rodić|1979|A|a|67|1998|2013
+Slovenia|Goran Šukalo|1981|M|v|69|2000|2015
+Slovenia|Klemen Lavrič|1981|A|a|69|2000|2014
+Slovenia|Mirnes Šišić|1981|A|q|68|2000|2014
+Slovenia|Josip Iličić|1988|M|o|72|2008|2022
+Slovenia|Jasmin Kurtić|1989|M|c|72|2009|2023
+Slovenia|Dare Vršič|1984|A|s|67|2003|2018
+Slovenia|Kevin Kampl|1990|M|c|72|2009|2024
+Slovenia|Dominic Maroh|1987|D|z|67|2006|2021
+Slovenia|Dejan Kelhar|1984|D|z|65|2003|2017
+Slovenia|Vid Belec|1990|G|.|68|2009|2027
+Slovenia|Siniša Anđelković|1986|D|z|65|2008|2020
+Angola|Carlos Fernandes|1979|G|.|69|1998|2013
+Angola|Dédé|1981|M|v|68|2000|2014
+Angola|Santana Carlos|1983|A|a|66|2002|2014
+Angola|Hernâni|1979|D|z|64|1998|2010
+Angola|Nando Rafael|1984|A|a|67|2003|2016
+Angola|Guilherme Afonso|1985|A|a|67|2004|2013
+Ghana|Emmanuel Kuffour|1976|M|r|74|1995|2010
+Ghana|Daniel Edusei|1980|D|e|73|1999|2013
+Ghana|Junior Agogo|1979|A|a|73|1998|2011
+Ghana|Yaw Amankwa Mireku|1979|D|z|73|1998|2013
+Ghana|Emmanuel Duah|1976|A|p|72|1995|2007
+Ghana|Francis Dickoh|1982|D|z|72|2001|2016
+Ghana|Mark Edusei|1976|M|v|72|1995|2010
+Ghana|Peter Ofori-Quaye|1980|A|a|72|1999|2011
+Ghana|Salou Ibrahim|1979|A|a|72|1998|2012
+Ghana|Alex Nyarko|1973|M|c|74|1992|2006
+Ghana|Lloyd Owusu|1976|A|a|66|1995|2010
+Ghana|Ahmed Barusso|1984|M|v|73|2003|2015
+Ghana|Jerry Akaminko|1988|D|z|75|2008|2019
+Ghana|Charles Takyi|1984|M|o|71|2003|2018
+Ghana|Brimah Razak|1987|G|.|72|2010|2025
+Ghana|David Addy|1990|D|e|73|2009|2023
+Ghana|Jeffrey Schlupp|1992|M|l|76|2011|2026
+Ghana|David Accam|1990|A|q|72|2012|2024
+Ghana|Alfred Duncan|1993|M|c|76|2012|2027
+Ghana|Richmond Boakye|1993|A|a|76|2012|2027
+Ghana|Emmanuel Clottey|1987|A|a|71|2007|2021
+Ghana|Frank Acheampong|1993|A|p|75|2013|2027
+Ghana|Joseph Paintsil|1998|A|q|75|2017|2027
+Ghana|Kasim Adams|1995|D|z|75|2015|2027
+Ghana|Andy Yiadom|1991|D|d|74|2016|2025
+Ghana|Caleb Ekuban|1994|A|a|74|2013|2027
+Ghana|Iddrisu Baba|1996|M|c|74|2016|2027
+Ghana|Raphael Dwamena|1995|A|a|74|2014|2022
+Ghana|Lumor Agbenyenu|1996|D|e|73|2016|2027
+Ghana|Majeed Ashimeru|1997|M|c|73|2017|2027
+Ghana|Benjamin Tetteh|1997|A|a|72|2016|2027
+Ghana|Ebenezer Ofori|1995|M|v|72|2014|2027
+Ghana|Emmanuel Boateng|1996|A|a|72|2015|2027
+Ivory Coast|Boubacar Sanogo|1982|A|a|76|2001|2016
+Ivory Coast|Félix Ettien|1979|A|q|75|1998|2010
+Ivory Coast|Amara Diané|1982|A|q|74|2001|2014
+Ivory Coast|Elie Kroupi|1979|A|a|74|1998|2010
+Ivory Coast|Igor Lolo|1982|D|d|73|2001|2016
+Ivory Coast|Serge Dié|1977|M|v|73|1996|2011
+Ivory Coast|Olivier Tébily|1975|D|z|72|1994|2008
+Ivory Coast|Stephan Loboué|1981|G|.|71|2000|2014
+Ivory Coast|Zoko|1977|A|a|71|1996|2008
+Ivory Coast|Ghislain Akassou|1975|D|z|70|1994|2006
+Ivory Coast|Ismaël Traoré|1986|D|z|73|2007|2020
+Ivory Coast|Sekou Cissé|1985|A|a|73|2004|2018
+Ivory Coast|Jonathan Kodjia|1989|A|a|76|2008|2023
+Ivory Coast|Lacina Traoré|1990|A|a|77|2009|2022
+Ivory Coast|Brice Dja Djédjé|1990|M|v|73|2010|2023
+Ivory Coast|Willy Boly|1991|D|z|77|2011|2025
+Ivory Coast|Wilfried Zaha|1992|A|p|78|2011|2026
+Ivory Coast|Lamine Koné|1989|D|z|74|2008|2023
+Ivory Coast|Sébastien Haller|1994|A|a|78|2013|2027
+Ivory Coast|Christian Kouamé|1997|A|a|76|2016|2027
+Ivory Coast|Jean-Philippe Gbamin|1995|M|v|76|2014|2027
+Ivory Coast|Maxwel Cornet|1996|A|p|76|2015|2027
+Ivory Coast|Eric Bailly|1994|D|z|77|2015|2027
+Ivory Coast|Jérémie Boga|1997|A|p|75|2016|2027
+Ivory Coast|Jonathan Bamba|1996|A|p|74|2015|2027
+Ivory Coast|Abakar Sylla|2002|D|z|72|2022|2027
+Ivory Coast|Habib Maïga|1996|M|v|72|2017|2027
+Ivory Coast|Hassane Kamara|1994|D|e|73|2014|2027
+Ivory Coast|Souleyman Doumbia|1996|D|e|70|2016|2027
+Ivory Coast|Clément Akpa|2001|D|z|68|2022|2027
+Ivory Coast|Ismaël Diallo|1997|D|e|67|2016|2027
+Ivory Coast|Mohammed Diomande|2001|M|c|71|2020|2027
+Ivory Coast|Victorien Angban|1996|M|c|71|2015|2027
+Ivory Coast|Jean-Eudes Aholou|1994|M|v|72|2016|2027
+Ivory Coast|Idrissa Doumbia|1998|M|v|70|2017|2027
+Ivory Coast|Lazare Amani|1998|M|c|70|2017|2027
+Togo|Zanzan Atte-Oudeyi|1980|D|e|69|1999|2011
+Togo|Djima Oyawolé|1976|A|a|67|1995|2007
+Togo|Mohamed Coubageat|1982|M|v|67|2001|2013
+Togo|Mickaël Dogbé|1976|A|a|65|1995|2010
+Togo|Serge Gakpé|1987|A|q|72|2006|2021
+Togo|Razak Boukari|1987|A|q|70|2006|2021
+Togo|Serge Akakpo|1987|D|z|69|2006|2019
+Trinidad and Tobago|Silvio Spann|1981|M|v|68|2000|2012
+Trinidad and Tobago|Jlloyd Samuel|1981|D|e|67|2000|2015
+Trinidad and Tobago|Hector Sam|1978|A|a|66|1997|2009
+Trinidad and Tobago|Justin Hoyte|1984|D|d|69|2003|2018
+Trinidad and Tobago|Scott Sealy|1981|A|a|65|2000|2012
+Trinidad and Tobago|Lyndon Andrews|1976|M|.|64|1995|2009
+Trinidad and Tobago|Andre Boucaud|1984|M|c|65|2003|2015
+Trinidad and Tobago|Anthony Noreiga|1982|D|z|62|2001|2013
+Trinidad and Tobago|Joel Bailey|1980|A|a|62|1999|2011
+Trinidad and Tobago|Tony Warner|1974|G|.|62|1993|2012
+Ukraine|Oleksandr Kucher|1982|D|z|74|2001|2016
+Ukraine|Marko Dević|1983|A|a|75|2002|2017
+Ukraine|Edmar Galovskyi|1980|M|c|73|1999|2014
+Ukraine|Oleksiy Gay|1982|M|c|73|2001|2016
+Ukraine|Vyacheslav Shevchuk|1979|D|e|73|1998|2013
+Ukraine|Oleksandr Melaschenko|1978|A|a|72|1997|2009
+Ukraine|Oleksandr Rykun|1978|M|o|71|1997|2010
+Ukraine|Serhiy Serebrennikov|1976|M|c|71|1995|2010
+Ukraine|Serhiy Kravchenko|1983|M|c|72|2002|2017
+Ukraine|Serhiy Valyayev|1978|M|c|70|1997|2012
+Ukraine|Viacheslav Kernozenko|1976|G|.|70|1995|2009
+Ukraine|Oleksandr Horyainov|1975|G|.|69|1994|2013
+Ukraine|Stanislav Bohush|1983|G|.|70|2002|2017
+Ukraine|Bohdan Shershun|1981|D|z|69|2000|2014
+Ukraine|Serhiy Zadorozhnyi|1976|D|e|69|1995|2010
+Ukraine|Vitaliy Lysytskyi|1982|D|z|69|2001|2016
+Ukraine|Oleksandr Radchenko|1976|D|e|68|1995|2009
+Ukraine|Oleksandr Romanchuk|1984|D|e|70|2003|2015
+Ukraine|Serhiy Matyukhin|1980|D|z|67|1999|2011
+Ukraine|Dmytro Mykhaylenko|1973|M|c|72|1992|2007
+Ukraine|Valentyn Slyusar|1977|M|v|69|1996|2011
+Ukraine|Oleksandr Kovpak|1983|A|a|69|2002|2017
+Slovakia|Marek Mintál|1977|M|o|76|1996|2011
+Slovakia|Szilárd Németh|1977|A|s|76|1996|2010
+Slovakia|Vratislav Greško|1977|D|e|74|1996|2011
+Slovakia|Ľubomír Meszároš|1979|A|a|71|1998|2012
+Slovakia|Miroslav Karhan|1976|M|c|75|1995|2010
+Slovakia|Igor Žofčák|1983|M|o|70|2002|2017
+Slovakia|Ivan Hodúr|1979|M|o|70|1998|2013
+Slovakia|Karim Guédé|1985|A|a|70|2005|2019
+Slovakia|Martin Dúbravka|1989|G|.|74|2010|2027
+Slovakia|Peter Petráš|1979|D|z|69|1998|2013
+Slovakia|Marián Kello|1982|G|.|67|2001|2017
+Slovakia|Ľuboš Hajdúch|1980|G|.|67|1999|2017
+Slovakia|Peter Šinglár|1979|D|d|69|1998|2013
+Slovakia|Ľubomír Michalík|1983|D|z|69|2002|2017
+Slovakia|Michal Hanek|1980|D|z|68|1999|2014
+Slovakia|Roman Konečný|1983|D|z|68|2002|2015
+Slovakia|Lukáš Tesák|1985|D|e|67|2010|2019
+Slovakia|Peter Doležaj|1981|D|z|67|2000|2015
+Slovakia|Viktor Pečovský|1983|M|v|69|2002|2017
+Slovakia|Peter Grajciar|1983|M|o|68|2002|2017
+Slovakia|Milan Ivana|1983|M|r|67|2002|2017
+Slovakia|Tomáš Kóňa|1984|M|c|67|2003|2018
+Slovakia|Juraj Halenár|1983|A|a|67|2002|2015
+Slovakia|Ján Novák|1985|A|a|67|2010|2015
+Slovakia|Róbert Mak|1991|A|p|74|2010|2025
+Slovakia|Mário Bicák|1979|A|p|66|1998|2012
+Bosnia and Herzegovina|Ervin Zukanović|1987|D|z|72|2007|2021
+Bosnia and Herzegovina|Ibrahim Šehić|1988|G|.|71|2007|2026
+Bosnia and Herzegovina|Mato Jajalo|1988|M|v|71|2007|2022
+Bosnia and Herzegovina|Miroslav Stevanović|1990|M|r|71|2010|2024
+Bosnia and Herzegovina|Milan Đurić|1990|A|a|70|2009|2024
+Bosnia and Herzegovina|Adnan Zahirović|1990|M|v|69|2009|2018
+Bosnia and Herzegovina|Gojko Cimirot|1992|M|v|72|2012|2026
+Bosnia and Herzegovina|Zlatan Muslimović|1981|A|a|72|2000|2015
+Bosnia and Herzegovina|Danijel Miličević|1986|M|o|68|2005|2020
+Bosnia and Herzegovina|Edin Cocalić|1987|D|z|68|2007|2021
+Bosnia and Herzegovina|Adis Nurković|1986|G|.|65|2008|2020
+Bosnia and Herzegovina|Sanel Jahić|1981|D|z|71|2000|2015
+Bosnia and Herzegovina|Daniel Pavlović|1988|D|z|65|2007|2022
+Bosnia and Herzegovina|Dario Dumić|1992|D|z|68|2011|2026
+Bosnia and Herzegovina|Ivan Radeljić|1980|D|z|69|1999|2014
+Bosnia and Herzegovina|Adnan Kovačević|1993|D|z|67|2012|2027
+Bosnia and Herzegovina|Renato Gojković|1995|D|z|66|2014|2027
+Bosnia and Herzegovina|Elvis Sarić|1990|M|c|68|2011|2024
+Bosnia and Herzegovina|Mario Vrančić|1989|M|c|68|2008|2023
+Bosnia and Herzegovina|Mehmed Alispahić|1987|M|c|68|2008|2021
+Bosnia and Herzegovina|Said Husejinović|1988|A|p|67|2008|2022
+Bosnia and Herzegovina|Haris Duljević|1993|A|p|70|2012|2027
+Bosnia and Herzegovina|Goran Zakarić|1992|A|q|68|2011|2026
+Bosnia and Herzegovina|Armin Hodžić|1994|A|a|70|2013|2027
+Bosnia and Herzegovina|Riad Bajić|1994|A|a|70|2013|2027
+Bosnia and Herzegovina|Anel Ahmedhodžić|1999|D|z|73|2019|2027
+Bosnia and Herzegovina|Jusuf Gazibegović|2000|D|d|70|2019|2027
+Bosnia and Herzegovina|Smail Prevljak|1995|A|a|70|2014|2027
+Bosnia and Herzegovina|Adrian Leon Barišić|2001|D|z|69|2021|2027
+Bosnia and Herzegovina|Eldar Ćivić|1996|D|e|69|2015|2027
+Bosnia and Herzegovina|Dario Šarić|1997|M|c|68|2016|2027
+Bosnia and Herzegovina|Deni Milošević|1995|M|o|68|2014|2027
+Bosnia and Herzegovina|Denis Huseinbašić|2001|M|c|68|2020|2027
+Bosnia and Herzegovina|Haris Hajradinović|1994|M|o|69|2013|2027
+Bosnia and Herzegovina|Kenan Kodro|1993|A|a|69|2015|2027
+Iceland|Kolbeinn Sigthórsson|1990|A|a|72|2010|2021
+Iceland|Elmar Bjarnason|1987|M|c|70|2006|2021
+Iceland|Eggert Jónsson|1988|M|v|69|2007|2022
+Iceland|Rúnar Már Sigurjónsson|1990|M|c|69|2010|2024
+Iceland|Vidar Örn Kjartansson|1990|A|a|69|2011|2024
+Iceland|Arnór Smárason|1988|M|o|68|2008|2022
+Iceland|Victor Pálsson|1991|D|z|68|2010|2025
+Iceland|Gudmundur Thórarinsson|1992|D|e|67|2011|2026
+Iceland|Aron Elís Þrándarson|1994|M|c|66|2015|2027
+Iceland|Hallgrímur Jónasson|1986|D|z|67|2009|2020
+Iceland|Hjörtur Hermannsson|1995|D|z|67|2014|2027
+Iceland|Daníel Leó Grétarsson|1995|D|z|66|2014|2027
+Iceland|Diegui|1993|D|d|64|2015|2027
+Iceland|Kristinn Jónsson|1990|D|e|63|2009|2024
+Iceland|Alfons Sampsted|1998|D|d|68|2017|2027
+Iceland|Björn Daníel Sverrisson|1990|M|c|65|2010|2024
+Iceland|Vidar Ari Jónsson|1994|M|r|64|2015|2027
+Iceland|Eyjólfur Hédinsson|1985|M|v|66|2007|2019
+Iceland|Aron Sigurdarson|1993|A|p|65|2012|2027
+Iceland|Andri Rúnar Bjarnason|1990|A|a|64|2015|2024
+Iceland|Hólmbert Aron Fridjónsson|1993|A|a|64|2012|2027
+Iceland|Jón Dagur Þorsteinsson|1998|A|p|70|2018|2027
+Iceland|Arnór Sigurdsson|1999|A|p|71|2018|2027
+Panama|Roberto Chen|1994|D|z|66|2013|2027
+Panama|Josiel Núñez|1993|M|c|63|2016|2027
+Panama|Francisco Narbón|1995|M|v|62|2015|2021
+Panama|Eduardo Guerrero|2000|A|a|67|2019|2027
+Panama|Víctor Griffith|2000|M|v|62|2019|2027
+Panama|Ángel Orelién|2001|M|o|62|2020|2027
+Panama|Edward Cedeño|2003|M|v|62|2022|2027
+Qatar|Ibrahim Majed|1990|D|z|67|2010|2024
+Qatar|Abdullah Al-Ahrak|1997|M|c|65|2016|2027
+Qatar|Abdulkarim Al-Ali|1991|D|e|64|2013|2022
+Qatar|Abdelrahman Moustafa|1997|A|p|63|2017|2027
+Qatar|Abdulqadir Ilyas|1989|A|a|65|2013|2022
+Qatar|Ali Ferydoon|1992|A|a|62|2018|2026
+Qatar|Fahad Khalfan|1992|A|a|62|2013|2026
+Qatar|Hamad Al-Abidi|1991|D|d|62|2013|2025
+Qatar|Muayed Hassan|1992|A|p|62|2013|2026
+Qatar|Ahmed Suhail|1999|D|z|63|2018|2027
+Qatar|Ahmed Sofyan|1990|G|.|62|2013|2023
+Qatar|Hashim Ali|2000|A|q|62|2019|2027
+Curaçao|Richairo Zivkovic|1996|A|a|66|2015|2027
+Curaçao|Gino van Kessel|1993|A|q|68|2013|2027
+Curaçao|Giovanni Troupée|1998|D|d|65|2017|2027
+Curaçao|Jafar Arias|1995|A|a|64|2014|2027
+Curaçao|Rangelo Janga|1992|A|a|68|2011|2026
+Curaçao|Nathan Markelo|1999|D|d|63|2020|2027
+Curaçao|Anthony van den Hurk|1993|A|a|64|2012|2027
+Curaçao|Rayvien Rosario|2004|A|p|62|2024|2027
+Cape Verde|Kenny Rocha Santos|2000|M|c|68|2019|2027
+Cape Verde|Ponck|1995|D|z|68|2015|2027
+Cape Verde|Bruno Varela|1994|G|.|69|2013|2027
+Cape Verde|Vágner Dias|1994|A|p|68|2016|2027
+Cape Verde|Alessio da Cruz|1997|A|p|66|2016|2027
+Cape Verde|Dylan Tavares|1996|D|e|66|2015|2027
+Cape Verde|Bryan Teixeira|2000|A|a|65|2019|2027
+Cape Verde|Duk|2000|A|p|65|2020|2027
+Cape Verde|David Tavares|1999|M|c|64|2019|2027
+Cape Verde|Ivanildo Fernandes|1996|D|z|64|2015|2027
+Cape Verde|Sixten Mohlin|1996|G|.|63|2015|2027
+Cape Verde|Steven Pereira|1994|D|z|65|2014|2027
+Cape Verde|Steven Fortes|1992|D|z|67|2013|2026
+Cape Verde|Kristopher Da Graca|1998|D|z|62|2017|2027
+Cape Verde|Bruno Leite|1995|M|c|63|2017|2027
+Cape Verde|Diogo Mendes|1998|M|v|63|2017|2027
+Cape Verde|João Correia|1996|A|q|64|2015|2027
+Cape Verde|Berto|1996|A|q|63|2015|2027
+Cape Verde|Vasco Lopes|1999|A|q|63|2021|2027
+Uzbekistan|Jaloliddin Masharipov|1993|A|p|69|2013|2027
+Uzbekistan|Bobur Abdikholikov|1997|A|a|65|2016|2027
