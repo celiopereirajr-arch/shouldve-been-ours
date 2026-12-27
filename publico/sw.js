@@ -1,5 +1,5 @@
 // jogo sem internet: a pagina vem sempre da rede quando ha rede; os dados ficam guardados
-const V="sbo-939c6da4",F=["/","/dados.df4e9709.js","/icone-64.png","/icone-180.png","/manifest.webmanifest"];
+const V="sbo-ef257dae",F=["/","/dados.9d92793a.js","/icone-64.png","/icone-180.png","/manifest.webmanifest"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("sbo-")&&n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!=="GET"||u.origin!==location.origin)return;
