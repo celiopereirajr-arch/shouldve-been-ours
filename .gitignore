@@ -1,5 +1,2 @@
-node_modules/
-__pycache__/
-.vercel
-.env*
-.DS_Store
+publico/
+fonte/dados.js

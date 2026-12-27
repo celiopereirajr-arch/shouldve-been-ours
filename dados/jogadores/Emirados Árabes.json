@@ -1,0 +1,32 @@
+{
+"pais":"United Arab Emirates",
+"jogadores":[
+{"id":4234,"nome":"Abdullah Musa","nasc":1958,"linha":"G"},
+{"id":4235,"nome":"Khalil Ghanim","nasc":1964,"linha":"D"},
+{"id":4236,"nome":"Ali Thani Jumaa","nasc":1968,"linha":"M"},
+{"id":4237,"nome":"Mubarak Ghanim","nasc":1963,"linha":"D"},
+{"id":4238,"nome":"Abdualla Sultan","nasc":1963,"linha":"M"},
+{"id":4239,"nome":"Abdulrahman Mohamed","nasc":1963,"linha":"D"},
+{"id":4240,"nome":"Fahad Khamees","nasc":1962,"linha":"A"},
+{"id":4241,"nome":"Khalid Ismaïl","nasc":1965,"linha":"M"},
+{"id":4242,"nome":"Abdulaziz Mohamed","nasc":1965,"linha":"A"},
+{"id":4243,"nome":"Adnan Al-Talyani","nasc":1964,"linha":"A","posicao":"CA"},
+{"id":4244,"nome":"Zuhair Bakheet","nasc":1967,"linha":"A"},
+{"id":4245,"nome":"Hussain Ghuloum","nasc":1969,"linha":"A"},
+{"id":4246,"nome":"Hassan Mohamed","nasc":1962,"linha":"M"},
+{"id":4247,"nome":"Nasir Khamees","nasc":1965,"linha":"M"},
+{"id":4248,"nome":"Ibrahim Meer","nasc":1967,"linha":"D"},
+{"id":4249,"nome":"Mohamed Salim","nasc":1968,"linha":"D"},
+{"id":4250,"nome":"Muhsin Musabah","nasc":1964,"linha":"G"},
+{"id":4251,"nome":"Fahad Abdulrahman","nasc":1962,"linha":"M"},
+{"id":4252,"nome":"Eissa Meer","nasc":1967,"linha":"D"},
+{"id":4253,"nome":"Yousuf Hussain","nasc":1965,"linha":"D"},
+{"id":4254,"nome":"Abdulrahman Al-Haddad","nasc":1966,"linha":"D"},
+{"id":4255,"nome":"Abdulqadir Hassan","nasc":1962,"linha":"G"},
+{"id":53095,"nome":"Mohamed Obaid","nasc":1967,"linha":"D","forca":64,"de":1987,"ate":2000},
+{"id":53096,"nome":"Hassan Mubarak","nasc":1968,"linha":"D","forca":65,"de":1988,"ate":2001},
+{"id":53097,"nome":"Mahdi Ali","nasc":1965,"linha":"M","forca":62,"de":1985,"ate":1998},
+{"id":53098,"nome":"Saad Bakhit Mubarak","nasc":1970,"linha":"M","forca":62,"de":1990,"ate":2003},
+{"id":53099,"nome":"Khamees Saad Mubarak","nasc":1970,"linha":"A","forca":68,"de":1990,"ate":2003}
+]
+}

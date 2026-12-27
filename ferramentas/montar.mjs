@@ -1,0 +1,77 @@
+// Monta o jogo a partir dos JSON de dados/. Corre sozinho no Vercel a cada envio: node ferramentas/montar.mjs
+// Se algum dado estiver errado, para aqui com uma explicação, e o site fica na versão anterior.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const R=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..')+'/',erros=[],avisos=[];
+const mal=t=>erros.push(t);
+const le=f=>{const t=fs.readFileSync(R+'dados/'+f,'utf8');try{return JSON.parse(t)}catch(e){const m=/line (\d+)/.exec(e.message),p=/position (\d+)/.exec(e.message),l=m?m[1]:p?t.slice(0,+p[1]).split('\n').length:null;console.error(`ERRO em dados/${f}${l?', perto da linha '+l:''}: falta ou sobra uma vírgula, aspa ou chaveta.\n${e.message}`);process.exit(1)}};
+const L={ZAG:'z',LE:'e',LD:'d',VOL:'v',MC:'c',MO:'o',ME:'l',MD:'r',PE:'p',PD:'q',SA:'s',CA:'a',ALE:'E',ALD:'F'},LINHA={D:['ZAG','LE','LD'],M:['VOL','MC','MO','ME','MD','PE','PD'],A:['PE','PD','SA','CA'],G:[]};
+const EX0=50000;
+
+// ---------- países e anos
+const paises=le('paises.json'),anos=le('anos.json'),CH={};
+for(const k in paises){const p=paises[k];if(!p.nome||p.cores?.length!==2||p.cores.some(c=>!/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(c)))mal(`paises.json: ${k} precisa de nome e de duas cores, como "#c8102e"`);if(p.historia)CH[k]=p.historia}
+const ch=t=>CH[t]||t;
+
+// ---------- jogadores
+const J=new Map(),campos=new Set(['id','nome','nasc','linha','posicao','ala','auge','indisponivel','forca','de','ate','mesmo']);
+for(const f of fs.readdirSync(R+'dados/jogadores').filter(f=>f.endsWith('.json')).sort()){
+  const d=le('jogadores/'+f);if(!paises[d.pais])mal(`jogadores/${f}: o país "${d.pais}" não está em paises.json`);
+  for(const p of d.jogadores){const q=`jogadores/${f}: ${p.nome||'jogador sem nome'} (id ${p.id})`;
+    if(!Number.isInteger(p.id))mal(q+' precisa de um id');else if(J.has(p.id))mal(q+` repete o id de ${J.get(p.id).nome}`);
+    if(!p.nome||/[|"\\\n<>]/.test(p.nome))mal(q+' tem um nome inválido');
+    if(!(p.linha in LINHA))mal(q+' tem linha errada: usa G, D, M ou A');else if(p.posicao!=null&&!LINHA[p.linha].includes(p.posicao))mal(q+`: posição ${p.posicao} não combina com a linha ${p.linha} (${LINHA[p.linha].join(', ')||'goleiro não leva posição'})`);
+    if(p.nasc!=null&&!(p.nasc>1880&&p.nasc<2015))mal(q+' tem ano de nascimento estranho');
+    for(const k of['auge','forca'])if(p[k]!=null&&!(p[k]>=50&&p[k]<=99))mal(q+`: ${k} tem de ficar entre 50 e 99`);
+    if(p.id>=EX0&&p.forca==null)mal(q+' é convocável extra e precisa de forca');
+    for(const k in p)if(!campos.has(k))mal(q+`: não conheço o campo "${k}"`);
+    J.set(p.id,{...p,pais:d.pais})}}
+const ids=[...J.keys()].sort((a,b)=>a-b),pl=ids.filter(i=>i<EX0),ex=ids.filter(i=>i>=EX0);
+pl.forEach((i,k)=>{if(i!==k)mal(`Falta o id ${k}. Os números nunca se apagam nem se reaproveitam: as carreiras guardadas dependem deles.`)});
+ex.forEach((i,k)=>{if(i!==EX0+k)mal(`Falta o id ${EX0+k}. Um jogador novo leva o número a seguir ao último.`)});
+if(erros.length>40)erros.length=40;
+const marco=le('ids.json');if(pl.length!==marco.copas)mal(`Os jogadores de Copa são ${marco.copas} e apareceram ${pl.length}. Jogadores novos entram com id a partir de ${EX0+ex.length}.`);
+if(ex.length<marco.extras)mal(`Desapareceram jogadores extra: eram ${marco.extras}, agora são ${ex.length}.`);
+const letra=i=>{const p=J.get(i),s=p.posicao;if(!s)return'.';if(p.linha==='M'&&s==='PE')return'l';if(p.linha==='M'&&s==='PD')return'r';return L[s]};
+const pares=(k,l=ids)=>l.filter(i=>J.get(i)[k]!=null&&J.get(i)[k]!==false);
+const FORA={};for(const i of pares('indisponivel'))FORA[J.get(i).nome]=J.get(i).indisponivel;
+
+// ---------- Copas
+const COPAS=[];
+for(const f of fs.readdirSync(R+'dados/copas').filter(f=>f.endsWith('.json')).sort()){
+  const c=le('copas/'+f),T=c.selecoes.map(s=>s.nome),t=(n,o)=>{const i=T.indexOf(n);if(i<0)mal(`copas/${f}: a seleção "${n}" (${o}) não está nesta Copa`);return i};
+  if(!anos[c.ano])mal(`anos.json: falta o ano ${c.ano}`);
+  for(const s of c.selecoes){if(!paises[s.nome])mal(`copas/${f}: ${s.nome} não está em paises.json`);for(const[i,n,v]of s.convocados){const p=J.get(i);if(!p)mal(`copas/${f}: ${n} tem o id ${i}, que não existe`);else if(p.nome!==n)avisos.push(`copas/${f}: o id ${i} é ${p.nome}, e aqui está ${n}`);if(!(v>=50&&v<=99))mal(`copas/${f}: força de ${n} fora de 50 a 99`)}}
+  const gols=(l,a,b,o)=>l.map(([m,q,i,n,k])=>{if(q!==a&&q!==b)mal(`copas/${f}: gol de ${n} numa seleção que não joga (${o})`);if(!J.has(i))mal(`copas/${f}: gol do id ${i}, que não existe`);return[m,q===a?0:1,i,k]});
+  const jogos=c.jogos.map(g=>{const[a,b]=g.times,o=`${a} x ${b}`,r=[g.data,g.grupo??-1,[t(a,o),t(b,o)],g.placar,g.prorrogacao||0,g.penaltis||0,gols(g.gols,a,b,o),g.vem.map(q=>q[0]==='t'?['t',t(q[1],o)]:q),g.fase||''];
+    if(g.repeticao)r.push(...g.repeticao.map((x,i)=>i===2&&Array.isArray(x)?gols(x,a,b,o):x));return r});
+  COPAS.push([c.ano,c.sedes.map(s=>t(s,'sede')),t(c.campeao,'campeão'),c.selecoes.map(s=>[s.nome,s.convocados.map(([i,,v])=>i+'.'+v).join(','),s.chegou]),c.grupos.map(g=>[g.fase,g.nome,g.times.map(x=>t(x,g.nome)),g.passam]),jogos,c.desempates.map(d=>[t(d.times[0],'desempate'),t(d.times[1],'desempate'),...d.placar,d.prorrogacao||0,gols(d.gols,...d.times,'desempate')])])}
+
+// ---------- esquemas
+const E=le('esquemas.json'),ESQ={},APT={},cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a função "${s}", que não existe`);return L[s]}).join('');
+for(const k in E.esquemas){const e=E.esquemas[k],d=+(Object.keys(anos).find(y=>anos[y].abre?.includes(k))||0);if(!e.defesa){ESQ[k]=[d];continue}ESQ[k]=[d,cod(e.defesa,k),e.meio.map(l=>cod(l,k)),cod(e.ataque,k)];if(e.defesa.length+e.meio.flat().length+e.ataque.length!==10)mal(`esquemas.json: ${k} não tem 10 jogadores de linha`)}
+for(const k in E.rendimento){APT[cod([k],'rendimento')]=Object.fromEntries(Object.entries(E.rendimento[k]).map(([a,v])=>{if(!(v>0&&v<=1))mal(`esquemas.json: ${a} jogando de ${k} tem de ficar entre 0 e 1`);return[cod([a],k),v]}))}
+for(const y in anos){const a=anos[y];if(!ESQ[a.esquema])mal(`anos.json: o esquema de ${y} (${a.esquema}) não existe`);for(const k of a.abre||[])if(!ESQ[k])mal(`anos.json: ${y} abre um esquema que não existe (${k})`);for(const k of['sede','cor','visual','convocados','trocas','cansaco','gols','nota'])if(a[k]==null)mal(`anos.json: falta "${k}" em ${y}`)}
+
+avisos.slice(0,20).forEach(a=>console.warn('aviso:',a));
+if(erros.length){console.error(`\n${erros.length} erro(s). O site não foi alterado.\n- `+erros.join('\n- '));process.exit(1)}
+
+// ---------- dados.js compacto, o que o jogo lê
+const j=JSON.stringify,cj=(n,v)=>`const ${n}=${j(v)};\n`;
+const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${p.linha}`}).join('\n'))+cj('COPAS',COPAS)
+  +cj('EXTRA',ex.map(i=>{const p=J.get(i);return[p.pais,p.nome,p.nasc||0,p.linha,p.forca,p.de||0,p.ate||0,p.mesmo??-1]}))
+  +cj('ESTR',Object.fromEntries(pares('auge',pl).map(i=>[i,J.get(i).auge])))+cj('SBP',pl.map(letra).join(''))+cj('SBX',ex.map(letra).join(''))
+  +cj('ALAS',pares('ala'))+cj('PONT',ids.filter(i=>{const p=J.get(i);return p.linha==='M'&&(p.posicao==='PE'||p.posicao==='PD')}))
+  +cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT);
+if(dados.includes('</script'))throw new Error('texto proibido nos dados');
+if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados escritos em',process.argv[2]);process.exit(0)}
+
+// ---------- pasta publico/
+const O=R+'publico/',sha=t=>crypto.createHash('sha1').update(t).digest('hex').slice(0,8);
+fs.rmSync(O,{recursive:true,force:true});fs.cpSync(R+'fonte/estatico',O,{recursive:true});
+const nome=`dados.${sha(dados)}.js`,html=fs.readFileSync(R+'fonte/modelo.html','utf8').replaceAll('%DADOS%',nome);
+if(!html.includes(nome))throw new Error('fonte/modelo.html não tem %DADOS%');
+fs.writeFileSync(O+nome,dados);fs.writeFileSync(O+'index.html',html);
+fs.writeFileSync(O+'sw.js',fs.readFileSync(R+'fonte/estatico/sw.js','utf8').replaceAll('%DADOS%',nome).replaceAll('%V%',sha(html)));
+console.log(`Pronto: ${pl.length} jogadores de Copa, ${ex.length} extras, ${COPAS.length} Copas, ${Object.keys(ESQ).length} esquemas. ${nome}`);

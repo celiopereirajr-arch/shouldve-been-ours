@@ -1,0 +1,22 @@
+{
+"pais":"Cuba",
+"jogadores":[
+{"id":602,"nome":"Juan Alonzo","nasc":1911,"linha":"A"},
+{"id":603,"nome":"Joaquín Arias","nasc":1914,"linha":"M"},
+{"id":604,"nome":"Juan Ayra","nasc":1911,"linha":"G"},
+{"id":605,"nome":"Jacinto Barquín","nasc":1915,"linha":"D"},
+{"id":606,"nome":"Pedro Bergés","nasc":null,"linha":"M"},
+{"id":607,"nome":"Benito Carvajales","nasc":1913,"linha":"G"},
+{"id":608,"nome":"Manuel Chorens","nasc":1916,"linha":"D"},
+{"id":609,"nome":"Tomás Fernández","nasc":null,"linha":"A"},
+{"id":610,"nome":"Pedro Ferrer","nasc":null,"linha":"A"},
+{"id":611,"nome":"José Magriñá","nasc":1917,"linha":"A"},
+{"id":612,"nome":"Carlos Oliveira","nasc":null,"linha":"A"},
+{"id":613,"nome":"José Antonio Rodríguez","nasc":null,"linha":"M"},
+{"id":614,"nome":"Héctor Socorro","nasc":1912,"linha":"A"},
+{"id":615,"nome":"Mario Sosa","nasc":null,"linha":"A"},
+{"id":616,"nome":"Juan Tuñas","nasc":1917,"linha":"A"},
+{"id":51833,"nome":"Mario López","nasc":1911,"linha":"M","forca":70,"de":1929,"ate":1946},
+{"id":51834,"nome":"Francisco Arencibia","nasc":1912,"linha":"M","forca":62,"de":1932,"ate":1945}
+]
+}

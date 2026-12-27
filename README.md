@@ -11,26 +11,49 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 
 | Pasta | O que tem |
 |---|---|
-| `publico/` | O site pronto. É esta pasta que o Vercel publica. |
-| `fonte/` | O jogo que se edita: `index.html` (tudo o que o jogo faz) e `dados.js` (jogadores e Copas). |
-| `dados/` | As listas escritas em texto: forças, posições e jogadores extra. |
-| `ferramentas/` | Os programas em Python que juntam as fontes e geram `dados.js` e `publico/`. |
-| `arte/` | Logo e ícone. |
+| `dados/jogadores/` | Um ficheiro por país, com todos os jogadores. |
+| `dados/copas/` | Um ficheiro por Copa: seleções, convocados, grupos, jogos e gols reais. |
+| `dados/anos.json` | O que muda em cada Copa: cor, trocas, esquema, nota, curiosidade e evolução tática. |
+| `dados/esquemas.json` | Os esquemas e quanto cada posição rende em cada função. |
+| `dados/paises.json` | Nome em português e cores de cada seleção. |
+| `fonte/index.html` | O jogo em si. |
+| `ferramentas/montar.mjs` | Confere os dados e monta o site. |
+| `arquivo/` | As listas e os programas antigos, só para consulta. |
 
-## Como publicar uma mudança
+## Corrigir um jogador
 
-Cada envio para o ramo `main` pode ser publicado pelo Vercel, com o repositório ligado ao projeto.
+1. Abre o ficheiro do país, por exemplo `dados/jogadores/Portugal.json`.
+2. Muda o que está errado e grava (Commit) no ramo `main`.
+3. O site atualiza sozinho. Se houver um erro de escrita, a montagem para, explica onde
+   está, e o site fica na versão anterior.
 
-## Cuidado com as carreiras guardadas
+```json
+{"id":5589,"nome":"Exemplo","nasc":1972,"linha":"M","posicao":"PD","auge":94}
+```
 
-As carreiras guardam os jogadores pela **posição na lista**. Em `dados/extras.txt` e
-`dados/extras2.txt`, acrescenta sempre no fim. Nunca apagues nem mudes a ordem das linhas.
+| Campo | O que é |
+|---|---|
+| `linha` | `G` goleiro, `D` defesa, `M` meio, `A` ataque |
+| `posicao` | A de origem: `ZAG` `LE` `LD` · `VOL` `MC` `MO` `ME` `MD` · `PE` `PD` `SA` `CA`. Pode faltar. |
+| `ala` | `true` se foi ala de verdade na carreira |
+| `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
+| `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
+| `indisponivel` | Ano a partir do qual já não pode ser chamado |
 
-## Notas
+A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
 
-- As ferramentas têm caminhos fixos do computador onde foram escritas (`/home/claude/...`).
-  Para as correr noutro sítio, é preciso mudar esses caminhos e baixar as fontes abaixo.
-- As forças dos jogadores são estimativas.
+## Acrescentar um jogador
+
+Entra no fim da lista do país dele, com o `id` a seguir ao maior de todos os extras.
+**Nunca apagues um jogador nem mudes um `id`:** as carreiras guardadas dependem deles.
+
+## Montar no computador
+
+`node ferramentas/montar.mjs` cria a pasta `publico/`. Não é preciso instalar mais nada além do Node.
+
+Quem mexe em `fonte/index.html` tem de gerar depois `fonte/modelo.html`, a versão para navegadores
+antigos, com `ferramentas/gerar_ficheiro.py` e `ferramentas/gerar_modelo.py` (têm caminhos fixos
+do computador onde foram escritos).
 
 ## Fontes
 
@@ -40,3 +63,5 @@ As carreiras guardam os jogadores pela **posição na lista**. Em `dados/extras.
   marcadores de jogos de seleções (martj42) e convocações da época na Wikipédia.
 
 Jogo original de fãs, sem ligação à FIFA nem às federações.
+
+As forças dos jogadores são estimativas.

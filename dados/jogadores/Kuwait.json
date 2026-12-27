@@ -1,0 +1,30 @@
+{
+"pais":"Kuwait",
+"jogadores":[
+{"id":3307,"nome":"Ahmed Al-Tarabulsi","nasc":1947,"linha":"G"},
+{"id":3308,"nome":"Naeem Saad","nasc":1957,"linha":"D","posicao":"ZAG"},
+{"id":3309,"nome":"Mahboub Juma'a","nasc":1955,"linha":"D"},
+{"id":3310,"nome":"Jamal Al-Qabendi","nasc":1959,"linha":"D"},
+{"id":3311,"nome":"Waleed Al-Jasem","nasc":1959,"linha":"D"},
+{"id":3312,"nome":"Saad Al-Houti","nasc":1954,"linha":"M","posicao":"VOL"},
+{"id":3313,"nome":"Fathi Kameel","nasc":1955,"linha":"A","posicao":"PD"},
+{"id":3314,"nome":"Abdullah Al-Buloushi","nasc":1960,"linha":"A"},
+{"id":3315,"nome":"Jasem Yaqoub","nasc":1953,"linha":"A","posicao":"CA"},
+{"id":3316,"nome":"Abdulaziz Al-Anberi","nasc":1954,"linha":"A"},
+{"id":3317,"nome":"Nassir Al-Ghanim","nasc":1961,"linha":"M"},
+{"id":3318,"nome":"Yussef Al-Suwayed","nasc":1958,"linha":"M"},
+{"id":3319,"nome":"Mubarak Marzouq","nasc":1961,"linha":"D"},
+{"id":3320,"nome":"Abdullah Mayouf","nasc":1953,"linha":"D"},
+{"id":3321,"nome":"Sami Al-Hashash","nasc":1959,"linha":"D"},
+{"id":3322,"nome":"Faisal Al-Dakhil","nasc":1957,"linha":"A","posicao":"SA"},
+{"id":3323,"nome":"Hamoud Al-Shemmari","nasc":1960,"linha":"D"},
+{"id":3324,"nome":"Mohammed Karam","nasc":1955,"linha":"M"},
+{"id":3325,"nome":"Muayad Al-Haddad","nasc":1960,"linha":"A"},
+{"id":3326,"nome":"Abdulaziz Al-Buloushi","nasc":1962,"linha":"A"},
+{"id":3327,"nome":"Adam Marjam","nasc":1957,"linha":"G"},
+{"id":3328,"nome":"Jasem Bahman","nasc":1958,"linha":"G"},
+{"id":52856,"nome":"Salah Al-Hasawi","nasc":1958,"linha":"A","forca":69,"de":1976,"ate":1993},
+{"id":52857,"nome":"Abdulnabi Al-Khaldi","nasc":null,"linha":"G","forca":66,"de":1982,"ate":1982},
+{"id":52858,"nome":"Ali Boudustor","nasc":null,"linha":"M","forca":66,"de":1982,"ate":1982}
+]
+}

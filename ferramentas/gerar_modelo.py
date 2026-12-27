@@ -1,4 +1,5 @@
 # pasta pronta para o Vercel, a partir do ficheiro solto
+# gera fonte/modelo.html e fonte/estatico/ do repositório; quem monta o site é ferramentas/montar.mjs
 import re,hashlib,os,shutil,json,sys
 URL=sys.argv[1] if len(sys.argv)>1 else 'https://shouldvebeenours.vercel.app'
 O='/home/claude/site/shouldvebeenours/';shutil.rmtree(O,ignore_errors=True);os.makedirs(O)
@@ -41,3 +42,11 @@ with sync_playwright() as p:
     g.wait_for_timeout(500);g.screenshot(path=O+'partilha.jpg',type='jpeg',quality=88)
 shutil.make_archive('/home/claude/site/shouldvebeenours','zip',O)
 print(sorted((f,os.path.getsize(O+f)//1024) for f in os.listdir(O)))
+
+RP='/home/claude/shouldve-been-ours/';E=RP+'fonte/estatico/';shutil.rmtree(E,ignore_errors=True);os.makedirs(E)
+for f in os.listdir(O):
+    if f.endswith(('.png','.jpg','.webmanifest')):shutil.copy(O+f,E)
+w=open(O+'sw.js').read().replace(v,'%V%').replace(n,'%DADOS%');assert w.count('%V%')==1 and w.count('%DADOS%')==1;open(E+'sw.js','w').write(w)
+assert s.count(n)==1;open(RP+'fonte/modelo.html','w').write(s.replace(n,'%DADOS%'))
+import subprocess;print(subprocess.run(['node',RP+'ferramentas/montar.mjs'],capture_output=True,text=True))
+shutil.rmtree(O);shutil.copytree(RP+'publico',O)

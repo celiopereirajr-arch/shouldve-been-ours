@@ -1,0 +1,291 @@
+{
+"1930":{
+ "sede": "Uruguai",
+ "cor": "#7fbde6",
+ "visual": "cine",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.95,
+ "esquema": "2-3-5",
+ "nota": "A primeira de todas. As seleções europeias vieram de navio.",
+ "tatica": "Dois zagueiros, três médios e cinco atacantes: a pirâmide é o jeito de quase toda a gente jogar."
+},
+"1934":{
+ "sede": "Itália",
+ "cor": "#d8a24a",
+ "visual": "cine",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.95,
+ "esquema": "2-3-5",
+ "nota": "Mata-mata desde o primeiro dia. O campeão de 1930 preferiu não vir.",
+ "tatica": "Há quem recue dois atacantes para ajudar o meio. Em Itália, chamam-lhe Método."
+},
+"1938":{
+ "sede": "França",
+ "cor": "#e0553c",
+ "visual": "cine",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.95,
+ "esquema": "2-3-5",
+ "nota": "A Europa está à beira da guerra. A Áustria já não tem seleção, e a Suécia passa direto.",
+ "curiosidade": "O massagista do Brasil é um argentino, Carlos Volante. Depois jogou no Flamengo, e o sobrenome dele virou nome de posição.",
+ "tatica": "A Suíça deixa um homem de sobra atrás da defesa. É o ferrolho."
+},
+"1950":{
+ "sede": "Brasil",
+ "cor": "#f2c832",
+ "visual": "radio",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 2.15,
+ "esquema": "2-3-5",
+ "nota": "A primeira depois da guerra. Não há final marcada: o título sai de um grupo de quatro.",
+ "curiosidade": "Ademir joga mais à frente do que os outros meias. No Brasil, isso ganha nome: ponta-de-lança.",
+ "tatica": "No Brasil, um médio recua e um meia avança. O WM fica torto, e chamam-lhe diagonal."
+},
+"1954":{
+ "sede": "Suíça",
+ "cor": "#e2483d",
+ "visual": "pb",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 2.15,
+ "esquema": "3-2-5",
+ "nota": "A primeira com jogos na televisão. Nos grupos, empate dá prorrogação.",
+ "curiosidade": "Cada jogador passa a ter um número fixo nas costas, do primeiro ao último jogo.",
+ "tatica": "Um médio desceu para a defesa, que passa a ter três. E há centroavantes que recuam, sem ninguém saber quem os marca."
+},
+"1958":{
+ "sede": "Suécia",
+ "cor": "#ffcb1f",
+ "visual": "pb",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.75,
+ "esquema": "4-2-4",
+ "nota": "Verão sueco, dias sem fim e 16 seleções.",
+ "tatica": "A linha de quatro separa zagueiros de laterais. A partir daqui, a tua lista também."
+},
+"1962":{
+ "sede": "Chile",
+ "cor": "#e8713a",
+ "visual": "pb",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.42,
+ "esquema": "4-2-4",
+ "nota": "O Chile recebe a Copa dois anos depois do grande terremoto.",
+ "tatica": "O ponta-esquerda do Brasil volta para ajudar no meio. O 4-2-4 vira 4-3-3 sem trocar ninguém."
+},
+"1966":{
+ "sede": "Inglaterra",
+ "cor": "#d6304a",
+ "visual": "pb",
+ "convocados": 22,
+ "trocas": 0,
+ "cansaco": 14,
+ "gols": 1.42,
+ "esquema": "4-3-3",
+ "abre": [
+  "4-1-3-2"
+ ],
+ "nota": "A taça foi roubada em março. Quem a achou foi um cão chamado Pickles.",
+ "tatica": "Há quem comece a abdicar dos pontas para pôr mais gente no meio. O 4-1-3-2 entra na lista de esquemas."
+},
+"1970":{
+ "sede": "México",
+ "cor": "#f25ca2",
+ "visual": "cor",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 20,
+ "gols": 1.42,
+ "esquema": "4-3-3",
+ "abre": [
+  "4-4-2 quadrado",
+  "4-4-2 losango",
+  "4-3-3 com MO"
+ ],
+ "nota": "A televisão ganha cor. Estreiam os cartões e as substituições.",
+ "curiosidade": "A bola ganhou gomos pretos para se ver bem nas TVs a preto e branco.",
+ "tatica": "O meio divide-se entre quem marca e quem cria: a lista passa a ter volantes e meias, e o 4-4-2 ganha variações."
+},
+"1974":{
+ "sede": "Alemanha Ocidental",
+ "cor": "#f58a1f",
+ "visual": "cor",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 20,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "Taça nova, e a segunda fase passa a ser em grupos.",
+ "tatica": "Na Holanda ninguém guarda lugar: se o lateral sobe, outro cobre. E a pressão começa no campo do adversário."
+},
+"1978":{
+ "sede": "Argentina",
+ "cor": "#86c5ea",
+ "visual": "cor",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 20,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "Papel picado a cair das bancadas."
+},
+"1982":{
+ "sede": "Espanha",
+ "cor": "#f26b21",
+ "visual": "crt",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 24,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "Agora são 24 seleções.",
+ "tatica": "O Brasil joga sem ponta-direita fixo. Quem aparece por ali muda a cada ataque."
+},
+"1986":{
+ "sede": "México",
+ "cor": "#3fb56b",
+ "visual": "crt",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 24,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "abre": [
+  "3-5-2 com meias"
+ ],
+ "nota": "O México recebe outra vez, no lugar da Colômbia. Altitude e sol do meio-dia.",
+ "tatica": "Com três zagueiros atrás, alguns laterais viram alas: tanto defendem como jogam no meio, pela beirada. O 3-5-2 pode ser com alas ou com meias."
+},
+"1990":{
+ "sede": "Itália",
+ "cor": "#5fc08a",
+ "visual": "crt",
+ "convocados": 22,
+ "trocas": 2,
+ "cansaco": 24,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "nota": "O Muro de Berlim caiu há poucos meses.",
+ "tatica": "Muitos times jogam com um líbero: dois zagueiros marcam e um fica na sobra."
+},
+"1994":{
+ "sede": "Estados Unidos",
+ "cor": "#ef4a4f",
+ "visual": "crt",
+ "convocados": 22,
+ "trocas": 3,
+ "cansaco": 27,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "nota": "A vitória passa a valer 3 pontos. Prepara o time para o calor.",
+ "curiosidade": "Os nomes aparecem nas costas das camisas, e os árbitros deixam de vestir só preto.",
+ "tatica": "O 4-4-2 está por todo o lado. Na Europa, em linha; no Brasil, em quadrado."
+},
+"1998":{
+ "sede": "França",
+ "cor": "#4f8fe8",
+ "visual": "tv",
+ "convocados": 22,
+ "trocas": 3,
+ "cansaco": 27,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "abre": [
+  "4-2-3-1"
+ ],
+ "nota": "São 32 seleções, e o gol de ouro decide prorrogações.",
+ "tatica": "Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a espalhar-se."
+},
+"2002":{
+ "sede": "Coreia do Sul e Japão",
+ "cor": "#b58be0",
+ "visual": "tv",
+ "convocados": 23,
+ "trocas": 3,
+ "cansaco": 27,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "nota": "A primeira na Ásia e a primeira com dois anfitriões."
+},
+"2006":{
+ "sede": "Alemanha",
+ "cor": "#f3a52b",
+ "visual": "tv",
+ "convocados": 23,
+ "trocas": 3,
+ "cansaco": 27,
+ "gols": 1.28,
+ "esquema": "4-4-2",
+ "nota": "O gol de ouro acabou: a prorrogação joga-se até ao fim."
+},
+"2010":{
+ "sede": "África do Sul",
+ "cor": "#f0c020",
+ "visual": "hd",
+ "convocados": 23,
+ "trocas": 3,
+ "cansaco": 30,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "A primeira em África. Vai haver vuvuzelas.",
+ "tatica": "O 4-2-3-1 deixou de ser novidade e virou o esquema da moda."
+},
+"2014":{
+ "sede": "Brasil",
+ "cor": "#7cc242",
+ "visual": "hd",
+ "convocados": 23,
+ "trocas": 3,
+ "cansaco": 30,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "A bola que entra já é confirmada por tecnologia.",
+ "tatica": "Os três zagueiros, que pareciam coisa do passado, estão de volta."
+},
+"2018":{
+ "sede": "Rússia",
+ "cor": "#e23b4a",
+ "visual": "hd",
+ "convocados": 23,
+ "trocas": 3,
+ "cansaco": 30,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "Estreia o árbitro de vídeo. Há uma troca extra na prorrogação."
+},
+"2022":{
+ "sede": "Catar",
+ "cor": "#b83a63",
+ "visual": "hd",
+ "convocados": 26,
+ "trocas": 5,
+ "cansaco": 34,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "Uma Copa em novembro, com cinco trocas por jogo."
+},
+"2026":{
+ "sede": "Estados Unidos, México e Canadá",
+ "cor": "#23b7b0",
+ "visual": "hd",
+ "convocados": 26,
+ "trocas": 5,
+ "cansaco": 34,
+ "gols": 1.28,
+ "esquema": "4-3-3",
+ "nota": "São 48 seleções e três países. Há uma fase nova, os 16 avos de final."
+}
+}

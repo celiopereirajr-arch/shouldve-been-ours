@@ -1,0 +1,31 @@
+{
+"pais":"Jordan",
+"jogadores":[
+{"id":9206,"nome":"Yazeed Abulaila","nasc":1993,"linha":"G"},
+{"id":9207,"nome":"Mohammad Abu Hashish","nasc":1995,"linha":"D","posicao":"LE"},
+{"id":9208,"nome":"Abdallah Nasib","nasc":1994,"linha":"D","posicao":"ZAG"},
+{"id":9209,"nome":"Husam Abu Dahab","nasc":2000,"linha":"D","posicao":"ZAG"},
+{"id":9210,"nome":"Yazan Al-Arab","nasc":1996,"linha":"D","posicao":"ZAG"},
+{"id":9211,"nome":"Amer Jamous","nasc":2002,"linha":"M","posicao":"MC"},
+{"id":9212,"nome":"Mohammad Abu Zrayq","nasc":1997,"linha":"A","posicao":"PD"},
+{"id":9213,"nome":"Noor Al-Rawabdeh","nasc":1997,"linha":"M","posicao":"MC"},
+{"id":9214,"nome":"Ali Olwan","nasc":2000,"linha":"A","posicao":"CA"},
+{"id":9215,"nome":"Musa Al-Taamari","nasc":1997,"linha":"A","posicao":"PD"},
+{"id":9216,"nome":"Odeh Al-Fakhouri","nasc":2005,"linha":"A","posicao":"CA"},
+{"id":9217,"nome":"Nour Bani Attiah","nasc":1993,"linha":"G"},
+{"id":9218,"nome":"Mahmoud Al-Mardi","nasc":1993,"linha":"A","posicao":"PE"},
+{"id":9219,"nome":"Rajaei Ayed","nasc":1993,"linha":"M","posicao":"MC"},
+{"id":9220,"nome":"Ibrahim Sadeh","nasc":2000,"linha":"M","posicao":"MC"},
+{"id":9221,"nome":"Mo Abualnadi","nasc":2001,"linha":"D","posicao":"ZAG"},
+{"id":9222,"nome":"Salim Obaid","nasc":1992,"linha":"D","posicao":"ZAG"},
+{"id":9223,"nome":"Mohammad Ahmed Mohammad Taha","nasc":2005,"linha":"M"},
+{"id":9224,"nome":"Saed Al-Rosan","nasc":1997,"linha":"D","posicao":"ZAG"},
+{"id":9225,"nome":"Mohannad Abu Taha","nasc":2003,"linha":"M","posicao":"ME"},
+{"id":9226,"nome":"Nizar Al-Rashdan","nasc":1999,"linha":"M","posicao":"VOL"},
+{"id":9227,"nome":"Abdallah Al-Fakhouri","nasc":2000,"linha":"G"},
+{"id":9228,"nome":"Ihsan Haddad","nasc":1994,"linha":"D","posicao":"LD"},
+{"id":9229,"nome":"Ali Azaizeh","nasc":2004,"linha":"A","posicao":"PD"},
+{"id":9230,"nome":"Mohammad Al-Dawoud","nasc":1992,"linha":"M","posicao":"MC"},
+{"id":9231,"nome":"Anas Badawi","nasc":1997,"linha":"D"}
+]
+}

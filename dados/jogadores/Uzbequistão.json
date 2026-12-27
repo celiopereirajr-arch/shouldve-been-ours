@@ -1,0 +1,33 @@
+{
+"pais":"Uzbekistan",
+"jogadores":[
+{"id":9285,"nome":"Utkir Yusupov","nasc":1991,"linha":"G"},
+{"id":9286,"nome":"Abdukodir Khusanov","nasc":2004,"linha":"D","posicao":"ZAG"},
+{"id":9287,"nome":"Khojiakbar Alijonov","nasc":1997,"linha":"D","posicao":"LD"},
+{"id":9288,"nome":"Farrukh Sayfiev","nasc":1991,"linha":"D","posicao":"LE"},
+{"id":9289,"nome":"Rustam Ashurmatov","nasc":1996,"linha":"D","posicao":"ZAG"},
+{"id":9290,"nome":"Akmal Mozgovoy","nasc":1999,"linha":"M","posicao":"MC"},
+{"id":9291,"nome":"Otabek Shukurov","nasc":1996,"linha":"M","posicao":"MC"},
+{"id":9292,"nome":"Jamshid Iskanderov","nasc":1993,"linha":"M","posicao":"MO"},
+{"id":9293,"nome":"Odiljon Hamrobekov","nasc":1996,"linha":"M","posicao":"VOL"},
+{"id":9294,"nome":"Ruslanbek Jiyanov","nasc":2001,"linha":"M","posicao":"PE"},
+{"id":9295,"nome":"Oston Urunov","nasc":2000,"linha":"M","posicao":"PE"},
+{"id":9296,"nome":"Abduvohid Nematov","nasc":2001,"linha":"G"},
+{"id":9297,"nome":"Sherzod Nasrullaev","nasc":1998,"linha":"D","posicao":"LE"},
+{"id":9298,"nome":"Eldor Shomurodov","nasc":1995,"linha":"A","posicao":"CA"},
+{"id":9299,"nome":"Umar Eshmurodov","nasc":1992,"linha":"D","posicao":"ZAG"},
+{"id":9300,"nome":"Botirali Ergashev","nasc":1995,"linha":"G"},
+{"id":9301,"nome":"Dostonbek Khamdamov","nasc":1996,"linha":"M","posicao":"PD"},
+{"id":9302,"nome":"Abdulla Abdullaev","nasc":1997,"linha":"D","posicao":"ZAG"},
+{"id":9303,"nome":"Azizjon Ganiev","nasc":1998,"linha":"M","posicao":"MC"},
+{"id":9304,"nome":"Azizbek Amonov","nasc":1997,"linha":"A","posicao":"PD"},
+{"id":9305,"nome":"Igor Sergeev","nasc":1993,"linha":"A","posicao":"CA"},
+{"id":9306,"nome":"Abbosbek Fayzullaev","nasc":2003,"linha":"M","posicao":"PD"},
+{"id":9307,"nome":"Sherzod Esanov","nasc":2003,"linha":"M","posicao":"MC"},
+{"id":9308,"nome":"Bekhruz Karimov","nasc":2007,"linha":"D"},
+{"id":9309,"nome":"Avazbek Ulmasaliev","nasc":2000,"linha":"D","posicao":"ZAG"},
+{"id":9310,"nome":"Jakhongir Urozov","nasc":2004,"linha":"D","posicao":"ZAG"},
+{"id":53615,"nome":"Jaloliddin Masharipov","nasc":1993,"linha":"A","posicao":"PE","forca":69,"de":2013,"ate":2027},
+{"id":53616,"nome":"Bobur Abdikholikov","nasc":1997,"linha":"A","posicao":"CA","forca":65,"de":2016,"ate":2027}
+]
+}

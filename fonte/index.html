@@ -84,6 +84,7 @@ details{margin-top:24px}summary{min-height:44px;font-weight:600;cursor:pointer}
 .cha{position:absolute;top:0;left:0;z-index:1;width:56px;min-height:44px;padding:0 0 4px;border:0;border-radius:0;font-size:32px;line-height:1;text-align:left;padding-left:14px;color:var(--ink);background:linear-gradient(90deg,var(--bg) 62%,transparent)}.chd{left:auto;right:0;text-align:right;padding:0 14px 4px 0;background:linear-gradient(270deg,var(--bg) 62%,transparent)}.cha[hidden]{display:none}
 .pitch.dt{aspect-ratio:1/1.32;min-height:440px;max-height:580px}.pr{display:flex;align-items:center;justify-content:center;gap:3px;margin:0 0 2px}.pr .en{width:24px;margin:0}
 .fn{font-size:10.5px;line-height:13px;font-weight:700;padding:0 4px;border-radius:3px;background:#fff;color:#14151a;letter-spacing:.02em}.fn-d{background:#a9d1ff}.fn-w{background:#8fe6dc}.fn-v{background:#b5e8a0}.fn-m{background:#ffe48a}.fn-o{background:#ffc27a}.fn-a{background:#ffaca3}.cz .fn{background:#e9e9e9}.cz .fn-a,.cz .fn-o{background:#fff}.cz .fn-d,.cz .fn-w{background:#c4c4c4}
+.tat{margin:10px 0 0;padding-left:10px;border-left:2px solid var(--y);font-style:italic}
 </style></head><body>
 <div id="app"></div><div id="msg" role="status" aria-live="polite"></div>
 <script src="dados.js"></script>
@@ -96,105 +97,17 @@ const FORMS={'4-4-2':1,'4-3-3':1,'4-2-4':1,'3-5-2':1,'5-3-2':1,'4-5-1':1,'3-4-3'
 let S=null,tab='jogo',G=null,timer=0,sel=null,cf='',cloudOK=false,look=true,saved='';
 const say=t=>{$('msg').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('msg').textContent='',4400)};
 // Seleções: nome em português e cores
-const NC={};`Algeria:Argélia:#0a7a45:#fff
-Angola:Angola:#c8102e:#111
-Argentina:Argentina:#8cc4ea:#fff
-Australia:Austrália:#f5c21b:#0b6b3f
-Austria:Áustria:#fff:#c8102e
-Belgium:Bélgica:#c8102e:#111
-Bolivia:Bolívia:#0b7a3e:#f5d21b
-Bosnia and Herzegovina:Bósnia:#1c3f94:#f5c21b
-Cape Verde:Cabo Verde:#17408f:#d2122e
-Curaçao:Curaçao:#1c3f94:#f7d417
-DR Congo:RD Congo:#2a8fd8:#d2122e
-Jordan:Jordânia:#c8102e:#fff
-Uzbekistan:Uzbequistão:#1f7fc8:#fff
-Brazil:Brasil:#f7d417:#0b7a3e
-Bulgaria:Bulgária:#fff:#0b7a3e
-Cameroon:Camarões:#0b7a3e:#c8102e
-Canada:Canadá:#c8102e:#fff
-Chile:Chile:#d2122e:#1c3f94
-China:China:#d2122e:#f5d21b
-Colombia:Colômbia:#f7d417:#1c3f94
-Costa Rica:Costa Rica:#c8102e:#1c3f94
-Croatia:Croácia:#d2122e:#fff
-Cuba:Cuba:#c8102e:#1c3f94
-Czech Republic:Tchéquia:#c8102e:#1c3f94
-Czechoslovakia:Tchecoslováquia:#c8102e:#fff
-Denmark:Dinamarca:#c8102e:#fff
-Dutch East Indies:Índias Holandesas:#f07a1c:#fff
-East Germany:Alemanha Oriental:#1f4fa8:#fff
-Ecuador:Equador:#f7d417:#1c3f94
-Egypt:Egito:#c8102e:#111
-El Salvador:El Salvador:#1f4fa8:#fff
-England:Inglaterra:#fff:#17305f
-France:França:#1c3f94:#d2122e
-Germany:Alemanha:#fff:#111
-Ghana:Gana:#fff:#111
-Greece:Grécia:#1f5fb8:#fff
-Haiti:Haiti:#c8102e:#1c3f94
-Honduras:Honduras:#fff:#1f5fb8
-Hungary:Hungria:#b8142c:#0b7a3e
-Iceland:Islândia:#1f4fa8:#d2122e
-Iran:Irã:#fff:#0b7a3e
-Iraq:Iraque:#0b7a3e:#fff
-Israel:Israel:#fff:#1f5fb8
-Italy:Itália:#1f5fb8:#fff
-Ivory Coast:Costa do Marfim:#f07a1c:#0b7a3e
-Jamaica:Jamaica:#f7d417:#111
-Japan:Japão:#1a2f7a:#fff
-Kuwait:Kuwait:#1f5fb8:#fff
-Mexico:México:#0b6b3f:#c8102e
-Morocco:Marrocos:#b8142c:#0b7a3e
-Netherlands:Holanda:#f07a1c:#111
-New Zealand:Nova Zelândia:#fff:#111
-Nigeria:Nigéria:#0b8a48:#fff
-North Korea:Coreia do Norte:#c8102e:#fff
-Northern Ireland:Irlanda do Norte:#0b7a3e:#fff
-Norway:Noruega:#c8102e:#17305f
-Panama:Panamá:#c8102e:#1c3f94
-Paraguay:Paraguai:#d2122e:#1c3f94
-Peru:Peru:#fff:#d2122e
-Poland:Polônia:#fff:#d2122e
-Portugal:Portugal:#a8142c:#0b7a3e
-Qatar:Catar:#7a1538:#fff
-Republic of Ireland:Irlanda:#0b8a48:#fff
-Romania:Romênia:#f7d417:#c8102e
-Russia:Rússia:#c8102e:#fff
-Saudi Arabia:Arábia Saudita:#fff:#0b7a3e
-Scotland:Escócia:#17305f:#fff
-Senegal:Senegal:#fff:#0b7a3e
-Serbia:Sérvia:#c8102e:#17305f
-Serbia and Montenegro:Sérvia e Montenegro:#1f4fa8:#c8102e
-Slovakia:Eslováquia:#1f5fb8:#fff
-Slovenia:Eslovênia:#fff:#0b7a3e
-South Africa:África do Sul:#f7d417:#0b7a3e
-South Korea:Coreia do Sul:#d2122e:#17305f
-Soviet Union:União Soviética:#c8102e:#fff
-Spain:Espanha:#c8102e:#f7c61b
-Sweden:Suécia:#f7d417:#1f5fb8
-Switzerland:Suíça:#d2122e:#fff
-Togo:Togo:#f7d417:#0b7a3e
-Trinidad and Tobago:Trinidad e Tobago:#c8102e:#111
-Tunisia:Tunísia:#fff:#c8102e
-Turkey:Turquia:#c8102e:#fff
-Ukraine:Ucrânia:#f7d417:#1f5fb8
-United Arab Emirates:Emirados Árabes:#fff:#c8102e
-United States:Estados Unidos:#fff:#17305f
-Uruguay:Uruguai:#7fbde6:#111
-Wales:País de Gales:#c8102e:#0b7a3e
-West Germany:Alemanha Ocidental:#fff:#111
-Yugoslavia:Iugoslávia:#1f4fa8:#d2122e
-Zaire:Zaire:#0b8a48:#f7d417`.split('\n').forEach(l=>{const[a,b,c,d]=l.split(':');const x=h=>h.length===4?'#'+[...h.slice(1)].map(z=>z+z).join(''):h;NC[a]={n:b,c1:x(c),c2:x(d)}});
+// Tudo o que muda de Copa para Copa vem de dados/anos.json
+const porAno=k=>Object.fromEntries(Object.entries(ANOS).filter(e=>e[1][k]!=null).map(([y,a])=>[y,a[k]]));
+const NC={};for(const a in PAISES){const[b,c,d]=PAISES[a],x=h=>h.length===4?'#'+[...h.slice(1)].map(z=>z+z).join(''):h;NC[a]={n:b,c1:x(c),c2:x(d)}}
 // Uma cor por Copa
-const ACC={1930:'#7fbde6',1934:'#d8a24a',1938:'#e0553c',1950:'#f2c832',1954:'#e2483d',1958:'#ffcb1f',1962:'#e8713a',1966:'#d6304a',1970:'#f25ca2',1974:'#f58a1f',1978:'#86c5ea',1982:'#f26b21',1986:'#3fb56b',1990:'#5fc08a',1994:'#ef4a4f',1998:'#4f8fe8',2002:'#b58be0',2006:'#f3a52b',2010:'#f0c020',2014:'#7cc242',2018:'#e23b4a',2022:'#b83a63',2026:'#23b7b0'};
-const SEDE={1930:'Uruguai',1934:'Itália',1938:'França',1950:'Brasil',1954:'Suíça',1958:'Suécia',1962:'Chile',1966:'Inglaterra',1970:'México',1974:'Alemanha Ocidental',1978:'Argentina',1982:'Espanha',1986:'México',1990:'Itália',1994:'Estados Unidos',1998:'França',2002:'Coreia do Sul e Japão',2006:'Alemanha',2010:'África do Sul',2014:'Brasil',2018:'Rússia',2022:'Catar',2026:'Estados Unidos, México e Canadá'};
-const CH={'DR Congo':'Zaire','West Germany':'Germany','Russia':'Soviet Union','Czech Republic':'Czechoslovakia','Serbia and Montenegro':'Yugoslavia','Serbia':'Yugoslavia'},ch=t=>CH[t]||t;
+const ACC=porAno('cor');
+const SEDE=porAno('sede');
+const ch=t=>CH[t]||t;
 const YS=COPAS.map(c=>c[0]);
 // ---------- jogadores
 const PL=PJ.split('\n').map(l=>{const[n,b,o]=l.split('|');return{n,b:+b,o}}).map((p,i)=>(p.s=SBP[i],p)),EX0=5e4,EXL=EXTRA.map((e,i)=>({s:SBX[i],n:e[1],b:e[2],o:e[3],x:e[0],pk:e[4],f:e[5],u:e[6],al:e[7]}));
 const ENT=new Map();COPAS.forEach(c=>c[3].forEach(t=>{t[3]=t[1].split(',').map(z=>z.split('.').map(Number));t[3].forEach(([i,s])=>{if(!ENT.has(i))ENT.set(i,[]);ENT.get(i).push([c[0],ch(t[0]),s])})}));
-const FORA={'Tommy Taylor':1958,'Roger Byrne':1958,'Luciano Re Cecconi':1977,'Christian Atsu':2023,'Cheick Tioté':2017,'Everaldo':1975,'Dener':1994,'Geraldo':1976,'José Antonio Reyes':2019,'Tostão':1973,'Andrés Escobar':1994,'Marc-Vivien Foé':2003,'Marco van Basten':1995,'Garrincha':1972,'Gaetano Scirea':1989,'Duncan Edwards':1957,'Friedenreich':1935};
 // Posição detalhada: letra, sigla no cartão, nome no singular e no plural
 const SUB={z:['ZAG','Zagueiro','Zagueiros','D'],e:['LE','Lateral-esquerdo','Laterais-esquerdos','D'],d:['LD','Lateral-direito','Laterais-direitos','D'],v:['VOL','Volante','Volantes','M'],c:['MC','Meia central','Meias centrais','M'],o:['MO','Meia ofensivo','Meias ofensivos','M'],l:['ME','Meia pela esquerda','Meias pela esquerda','M'],r:['MD','Meia pela direita','Meias pela direita','M'],p:['PE','Ponta-esquerda','Pontas-esquerdas','A'],q:['PD','Ponta-direita','Pontas-direitas','A'],s:['SA','Segundo atacante','Segundos atacantes','A'],a:['CA','Centroavante','Centroavantes','A']},SO='zedvcolrpqsa',NO={G:'Goleiros',D:'Defesas',M:'Meias',A:'Atacantes'};
 // As posições detalham-se quando o futebol as separou: defesa e ataque em 1958, meio em 1970. Sem dados para quase todos, fica o nome simples
@@ -203,7 +116,7 @@ function det(o){const k=S.nat+Y()+'/'+S.ex.length;if(det.k!==k){det.k=k;const l=
 const sn=(k,n)=>k==='s'&&Y()<1990?['PL','Ponta-de-lança','Pontas-de-lança'][n]:SUB[k][n];
 const sb=id=>det(P(id).o)?sr(id):'',ps=id=>sb(id)?sn(sb(id),0):P(id).o,so=id=>sb(id)?SO.indexOf(sb(id)):99,porP=(a,b)=>PO.indexOf(P(a).o)-PO.indexOf(P(b).o)||so(a)-so(b);
 // Uma curiosidade por Copa, sem contar nada do que vai acontecer
-const CUR={1938:'O massagista do Brasil é um argentino, Carlos Volante. Depois jogou no Flamengo, e o sobrenome dele virou nome de posição.',1950:'Ademir joga mais à frente do que os outros meias. No Brasil, isso ganha nome: ponta-de-lança.',1954:'Cada jogador passa a ter um número fixo nas costas, do primeiro ao último jogo.',1958:'A linha de quatro separa zagueiros de laterais. A partir daqui, a tua lista também.',1966:'Há quem comece a abdicar dos pontas para pôr mais gente no meio. O 4-1-3-2 entra na lista de esquemas.',1970:'O meio divide-se entre quem marca e quem cria: a lista passa a ter volantes e meias, e o 4-4-2 ganha variações. A bola ganhou gomos pretos para se ver bem nas TVs a preto e branco.',1986:'Com três zagueiros atrás, alguns laterais viram alas: tanto defendem como jogam no meio, pela beirada. O 3-5-2 pode ser com alas ou com meias.',1998:'Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a espalhar-se.',1994:'Os nomes aparecem nas costas das camisas, e os árbitros deixam de vestir só preto.',2014:'A tecnologia passa a dizer se a bola entrou.',2018:'Estreia do árbitro de vídeo.'};
+const CUR=porAno('curiosidade'),TAT=porAno('tatica');
 const P=id=>id>=1e5?S.ex[id-1e5]:id>=EX0?EXL[id-EX0]:PL[id],cy=()=>COPAS[S.ci],Y=()=>cy()[0];
 const cur=a=>a<24?-(24-a)*1.5:a<=31?0:-(a-31)*1.5;
 function forca(id,y){const p=P(id),k=id+'/'+y;if(forca.m[k])return forca.m[k];const e=ENT.get(id),pk=p.pk||ESTR[id],now=e?.find(q=>q[0]===y),a=p.b?y-p.b:26;let s;
@@ -215,12 +128,10 @@ function pool(nat,y){const c=COPAS.find(c=>c[0]===y),out=new Set(),t=c[3].find(t
   if(!p.b){if(mine.some(q=>Math.abs(q[0]-y)<=4))out.add(id);return}const a=y-p.b;if(a<17||a>(p.o==='G'?41:36))return;out.add(id)});
  EXL.forEach((p,i)=>{if(p.al>=0||p.x!==nat)return;const a=y-p.b;if(p.f?y<p.f||y>p.u:a<17||a>(p.o==='G'?41:36))return;if(FORA[p.n]&&y>=FORA[p.n])return;out.add(EX0+i)});
  S?.ex.forEach((p,i)=>{const a=y-p.b;if(a>=16&&a<=41)out.add(1e5+i)});return[...out]}
-const MAXC=y=>y<2002?22:y<2022?23:26,SUBS=y=>y<1970?0:y<1994?2:y<2022?3:5;
-const fDef=y=>y<=1950?'2-3-5':y===1954?'3-2-5':y<=1962?'4-2-4':y<=1982?'4-3-3':y<=2006?'4-4-2':'4-3-3';
+const MAXC=y=>ANOS[y].convocados,SUBS=y=>ANOS[y].trocas;
+const fDef=y=>ANOS[y].esquema;
 // Esquemas: [desde quando, defesa, linhas do meio de trás para a frente, ataque]. As letras são as de SUB, mais E e F para os alas
-const ESQ={'4-4-2':[0,'ezzd',['lccr'],'sa'],'4-4-2 quadrado':[1970,'ezzd',['vv','oo'],'sa'],'4-4-2 losango':[1970,'ezzd',['v','cc','o'],'sa'],'4-1-3-2':[1966,'ezzd',['v','lor'],'sa'],
-'4-3-3':[0,'ezzd',['v','cc'],'paq'],'4-3-3 com MO':[1970,'ezzd',['vc','o'],'paq'],'4-2-3-1':[1998,'ezzd',['vv','poq'],'a'],'4-5-1':[0,'ezzd',['v','lccr'],'a'],'4-2-4':[0,'ezzd',['vc'],'psaq'],
-'3-5-2':[0],'3-5-2 com meias':[1986,'zzz',['v','lccr'],'sa'],'5-3-2':[0],'3-4-3':[0],'5-4-1':[0],'3-2-5':[0],'2-3-5':[0]},ALAN={E:['ALE','ala-esquerdo'],F:['ALD','ala-direito']};
+const ALAN={E:['ALE','ala-esquerdo'],F:['ALD','ala-direito']};
 const esqL=()=>Object.keys(ESQ).filter(k=>ESQ[k][0]<=Y());
 function geraE(d,m,a){const al=Y()>=1986,w=al&&d===3&&m>3;return[0,['','z','zz','zzz','ezzd',al?'EzzzF':'ezzzd'][d]||'z'.repeat(d),w?(m===4?['EvcF']:[m>5?'vvc':'vv','EoF']):[[],['c'],['vc'],['v','cc'],['lccr'],['v','lccr'],['vv','lccr']][m]||['c'.repeat(m)],['','a','sa','paq','psaq','psasq'][a]||'a'.repeat(a)]}
 const fm=f=>{const e=ESQ[f];return e?.[1]?[e[1].length,e[2].join('').length,e[3].length]:f.split('-').map(Number)},slots=f=>{const[d,m,a]=fm(f);return['G',...Array(d).fill('D'),...Array(m).fill('M'),...Array(a).fill('A')]};
@@ -232,8 +143,6 @@ function lay(f,sl){const y=Y(),c=o=>sl.filter(x=>x===o).length,[d,m,a]=['D','M',
  const fila=(l,t,py)=>[...l].forEach((k,i)=>{const n=l.length,s='EelpFdrq'.indexOf(k),b=s>=0&&y>=1958;let x=(i+1)/(n+1)*112-6,yy=py;if(b&&(n<4||'EF'.includes(k)))x=s<4?13:87;else if(l[0]==='E'&&n===5)x=[0,31,50,69][i];if(b)yy+={E:t==='D'?-9:7,F:t==='D'?-9:7,e:-3,d:-3,p:t==='A'?3:0,q:t==='A'?3:0}[k]||0;o.push({k:dt[t]?k:null,x,y:yy,n})});
  fila(e[1],'D',y<1958?68:73);rows.forEach((l,i)=>fila(l,'M',ys[i]));fila(e[3],'A',y<1958?17:14);return o}
 // Quem rende onde. Lateral e meia de lado jogam de ala; meia de lado e ponta trocam entre si; ponta de origem na ala e meia ofensivo de volante perdem
-const APT={z:{z:1,e:.95,d:.95,v:.96},e:{e:1,d:.97,z:.94,l:.94},v:{v:1,c:.97,z:.94,o:.9,l:.91,r:.91,p:.87,q:.87},c:{c:1,v:.98,o:.97,l:.95,r:.95,p:.92,q:.92},o:{o:1,c:.97,s:.98,l:.97,r:.97,p:.96,q:.96,v:.91,a:.9},l:{l:1,p:1,r:.98,q:.98,o:.97,c:.96,e:.94},p:{p:1,l:1,q:.98,r:.98,s:.97,o:.96,a:.95},s:{s:1,a:1,o:.98,p:.98,q:.98},a:{a:1,s:.99,p:.95,q:.95},E:{e:1,l:1,d:.96,r:.96,p:.92,q:.89}},VIRA={e:'d',d:'e',l:'r',r:'l',p:'q',q:'p',E:'F',F:'E'};
-for(const[a,b]of[['e','d'],['l','r'],['p','q'],['E','F']])APT[b]=Object.fromEntries(Object.entries(APT[a]).map(([k,v])=>[VIRA[k]||k,v]));
 function apto(id,o,k){const p=P(id),s=sr(id);if(o==='G'||p.o==='G')return p.o===o?1:.45;if(!k||!s)return serve(id,o)?1:.9;const v=APT[k][s]||0;if((k==='E'||k==='F'||o==='M'&&'lr'.includes(k))&&ala(id))return Math.max(v,(lado0(id)<0)==='El'.includes(k)?1:.97);return v||(p.o===o?.94:.9)}
 const cabe=(id,o,k)=>k&&sr(id)?apto(id,o,k)>=.92:serve(id,o),srv=(id,o,k)=>k&&sr(id)?apto(id,o,k)>=.95:serve(id,o),papel=k=>k?ALAN[k]?ALAN[k][0]:sn(k,0):'';
 const tambem=id=>{const s=sr(id);if(!s||!det(P(id).o))return'';const l=[...SO,'E','F'].filter(k=>k!==s&&(k==='E'||k==='F'?Y()>=1986:Y()>=DESDE[SUB[k][3]])&&(APT[k][s]===1||(k==='E'||k==='F')&&apto(id,'M',k)===1)).map(papel);return l.length?` Também rende de ${l.join(' e ')}.`:''};
@@ -271,7 +180,7 @@ const grava=(i,j)=>{try{localStorage.setItem(LK(i),j);return true}catch(e){}
 function daqui(){const t={};try{for(let n=0;n<localStorage.length;n++){const k=localStorage.key(n),i=k===KEY?'carreira':k.startsWith(KEY+':')?k.slice(KEY.length+1):null;if(!i)continue;try{const j=localStorage.getItem(k),o=JSON.parse(j);if(!o)continue;if(o.del)t[i]=o.ts;else poe(i,j)}catch(e){}}}catch(e){}return t}
 const quando=t=>t?new Date(t).toLocaleString('pt',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
 let TL='capa',volta=false;
-const VERSAO='1.3',CRIADOR='Celito',REDES=[["GitHub", "https://github.com/celiopereirajr-arch", "<svg viewBox=\"0 0 512 512\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z\"/></svg>"], ["LinkedIn", "https://www.linkedin.com/in/celitocpj", "<svg viewBox=\"0 0 448 512\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z\"/></svg>"]];
+const VERSAO='1.4',CRIADOR='Celito',REDES=[["GitHub", "https://github.com/celiopereirajr-arch", "<svg viewBox=\"0 0 512 512\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z\"/></svg>"], ["LinkedIn", "https://www.linkedin.com/in/celitocpj", "<svg viewBox=\"0 0 448 512\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z\"/></svg>"]];
 const TMS={claro:['Claro','#ffffff'],escuro:['Escuro','#17181d'],classic:['Classic','#f3ead7']};let tema='classic';try{const t=localStorage.getItem(KEY+'tema');if(TMS[t])tema=t}catch(e){}
 function vesteTema(){document.documentElement.dataset.tema=tema;document.querySelector('meta[name=theme-color]')?.setAttribute('content',TMS[tema][1])}vesteTema();
 const lista=()=>CS.map(k=>`<div class="cr"><b>${esc(k.t)}</b><span>${esc(k.d)}${k.cp?'. Cópia guardada':''}. Última vez: ${quando(k.ts)}</span><div class="f">${TL==='apagar'?`<button data-a="apagar" data-v="${k.id}">${apg===k.id?'Toca outra vez para apagar':'Apagar'}</button>`:`<button data-a="abre" data-v="${k.id}">Continuar</button>${COMH?`<button data-a="abreh" data-v="${k.id}">História</button>`:''}`}</div></div>`).join('');
@@ -314,7 +223,7 @@ function vaga26(og,t){const L='ABCDEFGHIJKL',m={},us=new Set(og.filter(g=>t.incl
  const a=tenta(lv,us);if(a)return{...m,...a};return tenta(og,new Set())||Object.fromEntries(og.map((g,i)=>[g,t[i]]))}
 const tf=t=>{const l=cy()[3][t][3].map(q=>q[1]).sort((a,b)=>b-a).slice(0,14);return l.reduce((a,b)=>a+b,0)/l.length};
 function gols(t,n,ex){const sq=cy()[3][t][3],o=[];for(let i=0;i<n;i++){const l=sq.map(([id,s])=>[id,({A:6,M:2.2,D:.5,G:0})[P(id).o]*Math.pow(1.13,s-80)]);let z=R()*l.reduce((a,b)=>a+b[1],0),p=l[0][0];for(const b of l){z-=b[1];if(z<=0){p=b[0];break}}o.push([ex?ri(91,120):ri(1,90),0,p,0])}return o}
-const ERA=y=>y<=1938?1.95:y<=1954?2.15:y<=1958?1.75:y<=1970?1.42:1.28;
+const ERA=y=>ANOS[y].gols;
 const poi=l=>{let k=0,p=1,e=Math.exp(-l);do{k++;p*=R()}while(p>e);return k-1};
 function simula(a,b,ko){const y=Y(),q=Math.pow(tf(a)/tf(b),5);let s=[poi(ERA(y)*q),poi(ERA(y)/q)],et=0,p=null,g=[...gols(a,s[0]).map(z=>[z[0],0,z[2],0]),...gols(b,s[1]).map(z=>[z[0],1,z[2],0])],w=-1;
  if(ko){if(s[0]===s[1]){et=1;const e=[poi(ERA(y)*q/3),poi(ERA(y)/q/3)];g.push(...gols(a,e[0],1).map(z=>[z[0],0,z[2],0]),...gols(b,e[1],1).map(z=>[z[0],1,z[2],0]));s=[s[0]+e[0],s[1]+e[1]]}
@@ -396,7 +305,7 @@ function tick(){clearTimeout(timer);if(!G||!G.run)return;const y=Y();G.un=[];G.m
  else if(G.et&&(G.m>=120||!eq&&(y===1998||y===2002)&&G.m>90)){if(eq&&!G.ko)fim();else if(eq)semVencedor();else{if(G.m<120)G.ev.unshift('Gol de ouro! Acabou.');fim()}}
  toca();if(G.m%5===0||!G.run)save();if(!(dedo&&Date.now()-dedo<1500&&G.run))draw();if(G.run)timer=setTimeout(tick,G.sp);else anda()}
 // O futebol foi ficando mais intenso: quanto um titular perde de energia em 90 minutos
-const CANSA=y=>y<1970?14:y<=1978?20:y<=1990?24:y<=2006?27:y<=2018?30:34;
+const CANSA=y=>ANOS[y].cansaco;
 const WG={A:6,M:2.4,D:.6,G:.005};
 const banco=s=>s.ids.filter(i=>!s.xi.includes(i)&&!(s.out||[]).includes(i)&&!G.rd[i]&&!(s.mine&&(S.C.nx[i]||G.nx[i])));
 function semVencedor(){const y=Y();G.run=false;if(G.i.po!=null){const l=tabela(G.i.po),a=l.findIndex(q=>q.t===G.h.t),b=l.findIndex(q=>q.t===G.a.t);G.w=a<b?0:1;G.ev.unshift(`Continua empatado: passa ${pt([G.h,G.a][G.w].t)}, com melhor campanha no grupo.`);return fim()}
@@ -464,14 +373,14 @@ const CLF={z:'d',e:'d',d:'d',E:'w',F:'w',v:'v',c:'m',l:'m',r:'m',o:'o',p:'a',q:'
 const nivel=v=>v>=80?'ótimo':v>=62?'bom':v>=45?'razoável':'baixo';
 function cor(){const c=S?tom(ACC[Y()]):'#f3ead7',r=document.documentElement.style;document.documentElement.className=S&&epoca?'e-'+ERAI(Y())+(cinza()?' cz':''):'';r.setProperty('--y',c);r.setProperty('--yt',ink(c));if(S){const t=kit();r.setProperty('--c1',t.c1);r.setProperty('--c2',t.c2);r.setProperty('--ct',ink(t.c1))}}
 const ROT={'Soviet Union':'Rússia e União Soviética','Czechoslovakia':'Tchéquia e Tchecoslováquia','Yugoslavia':'Sérvia e Iugoslávia','Zaire':'RD Congo e Zaire'};
-const ERAI=y=>y<=1938?'cine':y===1950?'radio':y<=1966?'pb':y<=1978?'cor':y<=1994?'crt':y<=2006?'tv':'hd';
+const ERAI=y=>ANOS[y].visual;
 const LEG={cine:'Cinejornal',radio:'Pela rádio',pb:'Televisão, preto e branco',cor:'Televisão a cores',crt:'Em direto',tv:'Ao vivo',hd:'Ao vivo, HD'};
 let epoca=true;try{epoca=localStorage.getItem(KEY+'epoca')!=='0'}catch(e){}
 const cinza=()=>!!S&&epoca&&Y()<1970;
 // Antes de 1970 tudo passa a tons de cinza; nos anos 30, com o castanho do filme antigo
 function tom(h){if(!cinza())return h;const n=parseInt(h.slice(1),16),v=((n>>16)*299+(n>>8&255)*587+(n&255)*114)/255000,m=Y()<=1938?[[38,30,22],[238,226,203]]:[[22,22,24],[240,240,240]];return'#'+[0,1,2].map(i=>Math.round(m[0][i]+(m[1][i]-m[0][i])*v).toString(16).padStart(2,'0')).join('')}
 const kit=()=>{const t=NC[ tn(mi())];return{c1:tom(t.c1),c2:tom(t.c2)}};
-const NOTA={1930:'A primeira de todas. As seleções europeias vieram de navio.',1934:'Mata-mata desde o primeiro dia. O campeão de 1930 preferiu não vir.',1938:'A Europa está à beira da guerra. A Áustria já não tem seleção, e a Suécia passa direto.',1950:'A primeira depois da guerra. Não há final marcada: o título sai de um grupo de quatro.',1954:'A primeira com jogos na televisão. Nos grupos, empate dá prorrogação.',1958:'Verão sueco, dias sem fim e 16 seleções.',1962:'O Chile recebe a Copa dois anos depois do grande terremoto.',1966:'A taça foi roubada em março. Quem a achou foi um cão chamado Pickles.',1970:'A televisão ganha cor. Estreiam os cartões e as substituições.',1974:'Taça nova, e a segunda fase passa a ser em grupos.',1978:'Papel picado a cair das bancadas.',1982:'Agora são 24 seleções.',1986:'O México recebe outra vez, no lugar da Colômbia. Altitude e sol do meio-dia.',1990:'O Muro de Berlim caiu há poucos meses.',1994:'A vitória passa a valer 3 pontos. Prepara o time para o calor.',1998:'São 32 seleções, e o gol de ouro decide prorrogações.',2002:'A primeira na Ásia e a primeira com dois anfitriões.',2006:'O gol de ouro acabou: a prorrogação joga-se até ao fim.',2010:'A primeira em África. Vai haver vuvuzelas.',2014:'A bola que entra já é confirmada por tecnologia.',2018:'Estreia o árbitro de vídeo. Há uma troca extra na prorrogação.',2022:'Uma Copa em novembro, com cinco trocas por jogo.',2026:'São 48 seleções e três países. Há uma fase nova, os 16 avos de final.'};
+const NOTA=porAno('nota');
 // Um desenho original para cada Copa, a pensar no lugar e na época
 const rp=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),pg=(p,f,x='')=>`<polygon points="${p}" fill="${f}" ${x}/>`,ci=(x,y,q,f,z='')=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${z}/>`,re=(x,y,w,h,f,z='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${z}/>`,pa=(d,f,z='')=>`<path d="${d}" fill="${f}" ${z}/>`,li=(d,c,w,z='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${z}/>`;
 const est=(x,y,q,f)=>pg(rp(10,i=>{const a=-Math.PI/2+i*Math.PI/5,k=i%2?q*.4:q;return`${(x+Math.cos(a)*k).toFixed(1)},${(y+Math.sin(a)*k).toFixed(1)} `}),f);
@@ -536,7 +445,7 @@ const rank=()=>{const l=paises();return`<h3>Países com mais Copas</h3>${l.lengt
 let abaC='',abaH='c';
 const VW={
 time(){const c=S.C,y=Y(),dt=y>=1958;if(S.ph!=='fim'&&fixXI())say('Troquei só quem estava indisponível. O resto ficou como deixaste.');const sl=slots(c.form),t=kit(),L=lay(c.form,sl);
- return`<h2>Escalação</h2><div class="f"><label class="m">Esquema<select id="fo" style="width:100%">${[...new Set([...esqL(),c.form])].map(f=>`<option ${f===c.form?'selected':''}>${f}</option>`).join('')}</select></label><label class="m">Postura<select id="st" style="width:100%">${['Defensiva','Equilibrada','Ofensiva'].map((n,i)=>`<option value="${i-1}" ${i-1===c.sty?'selected':''}>${n}</option>`).join('')}</select></label></div>
+ return`<h2>Escalação</h2><div class="f"><label class="m">Esquema<select id="fo" style="width:100%">${[...new Set([...esqL(),c.form])].map(f=>`<option ${f===c.form?'selected':''}>${f}</option>`).join('')}</select></label><label class="m">Postura<select id="st" style="width:100%">${['Defensiva','Equilibrada','Ofensiva'].map((n,i)=>`<option value="${i-1}" ${i-1===c.sty?'selected':''}>${n}</option>`).join('')}</select></label></div>${TAT[y]?`<p class="m tat">${TAT[y]}</p>`:''}
  ${vis()?`<button data-a="auto" style="width:100%;margin-top:10px">Escalar os melhores, contando o cansaço</button>`:'<p class="m" style="margin-top:10px">Modo difícil: o auxiliar só põe em campo os primeiros que chamaste em cada posição. O resto é contigo.</p>'}
  <div class="pitch ${dt?'dt':''}">${RISC}${c.xi.map((id,i)=>{if(id==null)return'';const p=P(id),o=sl[i],{x,y:yy,n:k,k:f}=L[i],q=apto(id,o,f);return`<button class="sh ${sel===id?'sl':''} ${k>4?'nw':''}" data-a="sw" data-v="${id}" style="left:${x}%;top:${yy}%" aria-label="${esc(p.n)}, ${f?papel(f):p.o}${vis()?`, força ${forca(id,y)}`:''}"><i style="background:${t.c1};color:${ink(t.c1)}">${vis()?Math.round(forca(id,y)*q):ps(id)}</i>${chapa(f,c.e[id]??100)}${esc(short(id,c.sq))}${srv(id,o,f)?o===p.o||f?'':'<br><u>ala</u>':`<br><u>é ${ps(id)}</u>`}</button>`}).join('')}</div>
  <p class="m" role="status">${sel===null?'Toca num jogador e depois em outro, no campo ou no banco, para trocar. O esquema acompanha a posição de quem entra.':`<b>${esc(P(sel).n)}</b> escolhido.${tambem(sel)} Toca em quem troca com ele.`}</p><h3>Banco</h3>${c.sq.filter(i=>!c.xi.includes(i)).sort((a,b)=>!!c.nx[a]-!!c.nx[b]||porP(a,b)||porF(a,b,y)).map(i=>`<button class="br ${sel===i?'sl':''}" data-a="sw" data-v="${i}" ${c.nx[i]?'disabled':''}><span class="pos">${ps(i)}</span><span class="g"><b>${esc(P(i).n)}</b>${c.nx[i]?`<br><span class="m">${fora(i)}</span>`:bar(c.e[i]??100)}</span>${nf(forca(i,y))}</button>`).join('')}`},
