@@ -69,6 +69,7 @@ if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados e
 
 // ---------- pasta publico/
 const O=R+'publico/',sha=t=>crypto.createHash('sha1').update(t).digest('hex').slice(0,8);
+const ver=f=>/VERSAO=['"]([^'"]+)/.exec(fs.readFileSync(R+'fonte/'+f,'utf8'))?.[1];if(ver('index.html')!==ver('modelo.html')){console.error(`fonte/modelo.html está na versão ${ver('modelo.html')} e fonte/index.html na ${ver('index.html')}. Gera o modelo de novo.`);process.exit(1)}
 fs.rmSync(O,{recursive:true,force:true});fs.cpSync(R+'fonte/estatico',O,{recursive:true});
 const nome=`dados.${sha(dados)}.js`,html=fs.readFileSync(R+'fonte/modelo.html','utf8').replaceAll('%DADOS%',nome);
 if(!html.includes(nome))throw new Error('fonte/modelo.html não tem %DADOS%');

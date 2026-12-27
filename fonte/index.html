@@ -324,7 +324,7 @@ function passo(){const p=cob();if(!p)return;const s=p.m?meu():seu(),o=p.m?seu():
  const w=psFim();if(w>=0){G.w=w;const n=p.k.map(k=>k.filter(Boolean).length);G.ev.unshift(`${pt([G.h,G.a][w].t)} vence nos pênaltis, ${Math.max(...n)} a ${Math.min(...n)}`);fim();return draw()}
  if(p.m)vezDele();else{p.m=true;p.f='meu'}save();draw();anda()}
 function psFim(){const[a,b]=G.ps.k,s=l=>l.filter(Boolean).length,x=s(a),z=s(b),n=a.length,m=b.length;if(n<=5&&m<=5){if(x>z+5-m)return 0;if(z>x+5-n)return 1;if(n===5&&m===5&&x!==z)return x>z?0:1;return-1}return n===m&&x!==z?(x>z?0:1):-1}
-function fim(){G.run=false;G.fim=true;const c=S.C,s=meu(),o=seu(),y=Y();
+function fim(){G.run=false;G.fim=true;perdao=null;const c=S.C,s=meu(),o=seu(),y=Y();
  const jogou=[...new Set([...camp(s),...(s.out||[]),...Object.keys(G.rd).map(Number).filter(i=>s.ids.includes(i))])];
  Object.keys(c.nx).forEach(i=>{if(!G.am&&--c.nx[i]<=0){delete c.nx[i];delete c.w[i]}});
  s.ids.forEach(i=>c.e[i]=s.e[i]);Object.entries(G.nx).forEach(([i,[n,w]])=>{if(G.am&&w==='suspenso')return;if(w==='suspenso'&&Y()<1970&&R()<1/6){perdao=+i;return}c.nx[i]=n;c.w[i]=w});
@@ -535,7 +535,7 @@ esq(v){const s=meu();mark('esquema '+nomeE(s),0);s.f=v;s.sl=slots(v);s.xi=meus(c
 lb(v){G.pb=G.pb===+v?null:+v;draw()},lc(){G.pa1=G.pb=null;draw()},ls(v){meu().sty=+v;ritmo();draw()},
 undo(){const u=G.un.pop(),s=meu();if(!u||G.run)return;Object.assign(s,{xi:u.xi,sl:u.sl,f:u.f??s.f,im:u.im,out:u.out,sub:u.sub,les:u.les});if(u.e)G.ev.shift();G.pa1=G.pb=null;ritmo();draw();say('Desfeito: '+u.t+'.')},
 sub(){const s=meu(),va=s.xi[G.pa1]==null&&s.les>0,a=va?s.lq:s.xi[G.pa1],b=G.pb;if(G.pa1==null||a==null||b==null||!s.sub)return;mark(`${nm(b)} por ${nm(a)}`,1);if(va)s.les--;const od=fname(s.sl),z=place(s.xi,s.sl,s.im,G.pa1,b,s.f);Object.assign(s,{xi:z.xi,sl:z.sl,im:z.im});if(!va)(s.out??=[]).push(a);s.sub--;G.pa1=G.pb=null;ritmo();ev(`Troca: entra ${nm(b)}, sai ${nm(a)}`);say(`Entra ${nm(b)}, sai ${nm(a)}.${fname(s.sl)!==od?' Agora em '+fname(s.sl)+'.':''}`);draw()},
-done(){const am=G.am;if(am){G=null;S.C.sq.forEach(i=>S.C.e[i]=Math.min(100,(S.C.e[i]??100)+22))}else {perdao=null;depois()}abaC='';tab='jogo';draw();scrollTo(0,0);if(!am&&perdao!=null)say(`A comissão perdoou ${nm(perdao)}: pode jogar a próxima.`)},
+done(){const am=G.am;if(am){G=null;S.C.sq.forEach(i=>S.C.e[i]=Math.min(100,(S.C.e[i]??100)+22))}else depois();abaC='';tab='jogo';draw();scrollTo(0,0);if(!am&&perdao!=null)say(`A comissão perdoou ${nm(perdao)}: pode jogar a próxima.`);perdao=null},
 prox(){const n=seguinte();if(n<0)return;novaCopa(n);tab='jogo';draw();scrollTo(0,0)},
 modo(v){modo=+v;document.querySelectorAll('[data-a=modo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('mdt').textContent=MDT[modo]},
 hd(){S.hd=1;S.C.sq=[];draw();say('Modo difícil ligado. A convocação começa do zero.')},
