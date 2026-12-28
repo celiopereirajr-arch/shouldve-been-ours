@@ -66,13 +66,14 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 4382, "nome": "Leonardo", "selecao": "Brazil", "jogo": "07-04", "fora": 0, "por": "cartao", "conta": "deu uma cotovelada em Tab Ramos."},
 {"id": 3904, "nome": "Claudio Caniggia", "selecao": "Argentina", "jogo": "06-30", "fora": 99, "por": "lesao"},
-{"id": 4438, "nome": "Stefan Effenberg", "selecao": "Germany", "jogo": "06-27", "fora": 99, "por": "afastado"},
-{"id": 3295, "nome": "Franco Baresi", "selecao": "Italy", "jogo": "06-23", "fora": 4, "por": "lesao"},
+{"id": 4438, "nome": "Stefan Effenberg", "selecao": "Germany", "jogo": "06-27", "fora": 99, "por": "afastado", "conta": "fez um gesto obsceno à própria torcida e foi mandado para casa."},
+{"id": 3295, "nome": "Franco Baresi", "selecao": "Italy", "jogo": "06-23", "fora": 4, "por": "lesao", "conta": "foi operado ao joelho."},
 {"id": 3959, "nome": "Ricardo Rocha", "selecao": "Brazil", "jogo": "06-20", "fora": 99, "por": "lesao"},
-{"id": 4262, "nome": "Tab Ramos", "selecao": "United States", "jogo": "07-04", "fora": 99, "por": "lesao"},
-{"id": 3089, "nome": "Diego Maradona", "selecao": "Argentina", "jogo": "06-25", "fora": 99, "por": "suspensao"},
-{"id": 4468, "nome": "Mauro Tassotti", "selecao": "Italy", "jogo": "07-09", "fora": 99, "por": "suspensao"}
+{"id": 4262, "nome": "Tab Ramos", "selecao": "United States", "jogo": "07-04", "fora": 99, "por": "lesao", "conta": "levou uma cotovelada de Leonardo e fraturou o rosto."},
+{"id": 3089, "nome": "Diego Maradona", "selecao": "Argentina", "jogo": "06-25", "fora": 99, "por": "suspensao", "conta": "não passou no controlo antidoping."},
+{"id": 4468, "nome": "Mauro Tassotti", "selecao": "Italy", "jogo": "07-09", "fora": 99, "por": "suspensao", "conta": "quebrou o nariz de Luis Enrique com uma cotovelada que o juiz não viu."}
 ],
 "selecoes":[
 {"nome":"Argentina","chegou":"round of 16","convocados":[

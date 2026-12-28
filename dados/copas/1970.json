@@ -46,7 +46,7 @@
 "desfalques":[
 {"id": 1906, "nome": "Pedro Rocha", "selecao": "Uruguay", "jogo": "06-02", "fora": 99, "por": "lesao"},
 {"id": 1969, "nome": "Gérson", "selecao": "Brazil", "jogo": "06-03", "fora": 2, "por": "lesao"},
-{"id": 2183, "nome": "Franz Beckenbauer", "selecao": "West Germany", "jogo": "06-17", "fora": 99, "por": "lesao"}
+{"id": 2183, "nome": "Franz Beckenbauer", "selecao": "West Germany", "jogo": "06-17", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra a Itália e jogou até ao fim com o braço ao peito."}
 ],
 "selecoes":[
 {"nome":"Belgium","chegou":"group stage","convocados":[

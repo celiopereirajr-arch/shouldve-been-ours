@@ -80,10 +80,12 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 5433, "nome": "Michael Ballack", "selecao": "Germany", "jogo": "06-25", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo por uma falta que travou um contra-ataque da Coreia do Sul."},
+{"id": 5285, "nome": "Ronaldinho", "selecao": "Brazil", "jogo": "06-21", "fora": 0, "por": "cartao", "conta": "foi expulso por uma entrada em Danny Mills, contra a Inglaterra."},
 {"id": 5231, "nome": "Jeff Agoos", "selecao": "United States", "jogo": "06-14", "fora": 99, "por": "lesao"},
 {"id": 5197, "nome": "Raúl", "selecao": "Spain", "jogo": "06-16", "fora": 1, "por": "lesao"},
 {"id": 5693, "nome": "David Albelda", "selecao": "Spain", "jogo": "06-16", "fora": 1, "por": "lesao"},
-{"id": 4924, "nome": "Zinedine Zidane", "selecao": "France", "jogo": "antes", "fora": 2, "por": "lesao"},
+{"id": 4924, "nome": "Zinedine Zidane", "selecao": "France", "jogo": "antes", "fora": 2, "por": "lesao", "conta": "machucou a coxa pouco antes da Copa."},
 {"id": 4732, "nome": "Roberto Ayala", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao"},
 {"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-13", "fora": 99, "por": "lesao"}
 ],

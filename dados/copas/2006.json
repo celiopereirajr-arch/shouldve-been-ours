@@ -80,8 +80,9 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 6011, "nome": "Daniele De Rossi", "selecao": "Italy", "jogo": "06-17", "fora": 0, "por": "cartao", "conta": "deu uma cotovelada em McBride."},
 {"id": 5829, "nome": "Lucho González", "selecao": "Argentina", "jogo": "06-16", "fora": 2, "por": "lesao"},
-{"id": 4912, "nome": "Michael Owen", "selecao": "England", "jogo": "06-20", "fora": 99, "por": "lesao"},
+{"id": 4912, "nome": "Michael Owen", "selecao": "England", "jogo": "06-20", "fora": 99, "por": "lesao", "conta": "machucou o joelho logo no primeiro minuto contra a Suécia."},
 {"id": 5931, "nome": "Wayne Rooney", "selecao": "England", "jogo": "antes", "fora": 1, "por": "lesao"},
 {"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-22", "fora": 99, "por": "lesao"},
 {"id": 5898, "nome": "Jan Koller", "selecao": "Czech Republic", "jogo": "06-12", "fora": 99, "por": "lesao"}

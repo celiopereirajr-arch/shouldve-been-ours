@@ -45,7 +45,7 @@
 "desempates":[],
 "desfalques":[
 {"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "07-12", "fora": 1, "por": "lesao"},
-{"id": 1790, "nome": "Jimmy Greaves", "selecao": "England", "jogo": "07-20", "fora": 2, "por": "lesao"}
+{"id": 1790, "nome": "Jimmy Greaves", "selecao": "England", "jogo": "07-20", "fora": 2, "por": "lesao", "conta": "levou 14 pontos na perna depois de uma entrada de Bonnel, contra a França."}
 ],
 "selecoes":[
 {"nome":"Argentina","chegou":"quarter-finals","convocados":[

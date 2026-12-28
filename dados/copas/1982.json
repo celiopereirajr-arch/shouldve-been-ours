@@ -71,8 +71,8 @@
 "desempates":[],
 "desfalques":[
 {"id": 3095, "nome": "Jorge Valdano", "selecao": "Argentina", "jogo": "06-18", "fora": 99, "por": "lesao"},
-{"id": 2901, "nome": "Giancarlo Antognoni", "selecao": "Italy", "jogo": "07-08", "fora": 99, "por": "lesao"},
-{"id": 2830, "nome": "Patrick Battiston", "selecao": "France", "jogo": "07-08", "fora": 99, "por": "lesao"}
+{"id": 2901, "nome": "Giancarlo Antognoni", "selecao": "Italy", "jogo": "07-08", "fora": 99, "por": "lesao", "conta": "machucou o pé contra a Polônia."},
+{"id": 2830, "nome": "Patrick Battiston", "selecao": "France", "jogo": "07-08", "fora": 99, "por": "lesao", "conta": "foi atropelado pelo goleiro Schumacher e perdeu três dentes."}
 ],
 "selecoes":[
 {"nome":"Algeria","chegou":"group stage","convocados":[

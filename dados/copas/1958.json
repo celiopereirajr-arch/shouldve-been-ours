@@ -48,7 +48,7 @@
 {"times":["Soviet Union","England"],"placar":[1,0],"gols":[[69,"Soviet Union",1595,"Anatoli Ilyin",0]]}],
 "desfalques":[
 {"id": 1441, "nome": "Vavá", "selecao": "Brazil", "jogo": "06-15", "fora": 1, "por": "lesao"},
-{"id": 1198, "nome": "Robert Jonquet", "selecao": "France", "jogo": "06-24", "fora": 99, "por": "lesao"}
+{"id": 1198, "nome": "Robert Jonquet", "selecao": "France", "jogo": "06-24", "fora": 99, "por": "lesao", "conta": "quebrou a perna num choque com Vavá, contra o Brasil."}
 ],
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[

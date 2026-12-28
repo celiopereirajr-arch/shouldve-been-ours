@@ -52,7 +52,7 @@
 ],
 "desempates":[],
 "desfalques":[
-{"id": 2518, "nome": "Leivinha", "selecao": "Brazil", "jogo": "06-22", "fora": 99, "por": "lesao"},
+{"id": 2518, "nome": "Leivinha", "selecao": "Brazil", "jogo": "06-22", "fora": 99, "por": "lesao", "conta": "torceu o tornozelo."},
 {"id": 2717, "nome": "Jupp Heynckes", "selecao": "West Germany", "jogo": "06-18", "fora": 99, "por": "lesao"}
 ],
 "selecoes":[
