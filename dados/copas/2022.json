@@ -79,6 +79,19 @@
 {"data":"12-18","fase":"F","times":["Argentina","France"],"placar":[3,3],"cartoes":[8,0,0],"advertidos":[[7921,0],[8107,0],[8115,0],[7099,0],[7375,0],[7907,0],[7906,0],[7920,0]],"prorrogacao":1,"penaltis":[4,2],"gols":[[23,"Argentina",5826,"Lionel Messi",1],[36,"Argentina",6358,"Ángel Di María",0],[80,"France",7523,"Kylian Mbappé",1],[81,"France",7523,"Kylian Mbappé",0],[108,"Argentina",5826,"Lionel Messi",0],[118,"France",7523,"Kylian Mbappé",1]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 6964, "nome": "Neymar", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao"},
+{"id": 7418, "nome": "Danilo", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao"},
+{"id": 7958, "nome": "Alex Telles", "selecao": "Brazil", "jogo": "12-02", "fora": 99, "por": "lesao"},
+{"id": 7415, "nome": "Gabriel Jesus", "selecao": "Brazil", "jogo": "12-02", "fora": 99, "por": "lesao"},
+{"id": 7532, "nome": "Lucas Hernandez", "selecao": "France", "jogo": "11-22", "fora": 99, "por": "lesao"},
+{"id": 7100, "nome": "Karim Benzema", "selecao": "France", "jogo": "antes", "fora": 99, "por": "lesao"},
+{"id": 8263, "nome": "Nuno Mendes", "selecao": "Portugal", "jogo": "11-28", "fora": 99, "por": "lesao"},
+{"id": 8199, "nome": "Nayef Aguerd", "selecao": "Morocco", "jogo": "12-06", "fora": 99, "por": "lesao"},
+{"id": 8124, "nome": "Leroy Sané", "selecao": "Germany", "jogo": "antes", "fora": 1, "por": "lesao"},
+{"id": 6358, "nome": "Ángel Di María", "selecao": "Argentina", "jogo": "11-30", "fora": 1, "por": "lesao"},
+{"id": 6921, "nome": "Romelu Lukaku", "selecao": "Belgium", "jogo": "antes", "fora": 1, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"final","convocados":[
 [7376,"Franco Armani",82],

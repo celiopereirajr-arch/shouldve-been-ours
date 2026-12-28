@@ -46,6 +46,10 @@
 {"times":["Northern Ireland","Czechoslovakia"],"placar":[2,1],"prorrogacao":1,"gols":[[18,"Czechoslovakia",1450,"Zdeněk Zikán",0],[44,"Northern Ireland",1533,"Peter McParland",0],[97,"Northern Ireland",1533,"Peter McParland",0]]},
 {"times":["Wales","Hungary"],"placar":[2,1],"gols":[[33,"Hungary",1494,"Lajos Tichy",0],[55,"Wales",1634,"Ivor Allchurch",0],[76,"Wales",1631,"Terry Medwin",0]]},
 {"times":["Soviet Union","England"],"placar":[1,0],"gols":[[69,"Soviet Union",1595,"Anatoli Ilyin",0]]}],
+"desfalques":[
+{"id": 1441, "nome": "Vavá", "selecao": "Brazil", "jogo": "06-15", "fora": 1, "por": "lesao"},
+{"id": 1198, "nome": "Robert Jonquet", "selecao": "France", "jogo": "06-24", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[
 [1394,"Amadeo Carrizo",90],

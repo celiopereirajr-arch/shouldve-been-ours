@@ -43,6 +43,10 @@
 {"data":"07-30","fase":"F","times":["England","West Germany"],"placar":[4,2],"prorrogacao":1,"gols":[[12,"West Germany",1922,"Helmut Haller",0],[18,"England",2011,"Geoff Hurst",0],[78,"England",2014,"Martin Peters",0],[89,"West Germany",2184,"Wolfgang Weber",0],[101,"England",2011,"Geoff Hurst",0],[120,"England",2011,"Geoff Hurst",0]],"vem":[["w",29],["w",28]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "07-12", "fora": 1, "por": "lesao"},
+{"id": 1790, "nome": "Jimmy Greaves", "selecao": "England", "jogo": "07-20", "fora": 2, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"quarter-finals","convocados":[
 [1677,"Antonio Roma",86],

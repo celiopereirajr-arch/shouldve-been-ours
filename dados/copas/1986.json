@@ -65,6 +65,9 @@
 {"data":"06-29","fase":"F","times":["Argentina","West Germany"],"placar":[3,2],"cartoes":[6,0,0],"advertidos":[[3089,0],[3465,0],[3453,0],[3091,0],[3508,0],[3092,0]],"gols":[[23,"Argentina",3504,"José Luis Brown",0],[56,"Argentina",3095,"Jorge Valdano",0],[74,"West Germany",3055,"Karl-Heinz Rummenigge",0],[81,"West Germany",3890,"Rudi Völler",0],[84,"Argentina",3505,"Jorge Burruchaga",0]],"vem":[["w",49],["w",48]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-06", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Algeria","chegou":"group stage","convocados":[
 [3488,"Nacerdine Drid",71],

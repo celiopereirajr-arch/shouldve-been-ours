@@ -79,6 +79,13 @@
 {"data":"07-11","fase":"F","times":["Netherlands","Spain"],"placar":[0,1],"cartoes":[13,1,0],"advertidos":[[6084,0],[5687,0],[6085,0],[6194,0],[6606,0],[5070,0],[6081,1],[6806,0],[6079,0],[6605,0],[6074,0],[6192,0],[5698,0]],"prorrogacao":1,"gols":[[116,"Spain",6192,"Andrés Iniesta",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 6079, "nome": "Arjen Robben", "selecao": "Netherlands", "jogo": "antes", "fora": 2, "por": "lesao"},
+{"id": 6381, "nome": "Elano", "selecao": "Brazil", "jogo": "06-20", "fora": 99, "por": "lesao"},
+{"id": 4984, "nome": "Gianluigi Buffon", "selecao": "Italy", "jogo": "06-14", "fora": 99, "por": "lesao"},
+{"id": 6021, "nome": "Andrea Pirlo", "selecao": "Italy", "jogo": "antes", "fora": 2, "por": "lesao"},
+{"id": 6459, "nome": "Ledley King", "selecao": "England", "jogo": "06-12", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Algeria","chegou":"group stage","convocados":[
 [6331,"Lounès Gaouaoui",68],

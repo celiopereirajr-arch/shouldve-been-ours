@@ -79,6 +79,13 @@
 {"data":"07-15","fase":"F","times":["France","Croatia"],"placar":[4,2],"cartoes":[3,0,0],"advertidos":[[7526,0],[7532,0],[7040,0]],"gols":[[18,"France",7053,"Mario Mandžukić",2],[28,"Croatia",7042,"Ivan Perišić",0],[38,"France",7101,"Antoine Griezmann",1],[59,"France",7108,"Paul Pogba",0],[65,"France",7523,"Kylian Mbappé",0],[69,"Croatia",7053,"Mario Mandžukić",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 6852, "nome": "Edinson Cavani", "selecao": "Uruguay", "jogo": "06-30", "fora": 99, "por": "lesao"},
+{"id": 7006, "nome": "James Rodríguez", "selecao": "Colombia", "jogo": "06-28", "fora": 99, "por": "lesao"},
+{"id": 7487, "nome": "Mohamed Salah", "selecao": "Egypt", "jogo": "antes", "fora": 1, "por": "lesao"},
+{"id": 6961, "nome": "Marcelo", "selecao": "Brazil", "jogo": "06-27", "fora": 1, "por": "lesao"},
+{"id": 7418, "nome": "Danilo", "selecao": "Brazil", "jogo": "06-17", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"round of 16","convocados":[
 [7369,"Nahuel Guzmán",79],

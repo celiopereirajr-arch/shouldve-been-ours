@@ -79,6 +79,11 @@
 {"data":"06-30","fase":"F","times":["Germany","Brazil"],"placar":[0,2],"cartoes":[2,0,0],"advertidos":[[5281,0],[5432,0]],"gols":[[67,"Brazil",4384,"Ronaldo",0],[79,"Brazil",4384,"Ronaldo",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 4924, "nome": "Zinedine Zidane", "selecao": "France", "jogo": "antes", "fora": 2, "por": "lesao"},
+{"id": 4732, "nome": "Roberto Ayala", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao"},
+{"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-13", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[
 [4737,"Germán Burgos",78],

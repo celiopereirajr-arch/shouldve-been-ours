@@ -43,6 +43,9 @@
 {"data":"06-21","fase":"F","times":["Brazil","Italy"],"placar":[4,1],"cartoes":[2,0,0],"advertidos":[[2052,0],[2225,0]],"gols":[[18,"Brazil",1433,"Pelé",0],[37,"Italy",2335,"Roberto Boninsegna",0],[66,"Brazil",1969,"Gérson",0],[71,"Brazil",1973,"Jairzinho",0],[86,"Brazil",2222,"Carlos Alberto",0]],"vem":[["w",28],["w",29]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 2183, "nome": "Franz Beckenbauer", "selecao": "West Germany", "jogo": "06-17", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Belgium","chegou":"group stage","convocados":[
 [2198,"Christian Piot",79],

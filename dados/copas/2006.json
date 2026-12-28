@@ -38,7 +38,7 @@
 {"data":"06-16","grupo":3,"times":["Mexico","Angola"],"placar":[0,0],"cartoes":[5,1,0],"advertidos":[[5809,0],[5796,1],[5805,0],[6064,0],[5789,0]],"gols":[],"vem":[["t","Mexico"],["t","Angola"]]},
 {"data":"06-17","grupo":3,"times":["Portugal","Iran"],"placar":[2,0],"cartoes":[7,0,0],"advertidos":[[5992,0],[6006,0],[5543,0],[6136,0],[6126,0],[5998,0],[5990,0]],"gols":[[63,"Portugal",6136,"Deco",0],[80,"Portugal",6133,"Cristiano Ronaldo",1]],"vem":[["t","Portugal"],["t","Iran"]]},
 {"data":"06-17","grupo":4,"times":["Czech Republic","Ghana"],"placar":[0,2],"cartoes":[7,0,1],"advertidos":[[5984,0],[5972,0],[5901,0],[5910,1],[5967,0],[5973,0],[5975,0],[5977,0]],"gols":[[2,"Ghana",5967,"Asamoah Gyan",0],[82,"Ghana",5975,"Sulley Muntari",0]],"vem":[["t","Czech Republic"],["t","Ghana"]]},
-{"data":"06-17","grupo":4,"times":["Italy","United States"],"placar":[1,1],"cartoes":[3,1,2],"advertidos":[[5446,0],[5229,1],[6011,1],[5756,1],[5452,0]],"gols":[[22,"Italy",6014,"Alberto Gilardino",0],[27,"United States",6009,"Cristian Zaccardo",2]],"vem":[["t","Italy"],["t","United States"]]},
+{"data":"06-17","grupo":4,"times":["Italy","United States"],"placar":[1,1],"cartoes":[3,1,2],"advertidos":[[5446,0],[5229,1],[6011,4],[5756,1],[5452,0]],"gols":[[22,"Italy",6014,"Alberto Gilardino",0],[27,"United States",6009,"Cristian Zaccardo",2]],"vem":[["t","Italy"],["t","United States"]]},
 {"data":"06-18","grupo":5,"times":["Japan","Croatia"],"placar":[0,0],"cartoes":[5,0,0],"advertidos":[[5464,0],[5362,0],[5026,0],[5879,0],[5461,0]],"gols":[],"vem":[["t","Japan"],["t","Croatia"]]},
 {"data":"06-18","grupo":5,"times":["Brazil","Australia"],"placar":[2,0],"cartoes":[5,0,0],"advertidos":[[5837,0],[4380,0],[4384,0],[5835,0],[5864,0]],"gols":[[49,"Brazil",5855,"Adriano",0],[90,"Brazil",5862,"Fred",0]],"vem":[["t","Brazil"],["t","Australia"]]},
 {"data":"06-18","grupo":6,"times":["France","South Korea"],"placar":[1,1],"cartoes":[4,0,0],"advertidos":[[6179,0],[6173,0],[5942,0],[4924,0]],"gols":[[9,"France",4926,"Thierry Henry",0],[81,"South Korea",5680,"Park Ji-sung",0]],"vem":[["t","France"],["t","South Korea"]]},
@@ -79,6 +79,12 @@
 {"data":"07-09","fase":"F","times":["Italy","France"],"placar":[1,1],"cartoes":[4,0,1],"advertidos":[[5452,0],[5422,0],[5949,0],[4924,1],[5944,0]],"prorrogacao":1,"penaltis":[5,3],"gols":[[7,"France",4924,"Zinedine Zidane",1],[19,"Italy",5454,"Marco Materazzi",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 4912, "nome": "Michael Owen", "selecao": "England", "jogo": "06-20", "fora": 99, "por": "lesao"},
+{"id": 5931, "nome": "Wayne Rooney", "selecao": "England", "jogo": "antes", "fora": 1, "por": "lesao"},
+{"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-22", "fora": 99, "por": "lesao"},
+{"id": 5898, "nome": "Jan Koller", "selecao": "Czech Republic", "jogo": "06-12", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Angola","chegou":"group stage","convocados":[
 [5789,"João Ricardo",68],

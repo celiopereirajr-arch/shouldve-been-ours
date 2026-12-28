@@ -51,6 +51,9 @@
 {"data":"06-25","fase":"F","times":["Argentina","Netherlands"],"placar":[3,1],"cartoes":[5,0,0],"advertidos":[[2630,0],[2772,0],[2779,0],[2638,0],[2934,0]],"prorrogacao":1,"gols":[[38,"Argentina",2484,"Mario Kempes",0],[82,"Netherlands",2940,"Dick Nanninga",0],[105,"Argentina",2484,"Mario Kempes",0],[115,"Argentina",2774,"Daniel Bertoni",0]],"vem":[["g",5,1],["g",4,1]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 2781, "nome": "Leopoldo Luque", "selecao": "Argentina", "jogo": "06-06", "fora": 2, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"final","convocados":[
 [2771,"Norberto Alonso",85],

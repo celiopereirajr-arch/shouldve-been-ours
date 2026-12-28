@@ -22,7 +22,7 @@
 {"data":"06-12","grupo":2,"times":["France","South Africa"],"placar":[3,0],"cartoes":[4,0,0],"advertidos":[[4931,0],[5159,0],[4921,0],[4924,0]],"gols":[[35,"France",4935,"Christophe Dugarry",0],[77,"France",5176,"Pierre Issa",2],[90,"France",4926,"Thierry Henry",0]],"vem":[["t","France"],["t","South Africa"]]},
 {"data":"06-13","grupo":3,"times":["Spain","Nigeria"],"placar":[2,3],"cartoes":[4,0,0],"advertidos":[[5203,0],[4677,0],[4539,0],[5199,0]],"gols":[[21,"Spain",4208,"Fernando Hierro",0],[24,"Nigeria",4555,"Mutiu Adepoju",0],[47,"Spain",5197,"Raúl",0],[73,"Nigeria",3848,"Andoni Zubizarreta",2],[78,"Nigeria",4549,"Sunday Oliseh",0]],"vem":[["t","Spain"],["t","Nigeria"]]},
 {"data":"06-13","grupo":4,"times":["South Korea","Mexico"],"placar":[1,3],"cartoes":[3,0,1],"advertidos":[[5182,0],[5042,0],[4484,0],[4659,1]],"gols":[[27,"South Korea",4659,"Ha Seok-ju",0],[50,"Mexico",5032,"Ricardo Peláez",0],[75,"Mexico",5037,"Luis Hernández",0],[84,"Mexico",5037,"Luis Hernández",0]],"vem":[["t","South Korea"],["t","Mexico"]]},
-{"data":"06-13","grupo":4,"times":["Netherlands","Belgium"],"placar":[0,0],"cartoes":[2,0,1],"advertidos":[[3943,0],[4774,0],[5062,1]],"gols":[],"vem":[["t","Netherlands"],["t","Belgium"]]},
+{"data":"06-13","grupo":4,"times":["Netherlands","Belgium"],"placar":[0,0],"cartoes":[2,0,1],"advertidos":[[3943,0],[4774,0],[5062,2]],"gols":[],"vem":[["t","Netherlands"],["t","Belgium"]]},
 {"data":"06-14","grupo":7,"times":["Argentina","Japan"],"placar":[1,0],"cartoes":[3,0,0],"advertidos":[[5010,0],[5025,0],[5028,0]],"gols":[[28,"Argentina",4332,"Gabriel Batistuta",0]],"vem":[["t","Argentina"],["t","Japan"]]},
 {"data":"06-14","grupo":5,"times":["Yugoslavia","Iran"],"placar":[1,0],"cartoes":[2,0,0],"advertidos":[[5248,0],[4317,0]],"gols":[[73,"Yugoslavia",5244,"Siniša Mihajlović",0]],"vem":[["t","Yugoslavia"],["t","Iran"]]},
 {"data":"06-14","grupo":7,"times":["Jamaica","Croatia"],"placar":[1,3],"cartoes":[3,0,0],"advertidos":[[4865,0],[4870,0],[5002,0]],"gols":[[27,"Croatia",4864,"Mario Stanić",0],[45,"Jamaica",5000,"Robbie Earle",0],[53,"Croatia",4321,"Robert Prosinečki",0],[69,"Croatia",4326,"Davor Šuker",0]],"vem":[["t","Jamaica"],["t","Croatia"]]},
@@ -34,7 +34,7 @@
 {"data":"06-17","grupo":1,"times":["Chile","Austria"],"placar":[1,1],"cartoes":[5,0,0],"advertidos":[[4835,0],[3918,0],[4840,0],[4831,0],[4829,0]],"gols":[[70,"Chile",4831,"Marcelo Salas",0],[90,"Austria",4751,"Ivica Vastić",0]],"vem":[["t","Chile"],["t","Austria"]]},
 {"data":"06-17","grupo":1,"times":["Italy","Cameroon"],"placar":[3,0],"cartoes":[6,0,1],"advertidos":[[4805,0],[4806,0],[4465,0],[4410,1],[4977,0],[4807,0],[4407,0]],"gols":[[7,"Italy",4977,"Luigi Di Biagio",0],[75,"Italy",4983,"Christian Vieri",0],[89,"Italy",4983,"Christian Vieri",0]],"vem":[["t","Italy"],["t","Cameroon"]]},
 {"data":"06-18","grupo":2,"times":["South Africa","Denmark"],"placar":[1,1],"cartoes":[7,0,3],"advertidos":[[4874,0],[5158,0],[4876,0],[4873,0],[5176,0],[5163,1],[4881,1],[5174,0],[4885,1]],"gols":[[12,"Denmark",4879,"Allan Nielsen",0],[51,"South Africa",5172,"Benni McCarthy",0]],"vem":[["t","South Africa"],["t","Denmark"]]},
-{"data":"06-18","grupo":2,"times":["France","Saudi Arabia"],"placar":[4,0],"cartoes":[4,0,2],"advertidos":[[5126,0],[4627,1],[4919,0],[4917,0],[4924,1],[4636,0]],"gols":[[37,"France",4926,"Thierry Henry",0],[68,"France",4934,"David Trezeguet",0],[78,"France",4926,"Thierry Henry",0],[85,"France",4917,"Bixente Lizarazu",0]],"vem":[["t","France"],["t","Saudi Arabia"]]},
+{"data":"06-18","grupo":2,"times":["France","Saudi Arabia"],"placar":[4,0],"cartoes":[4,0,2],"advertidos":[[5126,0],[4627,1],[4919,0],[4917,0],[4924,2],[4636,0]],"gols":[[37,"France",4926,"Thierry Henry",0],[68,"France",4934,"David Trezeguet",0],[78,"France",4926,"Thierry Henry",0],[85,"France",4917,"Bixente Lizarazu",0]],"vem":[["t","France"],["t","Saudi Arabia"]]},
 {"data":"06-19","grupo":3,"times":["Nigeria","Bulgaria"],"placar":[1,0],"cartoes":[6,0,0],"advertidos":[[4555,0],[4539,0],[4551,0],[4794,0],[4544,0],[4791,0]],"gols":[[28,"Nigeria",4551,"Victor Ikpeba",0]],"vem":[["t","Nigeria"],["t","Bulgaria"]]},
 {"data":"06-19","grupo":3,"times":["Spain","Paraguay"],"placar":[0,0],"cartoes":[4,0,0],"advertidos":[[4671,0],[5098,0],[5095,0],[5204,0]],"gols":[],"vem":[["t","Spain"],["t","Paraguay"]]},
 {"data":"06-20","grupo":7,"times":["Japan","Croatia"],"placar":[0,1],"cartoes":[5,0,0],"advertidos":[[4321,0],[5016,0],[5025,0],[4864,0],[5023,0]],"gols":[[77,"Croatia",4326,"Davor Šuker",0]],"vem":[["t","Japan"],["t","Croatia"]]},
@@ -79,6 +79,9 @@
 {"data":"07-12","fase":"F","times":["Brazil","France"],"placar":[0,3],"cartoes":[4,1,0],"advertidos":[[4775,0],[4921,0],[4922,1],[4933,0]],"gols":[[27,"France",4924,"Zinedine Zidane",0],[45,"France",4924,"Zinedine Zidane",0],[90,"France",4931,"Emmanuel Petit",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-23", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"quarter-finals","convocados":[
 [4731,"Carlos Roa",83],

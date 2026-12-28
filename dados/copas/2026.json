@@ -123,6 +123,16 @@
 {"data":"07-19","fase":"F","times":["Spain","Argentina"],"placar":[1,0],"advertidos":[],"prorrogacao":1,"gols":[[106,"Spain",8372,"Ferran Torres",0]],"vem":[["w",100],["w",101]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 7085, "nome": "Jordan Henderson", "selecao": "England", "jogo": "07-05", "fora": 99, "por": "lesao"},
+{"id": 8004, "nome": "Ismaël Koné", "selecao": "Canada", "jogo": "06-18", "fora": 99, "por": "lesao"},
+{"id": 9337, "nome": "Reece James", "selecao": "England", "jogo": "06-23", "fora": 3, "por": "lesao"},
+{"id": 8104, "nome": "Aurélien Tchouaméni", "selecao": "France", "jogo": "06-30", "fora": 2, "por": "lesao"},
+{"id": 8378, "nome": "Yeremy Pino", "selecao": "Spain", "jogo": "06-26", "fora": 99, "por": "lesao"},
+{"id": 9059, "nome": "Víctor Muñoz", "selecao": "Spain", "jogo": "antes", "fora": 99, "por": "lesao"},
+{"id": 7952, "nome": "Lucas Paquetá", "selecao": "Brazil", "jogo": "06-29", "fora": 99, "por": "lesao"},
+{"id": 8613, "nome": "Johan Manzambi", "selecao": "Switzerland", "jogo": "07-02", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Czech Republic","chegou":"group stage","convocados":[
 [8481,"Matěj Kovář",76],

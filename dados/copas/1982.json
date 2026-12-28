@@ -69,6 +69,10 @@
 {"data":"07-11","fase":"F","times":["Italy","West Germany"],"placar":[3,1],"cartoes":[5,0,0],"advertidos":[[3302,0],[3456,0],[3301,0],[3462,0],[3457,0]],"gols":[[57,"Italy",2910,"Paolo Rossi",0],[69,"Italy",2905,"Marco Tardelli",0],[81,"Italy",3304,"Alessandro Altobelli",0],[83,"West Germany",2712,"Paul Breitner",0]],"vem":[["w",48],["w",49]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 2901, "nome": "Giancarlo Antognoni", "selecao": "Italy", "jogo": "07-08", "fora": 99, "por": "lesao"},
+{"id": 2830, "nome": "Patrick Battiston", "selecao": "France", "jogo": "07-08", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Algeria","chegou":"group stage","convocados":[
 [3064,"Mehdi Cerbah",73],

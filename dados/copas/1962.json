@@ -43,6 +43,9 @@
 {"data":"06-17","fase":"F","times":["Brazil","Czechoslovakia"],"placar":[3,1],"gols":[[15,"Czechoslovakia",1446,"Josef Masopust",0],[17,"Brazil",1704,"Amarildo",0],[69,"Brazil",1440,"Zito",0],[78,"Brazil",1441,"Vavá",0]],"vem":[["w",28],["w",29]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "06-02", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[
 [1677,"Antonio Roma",86],

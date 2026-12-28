@@ -79,6 +79,16 @@
 {"data":"07-13","fase":"F","times":["Germany","Argentina"],"placar":[1,0],"cartoes":[4,0,0],"advertidos":[[5956,0],[7114,0],[5817,0],[6362,0]],"prorrogacao":1,"gols":[[113,"Germany",7120,"Mario Götze",0]],"vem":[["w",60],["w",61]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 6964, "nome": "Neymar", "selecao": "Brazil", "jogo": "07-04", "fora": 99, "por": "lesao"},
+{"id": 6840, "nome": "Jozy Altidore", "selecao": "United States", "jogo": "06-16", "fora": 99, "por": "lesao"},
+{"id": 6358, "nome": "Ángel Di María", "selecao": "Argentina", "jogo": "07-05", "fora": 99, "por": "lesao"},
+{"id": 6362, "nome": "Sergio Agüero", "selecao": "Argentina", "jogo": "06-25", "fora": 2, "por": "lesao"},
+{"id": 7121, "nome": "Shkodran Mustafi", "selecao": "Germany", "jogo": "06-30", "fora": 99, "por": "lesao"},
+{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "antes", "fora": 1, "por": "lesao"},
+{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "06-24", "fora": 99, "por": "suspensao"},
+{"id": 6606, "nome": "Nigel de Jong", "selecao": "Netherlands", "jogo": "06-29", "fora": 1, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Algeria","chegou":"round of 16","convocados":[
 [6867,"Cédric Si Mohamed",68],

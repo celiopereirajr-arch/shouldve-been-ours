@@ -65,6 +65,10 @@
 {"data":"07-08","fase":"F","times":["West Germany","Argentina"],"placar":[1,0],"cartoes":[4,0,2],"advertidos":[[3905,1],[3890,0],[3909,1],[3913,0],[3089,0]],"gols":[[85,"West Germany",3887,"Andreas Brehme",1]],"vem":[["w",49],["w",48]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-16", "fora": 99, "por": "lesao"},
+{"id": 3092, "nome": "Nery Pumpido", "selecao": "Argentina", "jogo": "06-13", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"final","convocados":[
 [3092,"Nery Pumpido",79],

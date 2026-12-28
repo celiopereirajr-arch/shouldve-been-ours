@@ -37,6 +37,10 @@
 "desempates":[
 {"times":["West Germany","Turkey"],"placar":[7,2],"gols":[[7,"West Germany",1372,"Ottmar Walter",0],[12,"West Germany",1377,"Hans Schäfer",0],[21,"Turkey",1325,"Mustafa Ertan",0],[30,"West Germany",1370,"Max Morlock",0],[60,"West Germany",1370,"Max Morlock",0],[62,"West Germany",1373,"Fritz Walter",0],[77,"West Germany",1370,"Max Morlock",0],[79,"West Germany",1377,"Hans Schäfer",0],[82,"Turkey",1332,"Lefter Küçükandonyadis",0]]},
 {"times":["Switzerland","Italy"],"placar":[4,1],"gols":[[14,"Switzerland",1317,"Josef Hügi",0],[48,"Switzerland",1316,"Robert Ballaman",0],[67,"Italy",1237,"Fulvio Nesti",0],[85,"Switzerland",1317,"Josef Hügi",0],[90,"Switzerland",1013,"Jacques Fatton",0]]}],
+"desfalques":[
+{"id": 1220, "nome": "Ferenc Puskás", "selecao": "Hungary", "jogo": "06-20", "fora": 2, "por": "lesao"},
+{"id": 1065, "nome": "Obdulio Varela", "selecao": "Uruguay", "jogo": "06-26", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Austria","chegou":"third-place match","convocados":[
 [1090,"Kurt Schmied",81],
