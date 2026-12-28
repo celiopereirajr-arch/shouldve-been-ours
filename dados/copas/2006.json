@@ -80,6 +80,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 5829, "nome": "Lucho González", "selecao": "Argentina", "jogo": "06-16", "fora": 2, "por": "lesao"},
 {"id": 4912, "nome": "Michael Owen", "selecao": "England", "jogo": "06-20", "fora": 99, "por": "lesao"},
 {"id": 5931, "nome": "Wayne Rooney", "selecao": "England", "jogo": "antes", "fora": 1, "por": "lesao"},
 {"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-22", "fora": 99, "por": "lesao"},

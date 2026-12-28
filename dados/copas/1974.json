@@ -51,6 +51,9 @@
 {"data":"07-07","fase":"F","times":["Netherlands","West Germany"],"placar":[1,2],"cartoes":[4,0,0],"advertidos":[[2464,0],[2621,0],[2631,0],[2632,0]],"gols":[[2,"Netherlands",2631,"Johan Neeskens",1],[25,"West Germany",2712,"Paul Breitner",1],[43,"West Germany",2466,"Gerd Müller",0]],"vem":[["g",4,1],["g",5,1]]}
 ],
 "desempates":[],
+"desfalques":[
+{"id": 2717, "nome": "Jupp Heynckes", "selecao": "West Germany", "jogo": "06-18", "fora": 99, "por": "lesao"}
+],
 "selecoes":[
 {"nome":"Argentina","chegou":"second group stage","convocados":[
 [2472,"Daniel Carnevali",83],

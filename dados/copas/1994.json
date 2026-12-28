@@ -66,6 +66,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 4438, "nome": "Stefan Effenberg", "selecao": "Germany", "jogo": "06-27", "fora": 99, "por": "suspensao"},
 {"id": 3295, "nome": "Franco Baresi", "selecao": "Italy", "jogo": "06-23", "fora": 4, "por": "lesao"},
 {"id": 3959, "nome": "Ricardo Rocha", "selecao": "Brazil", "jogo": "06-20", "fora": 99, "por": "lesao"},
 {"id": 4262, "nome": "Tab Ramos", "selecao": "United States", "jogo": "07-04", "fora": 99, "por": "lesao"},

@@ -80,6 +80,11 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 6915, "nome": "Thomas Vermaelen", "selecao": "Belgium", "jogo": "06-22", "fora": 3, "por": "lesao"},
+{"id": 6916, "nome": "Vincent Kompany", "selecao": "Belgium", "jogo": "06-22", "fora": 1, "por": "lesao"},
+{"id": 6932, "nome": "Anthony Vanden Borre", "selecao": "Belgium", "jogo": "06-26", "fora": 99, "por": "lesao"},
+{"id": 6504, "nome": "Kevin-Prince Boateng", "selecao": "Ghana", "jogo": "06-21", "fora": 99, "por": "suspensao"},
+{"id": 5975, "nome": "Sulley Muntari", "selecao": "Ghana", "jogo": "06-21", "fora": 99, "por": "suspensao"},
 {"id": 6964, "nome": "Neymar", "selecao": "Brazil", "jogo": "07-04", "fora": 99, "por": "lesao"},
 {"id": 6840, "nome": "Jozy Altidore", "selecao": "United States", "jogo": "06-16", "fora": 99, "por": "lesao"},
 {"id": 6358, "nome": "Ángel Di María", "selecao": "Argentina", "jogo": "07-05", "fora": 99, "por": "lesao"},

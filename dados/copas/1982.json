@@ -70,6 +70,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 3095, "nome": "Jorge Valdano", "selecao": "Argentina", "jogo": "06-18", "fora": 99, "por": "lesao"},
 {"id": 2901, "nome": "Giancarlo Antognoni", "selecao": "Italy", "jogo": "07-08", "fora": 99, "por": "lesao"},
 {"id": 2830, "nome": "Patrick Battiston", "selecao": "France", "jogo": "07-08", "fora": 99, "por": "lesao"}
 ],

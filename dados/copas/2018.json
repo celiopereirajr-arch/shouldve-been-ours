@@ -80,6 +80,8 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 7455, "nome": "Nikola Kalinić", "selecao": "Croatia", "jogo": "06-16", "fora": 99, "por": "suspensao"},
+{"id": 7515, "nome": "Dele Alli", "selecao": "England", "jogo": "06-18", "fora": 2, "por": "lesao"},
 {"id": 6852, "nome": "Edinson Cavani", "selecao": "Uruguay", "jogo": "06-30", "fora": 99, "por": "lesao"},
 {"id": 7006, "nome": "James Rodríguez", "selecao": "Colombia", "jogo": "06-28", "fora": 99, "por": "lesao"},
 {"id": 7487, "nome": "Mohamed Salah", "selecao": "Egypt", "jogo": "antes", "fora": 1, "por": "lesao"},

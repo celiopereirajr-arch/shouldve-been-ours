@@ -44,6 +44,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 1865, "nome": "Alfredo Di Stéfano", "selecao": "Spain", "jogo": "antes", "fora": 99, "por": "lesao"},
 {"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "06-02", "fora": 99, "por": "lesao"}
 ],
 "selecoes":[

@@ -80,6 +80,9 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 5257, "nome": "Walter Samuel", "selecao": "Argentina", "jogo": "06-17", "fora": 3, "por": "lesao"},
+{"id": 6136, "nome": "Deco", "selecao": "Portugal", "jogo": "06-15", "fora": 2, "por": "lesao"},
+{"id": 6473, "nome": "Nicolas Anelka", "selecao": "France", "jogo": "06-17", "fora": 99, "por": "suspensao"},
 {"id": 6079, "nome": "Arjen Robben", "selecao": "Netherlands", "jogo": "antes", "fora": 2, "por": "lesao"},
 {"id": 6381, "nome": "Elano", "selecao": "Brazil", "jogo": "06-20", "fora": 99, "por": "lesao"},
 {"id": 4984, "nome": "Gianluigi Buffon", "selecao": "Italy", "jogo": "06-14", "fora": 99, "por": "lesao"},

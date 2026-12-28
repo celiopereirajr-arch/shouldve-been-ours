@@ -66,6 +66,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 2786, "nome": "Daniel Passarella", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao"},
 {"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-06", "fora": 99, "por": "lesao"}
 ],
 "selecoes":[

@@ -66,6 +66,8 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 3681, "nome": "Carlo Ancelotti", "selecao": "Italy", "jogo": "06-09", "fora": 3, "por": "lesao"},
+{"id": 3622, "nome": "John Barnes", "selecao": "England", "jogo": "07-01", "fora": 99, "por": "lesao"},
 {"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-16", "fora": 99, "por": "lesao"},
 {"id": 3092, "nome": "Nery Pumpido", "selecao": "Argentina", "jogo": "06-13", "fora": 99, "por": "lesao"}
 ],
