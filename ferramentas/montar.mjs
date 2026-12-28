@@ -73,7 +73,7 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('ESTR',Object.fromEntries(pares('auge',pl).map(i=>[i,J.get(i).auge])))+cj('TB',Object.fromEntries(pares('tambem').map(i=>{const p=J.get(i);return[i,p.tambem.map(s=>L[s]).join('')]})))+cj('SBP',pl.map(letra).join(''))+cj('SBX',ex.map(letra).join(''))
   +cj('ALAS',pares('ala'))+cj('PONT',ids.filter(i=>{const p=J.get(i);return p.linha==='M'&&(p.posicao==='PE'||p.posicao==='PD')}))
   +cj('PENS',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis/${n}.webp`).toString('base64')])))
-  +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
+  +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
   +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);
 if(dados.includes('</script'))throw new Error('texto proibido nos dados');
 if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados escritos em',process.argv[2]);process.exit(0)}
