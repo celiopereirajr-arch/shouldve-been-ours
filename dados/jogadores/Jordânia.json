@@ -10,7 +10,7 @@
 {"id":9212,"nome":"Mohammad Abu Zrayq","nasc":1997,"linha":"A","posicao":"PD"},
 {"id":9213,"nome":"Noor Al-Rawabdeh","nasc":1997,"linha":"M","posicao":"MC"},
 {"id":9214,"nome":"Ali Olwan","nasc":2000,"linha":"A","posicao":"CA"},
-{"id":9215,"nome":"Musa Al-Taamari","nasc":1997,"linha":"A","posicao":"PD","notas":{"2022":70}},
+{"id":9215,"nome":"Musa Al-Taamari","nasc":1997,"linha":"A","posicao":"PD","tambem":["MO","ME","CA"],"notas":{"2022":70}},
 {"id":9216,"nome":"Odeh Al-Fakhouri","nasc":2005,"linha":"A","posicao":"CA"},
 {"id":9217,"nome":"Nour Bani Attiah","nasc":1993,"linha":"G"},
 {"id":9218,"nome":"Mahmoud Al-Mardi","nasc":1993,"linha":"A","posicao":"PE"},

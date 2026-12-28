@@ -35,6 +35,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 |---|---|
 | `linha` | `G` goleiro, `D` defesa, `M` meio, `A` ataque |
 | `posicao` | A de origem: `ZAG` `LE` `LD` · `VOL` `MC` `MO` `ME` `MD` · `PE` `PD` `SA` `CA`. Pode faltar. |
+| `tambem` | Outras funções em que jogou a sério, como `["LD"]`. Rende quase como na de origem |
 | `ala` | `true` se foi ala de verdade na carreira |
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |

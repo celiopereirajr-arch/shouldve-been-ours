@@ -50,7 +50,7 @@
 {"id":3735,"nome":"Jimmy Quinn","nasc":1959,"linha":"A","notas":{"1998":64}},
 {"id":3736,"nome":"Ian Stewart","nasc":1961,"linha":"A"},
 {"id":3737,"nome":"Philip Hughes","nasc":1964,"linha":"G"},
-{"id":3738,"nome":"Nigel Worthington","nasc":1961,"linha":"D","posicao":"LE","notas":{"1998":65,"2002":59}},
+{"id":3738,"nome":"Nigel Worthington","nasc":1961,"linha":"D","posicao":"LE","tambem":["VOL","ME"],"notas":{"1998":65,"2002":59}},
 {"id":3739,"nome":"Paul Ramsey","nasc":1962,"linha":"M","notas":{"1998":65,"2002":59}},
 {"id":3740,"nome":"Colin Clarke","nasc":1962,"linha":"A","posicao":"CA"},
 {"id":3741,"nome":"Bernard McNally","nasc":1963,"linha":"M","notas":{"1998":64,"2002":58}},
