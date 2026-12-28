@@ -104,7 +104,7 @@
 {"id":1430,"nome":"Zagallo","nasc":1931,"linha":"A","posicao":"PE","auge":88},
 {"id":1431,"nome":"Oreco","nasc":1932,"linha":"M"},
 {"id":1432,"nome":"Zózimo","nasc":1932,"linha":"M","auge":87},
-{"id":1433,"nome":"Pelé","nasc":1940,"linha":"A","posicao":"SA","tambem":["MO","CA"],"auge":98},
+{"id":1433,"nome":"Pelé","nasc":1940,"linha":"A","posicao":"SA","tambem":["MO","CA"],"auge":99},
 {"id":1434,"nome":"Garrincha","nasc":1933,"linha":"A","posicao":"PD","auge":95,"indisponivel":1972},
 {"id":1435,"nome":"Moacir","nasc":1936,"linha":"M","posicao":"MO","auge":83},
 {"id":1436,"nome":"De Sordi","nasc":1931,"linha":"D","posicao":"LD","auge":85},
