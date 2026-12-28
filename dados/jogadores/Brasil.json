@@ -204,7 +204,7 @@
 {"id":3535,"nome":"Edivaldo","nasc":1962,"linha":"A","posicao":"PE"},
 {"id":3536,"nome":"Paulo Vítor","nasc":1957,"linha":"G"},
 {"id":3537,"nome":"Josimar","nasc":1961,"linha":"D","posicao":"LD","ala":true,"auge":84},
-{"id":3538,"nome":"Júlio César","nasc":1963,"linha":"D","posicao":"ZAG","auge":88,"notas":{"1998":88,"2002":82}},
+{"id":3538,"nome":"Júlio César","nasc":1963,"linha":"D","posicao":"ZAG","auge":88,"notas":{"1998":84,"2002":78}},
 {"id":3539,"nome":"Alemão","nasc":1961,"linha":"M","posicao":"MC","auge":86},
 {"id":3540,"nome":"Mauro Galvão","nasc":1961,"linha":"D","posicao":"ZAG","auge":86,"notas":{"1978":81,"1998":79,"2002":73}},
 {"id":3541,"nome":"Branco","nasc":1964,"linha":"D","posicao":"LE","ala":true,"auge":87,"notas":{"1998":78,"2002":72}},

@@ -166,7 +166,7 @@
 {"id":3514,"nome":"Carlos Tapia","nasc":1962,"linha":"M"},
 {"id":3515,"nome":"Marcelo Trobbiani","nasc":1955,"linha":"M"},
 {"id":3516,"nome":"Héctor Zelada","nasc":1957,"linha":"G"},
-{"id":3901,"nome":"Abel Balbo","nasc":1966,"linha":"A","posicao":"CA","notas":{"2002":81}},
+{"id":3901,"nome":"Abel Balbo","nasc":1966,"linha":"A","posicao":"CA","notas":{"2002":79}},
 {"id":3902,"nome":"José Basualdo","nasc":1963,"linha":"M","posicao":"MD","notas":{"1998":73,"2002":67}},
 {"id":3903,"nome":"Edgardo Bauza","nasc":1958,"linha":"D","posicao":"ZAG"},
 {"id":3904,"nome":"Claudio Caniggia","nasc":1967,"linha":"A","posicao":"PD","auge":89,"notas":{"1998":86,"2006":68}},

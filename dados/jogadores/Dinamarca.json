@@ -23,7 +23,7 @@
 {"id":3608,"nome":"Jan Bartram","nasc":1962,"linha":"M"},
 {"id":3609,"nome":"Henrik Andersen","nasc":1965,"linha":"D","posicao":"LE","notas":{"1990":84,"1994":84,"1998":76,"2002":69}},
 {"id":3610,"nome":"Lars Høgh","nasc":1959,"linha":"G","notas":{"1998":77}},
-{"id":4873,"nome":"Peter Schmeichel","nasc":1963,"linha":"G","auge":93,"notas":{"2002":86}},
+{"id":4873,"nome":"Peter Schmeichel","nasc":1963,"linha":"G","auge":93,"notas":{"2002":83}},
 {"id":4874,"nome":"Michael Schjønberg","nasc":1967,"linha":"D","posicao":"ZAG"},
 {"id":4875,"nome":"Marc Rieper","nasc":1968,"linha":"D","posicao":"ZAG","notas":{"2002":66}},
 {"id":4876,"nome":"Jes Høgh","nasc":1966,"linha":"D","posicao":"ZAG","notas":{"2002":75}},
