@@ -126,6 +126,9 @@
  "trocas": 2,
  "cansaco": 20,
  "gols": 1.42,
+ "avisos": 1.62,
+ "expulsoes": 0.000,
+ "diretas": 0.000,
  "esquema": "4-3-3",
  "abre": [
   "4-4-2 quadrado",
@@ -144,6 +147,9 @@
  "trocas": 2,
  "cansaco": 20,
  "gols": 1.28,
+ "avisos": 2.29,
+ "expulsoes": 0.132,
+ "diretas": 0.132,
  "esquema": "4-3-3",
  "nota": "Taça nova, e a segunda fase passa a ser em grupos.",
  "tatica": "Na Holanda ninguém guarda lugar: se o lateral sobe, outro cobre. E a pressão começa no campo do adversário."
@@ -156,6 +162,9 @@
  "trocas": 2,
  "cansaco": 20,
  "gols": 1.28,
+ "avisos": 1.21,
+ "expulsoes": 0.079,
+ "diretas": 0.079,
  "esquema": "4-3-3",
  "nota": "Papel picado a cair das bancadas.",
  "tatica": "No Brasil fala-se em overlapping e ponto futuro: o lateral passa por fora, e a bola vai para onde ele vai estar."
@@ -168,6 +177,9 @@
  "trocas": 2,
  "cansaco": 24,
  "gols": 1.28,
+ "avisos": 1.90,
+ "expulsoes": 0.096,
+ "diretas": 0.096,
  "esquema": "4-3-3",
  "nota": "Agora são 24 seleções.",
  "tatica": "O Brasil joga sem ponta-direita. O lado fica vazio, e quem quiser aparece."
@@ -180,6 +192,9 @@
  "trocas": 2,
  "cansaco": 24,
  "gols": 1.28,
+ "avisos": 2.65,
+ "expulsoes": 0.154,
+ "diretas": 0.077,
  "esquema": "4-4-2",
  "abre": [
   "3-5-2 com meias"
@@ -195,6 +210,9 @@
  "trocas": 2,
  "cansaco": 24,
  "gols": 1.28,
+ "avisos": 3.25,
+ "expulsoes": 0.308,
+ "diretas": 0.192,
  "esquema": "4-4-2",
  "nota": "O Muro de Berlim caiu há poucos meses.",
  "tatica": "Há times com três zagueiros e um líbero: dois marcam, um fica na sobra."
@@ -207,6 +225,9 @@
  "trocas": 3,
  "cansaco": 27,
  "gols": 1.28,
+ "avisos": 4.38,
+ "expulsoes": 0.288,
+ "diretas": 0.154,
  "esquema": "4-4-2",
  "nota": "A vitória passa a valer 3 pontos. Prepara o time para o calor.",
  "curiosidade": "Os nomes aparecem nas costas das camisas, e os árbitros deixam de vestir só preto.",
@@ -220,6 +241,9 @@
  "trocas": 3,
  "cansaco": 27,
  "gols": 1.28,
+ "avisos": 3.97,
+ "expulsoes": 0.344,
+ "diretas": 0.281,
  "esquema": "4-4-2",
  "abre": [
   "4-2-3-1"
@@ -235,6 +259,9 @@
  "trocas": 3,
  "cansaco": 27,
  "gols": 1.28,
+ "avisos": 4.16,
+ "expulsoes": 0.266,
+ "diretas": 0.172,
  "esquema": "4-4-2",
  "nota": "A primeira na Ásia e a primeira com dois anfitriões.",
  "tatica": "O Brasil junta um terceiro zagueiro para soltar os laterais, que passam a alas."
@@ -247,6 +274,9 @@
  "trocas": 3,
  "cansaco": 27,
  "gols": 1.28,
+ "avisos": 5.09,
+ "expulsoes": 0.438,
+ "diretas": 0.141,
  "esquema": "4-4-2",
  "nota": "O gol de ouro acabou: a prorrogação joga-se até ao fim.",
  "tatica": "Muitos times já deixam um só atacante na frente e enchem o meio."
@@ -259,6 +289,9 @@
  "trocas": 3,
  "cansaco": 30,
  "gols": 1.28,
+ "avisos": 3.97,
+ "expulsoes": 0.266,
+ "diretas": 0.141,
  "esquema": "4-3-3",
  "nota": "A primeira em África. Vai haver vuvuzelas.",
  "tatica": "O 4-2-3-1 deixou de ser novidade e virou o esquema da moda."
@@ -271,6 +304,9 @@
  "trocas": 3,
  "cansaco": 30,
  "gols": 1.28,
+ "avisos": 2.88,
+ "expulsoes": 0.156,
+ "diretas": 0.109,
  "esquema": "4-3-3",
  "nota": "A bola que entra já é confirmada por tecnologia.",
  "tatica": "Os três zagueiros, que pareciam coisa do passado, estão de volta."
@@ -283,6 +319,9 @@
  "trocas": 3,
  "cansaco": 30,
  "gols": 1.28,
+ "avisos": 3.45,
+ "expulsoes": 0.062,
+ "diretas": 0.031,
  "esquema": "4-3-3",
  "nota": "Estreia o árbitro de vídeo. Há uma troca extra na prorrogação.",
  "tatica": "Escanteios e faltas são ensaiados como jogadas. Bola parada virou arma."
@@ -295,6 +334,9 @@
  "trocas": 5,
  "cansaco": 34,
  "gols": 1.28,
+ "avisos": 3.50,
+ "expulsoes": 0.062,
+ "diretas": 0.016,
  "esquema": "4-3-3",
  "nota": "Uma Copa em novembro, com cinco trocas por jogo.",
  "tatica": "Os times defendem mais juntos, com poucos metros entre o primeiro e o último homem."
@@ -307,6 +349,9 @@
  "trocas": 5,
  "cansaco": 34,
  "gols": 1.28,
+ "avisos": 2.73,
+ "expulsoes": 0.154,
+ "diretas": 0.077,
  "esquema": "4-3-3",
  "nota": "São 48 seleções e três países. Há uma fase nova, os 16 avos de final.",
  "tatica": "Há uma pausa para água a meio de cada tempo. Para os treinadores, é mais uma palestra."
