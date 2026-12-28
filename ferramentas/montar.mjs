@@ -49,7 +49,9 @@ for(const f of fs.readdirSync(R+'dados/copas').filter(f=>f.endsWith('.json')).so
   const gols=(l,a,b,o)=>l.map(([m,q,i,n,k])=>{if(q!==a&&q!==b)mal(`copas/${f}: gol de ${n} numa seleção que não joga (${o})`);if(!J.has(i))mal(`copas/${f}: gol do id ${i}, que não existe`);return[m,q===a?0:1,i,k]});
   const jogos=c.jogos.map(g=>{const[a,b]=g.times,o=`${a} x ${b}`,r=[g.data,g.grupo??-1,[t(a,o),t(b,o)],g.placar,g.prorrogacao||0,g.penaltis||0,gols(g.gols,a,b,o),g.vem.map(q=>q[0]==='t'?['t',t(q[1],o)]:q),g.fase||''];
     if(g.repeticao)r.push(...g.repeticao.map((x,i)=>i===2&&Array.isArray(x)?gols(x,a,b,o):x));return r});
-  COPAS.push([c.ano,c.sedes.map(s=>t(s,'sede')),t(c.campeao,'campeão'),c.selecoes.map(s=>[s.nome,s.convocados.map(([i,,v])=>i+'.'+v).join(','),s.chegou]),c.grupos.map(g=>[g.fase,g.nome,g.times.map(x=>t(x,g.nome)),g.passam]),jogos,c.desempates.map(d=>[t(d.times[0],'desempate'),t(d.times[1],'desempate'),...d.placar,d.prorrogacao||0,gols(d.gols,...d.times,'desempate')])])}
+  COPAS.push([c.ano,c.sedes.map(s=>t(s,'sede')),t(c.campeao,'campeão'),c.selecoes.map(s=>[s.nome,s.convocados.map(([i,,v])=>i+'.'+v).join(','),s.chegou]),c.grupos.map(g=>[g.fase,g.nome,g.times.map(x=>t(x,g.nome)),g.passam]),jogos,c.desempates.map(d=>[t(d.times[0],'desempate'),t(d.times[1],'desempate'),...d.placar,d.prorrogacao||0,gols(d.gols,...d.times,'desempate')])]);
+  // cartões reais de cada jogo: [amarelos, expulsões por segundo amarelo, expulsões diretas]
+  if(c.jogos.some(g=>g.cartoes)){if(!c.jogos.every(g=>g.cartoes?.length===3&&g.cartoes.every(n=>n>=0)))mal(`copas/${f}: ou todos os jogos têm cartoes [amarelos, segundos amarelos, diretas], ou nenhum tem`);COPAS.at(-1).push(c.jogos.map(g=>g.cartoes))}}
 
 // ---------- esquemas
 const E=le('esquemas.json'),ESQ={},APT={},cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a função "${s}", que não existe`);return L[s]}).join('');
