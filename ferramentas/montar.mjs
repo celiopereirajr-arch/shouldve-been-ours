@@ -51,7 +51,9 @@ for(const f of fs.readdirSync(R+'dados/copas').filter(f=>f.endsWith('.json')).so
     if(g.repeticao)r.push(...g.repeticao.map((x,i)=>i===2&&Array.isArray(x)?gols(x,a,b,o):x));return r});
   COPAS.push([c.ano,c.sedes.map(s=>t(s,'sede')),t(c.campeao,'campeão'),c.selecoes.map(s=>[s.nome,s.convocados.map(([i,,v])=>i+'.'+v).join(','),s.chegou]),c.grupos.map(g=>[g.fase,g.nome,g.times.map(x=>t(x,g.nome)),g.passam]),jogos,c.desempates.map(d=>[t(d.times[0],'desempate'),t(d.times[1],'desempate'),...d.placar,d.prorrogacao||0,gols(d.gols,...d.times,'desempate')])]);
   // cartões reais de cada jogo: [amarelos, expulsões por segundo amarelo, expulsões diretas]
-  if(c.jogos.some(g=>g.cartoes)){if(!c.jogos.every(g=>g.cartoes?.length===3&&g.cartoes.every(n=>n>=0)))mal(`copas/${f}: ou todos os jogos têm cartoes [amarelos, segundos amarelos, diretas], ou nenhum tem`);COPAS.at(-1).push(c.jogos.map(g=>g.cartoes))}}
+  if(c.jogos.some(g=>g.cartoes)){if(!c.jogos.every(g=>g.cartoes?.length===3&&g.cartoes.every(n=>n>=0)))mal(`copas/${f}: ou todos os jogos têm cartoes [amarelos, segundos amarelos, diretas], ou nenhum tem`);COPAS.at(-1)[7]=c.jogos.map(g=>g.cartoes)}
+  // quem levou cartão em cada jogo: [id, 0 amarelo, 1 expulso, 2 expulso com dois jogos de suspensão]
+  if(c.jogos.some(g=>g.advertidos)){const q=COPAS.at(-1);q[7]??=0;q[8]=c.jogos.map((g,j)=>(g.advertidos||[]).map(([i,k])=>{if(!c.selecoes.some(s=>g.times.includes(s.nome)&&s.convocados.some(v=>v[0]===i)))mal(`copas/${f}: o id ${i} levou cartão no jogo ${j+1} sem ser de nenhuma das seleções`);return[i,k]}))}}
 
 // ---------- esquemas
 const E=le('esquemas.json'),ESQ={},APT={},cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a função "${s}", que não existe`);return L[s]}).join('');
