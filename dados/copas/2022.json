@@ -80,7 +80,7 @@
 ],
 "desempates":[],
 "desfalques":[
-{"id": 7986, "nome": "André Onana", "selecao": "Cameroon", "jogo": "11-24", "fora": 99, "por": "suspensao"},
+{"id": 7986, "nome": "André Onana", "selecao": "Cameroon", "jogo": "11-24", "fora": 99, "por": "afastado"},
 {"id": 6964, "nome": "Neymar", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao"},
 {"id": 7418, "nome": "Danilo", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao"},
 {"id": 7958, "nome": "Alex Telles", "selecao": "Brazil", "jogo": "12-02", "fora": 99, "por": "lesao"},
