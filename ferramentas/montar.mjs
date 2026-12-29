@@ -117,6 +117,6 @@ const ver=f=>/VERSAO=['"]([^'"]+)/.exec(fs.readFileSync(R+'fonte/'+f,'utf8'))?.[
 fs.rmSync(O,{recursive:true,force:true});fs.cpSync(R+'fonte/estatico',O,{recursive:true});
 const nome=`dados.${sha(dados)}.js`,html=fs.readFileSync(R+'fonte/modelo.html','utf8').replaceAll('%DADOS%',nome);
 if(!html.includes(nome))throw new Error('fonte/modelo.html não tem %DADOS%');
-fs.writeFileSync(O+nome,dados);fs.writeFileSync(O+'index.html',html);
+fs.writeFileSync(O+nome,dados);fs.writeFileSync(O+'versao.json',j({v:ver('index.html')}));fs.writeFileSync(O+'index.html',html);
 fs.writeFileSync(O+'sw.js',fs.readFileSync(R+'fonte/estatico/sw.js','utf8').replaceAll('%DADOS%',nome).replaceAll('%V%',sha(html)));
 console.log(`Pronto: ${pl.length} jogadores de Copa, ${ex.length} extras, ${COPAS.length} Copas, ${Object.keys(ESQ).length} esquemas. ${nome}`);
