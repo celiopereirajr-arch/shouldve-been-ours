@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "PK：{1}。",
  "Ajeita a bola, toma distância e corre": "ボールを置き、助走をとって走り込む",
  "O goleiro defende!": "キーパーが止めた！",
+ "{n1} defende!": "{n1}が止めた！",
+ "Cobrança de {n1}, {2}": "キッカー：{n1}、{2}",
  "Para fora!": "外れた！",
  "Gol!": "ゴール！",
  "Cobranças": "キッカー",

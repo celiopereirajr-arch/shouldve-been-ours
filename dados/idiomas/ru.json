@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Пенальти: {1}.",
  "Ajeita a bola, toma distância e corre": "Ставит мяч, отходит и разбегается",
  "O goleiro defende!": "Вратарь отбивает!",
+ "{n1} defende!": "{n1} отбивает!",
+ "Cobrança de {n1}, {2}": "Бил {n1}, {2}",
  "Para fora!": "Мимо!",
  "Gol!": "Гол!",
  "Cobranças": "Серия пенальти",

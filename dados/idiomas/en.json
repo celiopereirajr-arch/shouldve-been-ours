@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Penalty: {1}.",
  "Ajeita a bola, toma distância e corre": "Places the ball, steps back and runs up",
  "O goleiro defende!": "The keeper saves!",
+ "{n1} defende!": "{n1} saves!",
+ "Cobrança de {n1}, {2}": "Penalty taken by {n1}, {2}",
  "Para fora!": "Wide!",
  "Gol!": "Goal!",
  "Cobranças": "Spot kicks",

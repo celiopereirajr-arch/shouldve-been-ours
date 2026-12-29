@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Rzut karny: {1}.",
  "Ajeita a bola, toma distância e corre": "Ustawia piłkę, bierze rozbieg i biegnie",
  "O goleiro defende!": "Bramkarz broni!",
+ "{n1} defende!": "{n1} broni!",
+ "Cobrança de {n1}, {2}": "Strzelał {n1}, {2}",
  "Para fora!": "Obok!",
  "Gol!": "Gol!",
  "Cobranças": "Seria karnych",

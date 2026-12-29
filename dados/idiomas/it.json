@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Rigore: {1}.",
  "Ajeita a bola, toma distância e corre": "Sistema il pallone, prende la rincorsa e parte",
  "O goleiro defende!": "Il portiere para!",
+ "{n1} defende!": "{n1} para!",
+ "Cobrança de {n1}, {2}": "Rigore calciato da {n1}, {2}",
  "Para fora!": "Fuori!",
  "Gol!": "Gol!",
  "Cobranças": "Tiri dal dischetto",

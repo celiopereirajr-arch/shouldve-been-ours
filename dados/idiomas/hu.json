@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Tizenegyes: {1}.",
  "Ajeita a bola, toma distância e corre": "Leteszi a labdát, hátralép és nekifut",
  "O goleiro defende!": "A kapus véd!",
+ "{n1} defende!": "{n1} véd!",
+ "Cobrança de {n1}, {2}": "Lövő: {n1}, {2}",
  "Para fora!": "Mellé!",
  "Gol!": "Gól!",
  "Cobranças": "Rúgások",

@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Penalty: {1}.",
  "Ajeita a bola, toma distância e corre": "Așază mingea, își ia elan și aleargă",
  "O goleiro defende!": "Portarul apără!",
+ "{n1} defende!": "{n1} apără!",
+ "Cobrança de {n1}, {2}": "A executat {n1}, {2}",
  "Para fora!": "Pe lângă!",
  "Gol!": "Gol!",
  "Cobranças": "Lovituri",

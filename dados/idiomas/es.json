@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Penalti: {1}.",
  "Ajeita a bola, toma distância e corre": "Coloca el balón, toma distancia y corre",
  "O goleiro defende!": "¡Para el portero!",
+ "{n1} defende!": "¡Para {n1}!",
+ "Cobrança de {n1}, {2}": "Lanzó {n1}, {2}",
  "Para fora!": "¡Fuera!",
  "Gol!": "¡Gol!",
  "Cobranças": "Lanzamientos",

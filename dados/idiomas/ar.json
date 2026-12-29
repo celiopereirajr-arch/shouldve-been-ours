@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "ركلة جزاء: {1}.",
  "Ajeita a bola, toma distância e corre": "يضع الكرة ويتراجع ثم ينطلق",
  "O goleiro defende!": "الحارس يتصدى!",
+ "{n1} defende!": "{n1} يتصدى!",
+ "Cobrança de {n1}, {2}": "سدد الركلة: {n1}، {2}",
  "Para fora!": "خارج المرمى!",
  "Gol!": "هدف!",
  "Cobranças": "الركلات",

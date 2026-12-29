@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "点球：{1}。",
  "Ajeita a bola, toma distância e corre": "摆好球，后退，助跑",
  "O goleiro defende!": "门将扑出！",
+ "{n1} defende!": "{n1}扑出！",
+ "Cobrança de {n1}, {2}": "主罚：{n1}，{2}",
  "Para fora!": "踢偏了！",
  "Gol!": "进球！",
  "Cobranças": "主罚情况",

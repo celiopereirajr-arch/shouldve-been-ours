@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "पेनल्टी: {1}।",
  "Ajeita a bola, toma distância e corre": "गेंद जमाता है, पीछे हटता है और दौड़ता है",
  "O goleiro defende!": "गोलकीपर ने रोक लिया!",
+ "{n1} defende!": "{n1} ने रोक लिया!",
+ "Cobrança de {n1}, {2}": "पेनल्टी ली: {n1}, {2}",
  "Para fora!": "बाहर!",
  "Gol!": "गोल!",
  "Cobranças": "पेनल्टी का हाल",

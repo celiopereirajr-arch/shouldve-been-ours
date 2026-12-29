@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Elfmeter: {1}.",
  "Ajeita a bola, toma distância e corre": "Legt sich den Ball zurecht, nimmt Anlauf",
  "O goleiro defende!": "Der Torwart hält!",
+ "{n1} defende!": "{n1} hält!",
+ "Cobrança de {n1}, {2}": "Schütze: {n1}, {2}",
  "Para fora!": "Vorbei!",
  "Gol!": "Tor!",
  "Cobranças": "Schützen",

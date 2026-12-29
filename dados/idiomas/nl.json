@@ -424,6 +424,8 @@
  "Pênalti para {1}.": "Strafschop: {1}.",
  "Ajeita a bola, toma distância e corre": "Legt de bal goed, neemt afstand en loopt aan",
  "O goleiro defende!": "De keeper stopt hem!",
+ "{n1} defende!": "{n1} stopt hem!",
+ "Cobrança de {n1}, {2}": "Genomen door {n1}, {2}",
  "Para fora!": "Naast!",
  "Gol!": "Goal!",
  "Cobranças": "Reeks",
