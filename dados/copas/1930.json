@@ -12,7 +12,7 @@
 {"data":"07-13","grupo":0,"times":["France","Mexico"],"placar":[4,1],"gols":[[19,"France",105,"Lucien Laurent",0],[40,"France",103,"Marcel Langiller",0],[43,"France",107,"André Maschinot",0],[70,"Mexico",116,"Juan Carreño",0],[87,"France",107,"André Maschinot",0]],"vem":[["t","France"],["t","Mexico"]]},
 {"data":"07-13","grupo":3,"times":["United States","Belgium"],"placar":[3,0],"gols":[[23,"United States",198,"Bart McGhee",0],[45,"United States",194,"Tom Florie",0],[69,"United States",201,"Bert Patenaude",0]],"vem":[["t","United States"],["t","Belgium"]]},
 {"data":"07-14","grupo":1,"times":["Yugoslavia","Brazil"],"placar":[2,1],"gols":[[21,"Yugoslavia",242,"Aleksandar Tirnanić",0],[30,"Yugoslavia",229,"Ivan Bek",0],[62,"Brazil",74,"Preguinho",0]],"vem":[["t","Yugoslavia"],["t","Brazil"]]},
-{"data":"07-14","grupo":2,"times":["Romania","Peru"],"placar":[3,1],"gols":[[1,"Romania",178,"Adalbert Deşu",0],[75,"Peru",171,"Luis Souza Ferreira",0],[79,"Romania",184,"Constantin Stanciu",0],[89,"Romania",180,"Miklós Kovács",0]],"vem":[["t","Romania"],["t","Peru"]]},
+{"data":"07-14","grupo":2,"times":["Romania","Peru"],"placar":[3,1],"advertidos":[[158,1,54]],"gols":[[1,"Romania",178,"Adalbert Deşu",0],[75,"Peru",171,"Luis Souza Ferreira",0],[79,"Romania",184,"Constantin Stanciu",0],[89,"Romania",180,"Miklós Kovács",0]],"vem":[["t","Romania"],["t","Peru"]]},
 {"data":"07-15","grupo":0,"times":["Argentina","France"],"placar":[1,0],"gols":[[81,"Argentina",9,"Luis Monti",0]],"vem":[["t","Argentina"],["t","France"]]},
 {"data":"07-16","grupo":0,"times":["Chile","Mexico"],"placar":[3,0],"gols":[[3,"Chile",96,"Carlos Vidal",0],[52,"Chile",127,"Manuel Rosas",2],[65,"Chile",96,"Carlos Vidal",0]],"vem":[["t","Chile"],["t","Mexico"]]},
 {"data":"07-17","grupo":1,"times":["Yugoslavia","Bolivia"],"placar":[4,0],"gols":[[60,"Yugoslavia",229,"Ivan Bek",0],[65,"Yugoslavia",234,"Blagoje Marjanović",0],[67,"Yugoslavia",229,"Ivan Bek",0],[85,"Yugoslavia",244,"Đorđe Vujadinović",0]],"vem":[["t","Yugoslavia"],["t","Bolivia"]]},
@@ -29,6 +29,7 @@
 {"data":"07-30","fase":"F","times":["Uruguay","Argentina"],"placar":[4,2],"gols":[[12,"Uruguay",213,"Pablo Dorado",0],[20,"Argentina",14,"Carlos Peucelle",0],[37,"Argentina",18,"Guillermo Stábile",0],[57,"Uruguay",212,"Pedro Cea",0],[68,"Uruguay",216,"Santos Iriarte",0],[89,"Uruguay",211,"Héctor Castro",0]],"vem":[["w",16],["w",15]]}
 ],
 "desempates":[],
+"disciplina":{"por_jogo":{"expulsoes":0.056},"por_time":{"expulsoes":0.028},"mais_leal":{"time":"Argentina","jogos":5,"expulsoes":0.0},"mais_duro":{"time":"Peru","jogos":2,"expulsoes":0.5},"times":{"Argentina":[5,null,0],"Belgium":[2,null,0],"Bolivia":[2,null,0],"Brazil":[2,null,0],"Chile":[3,null,0],"France":[3,null,0],"Mexico":[3,null,0],"Paraguay":[2,null,0],"Peru":[2,null,1],"Romania":[2,null,0],"United States":[3,null,0],"Uruguay":[4,null,0],"Yugoslavia":[3,null,0]}},
 "selecoes":[
 {"nome":"Argentina","chegou":"final","convocados":[
 [0,"Ángel Bossio",84],

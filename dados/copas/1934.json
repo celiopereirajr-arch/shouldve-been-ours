@@ -14,7 +14,7 @@
 {"data":"05-27","fase":"R","times":["Spain","Brazil"],"placar":[3,1],"gols":[[18,"Spain",492,"José Iraragorri",1],[25,"Spain",492,"José Iraragorri",0],[29,"Spain",494,"Isidro Lángara",0],[55,"Brazil",311,"Leônidas",0]],"vem":[["t","Spain"],["t","Brazil"]]},
 {"data":"05-27","fase":"R","times":["Sweden","Argentina"],"placar":[3,2],"gols":[[4,"Argentina",247,"Ernesto Belis",0],[9,"Sweden",520,"Sven Jonasson",0],[48,"Argentina",251,"Alberto Galateo",0],[67,"Sweden",520,"Sven Jonasson",0],[79,"Sweden",522,"Knut Kroon",0]],"vem":[["t","Sweden"],["t","Argentina"]]},
 {"data":"05-27","fase":"R","times":["Switzerland","Netherlands"],"placar":[3,2],"gols":[[7,"Switzerland",543,"Leopold Kielholz",0],[29,"Netherlands",453,"Kick Smit",0],[43,"Switzerland",543,"Leopold Kielholz",0],[66,"Switzerland",529,"André Abegglen",0],[69,"Netherlands",460,"Leen Vente",0]],"vem":[["t","Switzerland"],["t","Netherlands"]]},
-{"data":"05-31","fase":"Q","times":["Austria","Hungary"],"placar":[2,1],"gols":[[8,"Austria",269,"Johann Horvath",0],[51,"Austria",284,"Karl Zischek",0],[60,"Hungary",410,"György Sárosi",1]],"vem":[["w",0],["w",3]]},
+{"data":"05-31","fase":"Q","times":["Austria","Hungary"],"placar":[2,1],"advertidos":[[407,1,63]],"gols":[[8,"Austria",269,"Johann Horvath",0],[51,"Austria",284,"Karl Zischek",0],[60,"Hungary",410,"György Sárosi",1]],"vem":[["w",0],["w",3]]},
 {"data":"05-31","fase":"Q","times":["Czechoslovakia","Switzerland"],"placar":[3,2],"gols":[[18,"Switzerland",543,"Leopold Kielholz",0],[24,"Czechoslovakia",339,"František Svoboda",0],[49,"Czechoslovakia",336,"Jiří Sobotka",0],[78,"Switzerland",542,"Willy Jäggi",0],[82,"Czechoslovakia",330,"Oldřich Nejedlý",0]],"vem":[["w",1],["w",7]]},
 {"data":"05-31","fase":"Q","times":["Germany","Sweden"],"placar":[2,1],"gols":[[60,"Germany",387,"Karl Hohmann",0],[63,"Germany",387,"Karl Hohmann",0],[82,"Sweden",513,"Gösta Dunker",0]],"vem":[["w",2],["w",6]]},
 {"data":"05-31","fase":"Q","times":["Italy","Spain"],"placar":[1,0],"gols":[[11,"Italy",435,"Giuseppe Meazza",0]],"vem":[["w",4],["w",5]],"repeticao":[[1,1],"06-01",[[30,"Spain",501,"Luis Regueiro",0],[44,"Italy",430,"Giovanni Ferrari",0]]]},
@@ -24,6 +24,7 @@
 {"data":"06-10","fase":"F","times":["Italy","Czechoslovakia"],"placar":[2,1],"prorrogacao":1,"gols":[[71,"Czechoslovakia",333,"Antonín Puč",0],[81,"Italy",437,"Raimundo Orsi",0],[95,"Italy",440,"Angelo Schiavio",0]],"vem":[["w",13],["w",12]]}
 ],
 "desempates":[],
+"disciplina":{"por_jogo":{"expulsoes":0.062},"por_time":{"expulsoes":0.031},"mais_leal":{"time":"Austria","jogos":4,"expulsoes":0.0},"mais_duro":{"time":"Hungary","jogos":2,"expulsoes":0.5},"times":{"Argentina":[1,null,0],"Austria":[4,null,0],"Belgium":[1,null,0],"Brazil":[1,null,0],"Czechoslovakia":[4,null,0],"Egypt":[1,null,0],"France":[1,null,0],"Germany":[4,null,0],"Hungary":[2,null,1],"Italy":[4,null,0],"Netherlands":[1,null,0],"Romania":[1,null,0],"Spain":[2,null,0],"Sweden":[2,null,0],"Switzerland":[2,null,0],"United States":[1,null,0]}},
 "selecoes":[
 {"nome":"Argentina","chegou":"round of 16","convocados":[
 [245,"Ernesto Albarracín",77],

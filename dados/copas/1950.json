@@ -34,6 +34,7 @@
 {"data":"07-16","grupo":4,"times":["Uruguay","Brazil"],"placar":[2,1],"gols":[[47,"Brazil",845,"Friaça",0],[66,"Uruguay",1063,"Juan Alberto Schiaffino",0],[79,"Uruguay",1049,"Alcides Ghiggia",0]],"vem":[["g",3,1],["g",0,1]]}
 ],
 "desempates":[],
+"disciplina":{"por_jogo":{"expulsoes":0.0},"por_time":{"expulsoes":0.0},"mais_leal":{"time":"Brazil","jogos":6,"expulsoes":0.0},"mais_duro":null,"times":{"Bolivia":[1,null,0],"Brazil":[6,null,0],"Chile":[3,null,0],"England":[3,null,0],"Italy":[2,null,0],"Mexico":[3,null,0],"Paraguay":[2,null,0],"Spain":[6,null,0],"Sweden":[5,null,0],"Switzerland":[3,null,0],"United States":[3,null,0],"Uruguay":[4,null,0],"Yugoslavia":[3,null,0]}},
 "selecoes":[
 {"nome":"Bolivia","chegou":"group stage","convocados":[
 [811,"Alberto Achá",73],

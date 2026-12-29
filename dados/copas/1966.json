@@ -21,7 +21,7 @@
 {"data":"07-15","grupo":1,"times":["Spain","Switzerland"],"placar":[2,1],"gols":[[31,"Switzerland",2165,"René-Pierre Quentin",0],[57,"Spain",2139,"Manuel Sanchís",0],[75,"Spain",2144,"Amancio",0]],"vem":[["t","Spain"],["t","Switzerland"]]},
 {"data":"07-15","grupo":2,"times":["Hungary","Brazil"],"placar":[3,1],"gols":[[2,"Hungary",2041,"Ferenc Bene",0],[14,"Brazil",1976,"Tostão",0],[64,"Hungary",1806,"János Farkas",0],[73,"Hungary",1798,"Kálmán Mészöly",1]],"vem":[["t","Hungary"],["t","Brazil"]]},
 {"data":"07-15","grupo":3,"times":["Chile","North Korea"],"placar":[1,1],"gols":[[26,"Chile",1998,"Rubén Marcos",1],[88,"North Korea",2088,"Pak Seung-zin",0]],"vem":[["t","Chile"],["t","North Korea"]]},
-{"data":"07-16","grupo":1,"times":["Argentina","West Germany"],"placar":[0,0],"gols":[],"vem":[["t","Argentina"],["t","West Germany"]]},
+{"data":"07-16","grupo":1,"times":["Argentina","West Germany"],"placar":[0,0],"advertidos":[[1691,1,65]],"gols":[],"vem":[["t","Argentina"],["t","West Germany"]]},
 {"data":"07-16","grupo":2,"times":["Portugal","Bulgaria"],"placar":[3,0],"gols":[[7,"Portugal",1980,"Ivan Vutsov",2],[38,"Portugal",2115,"Eusébio",0],[81,"Portugal",2120,"José Torres",0]],"vem":[["t","Portugal"],["t","Bulgaria"]]},
 {"data":"07-16","grupo":3,"times":["Soviet Union","Italy"],"placar":[1,0],"gols":[[57,"Soviet Union",1859,"Igor Chislenko",0]],"vem":[["t","Soviet Union"],["t","Italy"]]},
 {"data":"07-16","grupo":0,"times":["England","Mexico"],"placar":[2,0],"gols":[[37,"England",1474,"Bobby Charlton",0],[75,"England",1794,"Roger Hunt",0]],"vem":[["t","England"],["t","Mexico"]]},
@@ -33,11 +33,11 @@
 {"data":"07-20","grupo":1,"times":["West Germany","Spain"],"placar":[2,1],"gols":[[23,"Spain",2151,"Josep Maria Fusté",0],[39,"West Germany",2186,"Lothar Emmerich",0],[84,"West Germany",1653,"Uwe Seeler",0]],"vem":[["t","West Germany"],["t","Spain"]]},
 {"data":"07-20","grupo":2,"times":["Hungary","Bulgaria"],"placar":[3,1],"gols":[[15,"Bulgaria",1719,"Georgi Asparuhov",0],[43,"Hungary",1990,"Ivan Davidov",2],[45,"Hungary",1798,"Kálmán Mészöly",0],[54,"Hungary",2041,"Ferenc Bene",0]],"vem":[["t","Hungary"],["t","Bulgaria"]]},
 {"data":"07-20","grupo":3,"times":["Soviet Union","Chile"],"placar":[2,1],"gols":[[28,"Soviet Union",2132,"Valeriy Porkujan",0],[32,"Chile",1998,"Rubén Marcos",0],[85,"Soviet Union",2132,"Valeriy Porkujan",0]],"vem":[["t","Soviet Union"],["t","Chile"]]},
-{"data":"07-23","fase":"Q","times":["England","Argentina"],"placar":[1,0],"gols":[[78,"England",2011,"Geoff Hurst",0]],"vem":[["g",0,1],["g",1,2]]},
+{"data":"07-23","fase":"Q","times":["England","Argentina"],"placar":[1,0],"advertidos":[[1690,1,35]],"gols":[[78,"England",2011,"Geoff Hurst",0]],"vem":[["g",0,1],["g",1,2]]},
 {"data":"07-23","fase":"Q","times":["Portugal","North Korea"],"placar":[5,3],"gols":[[1,"North Korea",2088,"Pak Seung-zin",0],[22,"North Korea",2096,"Li Dong-woon",0],[25,"North Korea",2095,"Yang Seung-kook",0],[27,"Portugal",2115,"Eusébio",0],[43,"Portugal",2115,"Eusébio",1],[56,"Portugal",2115,"Eusébio",0],[59,"Portugal",2115,"Eusébio",1],[80,"Portugal",2114,"José Augusto",0]],"vem":[["g",2,1],["g",3,2]]},
 {"data":"07-23","fase":"Q","times":["Soviet Union","Hungary"],"placar":[2,1],"gols":[[5,"Soviet Union",1859,"Igor Chislenko",0],[46,"Soviet Union",2132,"Valeriy Porkujan",0],[57,"Hungary",2041,"Ferenc Bene",0]],"vem":[["g",3,1],["g",2,2]]},
-{"data":"07-23","fase":"Q","times":["West Germany","Uruguay"],"placar":[4,0],"gols":[[11,"West Germany",1922,"Helmut Haller",0],[70,"West Germany",2183,"Franz Beckenbauer",0],[75,"West Germany",1653,"Uwe Seeler",0],[83,"West Germany",1922,"Helmut Haller",0]],"vem":[["g",1,1],["g",0,2]]},
-{"data":"07-25","fase":"S","times":["West Germany","Soviet Union"],"placar":[2,1],"gols":[[43,"West Germany",1922,"Helmut Haller",0],[67,"West Germany",2183,"Franz Beckenbauer",0],[88,"Soviet Union",2132,"Valeriy Porkujan",0]],"vem":[["w",27],["w",26]]},
+{"data":"07-23","fase":"Q","times":["West Germany","Uruguay"],"placar":[4,0],"advertidos":[[1898,1,49],[1915,1,54]],"gols":[[11,"West Germany",1922,"Helmut Haller",0],[70,"West Germany",2183,"Franz Beckenbauer",0],[75,"West Germany",1653,"Uwe Seeler",0],[83,"West Germany",1922,"Helmut Haller",0]],"vem":[["g",1,1],["g",0,2]]},
+{"data":"07-25","fase":"S","times":["West Germany","Soviet Union"],"placar":[2,1],"advertidos":[[1859,1,44]],"gols":[[43,"West Germany",1922,"Helmut Haller",0],[67,"West Germany",2183,"Franz Beckenbauer",0],[88,"Soviet Union",2132,"Valeriy Porkujan",0]],"vem":[["w",27],["w",26]]},
 {"data":"07-26","fase":"S","times":["England","Portugal"],"placar":[2,1],"gols":[[30,"England",1474,"Bobby Charlton",0],[80,"England",1474,"Bobby Charlton",0],[82,"Portugal",2115,"Eusébio",1]],"vem":[["w",24],["w",25]]},
 {"data":"07-28","fase":"T","times":["Portugal","Soviet Union"],"placar":[2,1],"gols":[[12,"Portugal",2115,"Eusébio",1],[43,"Soviet Union",2134,"Eduard Malofeyev",0],[89,"Portugal",2120,"José Torres",0]],"vem":[["l",29],["l",28]]},
 {"data":"07-30","fase":"F","times":["England","West Germany"],"placar":[4,2],"prorrogacao":1,"gols":[[12,"West Germany",1922,"Helmut Haller",0],[18,"England",2011,"Geoff Hurst",0],[78,"England",2014,"Martin Peters",0],[89,"West Germany",2184,"Wolfgang Weber",0],[101,"England",2011,"Geoff Hurst",0],[120,"England",2011,"Geoff Hurst",0]],"vem":[["w",29],["w",28]]}
@@ -47,6 +47,7 @@
 {"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "07-12", "fora": 1, "por": "lesao"},
 {"id": 1790, "nome": "Jimmy Greaves", "selecao": "England", "jogo": "07-20", "fora": 2, "por": "lesao", "conta": "levou 14 pontos na perna depois de uma entrada de Bonnel, contra a França."}
 ],
+"disciplina":{"por_jogo":{"expulsoes":0.156},"por_time":{"expulsoes":0.078},"mais_leal":{"time":"England","jogos":6,"expulsoes":0.0},"mais_duro":{"time":"Argentina","jogos":4,"expulsoes":0.5},"times":{"Argentina":[4,null,2],"Brazil":[3,null,0],"Bulgaria":[3,null,0],"Chile":[3,null,0],"England":[6,null,0],"France":[3,null,0],"Hungary":[4,null,0],"Italy":[3,null,0],"Mexico":[3,null,0],"North Korea":[4,null,0],"Portugal":[6,null,0],"Soviet Union":[6,null,1],"Spain":[3,null,0],"Switzerland":[3,null,0],"Uruguay":[4,null,2],"West Germany":[6,null,0]}},
 "selecoes":[
 {"nome":"Argentina","chegou":"quarter-finals","convocados":[
 [1677,"Antonio Roma",86],

@@ -17,8 +17,8 @@
 {"data":"05-31","grupo":1,"times":["West Germany","Italy"],"placar":[0,0],"gols":[],"vem":[["t","West Germany"],["t","Italy"]]},
 {"data":"05-31","grupo":2,"times":["Czechoslovakia","Spain"],"placar":[1,0],"gols":[[80,"Czechoslovakia",1772,"Jozef Štibrányi",0]],"vem":[["t","Czechoslovakia"],["t","Spain"]]},
 {"data":"05-31","grupo":3,"times":["Hungary","England"],"placar":[2,1],"gols":[[17,"Hungary",1494,"Lajos Tichy",0],[60,"England",1788,"Ron Flowers",1],[71,"Hungary",1801,"Flórián Albert",0]],"vem":[["t","Hungary"],["t","England"]]},
-{"data":"06-02","grupo":0,"times":["Yugoslavia","Uruguay"],"placar":[3,1],"gols":[[19,"Uruguay",1916,"Ángel Cabrera",0],[25,"Yugoslavia",1940,"Josip Skoblar",1],[29,"Yugoslavia",1939,"Milan Galić",0],[49,"Yugoslavia",1676,"Dražan Jerković",0]],"vem":[["t","Yugoslavia"],["t","Uruguay"]]},
-{"data":"06-02","grupo":1,"times":["Chile","Italy"],"placar":[2,0],"gols":[[73,"Chile",1733,"Jaime Ramírez",0],[87,"Chile",1734,"Jorge Toro",0]],"vem":[["t","Chile"],["t","Italy"]]},
+{"data":"06-02","grupo":0,"times":["Yugoslavia","Uruguay"],"placar":[3,1],"advertidos":[[1916,1,71],[1667,1,71]],"gols":[[19,"Uruguay",1916,"Ángel Cabrera",0],[25,"Yugoslavia",1940,"Josip Skoblar",1],[29,"Yugoslavia",1939,"Milan Galić",0],[49,"Yugoslavia",1676,"Dražan Jerković",0]],"vem":[["t","Yugoslavia"],["t","Uruguay"]]},
+{"data":"06-02","grupo":1,"times":["Chile","Italy"],"placar":[2,0],"advertidos":[[1830,1,8],[1827,1,41]],"gols":[[73,"Chile",1733,"Jaime Ramírez",0],[87,"Chile",1734,"Jorge Toro",0]],"vem":[["t","Chile"],["t","Italy"]]},
 {"data":"06-02","grupo":2,"times":["Brazil","Czechoslovakia"],"placar":[0,0],"gols":[],"vem":[["t","Brazil"],["t","Czechoslovakia"]]},
 {"data":"06-02","grupo":3,"times":["England","Argentina"],"placar":[3,1],"gols":[[17,"England",1788,"Ron Flowers",1],[42,"England",1474,"Bobby Charlton",0],[67,"England",1790,"Jimmy Greaves",0],[81,"Argentina",1414,"José Sanfilippo",0]],"vem":[["t","England"],["t","Argentina"]]},
 {"data":"06-03","grupo":0,"times":["Soviet Union","Colombia"],"placar":[4,4],"gols":[[8,"Soviet Union",1592,"Valentin Ivanov",0],[10,"Soviet Union",1859,"Igor Chislenko",0],[11,"Soviet Union",1592,"Valentin Ivanov",0],[21,"Colombia",1761,"Germán Aceros",0],[56,"Soviet Union",1856,"Viktor Ponedelnik",0],[68,"Colombia",1763,"Marcos Coll",0],[72,"Colombia",1768,"Antonio Rada",0],[86,"Colombia",1765,"Marino Klinger",0]],"vem":[["t","Soviet Union"],["t","Colombia"]]},
@@ -37,7 +37,7 @@
 {"data":"06-10","fase":"Q","times":["Chile","Soviet Union"],"placar":[2,1],"gols":[[11,"Chile",1737,"Leonel Sánchez",0],[26,"Soviet Union",1859,"Igor Chislenko",0],[29,"Chile",1732,"Eladio Rojas",0]],"vem":[["g",1,2],["g",0,1]]},
 {"data":"06-10","fase":"Q","times":["Czechoslovakia","Hungary"],"placar":[1,0],"gols":[[13,"Czechoslovakia",1455,"Adolf Scherer",0]],"vem":[["g",2,2],["g",3,1]]},
 {"data":"06-10","fase":"Q","times":["Yugoslavia","West Germany"],"placar":[1,0],"gols":[[85,"Yugoslavia",1936,"Petar Radaković",0]],"vem":[["g",0,2],["g",1,1]]},
-{"data":"06-13","fase":"S","times":["Brazil","Chile"],"placar":[4,2],"gols":[[9,"Brazil",1434,"Garrincha",0],[32,"Brazil",1434,"Garrincha",0],[42,"Chile",1734,"Jorge Toro",0],[47,"Brazil",1441,"Vavá",0],[61,"Chile",1737,"Leonel Sánchez",1],[78,"Brazil",1441,"Vavá",0]],"vem":[["w",24],["w",25]]},
+{"data":"06-13","fase":"S","times":["Brazil","Chile"],"placar":[4,2],"advertidos":[[1735,1,80],[1434,1,83]],"gols":[[9,"Brazil",1434,"Garrincha",0],[32,"Brazil",1434,"Garrincha",0],[42,"Chile",1734,"Jorge Toro",0],[47,"Brazil",1441,"Vavá",0],[61,"Chile",1737,"Leonel Sánchez",1],[78,"Brazil",1441,"Vavá",0]],"vem":[["w",24],["w",25]]},
 {"data":"06-13","fase":"S","times":["Czechoslovakia","Yugoslavia"],"placar":[3,1],"gols":[[48,"Czechoslovakia",1780,"Josef Kadraba",0],[69,"Yugoslavia",1676,"Dražan Jerković",0],[80,"Czechoslovakia",1455,"Adolf Scherer",0],[84,"Czechoslovakia",1455,"Adolf Scherer",1]],"vem":[["w",26],["w",27]]},
 {"data":"06-16","fase":"T","times":["Chile","Yugoslavia"],"placar":[1,0],"gols":[[90,"Chile",1732,"Eladio Rojas",0]],"vem":[["l",28],["l",29]]},
 {"data":"06-17","fase":"F","times":["Brazil","Czechoslovakia"],"placar":[3,1],"gols":[[15,"Czechoslovakia",1446,"Josef Masopust",0],[17,"Brazil",1704,"Amarildo",0],[69,"Brazil",1440,"Zito",0],[78,"Brazil",1441,"Vavá",0]],"vem":[["w",28],["w",29]]}
@@ -47,6 +47,7 @@
 {"id": 1865, "nome": "Alfredo Di Stéfano", "selecao": "Spain", "jogo": "antes", "fora": 99, "por": "lesao"},
 {"id": 1433, "nome": "Pelé", "selecao": "Brazil", "jogo": "06-02", "fora": 99, "por": "lesao", "conta": "sofreu uma distensão na coxa, contra a Tchecoslováquia."}
 ],
+"disciplina":{"por_jogo":{"expulsoes":0.188},"por_time":{"expulsoes":0.094},"mais_leal":{"time":"Czechoslovakia","jogos":6,"expulsoes":0.0},"mais_duro":{"time":"Italy","jogos":3,"expulsoes":0.667},"times":{"Argentina":[3,null,0],"Brazil":[6,null,1],"Bulgaria":[3,null,0],"Chile":[6,null,1],"Colombia":[3,null,0],"Czechoslovakia":[6,null,0],"England":[4,null,0],"Hungary":[4,null,0],"Italy":[3,null,2],"Mexico":[3,null,0],"Soviet Union":[4,null,0],"Spain":[3,null,0],"Switzerland":[3,null,0],"Uruguay":[3,null,1],"West Germany":[4,null,0],"Yugoslavia":[6,null,1]}},
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[
 [1677,"Antonio Roma",86],

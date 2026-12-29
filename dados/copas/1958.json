@@ -11,10 +11,10 @@
 "jogos":[
 {"data":"06-08","grupo":2,"times":["Sweden","Mexico"],"placar":[3,0],"gols":[[17,"Sweden",1614,"Agne Simonsson",0],[57,"Sweden",1609,"Nils Liedholm",1],[64,"Sweden",1614,"Agne Simonsson",0]],"vem":[["t","Sweden"],["t","Mexico"]]},
 {"data":"06-08","grupo":0,"times":["Argentina","West Germany"],"placar":[1,3],"gols":[[3,"Argentina",1400,"Oreste Corbatta",0],[32,"West Germany",1369,"Helmut Rahn",0],[42,"West Germany",1653,"Uwe Seeler",0],[79,"West Germany",1369,"Helmut Rahn",0]],"vem":[["t","Argentina"],["t","West Germany"]]},
-{"data":"06-08","grupo":0,"times":["Northern Ireland","Czechoslovakia"],"placar":[1,0],"gols":[[21,"Northern Ireland",1530,"Wilbur Cush",0]],"vem":[["t","Northern Ireland"],["t","Czechoslovakia"]]},
+{"data":"06-08","grupo":0,"times":["Northern Ireland","Czechoslovakia"],"placar":[1,0],"advertidos":[[1454,1,102]],"gols":[[21,"Northern Ireland",1530,"Wilbur Cush",0]],"vem":[["t","Northern Ireland"],["t","Czechoslovakia"]]},
 {"data":"06-08","grupo":1,"times":["France","Paraguay"],"placar":[7,3],"gols":[[20,"Paraguay",1555,"Florencio Amarilla",0],[24,"France",1486,"Just Fontaine",0],[30,"France",1486,"Just Fontaine",0],[44,"Paraguay",1555,"Florencio Amarilla",1],[50,"Paraguay",1553,"Jorge Lino Romero",0],[52,"France",1488,"Roger Piantoni",0],[61,"France",1489,"Maryan Wisnieski",0],[67,"France",1486,"Just Fontaine",0],[70,"France",1206,"Raymond Kopa",0],[83,"France",1210,"Jean Vincent",0]],"vem":[["t","France"],["t","Paraguay"]]},
 {"data":"06-08","grupo":1,"times":["Yugoslavia","Scotland"],"placar":[1,1],"gols":[[6,"Yugoslavia",1393,"Aleksandar Petaković",0],[49,"Scotland",1579,"Jimmy Murray",0]],"vem":[["t","Yugoslavia"],["t","Scotland"]]},
-{"data":"06-08","grupo":2,"times":["Hungary","Wales"],"placar":[1,1],"gols":[[5,"Hungary",1215,"József Bozsik",0],[27,"Wales",1633,"John Charles",0]],"vem":[["t","Hungary"],["t","Wales"]]},
+{"data":"06-08","grupo":2,"times":["Hungary","Wales"],"placar":[1,1],"advertidos":[[1491,1,79]],"gols":[[5,"Hungary",1215,"József Bozsik",0],[27,"Wales",1633,"John Charles",0]],"vem":[["t","Hungary"],["t","Wales"]]},
 {"data":"06-08","grupo":3,"times":["Brazil","Austria"],"placar":[3,0],"gols":[[37,"Brazil",1439,"Mazzola",0],[50,"Brazil",853,"Nílton Santos",0],[85,"Brazil",1439,"Mazzola",0]],"vem":[["t","Brazil"],["t","Austria"]]},
 {"data":"06-08","grupo":3,"times":["Soviet Union","England"],"placar":[2,2],"gols":[[13,"Soviet Union",1593,"Nikita Simonyan",0],[56,"Soviet Union",1601,"Aleksandr Ivanov",0],[66,"England",1465,"Derek Kevan",0],[85,"England",884,"Tom Finney",1]],"vem":[["t","Soviet Union"],["t","England"]]},
 {"data":"06-11","grupo":0,"times":["Argentina","Northern Ireland"],"placar":[3,1],"gols":[[4,"Northern Ireland",1533,"Peter McParland",0],[37,"Argentina",1400,"Oreste Corbatta",1],[56,"Argentina",1402,"Norberto Menéndez",0],[60,"Argentina",1412,"Ludovico Avio",0]],"vem":[["t","Argentina"],["t","Northern Ireland"]]},
@@ -38,7 +38,7 @@
 {"data":"06-19","fase":"Q","times":["Sweden","Soviet Union"],"placar":[2,0],"gols":[[49,"Sweden",1612,"Kurt Hamrin",0],[88,"Sweden",1614,"Agne Simonsson",0]],"vem":[["g",2,1],["g",3,2]]},
 {"data":"06-19","fase":"Q","times":["West Germany","Yugoslavia"],"placar":[1,0],"gols":[[12,"West Germany",1369,"Helmut Rahn",0]],"vem":[["g",0,1],["g",1,2]]},
 {"data":"06-24","fase":"S","times":["Brazil","France"],"placar":[5,2],"gols":[[2,"Brazil",1441,"Vavá",0],[9,"France",1486,"Just Fontaine",0],[39,"Brazil",1138,"Didi",0],[52,"Brazil",1433,"Pelé",0],[64,"Brazil",1433,"Pelé",0],[75,"Brazil",1433,"Pelé",0],[83,"France",1488,"Roger Piantoni",0]],"vem":[["w",24],["w",25]]},
-{"data":"06-24","fase":"S","times":["Sweden","West Germany"],"placar":[3,1],"gols":[[24,"West Germany",1377,"Hans Schäfer",0],[32,"Sweden",1001,"Lennart Skoglund",0],[81,"Sweden",1613,"Gunnar Gren",0],[88,"Sweden",1612,"Kurt Hamrin",0]],"vem":[["w",26],["w",27]]},
+{"data":"06-24","fase":"S","times":["Sweden","West Germany"],"placar":[3,1],"advertidos":[[1648,1,59]],"gols":[[24,"West Germany",1377,"Hans Schäfer",0],[32,"Sweden",1001,"Lennart Skoglund",0],[81,"Sweden",1613,"Gunnar Gren",0],[88,"Sweden",1612,"Kurt Hamrin",0]],"vem":[["w",26],["w",27]]},
 {"data":"06-28","fase":"T","times":["France","West Germany"],"placar":[6,3],"gols":[[16,"France",1486,"Just Fontaine",0],[18,"West Germany",1654,"Hans Cieslarczyk",0],[27,"France",1206,"Raymond Kopa",1],[36,"France",1486,"Just Fontaine",0],[50,"France",1485,"Yvon Douis",0],[52,"West Germany",1369,"Helmut Rahn",0],[78,"France",1486,"Just Fontaine",0],[84,"West Germany",1377,"Hans Schäfer",0],[89,"France",1486,"Just Fontaine",0]],"vem":[["l",28],["l",29]]},
 {"data":"06-29","fase":"F","times":["Brazil","Sweden"],"placar":[5,2],"gols":[[4,"Sweden",1609,"Nils Liedholm",0],[9,"Brazil",1441,"Vavá",0],[32,"Brazil",1441,"Vavá",0],[55,"Brazil",1433,"Pelé",0],[68,"Brazil",1430,"Zagallo",0],[80,"Sweden",1614,"Agne Simonsson",0],[90,"Brazil",1433,"Pelé",0]],"vem":[["w",28],["w",29]]}
 ],
@@ -50,6 +50,7 @@
 {"id": 1441, "nome": "Vavá", "selecao": "Brazil", "jogo": "06-15", "fora": 1, "por": "lesao"},
 {"id": 1198, "nome": "Robert Jonquet", "selecao": "France", "jogo": "06-24", "fora": 99, "por": "lesao", "conta": "quebrou a perna num choque com Vavá, contra o Brasil."}
 ],
+"disciplina":{"por_jogo":{"expulsoes":0.094},"por_time":{"expulsoes":0.047},"mais_leal":{"time":"Brazil","jogos":6,"expulsoes":0.0},"mais_duro":{"time":"Czechoslovakia","jogos":3,"expulsoes":0.333},"times":{"Argentina":[3,null,0],"Austria":[3,null,0],"Brazil":[6,null,0],"Czechoslovakia":[3,null,1],"England":[3,null,0],"France":[6,null,0],"Hungary":[3,null,1],"Mexico":[3,null,0],"Northern Ireland":[4,null,0],"Paraguay":[3,null,0],"Scotland":[3,null,0],"Soviet Union":[4,null,0],"Sweden":[6,null,0],"Wales":[4,null,0],"West Germany":[6,null,1],"Yugoslavia":[4,null,0]}},
 "selecoes":[
 {"nome":"Argentina","chegou":"group stage","convocados":[
 [1394,"Amadeo Carrizo",90],

@@ -1,0 +1,11 @@
+# Minuto real de cada expulsão (Wikipedia, List of FIFA World Cup red cards). Os acréscimos contam no minuto 45, 90 ou 120
+1986 Sweeney 85,Wilkins 42,Gorgis 52,Bossio 19,Batista 1,Arnesen 88,Berthold 64,Aguirre 100
+1990 Kana-Biyik 61,Massing 89,Wynalda 52,Bezsonov 48,Gerets 42,Ghanim 76,Artner 34,Yoon 70,Gomes 85,Völler 22,Rijkaard 22,Šabanadžović 31,Moravčík 70,Giusti 103,Monzón 65,Dezotti 87
+1994 Etcheverry 84,Nadal 26,Vlădoiu 74,Pagliuca 21,Cristaldo 82,Song 63,Gorlukovich 49,Tsvetanov 67,Leonardo 43,Clavijo 85,Zola 76,Kremenliev 50,García 57,Schwarz 101,Thern 64
+1998 Nankov 89,Ha 30,Kluivert 79,Kalla 43,Molnar 67,Phiri 68,Wieghorst 85,Al-Khilaiwi 19,Zidane 71,Pardo 28,Verheyen 54,Powell 45,Song 51,Lauren 89,Burley 54,Ramírez 89,Beckham 47,Numan 76,Ortega 87,Wörns 40,Blanc 74,Desailly 68
+2002 Živković 59,Özalan 86,Ünsal 90,Diao 62,Henry 25,Ramelow 40,Suffo 77,Caniggia 45,Paredes 22,Čeh 81,Shao 58,Pinto 27,Beto 66,Acuña 90,Márquez 88,Totti 103,Ronaldinho 57
+2006 John 46,Abalo 53,Vashchuk 47,Sobolewski 75,Kežman 65,Macanga 79,Ujfaluši 66,De Rossi 28,Mastroeni 45,Pope 47,Pérez 61,Nađ 45,Domoraud 90,Polák 45,Šimić 85,Emerton 87,Šimunić 90,Jaziri 45,Lučić 35,Costinha 45,Boulahrouz 64,Deco 78,van Bronckhorst 90,Materazzi 51,Gyan 81,Cufré 120,Rooney 62,Zidane 110
+2010 Lodeiro 81,Ghezzal 73,Luković 74,Cahill 56,Khune 76,Kaita 33,Klose 37,Kewell 24,Kaká 88,Behrami 31,Gourcuff 25,Yahia 90,Estrada 37,Costa 89,Melo 73,Suárez 120,Heitinga 109
+2014 Pereira 90,Palacios 44,Pepe 37,Song 40,Katsouranis 38,Rebić 89,Marchisio 59,Valencia 48,Defour 45,Duarte 66
+2018 Sánchez 4,Boateng 82,Smolnikov 36,Lang 90
+2022 Hennessey 86,Aboubakar 90,Dumfries 120,Cheddira 90
