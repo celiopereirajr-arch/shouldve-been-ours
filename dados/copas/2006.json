@@ -80,11 +80,13 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 5454, "nome": "Marco Materazzi", "selecao": "Italy", "jogo": "06-26", "fora": 0, "por": "cartao", "conta": "foi expulso por uma entrada dura em Bresciano, contra a Austrália."},
+{"id": 5440, "nome": "Torsten Frings", "selecao": "Germany", "jogo": "06-30", "fora": 1, "por": "suspensao", "conta": "deu um soco em Cruz na confusão depois do jogo com a Argentina, e a televisão apanhou tudo."},
 {"id": 6011, "nome": "Daniele De Rossi", "selecao": "Italy", "jogo": "06-17", "fora": 0, "por": "cartao", "conta": "deu uma cotovelada em McBride."},
 {"id": 5829, "nome": "Lucho González", "selecao": "Argentina", "jogo": "06-16", "fora": 2, "por": "lesao"},
 {"id": 4912, "nome": "Michael Owen", "selecao": "England", "jogo": "06-20", "fora": 99, "por": "lesao", "conta": "machucou o joelho logo no primeiro minuto contra a Suécia."},
 {"id": 5931, "nome": "Wayne Rooney", "selecao": "England", "jogo": "antes", "fora": 1, "por": "lesao"},
-{"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-22", "fora": 99, "por": "lesao"},
+{"id": 4972, "nome": "Alessandro Nesta", "selecao": "Italy", "jogo": "06-22", "fora": 99, "por": "lesao", "conta": "machucou-se contra a Tchéquia. Materazzi entrou no lugar dele e marcou."},
 {"id": 5898, "nome": "Jan Koller", "selecao": "Czech Republic", "jogo": "06-12", "fora": 99, "por": "lesao"}
 ],
 "selecoes":[

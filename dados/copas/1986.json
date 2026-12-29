@@ -28,7 +28,7 @@
 {"data":"06-05","grupo":0,"times":["South Korea","Bulgaria"],"placar":[1,1],"cartoes":[3,0,0],"advertidos":[[3828,0],[3554,0],[3820,0]],"gols":[[11,"Bulgaria",3555,"Plamen Getov",0],[70,"South Korea",3819,"Kim Jong-boo",0]],"vem":[["t","South Korea"],["t","Bulgaria"]]},
 {"data":"06-06","grupo":2,"times":["Hungary","Canada"],"placar":[2,0],"cartoes":[2,1,0],"advertidos":[[3577,1],[3568,0]],"gols":[[2,"Hungary",3646,"Márton Esterházy",0],[75,"Hungary",3645,"Lajos Détári",0]],"vem":[["t","Hungary"],["t","Canada"]]},
 {"data":"06-06","grupo":3,"times":["Brazil","Algeria"],"placar":[1,0],"cartoes":[0,0,0],"advertidos":[],"gols":[[66,"Brazil",3534,"Careca",0]],"vem":[["t","Brazil"],["t","Algeria"]]},
-{"data":"06-06","grupo":5,"times":["England","Morocco"],"placar":[0,0],"cartoes":[4,0,1],"advertidos":[[3244,1],[3712,0],[3613,0],[3727,0]],"gols":[],"vem":[["t","England"],["t","Morocco"]]},
+{"data":"06-06","grupo":5,"times":["England","Morocco"],"placar":[0,0],"cartoes":[4,0,1],"advertidos":[[3244,2],[3712,0],[3613,0],[3727,0]],"gols":[],"vem":[["t","England"],["t","Morocco"]]},
 {"data":"06-07","grupo":1,"times":["Mexico","Paraguay"],"placar":[1,1],"cartoes":[5,0,0],"advertidos":[[3754,0],[3710,0],[3747,0],[2922,0],[3692,0]],"gols":[[3,"Mexico",3704,"Luis Flores",0],[85,"Paraguay",3751,"Julio César Romero",0]],"vem":[["t","Mexico"],["t","Paraguay"]]},
 {"data":"06-07","grupo":3,"times":["Northern Ireland","Spain"],"placar":[1,2],"cartoes":[2,0,0],"advertidos":[[3850,0],[3361,0]],"gols":[[1,"Spain",3853,"Emilio Butragueño",0],[18,"Spain",3861,"Julio Salinas",0],[46,"Northern Ireland",3740,"Colin Clarke",0]],"vem":[["t","Northern Ireland"],["t","Spain"]]},
 {"data":"06-07","grupo":5,"times":["Poland","Portugal"],"placar":[1,0],"cartoes":[2,0,0],"advertidos":[[2973,0],[3776,0]],"gols":[[68,"Poland",3393,"Włodzimierz Smolarek",0]],"vem":[["t","Poland"],["t","Portugal"]]},
@@ -66,6 +66,8 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 3244, "nome": "Ray Wilkins", "selecao": "England", "jogo": "06-06", "fora": 0, "por": "cartao", "conta": "atirou a bola na direção do árbitro e foi expulso, contra Marrocos."},
+{"id": 3870, "nome": "José Batista", "selecao": "Uruguay", "jogo": "06-13", "fora": 0, "por": "cartao", "conta": "foi expulso aos 56 segundos contra a Escócia, a expulsão mais rápida das Copas."},
 {"id": 2786, "nome": "Daniel Passarella", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao", "conta": "apanhou uma infeção intestinal."},
 {"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-06", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra Marrocos."}
 ],

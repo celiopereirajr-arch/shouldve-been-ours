@@ -39,7 +39,7 @@
 {"times":["Switzerland","Italy"],"placar":[4,1],"gols":[[14,"Switzerland",1317,"Josef Hügi",0],[48,"Switzerland",1316,"Robert Ballaman",0],[67,"Italy",1237,"Fulvio Nesti",0],[85,"Switzerland",1317,"Josef Hügi",0],[90,"Switzerland",1013,"Jacques Fatton",0]]}],
 "desfalques":[
 {"id": 1220, "nome": "Ferenc Puskás", "selecao": "Hungary", "jogo": "06-20", "fora": 2, "por": "lesao", "conta": "levou uma entrada de Liebrich no tornozelo, contra a Alemanha."},
-{"id": 1065, "nome": "Obdulio Varela", "selecao": "Uruguay", "jogo": "06-26", "fora": 99, "por": "lesao"}
+{"id": 1065, "nome": "Obdulio Varela", "selecao": "Uruguay", "jogo": "06-26", "fora": 99, "por": "lesao", "conta": "machucou-se a festejar um gol contra a Inglaterra."}
 ],
 "selecoes":[
 {"nome":"Austria","chegou":"third-place match","convocados":[

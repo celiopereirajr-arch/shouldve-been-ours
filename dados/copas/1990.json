@@ -66,6 +66,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 4076, "nome": "Paul Gascoigne", "selecao": "England", "jogo": "07-04", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo e chorou em campo, porque já não poderia jogar uma final."},
 {"id": 3904, "nome": "Claudio Caniggia", "selecao": "Argentina", "jogo": "07-03", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo por pôr a mão na bola."},
 {"id": 3681, "nome": "Carlo Ancelotti", "selecao": "Italy", "jogo": "06-09", "fora": 3, "por": "lesao"},
 {"id": 3622, "nome": "John Barnes", "selecao": "England", "jogo": "07-01", "fora": 99, "por": "lesao"},
