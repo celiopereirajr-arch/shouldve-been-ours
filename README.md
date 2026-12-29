@@ -108,3 +108,9 @@ O jogo é escrito em português e traduzido na hora de aparecer no ecrã, para 1
 - `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.
 
 Para corrigir uma tradução, muda só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm de ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
+
+## Sugestões de jogadores
+
+Quem acrescenta um jogador à mão no site manda também o nome para uma lista privada (Vercel Blob `sbo-sugestoes`), sem dizer quem o mandou: `api/sugestao.mjs`.
+A cada montagem, `ferramentas/sugestoes.mjs` escreve no registo do Vercel as que faltam decidir (linhas `SUGESTAO {…}`) e apaga as que já estão em `dados/sugestoes.json`, com `{"chave":"…","decisao":"adicionado" ou "recusado"}`.
+Rotina: ler o registo de cada atualização, decidir com o Celito e registar a decisão.

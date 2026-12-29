@@ -1,7 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "",
-  "buildCommand": "node ferramentas/montar.mjs",
-  "outputDirectory": "publico"
+  "installCommand": "npm ci --omit=dev --no-audit --no-fund",
+  "buildCommand": "node ferramentas/montar.mjs && node ferramentas/sugestoes.mjs",
+  "outputDirectory": "publico",
+  "functions": {"api/sugestao.mjs": {"includeFiles": "dados/{paises,anos}.json", "maxDuration": 10}}
 }
