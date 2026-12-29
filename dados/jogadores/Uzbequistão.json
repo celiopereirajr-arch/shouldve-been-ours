@@ -2,7 +2,7 @@
 "pais":"Uzbekistan",
 "jogadores":[
 {"id":9285,"nome":"Utkir Yusupov","nasc":1991,"linha":"G"},
-{"id":9286,"nome":"Abdukodir Khusanov","nasc":2004,"linha":"D","posicao":"ZAG","notas":{"2022":61}},
+{"id":9286,"nome":"Abdukodir Khusanov","nasc":2004,"linha":"D","posicao":"ZAG","notas":{"2022":61},"margem":{"2026":6}},
 {"id":9287,"nome":"Khojiakbar Alijonov","nasc":1997,"linha":"D","posicao":"LD"},
 {"id":9288,"nome":"Farrukh Sayfiev","nasc":1991,"linha":"D","posicao":"LE"},
 {"id":9289,"nome":"Rustam Ashurmatov","nasc":1996,"linha":"D","posicao":"ZAG","notas":{"2022":65}},

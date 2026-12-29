@@ -41,6 +41,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |
 | `notas` | Força em Copas para as quais não foi convocado na vida real |
+| `margem` | Quanto se esperava que ainda crescesse nessa Copa (até 24 anos), do potencial do FIFA da época. Sem ela, o jogo usa o típico da idade |
 | `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
 | `boneco` | Só nos goleiros: qual desenho aparece nos pênaltis (`b` ou `c`; sem o campo, o primeiro). É só o desenho, não um dado sobre a pessoa |
 

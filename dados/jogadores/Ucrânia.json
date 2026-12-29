@@ -13,7 +13,7 @@
 {"id":6306,"nome":"Andriy Voronin","nasc":1979,"linha":"A","posicao":"SA","tambem":["CA"],"notas":{"2002":77,"2010":82,"2014":79,"2018":65}},
 {"id":6307,"nome":"Serhii Rebrov","nasc":1974,"linha":"A","posicao":"SA"},
 {"id":6308,"nome":"Andriy Pyatov","nasc":1984,"linha":"G","notas":{"2010":82,"2014":81,"2018":80,"2022":77}},
-{"id":6309,"nome":"Dmytro Chyhrynskyi","nasc":1986,"linha":"D","posicao":"ZAG","notas":{"2010":84,"2014":76,"2018":76,"2022":71,"2026":72}},
+{"id":6309,"nome":"Dmytro Chyhrynskyi","nasc":1986,"linha":"D","posicao":"ZAG","notas":{"2010":84,"2014":76,"2018":76,"2022":71,"2026":72},"margem":{"2010":6}},
 {"id":6310,"nome":"Andriy Husin","nasc":1972,"linha":"M","posicao":"MC"},
 {"id":6311,"nome":"Artem Milevskyi","nasc":1985,"linha":"A","posicao":"CA","notas":{"2010":83,"2014":72,"2018":69,"2022":71}},
 {"id":6312,"nome":"Andriy Vorobey","nasc":1978,"linha":"A","posicao":"CA","notas":{"2010":77,"2014":73}},

@@ -4,7 +4,7 @@
 {"id":6234,"nome":"Ouro-Nimini Tchagnirou","nasc":1977,"linha":"G","boneco":"b"},
 {"id":6235,"nome":"Daré Nibombé","nasc":1980,"linha":"D","posicao":"ZAG","notas":{"2002":68,"2010":67,"2014":58,"2018":58}},
 {"id":6236,"nome":"Jean-Paul Abalo","nasc":1975,"linha":"D","posicao":"ZAG"},
-{"id":6237,"nome":"Emmanuel Adebayor","nasc":1984,"linha":"A","posicao":"CA","auge":88,"notas":{"2002":76,"2010":89,"2014":84,"2018":80,"2022":69}},
+{"id":6237,"nome":"Emmanuel Adebayor","nasc":1984,"linha":"A","posicao":"CA","auge":88,"notas":{"2002":76,"2010":89,"2014":84,"2018":80,"2022":69},"margem":{"2006":6}},
 {"id":6238,"nome":"Massamasso Tchangai","nasc":1978,"linha":"D","posicao":"ZAG"},
 {"id":6239,"nome":"Yao Aziawonou","nasc":1979,"linha":"M","posicao":"VOL","notas":{"2002":72,"2010":69,"2014":58,"2018":58}},
 {"id":6240,"nome":"Moustapha Salifou","nasc":1983,"linha":"A","posicao":"SA","notas":{"2002":60,"2010":69,"2014":67,"2018":58,"2022":58}},
@@ -28,8 +28,8 @@
 {"id":53447,"nome":"Djima Oyawolé","nasc":1976,"linha":"A","posicao":"CA","forca":67,"de":1995,"ate":2007,"notas":{"2006":63,"2010":58,"2014":58}},
 {"id":53448,"nome":"Mohamed Coubageat","nasc":1982,"linha":"M","posicao":"VOL","forca":67,"de":2001,"ate":2013,"notas":{"2006":68,"2010":63,"2014":58,"2018":58,"2022":58}},
 {"id":53449,"nome":"Mickaël Dogbé","nasc":1976,"linha":"A","posicao":"CA","forca":65,"de":1995,"ate":2010,"notas":{"2006":61,"2010":71,"2014":58}},
-{"id":53450,"nome":"Serge Gakpé","nasc":1987,"linha":"A","posicao":"PD","tambem":["CA"],"forca":72,"de":2006,"ate":2021,"notas":{"2006":68,"2010":72,"2014":77,"2018":73,"2022":71,"2026":58}},
-{"id":53451,"nome":"Razak Boukari","nasc":1987,"linha":"A","posicao":"PD","tambem":["PE","CA"],"forca":70,"de":2006,"ate":2021,"notas":{"2006":72,"2010":74,"2014":71,"2018":65,"2022":69,"2026":58}},
+{"id":53450,"nome":"Serge Gakpé","nasc":1987,"linha":"A","posicao":"PD","tambem":["CA"],"forca":72,"de":2006,"ate":2021,"notas":{"2006":68,"2010":72,"2014":77,"2018":73,"2022":71,"2026":58},"margem":{"2006":14,"2010":6}},
+{"id":53451,"nome":"Razak Boukari","nasc":1987,"linha":"A","posicao":"PD","tambem":["PE","CA"],"forca":70,"de":2006,"ate":2021,"notas":{"2006":72,"2010":74,"2014":71,"2018":65,"2022":69,"2026":58},"margem":{"2006":7,"2010":5}},
 {"id":53452,"nome":"Serge Akakpo","nasc":1987,"linha":"D","posicao":"ZAG","forca":69,"de":2006,"ate":2019,"notas":{"2006":62,"2010":69,"2014":68,"2018":66,"2022":58,"2026":58}}
 ]
 }

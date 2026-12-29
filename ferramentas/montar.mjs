@@ -15,7 +15,7 @@ for(const k in paises){const p=paises[k];if(!p.nome||p.cores?.length!==2||p.core
 const ch=t=>CH[t]||t;
 
 // ---------- jogadores
-const J=new Map(),campos=new Set(['id','nome','nasc','linha','posicao','ala','tambem','auge','indisponivel','forca','de','ate','mesmo','irmao','notas','boneco']);
+const J=new Map(),campos=new Set(['id','nome','nasc','linha','posicao','ala','tambem','auge','indisponivel','forca','de','ate','mesmo','irmao','notas','margem','boneco']);
 for(const f of fs.readdirSync(R+'dados/jogadores').filter(f=>f.endsWith('.json')).sort()){
   const d=le('jogadores/'+f);if(!paises[d.pais])mal(`jogadores/${f}: o país "${d.pais}" não está em paises.json`);
   for(const p of d.jogadores){const q=`jogadores/${f}: ${p.nome||'jogador sem nome'} (id ${p.id})`;
@@ -24,6 +24,7 @@ for(const f of fs.readdirSync(R+'dados/jogadores').filter(f=>f.endsWith('.json')
     if(!(p.linha in LINHA))mal(q+' tem linha errada: usa G, D, M ou A');else if(p.posicao!=null&&!LINHA[p.linha].includes(p.posicao))mal(q+`: posição ${p.posicao} não combina com a linha ${p.linha} (${LINHA[p.linha].join(', ')||'goleiro não leva posição'})`);
     if(p.nasc!=null&&!(p.nasc>1880&&p.nasc<2015))mal(q+' tem ano de nascimento estranho');
     for(const k of['auge','forca'])if(p[k]!=null&&!(p[k]>=50&&p[k]<=99))mal(q+`: ${k} tem de ficar entre 50 e 99`);
+    for(const y in p.margem||{})if(!anos[y]||!(p.margem[y]>=1&&p.margem[y]<=25))mal(q+`: a margem de ${y} tem de ser de um ano de Copa e ficar entre 1 e 25`);
     for(const y in p.notas||{})if(!anos[y]||!(p.notas[y]>=50&&p.notas[y]<=99))mal(q+`: a nota de ${y} tem de ser de um ano de Copa e ficar entre 50 e 99`);
     if(p.id>=EX0&&p.forca==null)mal(q+' é convocável extra e precisa de forca');
     if(p.tambem!=null&&(!Array.isArray(p.tambem)||!p.posicao||p.tambem.some(s=>!L[s]||s===p.posicao||s[0]==='A')))mal(q+': "tambem" tem de ser uma lista de outras funções, como ["LD"]');
@@ -92,7 +93,7 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('BON',Object.fromEntries(pares('boneco').map(i=>[i,J.get(i).boneco])))
   +cj('PENS98',Object.fromEntries(['gol','gol10','bola10','agarra10','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98/${n}.webp`).toString('base64')])))
   +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
-  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);
+  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('MARG',Object.fromEntries(pares('margem').map(i=>[i,NANOS.map(y=>String(J.get(i).margem[y]||0).padStart(2,'0')).join('').replace(/(00)+$/,'')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);
 if(dados.includes('</script'))throw new Error('texto proibido nos dados');
 if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados escritos em',process.argv[2]);process.exit(0)}
 
