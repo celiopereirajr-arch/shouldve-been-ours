@@ -66,6 +66,20 @@ for(const k in E.esquemas){const e=E.esquemas[k],d=+(Object.keys(anos).find(y=>a
 for(const k in E.rendimento){APT[cod([k],'rendimento')]=Object.fromEntries(Object.entries(E.rendimento[k]).map(([a,v])=>{if(!(v>0&&v<=1))mal(`esquemas.json: ${a} jogando de ${k} tem de ficar entre 0 e 1`);return[cod([a],k),v]}))}
 for(const y in anos){const a=anos[y];if(!ESQ[a.esquema])mal(`anos.json: o esquema de ${y} (${a.esquema}) não existe`);for(const k of a.abre||[])if(!ESQ[k])mal(`anos.json: ${y} abre um esquema que não existe (${k})`);for(const k of['sede','cor','visual','convocados','trocas','cansaco','penaltis','gols','nota'])if(a[k]==null)mal(`anos.json: falta "${k}" em ${y}`);if(!(a.avisos>0&&a.expulsoes>=0&&(+y<1970||a.diretas>=0)))mal(`anos.json: ${y} precisa de avisos e expulsoes por jogo e, de 1970 em diante, também de diretas`)}
 
+// "epoca": esquemas que só os adversários usam, tal como na vida real
+const ESQR={};for(const k in E.epoca||{}){const e=E.epoca[k];ESQR[k]=[0,cod(e.defesa,k),e.meio.map(l=>cod(l,k)),cod(e.ataque,k)]}
+
+// ---------- escalações reais: dados/escalacoes/<ano>.json. Quem começou cada jogo, na ordem do esquema: goleiro, defesa, meio e ataque, sempre da esquerda para a direita
+for(const c of COPAS){const f=`escalacoes/${c[0]}.json`,d=le(f),q=c[11]={},nt=c[3].map(t=>t[0]),sq=c[3].map(t=>t[1].split(',').map(x=>+x.split('.')[0]));
+  for(const g of d.jogos){const e=g.jogo?'jogo':g.desempate?'desempate':'repeticao',o=`${f}: ${e} ${g[e]}`,k=(e==='jogo'?'':e[0])+(g[e]-1),r=e==='desempate'?c[6][g[e]-1]:c[5][g[e]-1]?.[2];
+    if(!r){mal(o+' não existe nesta Copa');continue}
+    q[k]=g.onzes.map((l,i)=>{const t=nt.indexOf(g.times[i]);if(t<0||t!==r[i]){mal(`${o}: ${g.times[i]} não joga aqui, ou os times estão trocados`);return''}
+      if(l.length!==11||new Set(l.map(x=>x[0])).size!==11)mal(`${o}: ${g.times[i]} precisa de 11 jogadores diferentes`);
+      const s=g.esquemas[i];if(!ESQ[s]&&!ESQR[s]&&!(/^\d-\d-\d$/.test(s)&&s.split('-').reduce((a,b)=>a+ +b,0)===10))mal(`${o}: não conheço o esquema ${s}`);
+      const z=l.map(([j,n])=>{const p=sq[t].indexOf(j);if(p<0)mal(`${o}: ${n} (${j}) não está nos convocados de ${g.times[i]}`);else if(J.get(j).nome!==n)avisos.push(`${o}: o id ${j} é ${J.get(j).nome}, e aqui está ${n}`);return p.toString(36)}).join('');
+      return s+'|'+z+(g.liberos?.[i]?'|'+l.findIndex(x=>x[0]===g.liberos[i]):'')})}
+  c[5].forEach((_,k)=>{if(!q[k])mal(`${f}: falta o jogo ${k+1}`)})}
+
 // ---------- línguas: dados/idiomas/<língua>.json liga cada frase em português à tradução
 const frases=le('idiomas/pt.json'),IDIOMAS={pt:frases},marcas=s=>(s.match(/\{n?\d\}/g)||[]).sort().join();
 for(const f of fs.readdirSync(R+'dados/idiomas').filter(f=>f.endsWith('.json')&&f!=='pt.json')){const t=le('idiomas/'+f);
@@ -93,7 +107,7 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('BON',Object.fromEntries(pares('boneco').map(i=>[i,J.get(i).boneco])))
   +cj('PENS98',Object.fromEntries(['gol','gol10','bola10','agarra10','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98/${n}.webp`).toString('base64')])))
   +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
-  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('MARG',Object.fromEntries(pares('margem').map(i=>[i,NANOS.map(y=>String(J.get(i).margem[y]||0).padStart(2,'0')).join('').replace(/(00)+$/,'')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);
+  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('MARG',Object.fromEntries(pares('margem').map(i=>[i,NANOS.map(y=>String(J.get(i).margem[y]||0).padStart(2,'0')).join('').replace(/(00)+$/,'')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('ESQR',ESQR)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);
 if(dados.includes('</script'))throw new Error('texto proibido nos dados');
 if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados escritos em',process.argv[2]);process.exit(0)}
 

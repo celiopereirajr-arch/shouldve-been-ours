@@ -13,6 +13,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 |---|---|
 | `dados/jogadores/` | Um ficheiro por país, com todos os jogadores. |
 | `dados/copas/` | Um ficheiro por Copa: seleções, convocados, grupos, jogos e gols reais. |
+| `dados/escalacoes/` | Um ficheiro por Copa: quem começou cada jogo real, em que esquema e em que lugar. Os adversários entram assim. |
 | `dados/anos.json` | O que muda em cada Copa: cor, trocas, esquema, nota, curiosidade e evolução tática. |
 | `dados/esquemas.json` | Os esquemas e quanto cada posição rende em cada função. |
 | `dados/paises.json` | Nome em português e cores de cada seleção. |
@@ -108,6 +109,14 @@ O jogo é escrito em português e traduzido na hora de aparecer no ecrã, para 1
 - `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.
 
 Para corrigir uma tradução, muda só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm de ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
+
+## Escalações reais
+
+`dados/escalacoes/<ano>.json` tem um jogo por linha. `onzes` segue a ordem do esquema: goleiro, defesa, meio e ataque, sempre da esquerda para a direita. `liberos` leva o id do líbero, ou 0.
+
+- **Quem jogou**: 1930 a 1966 do conjunto público WorldCupPlayers, 1970 a 2022 do Fjelstul World Cup Database, 2026 do FIFA World Cup 2026 Dataset.
+- **Esquemas de 1970 em diante**: contados a partir da posição de cada titular no jogo.
+- **Esquemas até 1966**: por seleção, a partir do que se conhece da época. Onde não há fonte, fica o esquema mais comum desse ano.
 
 ## Sugestões de jogadores
 

@@ -17,6 +17,11 @@
 "3-2-5":{},
 "2-3-5":{}
 },
+"epoca":{
+"2-3-2-3":{"defesa":["ZAG","ZAG"],"meio":[["MC","MC","MC"],["MO","MO"]],"ataque":["PE","CA","PD"]},
+"1-3-3-3":{"defesa":["ZAG","ZAG","ZAG","ZAG"],"meio":[["MC","MC","MC"]],"ataque":["PE","CA","PD"]},
+"3-2-1-4":{"defesa":["ZAG","ZAG","ZAG"],"meio":[["MC","MC"],["MO"]],"ataque":["PE","SA","CA","PD"]}
+},
 "rendimento":{
 "ZAG":{"ZAG":1,"LE":0.95,"LD":0.95,"VOL":0.96},
 "LE":{"LE":1,"LD":0.97,"ZAG":0.94,"ME":0.94},
