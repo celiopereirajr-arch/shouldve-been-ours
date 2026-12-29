@@ -95,7 +95,7 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('EXTRA',ex.map(i=>{const p=J.get(i);return[p.pais,p.nome,p.nasc||0,p.linha,p.forca,p.de||0,p.ate||0,p.mesmo??-1]}))
   +cj('ESTR',Object.fromEntries(pares('auge',pl).map(i=>[i,J.get(i).auge])))+cj('TB',Object.fromEntries(pares('tambem').map(i=>{const p=J.get(i);return[i,p.tambem.map(s=>L[s]).join('')]})))+cj('SBP',pl.map(letra).join(''))+cj('SBX',ex.map(letra).join(''))
   +cj('ALAS',pares('ala'))+cj('PONT',ids.filter(i=>{const p=J.get(i);return p.linha==='M'&&(p.posicao==='PE'||p.posicao==='PD')}))
-  +cj('NOT',{...Object.fromEntries(['papel','tv54','tv66','tv98','tv10','fone'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/noticia/${n}.webp`).toString('base64')])),letra:'data:font/woff2;base64,'+fs.readFileSync(R+'arte/noticia/gazeta.woff2').toString('base64')})
+  +cj('NOT',{...Object.fromEntries(['papel','tv54','tv66','tv76','tv98','tv10','fone'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/noticia/${n}.webp`).toString('base64')])),letra:'data:font/woff2;base64,'+fs.readFileSync(R+'arte/noticia/gazeta.woff2').toString('base64')})
   +cj('PENS',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis/${n}.webp`).toString('base64')])))
   +cj('PENSB',Object.fromEntries(['parado','alto','raso','salto','agarra','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltisb/${n}.webp`).toString('base64')])))
   +cj('PENS70B',Object.fromEntries(['parado','alto','raso','salto','agarra','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70b/${n}.webp`).toString('base64')])))
