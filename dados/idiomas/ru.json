@@ -884,5 +884,9 @@
  "Não deu para abrir esta carreira.": "Не удалось открыть эту карьеру.",
  "Carreira nova, mesmo treinador.": "Новая карьера, тот же тренер.",
  "{1}ª carreira": "карьера № {1}",
+ "empate com sabor a vitória": "ничья со вкусом победы",
+ "empate com sabor a derrota": "ничья со вкусом поражения",
+ "passou de fase contra as expectativas": "вышел дальше вопреки ожиданиям",
+ "Moral deles": "Их настрой",
  "D (derrotas)": "П"
 }

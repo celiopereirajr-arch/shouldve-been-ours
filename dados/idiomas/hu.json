@@ -884,5 +884,9 @@
  "Não deu para abrir esta carreira.": "Ezt a karriert nem sikerült megnyitni.",
  "Carreira nova, mesmo treinador.": "Új karrier, ugyanaz az edző.",
  "{1}ª carreira": "{1}. karrier",
+ "empate com sabor a vitória": "győzelemmel felérő döntetlen",
+ "empate com sabor a derrota": "vereséggel felérő döntetlen",
+ "passou de fase contra as expectativas": "a várakozások ellenére jutott tovább",
+ "Moral deles": "Az ő moráljuk",
  "D (derrotas)": "V"
 }

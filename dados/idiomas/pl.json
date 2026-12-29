@@ -884,5 +884,9 @@
  "Não deu para abrir esta carreira.": "Nie udało się otworzyć tej kariery.",
  "Carreira nova, mesmo treinador.": "Nowa kariera, ten sam trener.",
  "{1}ª carreira": "kariera nr {1}",
+ "empate com sabor a vitória": "remis o smaku zwycięstwa",
+ "empate com sabor a derrota": "remis o smaku porażki",
+ "passou de fase contra as expectativas": "awansował wbrew oczekiwaniom",
+ "Moral deles": "Ich morale",
  "D (derrotas)": "P"
 }

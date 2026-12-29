@@ -884,5 +884,9 @@
  "Não deu para abrir esta carreira.": "このキャリアを開けなかった。",
  "Carreira nova, mesmo treinador.": "新しいキャリア、同じ監督。",
  "{1}ª carreira": "{1}回目のキャリア",
+ "empate com sabor a vitória": "勝ちに等しい引き分け",
+ "empate com sabor a derrota": "負けに等しい引き分け",
+ "passou de fase contra as expectativas": "予想を覆して勝ち上がった",
+ "Moral deles": "相手の士気",
  "D (derrotas)": "敗"
 }
