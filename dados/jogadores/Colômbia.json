@@ -1,7 +1,7 @@
 {
 "pais":"Colombia",
 "jogadores":[
-{"id":1749,"nome":"Efraín Sánchez","nasc":1926,"linha":"G"},
+{"id":1749,"nome":"Efraín Sánchez","nasc":1926,"linha":"G","boneco":"b"},
 {"id":1750,"nome":"Achito Vivas","nasc":1934,"linha":"G"},
 {"id":1751,"nome":"Francisco Zuluaga","nasc":1929,"linha":"D","posicao":"ZAG"},
 {"id":1752,"nome":"Aníbal Alzate","nasc":1933,"linha":"D"},

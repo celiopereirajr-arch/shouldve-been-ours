@@ -128,7 +128,7 @@
 {"id":1967,"nome":"Paulo Henrique","nasc":1943,"linha":"D","posicao":"LE"},
 {"id":1968,"nome":"Rildo","nasc":1942,"linha":"D","posicao":"LE","auge":85},
 {"id":1969,"nome":"Gérson","nasc":1941,"linha":"M","posicao":"MC","auge":93},
-{"id":1970,"nome":"Manga","nasc":1937,"linha":"G","auge":88,"notas":{"1974":82}},
+{"id":1970,"nome":"Manga","nasc":1937,"linha":"G","boneco":"b","auge":88,"notas":{"1974":82}},
 {"id":1971,"nome":"Denílson","nasc":1943,"linha":"M","posicao":"VOL","auge":84},
 {"id":1972,"nome":"Lima","nasc":1942,"linha":"M","posicao":"MC","auge":86},
 {"id":1973,"nome":"Jairzinho","nasc":1944,"linha":"A","posicao":"PD","tambem":["SA","CA"],"auge":92},
@@ -217,7 +217,7 @@
 {"id":3950,"nome":"Dunga","nasc":1963,"linha":"M","posicao":"VOL","tambem":["MC"],"auge":87,"notas":{"2002":78}},
 {"id":3951,"nome":"Bismarck","nasc":1969,"linha":"M","posicao":"MO","auge":83,"notas":{"1998":79,"2002":75,"2006":65,"2010":59}},
 {"id":3952,"nome":"Romário","nasc":1966,"linha":"A","posicao":"CA","tambem":["SA"],"auge":96,"notas":{"1998":90,"2002":84,"2006":74}},
-{"id":3953,"nome":"Acácio","nasc":1959,"linha":"G"},
+{"id":3953,"nome":"Acácio","nasc":1959,"linha":"G","boneco":"b"},
 {"id":3954,"nome":"Mozer","nasc":1960,"linha":"D","posicao":"ZAG","tambem":["LE"],"auge":88,"notas":{"1998":76}},
 {"id":3955,"nome":"Aldair","nasc":1965,"linha":"D","posicao":"ZAG","tambem":["LE"],"auge":90,"notas":{"2002":81,"2006":66}},
 {"id":3956,"nome":"Bebeto","nasc":1964,"linha":"A","posicao":"SA","tambem":["PE","CA"],"auge":90,"notas":{"2002":76}},
@@ -225,7 +225,7 @@
 {"id":3958,"nome":"Mazinho","nasc":1966,"linha":"D","posicao":"LD","ala":true,"auge":86,"notas":{"1986":83,"1998":84,"2002":78,"2006":64}},
 {"id":3959,"nome":"Ricardo Rocha","nasc":1962,"linha":"D","posicao":"ZAG","tambem":["LD"],"auge":87},
 {"id":3960,"nome":"Tita","nasc":1958,"linha":"M","posicao":"MO","auge":85},
-{"id":3961,"nome":"Zé Carlos","nasc":1962,"linha":"G"},
+{"id":3961,"nome":"Zé Carlos","nasc":1962,"linha":"G","boneco":"b"},
 {"id":4375,"nome":"Ronaldão","nasc":1965,"linha":"D","posicao":"ZAG","notas":{"1998":76,"2002":70}},
 {"id":4376,"nome":"Mauro Silva","nasc":1968,"linha":"M","posicao":"VOL","tambem":["MC"],"auge":89,"notas":{"1990":87,"1998":87,"2002":83,"2006":70}},
 {"id":4377,"nome":"Zinho","nasc":1967,"linha":"M","posicao":"ME","auge":85,"notas":{"1998":82,"2002":77,"2006":64}},
@@ -286,7 +286,7 @@
 {"id":6380,"nome":"Michel Bastos","nasc":1983,"linha":"D","posicao":"LE","ala":true,"auge":84,"notas":{"2002":77,"2006":83,"2014":79,"2018":76,"2022":66}},
 {"id":6381,"nome":"Elano","nasc":1981,"linha":"M","posicao":"MD","tambem":["MO"],"auge":85,"notas":{"2002":81,"2006":81,"2014":80,"2018":66,"2022":60}},
 {"id":6382,"nome":"Luís Fabiano","nasc":1980,"linha":"A","posicao":"CA","auge":89,"notas":{"2002":85,"2006":87,"2014":80,"2018":75}},
-{"id":6383,"nome":"Heurelho Gomes","nasc":1981,"linha":"G","auge":85,"notas":{"2002":80,"2006":82,"2014":79,"2018":80,"2022":77}},
+{"id":6383,"nome":"Heurelho Gomes","nasc":1981,"linha":"G","boneco":"b","auge":85,"notas":{"2002":80,"2006":82,"2014":79,"2018":80,"2022":77}},
 {"id":6384,"nome":"Dani Alves","nasc":1983,"linha":"D","posicao":"LD","ala":true,"auge":91,"notas":{"2002":80,"2006":82,"2018":86}},
 {"id":6385,"nome":"Thiago Silva","nasc":1984,"linha":"D","posicao":"ZAG","auge":92,"notas":{"2002":71,"2006":72}},
 {"id":6386,"nome":"Josué","nasc":1979,"linha":"M","posicao":"VOL","auge":82,"notas":{"2002":75,"2006":73,"2014":76,"2018":62}},
@@ -571,6 +571,6 @@
 {"id":50237,"nome":"Bento","nasc":1999,"linha":"G","forca":84,"notas":{"2018":70,"2022":76,"2026":82}},
 {"id":50238,"nome":"Kaio Jorge","nasc":2002,"linha":"A","posicao":"CA","forca":85,"notas":{"2018":66,"2022":71,"2026":76}},
 {"id":50239,"nome":"Evanilson","nasc":1999,"linha":"A","posicao":"CA","forca":84,"notas":{"2018":70,"2022":78,"2026":83}},
-{"id":50240,"nome":"John Victor","nasc":1996,"linha":"G","forca":84,"notas":{"2014":68,"2018":62,"2022":69,"2026":74}}
+{"id":50240,"nome":"John Victor","nasc":1996,"linha":"G","boneco":"b","forca":84,"notas":{"2014":68,"2018":62,"2022":69,"2026":74}}
 ]
 }

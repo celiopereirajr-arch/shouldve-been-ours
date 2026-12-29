@@ -60,7 +60,7 @@
 {"id":7163,"nome":"Brayan Beckeles","nasc":1985,"linha":"D","posicao":"LD","tambem":["ZAG","VOL"],"notas":{"2018":68,"2022":58,"2026":58}},
 {"id":7164,"nome":"Marvin Chávez","nasc":1983,"linha":"M","posicao":"MD","notas":{"2010":67,"2018":58,"2022":58}},
 {"id":52831,"nome":"Nahúm Espinoza","nasc":1964,"linha":"M","forca":70,"de":1982,"ate":1999},
-{"id":52832,"nome":"Belarmino Rivera","nasc":1956,"linha":"G","forca":62,"de":1976,"ate":1992},
+{"id":52832,"nome":"Belarmino Rivera","nasc":1956,"linha":"G","boneco":"b","forca":62,"de":1976,"ate":1992},
 {"id":52833,"nome":"Rubén Guifarro","nasc":1946,"linha":"G","forca":66,"de":1966,"ate":1982},
 {"id":52834,"nome":"Miguel Ángel Matamoros","nasc":1949,"linha":"D","forca":64,"de":1969,"ate":1982},
 {"id":52835,"nome":"Daniel Zapata","nasc":1959,"linha":"D","forca":62,"de":1979,"ate":1992},
