@@ -440,6 +440,7 @@
  "Vence {1}.": "{1} win it.",
  "Se continuar empatado, decide-se na moeda. Ainda não há pênaltis.": "If it stays level, a coin toss decides it. There are no shoot-outs yet.",
  "Se continuar empatado, joga-se outra partida.": "If it stays level, the match is replayed.",
+ "Velocidade": "Speed",
  "{1}' Gol de {2}: {n3}": "{1}' Goal for {2}: {n3}",
  "{1}' Gol de pênalti de {2}: {n3}": "{1}' Penalty goal for {2}: {n3}",
  "{1}' Pênalti para {2}!": "{1}' Penalty: {2}!",

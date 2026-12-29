@@ -440,6 +440,7 @@
  "Vence {1}.": "Győztes: {1}.",
  "Se continuar empatado, decide-se na moeda. Ainda não há pênaltis.": "Ha döntetlen marad, az érme dönt. Tizenegyespárbaj még nincs.",
  "Se continuar empatado, joga-se outra partida.": "Ha döntetlen marad, újrajátsszák a mérkőzést.",
+ "Velocidade": "Sebesség",
  "{1}' Gol de {2}: {n3}": "{1}' Gól, {2}: {n3}",
  "{1}' Gol de pênalti de {2}: {n3}": "{1}' Gól tizenegyesből, {2}: {n3}",
  "{1}' Pênalti para {2}!": "{1}' Tizenegyes: {2}!",

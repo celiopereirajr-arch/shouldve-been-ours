@@ -440,6 +440,7 @@
  "Vence {1}.": "胜者：{1}。",
  "Se continuar empatado, decide-se na moeda. Ainda não há pênaltis.": "如果仍然打平，将抛硬币决定。此时还没有点球大战。",
  "Se continuar empatado, joga-se outra partida.": "如果仍然打平，将重赛一场。",
+ "Velocidade": "速度",
  "{1}' Gol de {2}: {n3}": "{1}' {2}进球：{n3}",
  "{1}' Gol de pênalti de {2}: {n3}": "{1}' {2}点球破门：{n3}",
  "{1}' Pênalti para {2}!": "{1}' {2}获得点球！",

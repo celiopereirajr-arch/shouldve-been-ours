@@ -440,6 +440,7 @@
  "Vence {1}.": "Zwycięzca: {1}.",
  "Se continuar empatado, decide-se na moeda. Ainda não há pênaltis.": "Jeśli nadal będzie remis, zdecyduje moneta. Serii rzutów karnych jeszcze nie ma.",
  "Se continuar empatado, joga-se outra partida.": "Jeśli nadal będzie remis, mecz zostanie powtórzony.",
+ "Velocidade": "Prędkość",
  "{1}' Gol de {2}: {n3}": "{1}' Gol, {2}: {n3}",
  "{1}' Gol de pênalti de {2}: {n3}": "{1}' Gol z karnego, {2}: {n3}",
  "{1}' Pênalti para {2}!": "{1}' Rzut karny: {2}!",

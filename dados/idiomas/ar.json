@@ -440,6 +440,7 @@
  "Vence {1}.": "الفائز: {1}.",
  "Se continuar empatado, decide-se na moeda. Ainda não há pênaltis.": "إذا استمر التعادل فالعملة تحسم. لا توجد ركلات ترجيح بعد.",
  "Se continuar empatado, joga-se outra partida.": "إذا استمر التعادل تُعاد المباراة.",
+ "Velocidade": "السرعة",
  "{1}' Gol de {2}: {n3}": "{1}' هدف، {2}: {n3}",
  "{1}' Gol de pênalti de {2}: {n3}": "{1}' هدف من ركلة جزاء، {2}: {n3}",
  "{1}' Pênalti para {2}!": "{1}' ركلة جزاء: {2}!",
