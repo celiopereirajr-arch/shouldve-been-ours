@@ -85,6 +85,8 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('PENS98C',Object.fromEntries(['parado','alto','raso','salto','agarra','agarra10','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98c/${n}.webp`).toString('base64')])))
   +cj('ARB',Object.fromEntries([...['ouve','corre','monitor','sinal','aponta'].flatMap(n=>[0,1,2,3].map(k=>n+k))].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/arbitros/${n}.webp`).toString('base64')])))
   +cj('BANDS',Object.fromEntries(['a0','b0','c0','c1','c2','c3','d0','d1','d2','d3'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/bandeirinhas/${n}.webp`).toString('base64')])))
+  +cj('VERM',Object.fromEntries(fs.readdirSync(R+'arte/vermelho').filter(f=>f.endsWith('.webp')).sort().map(f=>[f.slice(0,-5),'data:image/webp;base64,'+fs.readFileSync(R+'arte/vermelho/'+f).toString('base64')])))
+  +cj('VERMT',JSON.parse(fs.readFileSync(R+'arte/vermelho/medidas.json','utf8')))
   +cj('BON',Object.fromEntries(pares('boneco').map(i=>[i,J.get(i).boneco])))
   +cj('PENS98',Object.fromEntries(['gol','gol10','bola10','agarra10','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98/${n}.webp`).toString('base64')])))
   +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
