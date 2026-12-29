@@ -83,7 +83,7 @@
 {"id": 6395, "nome": "Alex Song", "selecao": "Cameroon", "jogo": "06-18", "fora": 0, "por": "cartao", "conta": "deu uma cotovelada nas costas de Mandžukić sem razão aparente e foi expulso."},
 {"id": 6701, "nome": "Pepe", "selecao": "Portugal", "jogo": "06-16", "fora": 0, "por": "cartao", "conta": "deu uma cabeçada em Müller, que estava sentado no chão, e foi expulso."},
 {"id": 6385, "nome": "Thiago Silva", "selecao": "Brazil", "jogo": "07-04", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo por atrapalhar a reposição de bola do goleiro Ospina."},
-{"id": 6915, "nome": "Thomas Vermaelen", "selecao": "Belgium", "jogo": "06-22", "fora": 3, "por": "lesao", "conta": "machucou-se no aquecimento, tentou jogar contra a Rússia e só aguentou meia hora."},
+{"id": 6915, "nome": "Thomas Vermaelen", "selecao": "Belgium", "jogo": "06-22", "fora": 3, "por": "lesao", "conta": "se machucou no aquecimento, tentou jogar contra a Rússia e só aguentou meia hora."},
 {"id": 6916, "nome": "Vincent Kompany", "selecao": "Belgium", "jogo": "06-22", "fora": 1, "por": "lesao"},
 {"id": 6932, "nome": "Anthony Vanden Borre", "selecao": "Belgium", "jogo": "06-26", "fora": 99, "por": "lesao", "conta": "quebrou o tornozelo contra a Coreia do Sul."},
 {"id": 6504, "nome": "Kevin-Prince Boateng", "selecao": "Ghana", "jogo": "06-21", "fora": 99, "por": "afastado", "conta": "insultou o técnico e foi mandado para casa."},
@@ -94,7 +94,7 @@
 {"id": 6358, "nome": "Ángel Di María", "selecao": "Argentina", "jogo": "07-09", "fora": 1, "por": "lesao", "conta": "o Real Madrid pediu por carta que não jogasse a final, por causa da coxa. Ele rasgou a carta."},
 {"id": 6362, "nome": "Sergio Agüero", "selecao": "Argentina", "jogo": "06-25", "fora": 2, "por": "lesao"},
 {"id": 7121, "nome": "Shkodran Mustafi", "selecao": "Germany", "jogo": "06-30", "fora": 99, "por": "lesao"},
-{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "antes", "fora": 1, "por": "lesao", "conta": "foi operado ao joelho."},
+{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "antes", "fora": 1, "por": "lesao", "conta": "foi operado do joelho."},
 {"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "06-24", "fora": 99, "por": "suspensao", "conta": "mordeu o ombro de Chiellini dentro da área, contra a Itália."},
 {"id": 6606, "nome": "Nigel de Jong", "selecao": "Netherlands", "jogo": "06-29", "fora": 1, "por": "lesao"}
 ],

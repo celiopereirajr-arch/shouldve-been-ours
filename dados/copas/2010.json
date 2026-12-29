@@ -82,7 +82,7 @@
 "desfalques":[
 {"id": 5840, "nome": "Harry Kewell", "selecao": "Australia", "jogo": "06-19", "fora": 0, "por": "cartao", "conta": "parou a bola com o braço em cima da linha, contra Gana, e foi expulso."},
 {"id": 6646, "nome": "Sani Kaita", "selecao": "Nigeria", "jogo": "06-17", "fora": 0, "por": "cartao", "conta": "foi expulso contra a Grécia e recebeu mais de mil ameaças de morte."},
-{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "07-02", "fora": 0, "por": "cartao", "conta": "defendeu com a mão um gol certo de Gana no último lance. Gana falhou o pênalti e o Uruguai passou."},
+{"id": 6854, "nome": "Luis Suárez", "selecao": "Uruguay", "jogo": "07-02", "fora": 0, "por": "cartao", "conta": "defendeu com a mão um gol certo de Gana no último lance. Gana perdeu o pênalti e o Uruguai passou."},
 {"id": 5295, "nome": "Kaká", "selecao": "Brazil", "jogo": "06-20", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo num lance em que Keita fingiu ter sido atingido no rosto."},
 {"id": 6483, "nome": "Thomas Müller", "selecao": "Germany", "jogo": "07-03", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo por pôr a mão na bola."},
 {"id": 5257, "nome": "Walter Samuel", "selecao": "Argentina", "jogo": "06-17", "fora": 3, "por": "lesao"},

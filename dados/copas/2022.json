@@ -82,7 +82,7 @@
 "desfalques":[
 {"id": 8455, "nome": "Wayne Hennessey", "selecao": "Wales", "jogo": "11-25", "fora": 0, "por": "cartao", "conta": "saiu da área e atropelou Taremi, contra o Irã."},
 {"id": 8211, "nome": "Walid Cheddira", "selecao": "Morocco", "jogo": "12-10", "fora": 0, "por": "cartao", "conta": "entrou no fim contra Portugal e levou dois amarelos em poucos minutos."},
-{"id": 7986, "nome": "André Onana", "selecao": "Cameroon", "jogo": "11-24", "fora": 99, "por": "afastado", "conta": "desentendeu-se com o técnico e foi afastado."},
+{"id": 7986, "nome": "André Onana", "selecao": "Cameroon", "jogo": "11-24", "fora": 99, "por": "afastado", "conta": "se desentendeu com o técnico e foi afastado."},
 {"id": 6964, "nome": "Neymar", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao", "conta": "torceu o tornozelo."},
 {"id": 7418, "nome": "Danilo", "selecao": "Brazil", "jogo": "11-24", "fora": 2, "por": "lesao"},
 {"id": 7958, "nome": "Alex Telles", "selecao": "Brazil", "jogo": "12-02", "fora": 99, "por": "lesao"},

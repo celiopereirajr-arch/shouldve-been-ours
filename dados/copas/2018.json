@@ -81,7 +81,7 @@
 "desempates":[],
 "desfalques":[
 {"id": 7002, "nome": "Carlos Sánchez", "selecao": "Colombia", "jogo": "06-19", "fora": 0, "por": "cartao", "conta": "foi expulso aos três minutos por travar um chute com o braço, contra o Japão."},
-{"id": 7455, "nome": "Nikola Kalinić", "selecao": "Croatia", "jogo": "06-16", "fora": 99, "por": "afastado", "conta": "recusou-se a entrar em campo contra a Nigéria e foi mandado para casa."},
+{"id": 7455, "nome": "Nikola Kalinić", "selecao": "Croatia", "jogo": "06-16", "fora": 99, "por": "afastado", "conta": "se recusou a entrar em campo contra a Nigéria e foi mandado para casa."},
 {"id": 7515, "nome": "Dele Alli", "selecao": "England", "jogo": "06-18", "fora": 2, "por": "lesao"},
 {"id": 6852, "nome": "Edinson Cavani", "selecao": "Uruguay", "jogo": "06-30", "fora": 99, "por": "lesao", "conta": "fez os dois gols contra Portugal e saiu lesionado, amparado por Cristiano Ronaldo."},
 {"id": 7006, "nome": "James Rodríguez", "selecao": "Colombia", "jogo": "06-28", "fora": 99, "por": "lesao"},

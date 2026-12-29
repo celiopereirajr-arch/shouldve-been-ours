@@ -13,7 +13,7 @@
  "esquema": "2-3-5",
  "nota": "A primeira de todas. As seleções europeias vieram de navio.",
  "curiosidade": "Ainda não há cartões. O árbitro avisa de voz, anota o nome no caderninho e, se for preciso, aponta a saída.",
- "tatica": "Dois zagueiros, três médios e cinco atacantes: a pirâmide é o jeito de quase toda a gente jogar."
+ "tatica": "Dois zagueiros, três médios e cinco atacantes: a pirâmide é o jeito de quase todo mundo jogar."
 },
 "1934":{
  "sede": "Itália",
@@ -28,7 +28,7 @@
  "expulsoes": 0.059,
  "esquema": "2-3-5",
  "nota": "Mata-mata desde o primeiro dia. O campeão de 1930 preferiu não vir.",
- "tatica": "Há quem recue dois atacantes para ajudar o meio. Em Itália, chamam-lhe Método."
+ "tatica": "Há quem recue dois atacantes para ajudar o meio. Na Itália, chamam de Método."
 },
 "1938":{
  "sede": "França",
@@ -60,7 +60,7 @@
  "esquema": "2-3-5",
  "nota": "A primeira depois da guerra. Não há final marcada: o título sai de um grupo de quatro.",
  "curiosidade": "Ademir joga mais à frente do que os outros meias. No Brasil, isso ganha nome: ponta-de-lança.",
- "tatica": "No Brasil, um médio recua e um meia avança. O WM fica torto, e chamam-lhe diagonal."
+ "tatica": "No Brasil, um médio recua e um meia avança. O WM fica torto, e chamam de diagonal."
 },
 "1954":{
  "sede": "Suíça",
@@ -91,7 +91,7 @@
  "expulsoes": 0.086,
  "esquema": "4-2-4",
  "nota": "Verão sueco, dias sem fim e 16 seleções.",
- "tatica": "A linha de quatro separa zagueiros de laterais. A partir daqui, a tua lista também."
+ "tatica": "A linha de quatro separa zagueiros de laterais. A partir daqui, a sua lista também."
 },
 "1962":{
  "sede": "Chile",
@@ -123,8 +123,8 @@
  "abre": [
   "4-1-3-2"
  ],
- "nota": "A taça foi roubada em março. Quem a achou foi um cão chamado Pickles.",
- "tatica": "Há quem comece a abdicar dos pontas para pôr mais gente no meio. O 4-1-3-2 entra na lista de esquemas."
+ "nota": "A taça foi roubada em março. Quem a achou foi um cachorro chamado Pickles.",
+ "tatica": "Há quem comece a abrir mão dos pontas para pôr mais gente no meio. O 4-1-3-2 entra na lista de esquemas."
 },
 "1970":{
  "sede": "México",
@@ -145,8 +145,8 @@
   "4-3-3 com MO"
  ],
  "nota": "A televisão ganha cor. Estreiam os cartões e as substituições.",
- "curiosidade": "A bola ganhou gomos pretos para se ver bem nas TVs a preto e branco.",
- "tatica": "O meio divide-se entre quem marca e quem cria: a lista passa a ter volantes e meias, e o 4-4-2 ganha variações."
+ "curiosidade": "A bola ganhou gomos pretos para se ver bem nas TVs em preto e branco.",
+ "tatica": "O meio se divide entre quem marca e quem cria: a lista passa a ter volantes e meias, e o 4-4-2 ganha variações."
 },
 "1974":{
  "sede": "Alemanha Ocidental",
@@ -162,7 +162,7 @@
  "diretas": 0.132,
  "esquema": "4-3-3",
  "nota": "Taça nova, e a segunda fase passa a ser em grupos.",
- "tatica": "Na Holanda ninguém guarda lugar: se o lateral sobe, outro cobre. E a pressão começa no campo do adversário."
+ "tatica": "Na Holanda ninguém guarda posição: se o lateral sobe, outro cobre. E a pressão começa no campo do adversário."
 },
 "1978":{
  "sede": "Argentina",
@@ -177,8 +177,8 @@
  "expulsoes": 0.079,
  "diretas": 0.079,
  "esquema": "4-3-3",
- "nota": "Papel picado a cair das bancadas.",
- "tatica": "No Brasil fala-se em overlapping e ponto futuro: o lateral passa por fora, e a bola vai para onde ele vai estar."
+ "nota": "Papel picado caindo das arquibancadas.",
+ "tatica": "No Brasil se fala em overlapping e ponto futuro: o lateral passa por fora, e a bola vai para onde ele vai estar."
 },
 "1982":{
  "sede": "Espanha",
@@ -213,7 +213,7 @@
   "3-5-2 com meias"
  ],
  "nota": "O México recebe outra vez, no lugar da Colômbia. Altitude e sol do meio-dia.",
- "tatica": "Com três zagueiros atrás, alguns laterais viram alas: tanto defendem como jogam no meio, pela beirada. O 3-5-2 pode ser com alas ou com meias."
+ "tatica": "Com três zagueiros atrás, alguns laterais viram alas: tanto defendem quanto jogam no meio, pela beirada. O 3-5-2 pode ser com alas ou com meias."
 },
 "1990":{
  "sede": "Itália",
@@ -244,7 +244,7 @@
  "expulsoes": 0.288,
  "diretas": 0.154,
  "esquema": "4-4-2",
- "nota": "A vitória passa a valer 3 pontos. Prepara o time para o calor.",
+ "nota": "A vitória passa a valer 3 pontos. Prepare o time para o calor.",
  "curiosidade": "Os nomes aparecem nas costas das camisas, e os árbitros deixam de vestir só preto.",
  "tatica": "O mesmo 4-4-2, de dois jeitos. Na Europa, em linha; no Brasil, com dois volantes e dois meias por dentro."
 },
@@ -265,7 +265,7 @@
   "4-2-3-1"
  ],
  "nota": "São 32 seleções, e o gol de ouro decide prorrogações.",
- "tatica": "Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a espalhar-se."
+ "tatica": "Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a se espalhar."
 },
 "2002":{
  "sede": "Coreia do Sul e Japão",
@@ -281,7 +281,7 @@
  "diretas": 0.172,
  "esquema": "4-4-2",
  "nota": "A primeira na Ásia e a primeira com dois anfitriões.",
- "tatica": "O Brasil junta um terceiro zagueiro para soltar os laterais, que passam a alas."
+ "tatica": "O Brasil junta um terceiro zagueiro para soltar os laterais, que viram alas."
 },
 "2006":{
  "sede": "Alemanha",
@@ -296,7 +296,7 @@
  "expulsoes": 0.438,
  "diretas": 0.141,
  "esquema": "4-4-2",
- "nota": "O gol de ouro acabou: a prorrogação joga-se até ao fim.",
+ "nota": "O gol de ouro acabou: a prorrogação é jogada até o fim.",
  "tatica": "Muitos times já deixam um só atacante na frente e enchem o meio."
 },
 "2010":{
@@ -312,7 +312,7 @@
  "expulsoes": 0.266,
  "diretas": 0.141,
  "esquema": "4-3-3",
- "nota": "A primeira em África. Vai haver vuvuzelas.",
+ "nota": "A primeira na África. Vai haver vuvuzelas.",
  "tatica": "O 4-2-3-1 deixou de ser novidade e virou o esquema da moda."
 },
 "2014":{
@@ -377,6 +377,6 @@
  "diretas": 0.125,
  "esquema": "4-3-3",
  "nota": "São 48 seleções e três países. Há uma fase nova, os 16 avos de final.",
- "tatica": "Há uma pausa para água a meio de cada tempo. Para os treinadores, é mais uma palestra."
+ "tatica": "Há uma pausa para água no meio de cada tempo. Para os treinadores, é mais uma preleção."
 }
 }

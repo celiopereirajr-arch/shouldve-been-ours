@@ -66,10 +66,10 @@
 ],
 "desempates":[],
 "desfalques":[
-{"id": 3244, "nome": "Ray Wilkins", "selecao": "England", "jogo": "06-06", "fora": 0, "por": "cartao", "conta": "atirou a bola na direção do árbitro e foi expulso, contra Marrocos."},
+{"id": 3244, "nome": "Ray Wilkins", "selecao": "England", "jogo": "06-06", "fora": 0, "por": "cartao", "conta": "atirou a bola na direção do árbitro e foi expulso, contra o Marrocos."},
 {"id": 3870, "nome": "José Batista", "selecao": "Uruguay", "jogo": "06-13", "fora": 0, "por": "cartao", "conta": "foi expulso aos 56 segundos contra a Escócia, a expulsão mais rápida das Copas."},
-{"id": 2786, "nome": "Daniel Passarella", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao", "conta": "apanhou uma infeção intestinal."},
-{"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-06", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra Marrocos."}
+{"id": 2786, "nome": "Daniel Passarella", "selecao": "Argentina", "jogo": "antes", "fora": 99, "por": "lesao", "conta": "pegou uma infecção intestinal."},
+{"id": 3241, "nome": "Bryan Robson", "selecao": "England", "jogo": "06-06", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra o Marrocos."}
 ],
 "disciplina":{"por_jogo":{"amarelos":2.654,"expulsoes":0.154},"por_time":{"amarelos":1.327,"expulsoes":0.077},"mais_leal":{"time":"Hungary","jogos":3,"amarelos":0.0,"expulsoes":0.0},"mais_duro":{"time":"Uruguay","jogos":4,"amarelos":2.75,"expulsoes":0.5},"times":{"Algeria":[3,2,0],"Argentina":[7,12,0],"Belgium":[7,8,0],"Brazil":[5,3,0],"Bulgaria":[4,3,0],"Canada":[3,2,1],"Denmark":[4,4,1],"England":[5,8,1],"France":[7,6,0],"Hungary":[3,0,0],"Iraq":[3,9,1],"Italy":[4,8,0],"Mexico":[5,10,1],"Morocco":[4,5,0],"Northern Ireland":[3,5,0],"Paraguay":[4,5,0],"Poland":[4,5,0],"Portugal":[3,2,0],"Scotland":[3,5,0],"South Korea":[3,7,0],"Soviet Union":[4,2,0],"Spain":[5,8,0],"Uruguay":[4,11,2],"West Germany":[7,8,1]}},
 "selecoes":[

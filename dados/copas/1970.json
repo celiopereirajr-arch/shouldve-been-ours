@@ -46,7 +46,7 @@
 "desfalques":[
 {"id": 1906, "nome": "Pedro Rocha", "selecao": "Uruguay", "jogo": "06-02", "fora": 99, "por": "lesao"},
 {"id": 1969, "nome": "Gérson", "selecao": "Brazil", "jogo": "06-03", "fora": 2, "por": "lesao"},
-{"id": 2183, "nome": "Franz Beckenbauer", "selecao": "West Germany", "jogo": "06-17", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra a Itália e jogou até ao fim com o braço ao peito."}
+{"id": 2183, "nome": "Franz Beckenbauer", "selecao": "West Germany", "jogo": "06-17", "fora": 99, "por": "lesao", "conta": "deslocou o ombro contra a Itália e jogou até o fim com o braço na tipoia."}
 ],
 "disciplina":{"por_jogo":{"amarelos":1.625,"expulsoes":0.0},"por_time":{"amarelos":0.812,"expulsoes":0.0},"mais_leal":{"time":"Peru","jogos":4,"amarelos":0.0,"expulsoes":0.0},"mais_duro":{"time":"Soviet Union","jogos":4,"amarelos":2.0,"expulsoes":0.0},"times":{"Belgium":[3,3,0],"Brazil":[6,3,0],"Bulgaria":[3,0,0],"Czechoslovakia":[3,2,0],"El Salvador":[3,4,0],"England":[4,2,0],"Israel":[3,4,0],"Italy":[6,7,0],"Mexico":[4,3,0],"Morocco":[3,0,0],"Peru":[4,0,0],"Romania":[3,3,0],"Soviet Union":[4,8,0],"Sweden":[3,2,0],"Uruguay":[6,7,0],"West Germany":[6,4,0]}},
 "selecoes":[

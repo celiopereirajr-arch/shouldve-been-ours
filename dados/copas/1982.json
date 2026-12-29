@@ -70,7 +70,7 @@
 ],
 "desempates":[],
 "desfalques":[
-{"id": 2897, "nome": "Claudio Gentile", "selecao": "Italy", "jogo": "07-05", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo a marcar Zico, no jogo com o Brasil."},
+{"id": 2897, "nome": "Claudio Gentile", "selecao": "Italy", "jogo": "07-05", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo marcando Zico, no jogo com o Brasil."},
 {"id": 2971, "nome": "Zbigniew Boniek", "selecao": "Poland", "jogo": "07-04", "fora": 0, "por": "cartao", "conta": "fez três gols na Bélgica, mas levou o segundo amarelo contra a União Soviética."},
 {"id": 3095, "nome": "Jorge Valdano", "selecao": "Argentina", "jogo": "06-18", "fora": 99, "por": "lesao"},
 {"id": 2901, "nome": "Giancarlo Antognoni", "selecao": "Italy", "jogo": "07-08", "fora": 99, "por": "lesao", "conta": "machucou o pé contra a Polônia."},
