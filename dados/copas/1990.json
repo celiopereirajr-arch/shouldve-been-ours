@@ -66,6 +66,9 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 3964, "nome": "Benjamin Massing", "selecao": "Cameroon", "jogo": "06-08", "fora": 0, "por": "cartao", "conta": "derrubou Caniggia com tanta força que perdeu a chuteira, e foi expulso."},
+{"id": 3962, "nome": "André Kana-Biyik", "selecao": "Cameroon", "jogo": "06-08", "fora": 0, "por": "cartao", "conta": "foi expulso contra a Argentina. Seis minutos depois, o irmão dele fez o gol da vitória."},
+{"id": 3890, "nome": "Rudi Völler", "selecao": "West Germany", "jogo": "06-24", "fora": 0, "por": "cartao", "conta": "levou uma cuspida de Rijkaard, e os dois foram expulsos."},
 {"id": 4076, "nome": "Paul Gascoigne", "selecao": "England", "jogo": "07-04", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo e chorou em campo, porque já não poderia jogar uma final."},
 {"id": 3904, "nome": "Claudio Caniggia", "selecao": "Argentina", "jogo": "07-03", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo por pôr a mão na bola."},
 {"id": 3681, "nome": "Carlo Ancelotti", "selecao": "Italy", "jogo": "06-09", "fora": 3, "por": "lesao"},

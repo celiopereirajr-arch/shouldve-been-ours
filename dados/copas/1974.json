@@ -52,6 +52,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 2761, "nome": "Ndaye Mulamba", "selecao": "Zaire", "jogo": "06-18", "fora": 0, "por": "cartao", "conta": "foi expulso por um chute no árbitro que não foi ele quem deu."},
 {"id": 2549, "nome": "Carlos Caszely", "selecao": "Chile", "jogo": "06-14", "fora": 0, "por": "cartao", "conta": "viu o primeiro cartão vermelho da história das Copas, contra a Alemanha Ocidental."},
 {"id": 2515, "nome": "Luís Pereira", "selecao": "Brazil", "jogo": "07-03", "fora": 0, "por": "cartao", "conta": "derrubou Neeskens por trás e foi o primeiro brasileiro a ver o cartão vermelho numa Copa."},
 {"id": 2518, "nome": "Leivinha", "selecao": "Brazil", "jogo": "06-22", "fora": 99, "por": "lesao", "conta": "torceu o tornozelo."},

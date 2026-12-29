@@ -80,6 +80,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 4659, "nome": "Ha Seok-ju", "selecao": "South Korea", "jogo": "06-13", "fora": 0, "por": "cartao", "conta": "fez um gol no México e foi expulso logo a seguir."},
 {"id": 4919, "nome": "Laurent Blanc", "selecao": "France", "jogo": "07-08", "fora": 0, "por": "cartao", "conta": "foi expulso por encostar em Bilić, que caiu agarrado ao rosto."},
 {"id": 4924, "nome": "Zinedine Zidane", "selecao": "France", "jogo": "06-18", "fora": 0, "por": "cartao", "conta": "pisou em Fuad Amin, da Arábia Saudita."},
 {"id": 5062, "nome": "Patrick Kluivert", "selecao": "Netherlands", "jogo": "06-13", "fora": 0, "por": "cartao", "conta": "deu uma cotovelada em Staelens."},

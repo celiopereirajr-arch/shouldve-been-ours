@@ -66,6 +66,7 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 4092, "nome": "Gianluca Pagliuca", "selecao": "Italy", "jogo": "06-23", "fora": 0, "por": "cartao", "conta": "pôs a mão na bola fora da área, contra a Noruega, e foi o primeiro goleiro expulso numa Copa."},
 {"id": 4465, "nome": "Alessandro Costacurta", "selecao": "Italy", "jogo": "07-13", "fora": 0, "por": "cartao", "conta": "levou o segundo amarelo contra a Bulgária. No mesmo ano já tinha falhado, suspenso, a final da Liga dos Campeões."},
 {"id": 4476, "nome": "Gianfranco Zola", "selecao": "Italy", "jogo": "07-05", "fora": 0, "por": "cartao", "conta": "foi expulso contra a Nigéria no dia em que fazia 28 anos."},
 {"id": 4362, "nome": "Marco Etcheverry", "selecao": "Bolivia", "jogo": "06-17", "fora": 0, "por": "cartao", "conta": "entrou no jogo com a Alemanha e foi expulso quatro minutos depois."},

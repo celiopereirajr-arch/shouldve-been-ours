@@ -124,6 +124,8 @@
 ],
 "desempates":[],
 "desfalques":[
+{"id": 9339, "nome": "Jarell Quansah", "selecao": "England", "jogo": "07-05", "fora": 0, "por": "cartao", "conta": "levou dois jogos de suspensão por uma entrada alta em Gallardo, contra o México."},
+{"id": 8726, "nome": "Miguel Almirón", "selecao": "Paraguay", "jogo": "06-19", "fora": 0, "por": "cartao", "conta": "foi o primeiro expulso de uma Copa por tapar a boca ao discutir com um adversário."},
 {"id": 7085, "nome": "Jordan Henderson", "selecao": "England", "jogo": "07-05", "fora": 99, "por": "lesao", "conta": "quebrou o braço ao festejar a vitória sobre o México."},
 {"id": 8004, "nome": "Ismaël Koné", "selecao": "Canada", "jogo": "06-18", "fora": 99, "por": "lesao", "conta": "quebrou a perna numa entrada de Madibo, contra o Catar."},
 {"id": 9337, "nome": "Reece James", "selecao": "England", "jogo": "06-23", "fora": 3, "por": "lesao"},

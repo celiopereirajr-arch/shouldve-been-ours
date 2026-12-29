@@ -86,7 +86,7 @@
 {"id": 6852, "nome": "Edinson Cavani", "selecao": "Uruguay", "jogo": "06-30", "fora": 99, "por": "lesao", "conta": "fez os dois gols contra Portugal e saiu lesionado, amparado por Cristiano Ronaldo."},
 {"id": 7006, "nome": "James Rodríguez", "selecao": "Colombia", "jogo": "06-28", "fora": 99, "por": "lesao"},
 {"id": 7487, "nome": "Mohamed Salah", "selecao": "Egypt", "jogo": "antes", "fora": 1, "por": "lesao", "conta": "machucou o ombro na final da Liga dos Campeões."},
-{"id": 6961, "nome": "Marcelo", "selecao": "Brazil", "jogo": "06-27", "fora": 1, "por": "lesao"},
+{"id": 6961, "nome": "Marcelo", "selecao": "Brazil", "jogo": "06-27", "fora": 1, "por": "lesao", "conta": "travou as costas contra a Sérvia. O médico desconfiou do colchão do hotel."},
 {"id": 7418, "nome": "Danilo", "selecao": "Brazil", "jogo": "06-17", "fora": 99, "por": "lesao"}
 ],
 "selecoes":[
