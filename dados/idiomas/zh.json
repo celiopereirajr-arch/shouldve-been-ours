@@ -888,5 +888,13 @@
  "empate com sabor a derrota": "如同失败的平局",
  "passou de fase contra as expectativas": "出人意料地晋级",
  "Moral deles": "对手的士气",
+ "Provável formação deles:": "他们的预计阵容：",
+ "Pelo que contam os jornais e quem os viu jogar.": "根据报纸和看过他们比赛的人的说法。",
+ "Pelo que o olheiro viu da arquibancada.": "根据球探在看台上所见。",
+ "Com filmes e relatórios dos últimos jogos.": "根据最近比赛的影片和报告。",
+ "Com vídeos dos últimos jogos.": "根据最近比赛的录像。",
+ "Com vídeo e dados de cada jogador.": "根据每名球员的录像和数据。",
+ "Certeza: {1}%": "把握：{1}%",
+ "O olheiro acertou {1} dos 11.": "球探猜中了 11 人中的 {1} 人。",
  "D (derrotas)": "负"
 }

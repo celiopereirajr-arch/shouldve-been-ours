@@ -888,5 +888,13 @@
  "empate com sabor a derrota": "負けに等しい引き分け",
  "passou de fase contra as expectativas": "予想を覆して勝ち上がった",
  "Moral deles": "相手の士気",
+ "Provável formação deles:": "相手の予想布陣：",
+ "Pelo que contam os jornais e quem os viu jogar.": "新聞と、試合を見た人の話から。",
+ "Pelo que o olheiro viu da arquibancada.": "スカウトがスタンドから見た情報。",
+ "Com filmes e relatórios dos últimos jogos.": "直近の試合のフィルムと報告書から。",
+ "Com vídeos dos últimos jogos.": "直近の試合の映像から。",
+ "Com vídeo e dados de cada jogador.": "全選手の映像とデータから。",
+ "Certeza: {1}%": "確度：{1}%",
+ "O olheiro acertou {1} dos 11.": "スカウトは11人中{1}人を的中させた。",
  "D (derrotas)": "敗"
 }
