@@ -23,7 +23,7 @@
 {"id":3586,"nome":"Colin Miller","nasc":1964,"linha":"D"},
 {"id":3587,"nome":"Sven Habermann","nasc":1961,"linha":"G"},
 {"id":3588,"nome":"Paul Dolan","nasc":1966,"linha":"G"},
-{"id":7990,"nome":"Dayne St. Clair","nasc":1997,"linha":"G"},
+{"id":7990,"nome":"Dayne St. Clair","nasc":1997,"linha":"G","boneco":"b"},
 {"id":7991,"nome":"Alistair Johnston","nasc":1998,"linha":"D","posicao":"LD","tambem":["MD"]},
 {"id":7992,"nome":"Sam Adekugbe","nasc":1995,"linha":"D","posicao":"LE","tambem":["ZAG"],"notas":{"2014":64,"2018":64,"2026":67}},
 {"id":7993,"nome":"Kamal Miller","nasc":1997,"linha":"D","posicao":"ZAG","tambem":["LE"],"notas":{"2026":72}},

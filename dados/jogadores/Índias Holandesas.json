@@ -12,7 +12,7 @@
 {"id":639,"nome":"Jack Samuels","nasc":null,"linha":"D"},
 {"id":640,"nome":"Suvarte Soedarmadji","nasc":1915,"linha":"A"},
 {"id":641,"nome":"Hans Taihuttu","nasc":null,"linha":"A"},
-{"id":642,"nome":"Mo Heng Tan","nasc":1913,"linha":"G"},
+{"id":642,"nome":"Mo Heng Tan","nasc":1913,"linha":"G","boneco":"c"},
 {"id":643,"nome":"See Han Tan","nasc":null,"linha":"A"},
 {"id":644,"nome":"Teilherber","nasc":null,"linha":"A"},
 {"id":645,"nome":"Rudi Telwe","nasc":null,"linha":"A"},

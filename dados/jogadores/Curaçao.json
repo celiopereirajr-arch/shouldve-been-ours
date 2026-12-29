@@ -1,7 +1,7 @@
 {
 "pais":"Curaçao",
 "jogadores":[
-{"id":8782,"nome":"Eloy Room","nasc":1989,"linha":"G","notas":{"2010":65,"2014":69,"2018":74,"2022":75}},
+{"id":8782,"nome":"Eloy Room","nasc":1989,"linha":"G","boneco":"b","notas":{"2010":65,"2014":69,"2018":74,"2022":75}},
 {"id":8783,"nome":"Shurandy Sambo","nasc":2001,"linha":"D","posicao":"LD","tambem":["MD"],"notas":{"2022":66}},
 {"id":8784,"nome":"Juriën Gaari","nasc":1993,"linha":"D","posicao":"LD","tambem":["ZAG"],"notas":{"2018":64,"2022":66}},
 {"id":8785,"nome":"Roshon van Eijma","nasc":1998,"linha":"D","posicao":"ZAG","notas":{"2022":65}},
@@ -25,8 +25,8 @@
 {"id":8803,"nome":"Kevin Felida","nasc":1999,"linha":"M","posicao":"VOL","notas":{"2022":64}},
 {"id":8804,"nome":"Riechedly Bazoer","nasc":1996,"linha":"D","posicao":"ZAG","notas":{"2014":64,"2018":71,"2022":73}},
 {"id":8805,"nome":"Deveron Fonville","nasc":2003,"linha":"D","posicao":"ZAG"},
-{"id":8806,"nome":"Tyrick Bodak","nasc":2002,"linha":"G","notas":{"2022":60}},
-{"id":8807,"nome":"Trevor Doornbusch","nasc":1999,"linha":"G","notas":{"2022":63}},
+{"id":8806,"nome":"Tyrick Bodak","nasc":2002,"linha":"G","boneco":"b","notas":{"2022":60}},
+{"id":8807,"nome":"Trevor Doornbusch","nasc":1999,"linha":"G","boneco":"b","notas":{"2022":63}},
 {"id":53588,"nome":"Richairo Zivkovic","nasc":1996,"linha":"A","posicao":"CA","forca":66,"de":2015,"ate":2027,"notas":{"2014":71,"2018":71,"2022":66,"2026":69}},
 {"id":53589,"nome":"Gino van Kessel","nasc":1993,"linha":"A","posicao":"PD","tambem":["CA"],"forca":68,"de":2013,"ate":2027,"notas":{"2010":58,"2014":64,"2018":65,"2022":66,"2026":58}},
 {"id":53590,"nome":"Giovanni Troupée","nasc":1998,"linha":"D","posicao":"LD","forca":65,"de":2017,"ate":2027,"notas":{"2014":58,"2018":68,"2022":66,"2026":65}},

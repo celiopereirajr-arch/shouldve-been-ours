@@ -15,7 +15,7 @@ for(const k in paises){const p=paises[k];if(!p.nome||p.cores?.length!==2||p.core
 const ch=t=>CH[t]||t;
 
 // ---------- jogadores
-const J=new Map(),campos=new Set(['id','nome','nasc','linha','posicao','ala','tambem','auge','indisponivel','forca','de','ate','mesmo','irmao','notas']);
+const J=new Map(),campos=new Set(['id','nome','nasc','linha','posicao','ala','tambem','auge','indisponivel','forca','de','ate','mesmo','irmao','notas','boneco']);
 for(const f of fs.readdirSync(R+'dados/jogadores').filter(f=>f.endsWith('.json')).sort()){
   const d=le('jogadores/'+f);if(!paises[d.pais])mal(`jogadores/${f}: o país "${d.pais}" não está em paises.json`);
   for(const p of d.jogadores){const q=`jogadores/${f}: ${p.nome||'jogador sem nome'} (id ${p.id})`;
@@ -84,6 +84,8 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('PENS98B',Object.fromEntries(['parado','alto','raso','salto','agarra','agarra10','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98b/${n}.webp`).toString('base64')])))
   +cj('PENS98C',Object.fromEntries(['parado','alto','raso','salto','agarra','agarra10','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98c/${n}.webp`).toString('base64')])))
   +cj('ARB',Object.fromEntries([...['ouve','corre','monitor','sinal','aponta'].flatMap(n=>[0,1,2,3].map(k=>n+k))].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/arbitros/${n}.webp`).toString('base64')])))
+  +cj('BANDS',Object.fromEntries(['a0','b0','c0','c1','c2','c3','d0','d1','d2','d3'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/bandeirinhas/${n}.webp`).toString('base64')])))
+  +cj('BON',Object.fromEntries(pares('boneco').map(i=>[i,J.get(i).boneco])))
   +cj('PENS98',Object.fromEntries(['gol','gol10','bola10','agarra10','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98/${n}.webp`).toString('base64')])))
   +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
   +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS);

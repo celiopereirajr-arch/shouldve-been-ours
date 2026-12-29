@@ -22,7 +22,7 @@
 {"id":8289,"nome":"Almoez Ali","nasc":1996,"linha":"A","posicao":"CA","tambem":["PD"]},
 {"id":8290,"nome":"Salem Al-Hajri","nasc":1996,"linha":"M","posicao":"VOL","notas":{"2018":64,"2026":65}},
 {"id":8291,"nome":"Yousef Hassan","nasc":1996,"linha":"G","notas":{"2018":63,"2026":66}},
-{"id":8292,"nome":"Meshaal Barsham","nasc":1998,"linha":"G","notas":{"2018":61}},
+{"id":8292,"nome":"Meshaal Barsham","nasc":1998,"linha":"G","boneco":"b","notas":{"2018":61}},
 {"id":8293,"nome":"Assim Madibo","nasc":1996,"linha":"M","posicao":"VOL","tambem":["MC"],"notas":{"2018":64}},
 {"id":8294,"nome":"Naif Al-Hadhrami","nasc":2001,"linha":"M"},
 {"id":8295,"nome":"Jassem Gaber","nasc":2002,"linha":"M","posicao":"VOL","tambem":["ZAG","LD"]},

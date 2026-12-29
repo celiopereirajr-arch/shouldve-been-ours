@@ -39,7 +39,7 @@
 {"id":9367,"nome":"Cecilio Waterman","nasc":1991,"linha":"A","posicao":"CA"},
 {"id":9368,"nome":"Alberto Quintero","nasc":1987,"linha":"M","posicao":"PD","tambem":["CA"],"notas":{"2010":65,"2014":65,"2018":70,"2022":72}},
 {"id":9369,"nome":"César Yanis","nasc":1996,"linha":"M","posicao":"PD","tambem":["ME"],"notas":{"2022":65}},
-{"id":9370,"nome":"Orlando Mosquera","nasc":1994,"linha":"G"},
+{"id":9370,"nome":"Orlando Mosquera","nasc":1994,"linha":"G","boneco":"b"},
 {"id":9371,"nome":"Azarias Londoño","nasc":2001,"linha":"A","posicao":"CA","tambem":["MD","PD"]},
 {"id":9372,"nome":"Roderick Miller","nasc":1992,"linha":"D","posicao":"ZAG","notas":{"2018":64,"2022":61}},
 {"id":9373,"nome":"Jorge Gutiérrez","nasc":1998,"linha":"D","posicao":"LE"},

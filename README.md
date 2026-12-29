@@ -42,6 +42,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |
 | `notas` | Força em Copas para as quais não foi convocado na vida real |
 | `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
+| `boneco` | Só nos goleiros: qual desenho aparece nos pênaltis (`b` ou `c`; sem o campo, o primeiro). É só o desenho, não um dado sobre a pessoa |
 
 A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
 

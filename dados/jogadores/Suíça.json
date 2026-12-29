@@ -186,7 +186,7 @@
 {"id":7864,"nome":"Manuel Akanji","nasc":1995,"linha":"D","posicao":"ZAG","auge":87,"notas":{"2014":72}},
 {"id":7865,"nome":"Breel Embolo","nasc":1997,"linha":"A","posicao":"CA","tambem":["MO","PD"],"notas":{"2014":65}},
 {"id":7866,"nome":"Remo Freuler","nasc":1992,"linha":"M","posicao":"MC","tambem":["VOL"],"notas":{"2010":63,"2014":66}},
-{"id":7867,"nome":"Yvon Mvogo","nasc":1994,"linha":"G","notas":{"2014":64,"2022":77}},
+{"id":7867,"nome":"Yvon Mvogo","nasc":1994,"linha":"G","boneco":"b","notas":{"2014":64,"2022":77}},
 {"id":7868,"nome":"Steven Zuber","nasc":1991,"linha":"M","posicao":"MO","tambem":["MC","ME","SA"],"notas":{"2010":65,"2014":75,"2022":76,"2026":75}},
 {"id":7869,"nome":"Denis Zakaria","nasc":1996,"linha":"M","posicao":"VOL","tambem":["MC"]},
 {"id":8386,"nome":"Edimilson Fernandes","nasc":1996,"linha":"D","posicao":"ZAG","tambem":["LD","VOL"],"notas":{"2014":61,"2018":70,"2026":75}},

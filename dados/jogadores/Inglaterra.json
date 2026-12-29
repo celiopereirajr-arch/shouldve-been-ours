@@ -176,7 +176,7 @@
 {"id":5411,"nome":"Joe Cole","nasc":1981,"linha":"M","posicao":"MO","tambem":["SA"],"auge":87,"notas":{"2014":77,"2018":71,"2022":59}},
 {"id":5412,"nome":"Darius Vassell","nasc":1980,"linha":"A","posicao":"CA","notas":{"2006":81,"2010":77,"2014":75,"2018":58}},
 {"id":5413,"nome":"Nicky Butt","nasc":1975,"linha":"M","posicao":"VOL","tambem":["MC"],"notas":{"1998":82,"2006":82,"2010":73,"2014":58}},
-{"id":5414,"nome":"David James","nasc":1970,"linha":"G","notas":{"1998":82}},
+{"id":5414,"nome":"David James","nasc":1970,"linha":"G","boneco":"b","notas":{"1998":82}},
 {"id":5415,"nome":"Kieron Dyer","nasc":1978,"linha":"M","posicao":"MD","tambem":["LD","ME"],"notas":{"1998":67,"2006":83,"2010":78,"2014":75,"2018":58}},
 {"id":5927,"nome":"Paul Robinson","nasc":1979,"linha":"G","notas":{"2002":87,"2010":81,"2014":73,"2018":73}},
 {"id":5928,"nome":"Steven Gerrard","nasc":1980,"linha":"M","posicao":"MC","tambem":["MO"],"auge":92,"notas":{"2002":90,"2018":78}},

@@ -1,7 +1,7 @@
 {
 "pais":"Trinidad and Tobago",
 "jogadores":[
-{"id":6257,"nome":"Shaka Hislop","nasc":1969,"linha":"G","notas":{"2002":79,"2010":60}},
+{"id":6257,"nome":"Shaka Hislop","nasc":1969,"linha":"G","boneco":"b","notas":{"2002":79,"2010":60}},
 {"id":6258,"nome":"Ian Cox","nasc":1971,"linha":"D","posicao":"ZAG","notas":{"2002":71,"2010":58}},
 {"id":6259,"nome":"Avery John","nasc":1975,"linha":"D","posicao":"LE","notas":{"2002":72,"2010":58,"2014":58}},
 {"id":6260,"nome":"Marvin Andrews","nasc":1975,"linha":"D","posicao":"ZAG"},
@@ -21,8 +21,8 @@
 {"id":6274,"nome":"Densill Theobald","nasc":1982,"linha":"M","posicao":"ME"},
 {"id":6275,"nome":"Dwight Yorke","nasc":1971,"linha":"A","posicao":"CA","tambem":["PD","SA"],"notas":{"1998":85,"2002":80,"2010":77}},
 {"id":6276,"nome":"Jason Scotland","nasc":1979,"linha":"A","posicao":"CA","notas":{"2002":64,"2010":74,"2014":64,"2018":58}},
-{"id":6277,"nome":"Kelvin Jack","nasc":1976,"linha":"G","notas":{"2002":66,"2010":58,"2014":58}},
-{"id":6278,"nome":"Clayton Ince","nasc":1972,"linha":"G","notas":{"2002":68,"2010":64}},
+{"id":6277,"nome":"Kelvin Jack","nasc":1976,"linha":"G","boneco":"b","notas":{"2002":66,"2010":58,"2014":58}},
+{"id":6278,"nome":"Clayton Ince","nasc":1972,"linha":"G","boneco":"b","notas":{"2002":68,"2010":64}},
 {"id":6279,"nome":"Anthony Wolfe","nasc":1983,"linha":"M","posicao":"MD"},
 {"id":53453,"nome":"Silvio Spann","nasc":1981,"linha":"M","posicao":"VOL","forca":68,"de":2000,"ate":2012,"notas":{"2002":63,"2006":70,"2010":64,"2014":60,"2018":58,"2022":58}},
 {"id":53454,"nome":"Jlloyd Samuel","nasc":1981,"linha":"D","posicao":"LE","forca":67,"de":2000,"ate":2015,"notas":{"2002":68,"2006":75,"2010":74,"2014":72,"2018":58,"2022":58}},
@@ -33,6 +33,6 @@
 {"id":53459,"nome":"Andre Boucaud","nasc":1984,"linha":"M","posicao":"MC","forca":65,"de":2003,"ate":2015,"notas":{"2002":58,"2006":63,"2010":64,"2014":65,"2018":58,"2022":58}},
 {"id":53460,"nome":"Anthony Noreiga","nasc":1982,"linha":"D","posicao":"ZAG","forca":62,"de":2001,"ate":2013,"notas":{"2006":58,"2010":65,"2014":58,"2018":58,"2022":58}},
 {"id":53461,"nome":"Joel Bailey","nasc":1980,"linha":"A","posicao":"CA","forca":62,"de":1999,"ate":2011,"notas":{"2006":58,"2010":68,"2014":58,"2018":58}},
-{"id":53462,"nome":"Tony Warner","nasc":1974,"linha":"G","forca":62,"de":1993,"ate":2012,"notas":{"2002":67,"2006":69,"2010":64,"2014":64}}
+{"id":53462,"nome":"Tony Warner","nasc":1974,"linha":"G","boneco":"b","forca":62,"de":1993,"ate":2012,"notas":{"2002":67,"2006":69,"2010":64,"2014":64}}
 ]
 }
