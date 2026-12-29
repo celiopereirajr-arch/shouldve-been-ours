@@ -1,5 +1,10 @@
 {
   "name": "shouldve-been-ours",
   "private": true,
-  "dependencies": {"@vercel/blob": "^2.0.0"}
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  },
+  "overrides": {
+    "zod": "^4.6.6"
+  }
 }
