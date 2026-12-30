@@ -44,7 +44,7 @@
 {"id":5750,"nome":"Abdullah Ercan","nasc":1971,"linha":"M","posicao":"ME","tambem":["MD"],"notas":{"1998":70,"2006":75},"pe":"esquerdo"},
 {"id":5751,"nome":"Hakan Ünsal","nasc":1973,"linha":"D","posicao":"LE","ala":true,"notas":{"2006":75},"pe":"esquerdo"},
 {"id":5752,"nome":"Emre Belözoğlu","nasc":1980,"linha":"M","posicao":"MC","tambem":["VOL"],"notas":{"2006":83,"2010":84,"2014":82,"2018":81},"pe":"esquerdo"},
-{"id":5753,"nome":"Ümit Davala","nasc":1973,"linha":"M","posicao":"MD"},
+{"id":5753,"nome":"Ümit Davala","nasc":1973,"linha":"M","posicao":"MD","pe":"direito"},
 {"id":5754,"nome":"Zafer Özgültekin","nasc":1975,"linha":"G","notas":{"2010":60,"2014":58}},
 {"id":8743,"nome":"Mert Günok","nasc":1989,"linha":"G","notas":{"2010":66,"2014":75,"2018":69,"2022":75},"pe":"direito"},
 {"id":8744,"nome":"Zeki Çelik","nasc":1997,"linha":"D","posicao":"LD","notas":{"2018":65,"2022":80},"pe":"direito"},

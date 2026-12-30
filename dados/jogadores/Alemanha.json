@@ -213,7 +213,7 @@
 {"id":5428,"nome":"Carsten Ramelow","nasc":1974,"linha":"M","posicao":"VOL","tambem":["MC"],"notas":{"1998":69,"2006":85,"2010":74,"2014":68}},
 {"id":5429,"nome":"Oliver Neuville","nasc":1973,"linha":"A","posicao":"CA","tambem":["SA"],"notas":{"2010":76,"2014":62}},
 {"id":5430,"nome":"Carsten Jancker","nasc":1974,"linha":"A","posicao":"CA","tambem":["PE"],"notas":{"1998":82,"2006":74,"2010":75,"2014":58},"pe":"direito"},
-{"id":5431,"nome":"Lars Ricken","nasc":1976,"linha":"M","posicao":"MO","tambem":["MC"],"notas":{"1998":90,"2006":76,"2010":65,"2014":59}},
+{"id":5431,"nome":"Lars Ricken","nasc":1976,"linha":"M","posicao":"MO","tambem":["MC"],"notas":{"1998":90,"2006":76,"2010":65,"2014":59},"pe":"direito"},
 {"id":5432,"nome":"Miroslav Klose","nasc":1978,"linha":"A","posicao":"CA","auge":90,"notas":{"2018":74},"pe":"direito"},
 {"id":5433,"nome":"Michael Ballack","nasc":1976,"linha":"M","posicao":"MC","tambem":["MD"],"auge":92,"notas":{"1998":74,"2010":88,"2014":82},"pe":"os dois"},
 {"id":5434,"nome":"Gerald Asamoah","nasc":1978,"linha":"A","posicao":"CA","tambem":["SA"],"notas":{"2010":76,"2014":72,"2018":58}},
