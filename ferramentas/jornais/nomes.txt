@@ -1,0 +1,89 @@
+Algeria|ar|الجزائر
+Angola|ptA|Angola
+Argentina|es|Argentina
+Australia|enG|Australia
+Austria|de|Österreich
+Belgium|fr;1982:nl|Belgique;1982:België
+Bolivia|esC|Bolivia
+Bosnia and Herzegovina|hr|Bosna i Hercegovina
+Bulgaria|bg|България
+Cameroon|fr|Cameroun
+Canada|enU|Canada
+Cape Verde|kea|Kabu Verdi
+Chile|esC|Chile
+China|zh|中国
+Colombia|esC|Colombia
+Costa Rica|esM|Costa Rica
+Croatia|hr|Hrvatska
+Cuba|esM|Cuba
+Curaçao|pap|Kòrsou
+Czech Republic|cs|Česko
+Czechoslovakia|cs|Československo
+DR Congo|fr|RD Congo
+Denmark|da|Danmark
+Dutch East Indies|id|Hindia Belanda
+East Germany|deD|DDR
+Ecuador|esC|Ecuador
+Egypt|ar|مصر
+El Salvador|esM|El Salvador
+England|enG|England
+France|fr|France
+Germany|de|Deutschland
+Ghana|enG|Ghana
+Greece|el|Ελλάδα
+Haiti|fr;2026:ht|Haïti;2026:Ayiti
+Honduras|esM|Honduras
+Hungary|hu|Magyarország
+Iceland|is|Ísland
+Iran|fa|ایران
+Iraq|ar|العراق
+Israel|he|ישראל
+Italy|it|Italia
+Ivory Coast|fr|Côte d'Ivoire
+Jamaica|enG|Jamaica
+Japan|ja|日本
+Jordan|ar|الأردن
+Kuwait|ar|الكويت
+Mexico|esM|México
+Morocco|ar|المغرب
+Netherlands|nl|Nederland
+New Zealand|enG|New Zealand
+Nigeria|enG|Nigeria
+North Korea|ko|조선
+Northern Ireland|enG|Northern Ireland
+Norway|no|Norge
+Panama|esM|Panamá
+Paraguay|esC|Paraguay
+Peru|esC|Perú
+Poland|pl|Polska
+Portugal|ptP|Portugal
+Qatar|ar|قطر
+Republic of Ireland|enG|Ireland
+Romania|ro|România
+Russia|ru|Россия
+Saudi Arabia|ar|السعودية
+Scotland|enG|Scotland
+Senegal|fr|Sénégal
+Serbia|sr|Srbija
+Serbia and Montenegro|sr|Srbija i Crna Gora
+Slovakia|sk|Slovensko
+Slovenia|sl|Slovenija
+South Africa|enG|South Africa
+South Korea|ko|한국
+Soviet Union|ru|СССР
+Spain|esE|España
+Sweden|sv|Sverige
+Switzerland|de|Schweiz
+Togo|fr|Togo
+Trinidad and Tobago|enG|Trinidad and Tobago
+Tunisia|ar|تونس
+Turkey|tr|Türkiye
+Ukraine|uk|Україна
+United Arab Emirates|ar|الإمارات
+United States|enU|United States
+Uruguay|es|Uruguay
+Uzbekistan|uz|O‘zbekiston
+Wales|cy|Cymru
+West Germany|de|Deutschland
+Yugoslavia|sh|Jugoslavija
+Zaire|fr|Zaïre

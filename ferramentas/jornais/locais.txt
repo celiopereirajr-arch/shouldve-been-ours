@@ -1,0 +1,5 @@
+England|1950|By air to Rio|The party leaves London Airport for the World Cup, and a long flight lies ahead.|De avião para o Rio|A delegação sai do Aeroporto de Londres para a Copa, com um longo vôo pela frente.
+United States|1930|U.S. soccer team to compete for world's title|The Americans travel by steamer to Montevideo. The Mexican team is aboard as well.|Seleção de soccer vai disputar o título mundial|Os americanos viajam de navio para Montevidéo. O quadro mexicano vae a bordo.
+Uruguay|1930|Montevideo aguarda a las delegaciones|El país celebra el centenario de su Constitución, y no se detienen las obras del gran Estadio.||
+Portugal|1966|Os Magriços vão a Inglaterra|É a primeira presença de Portugal num Campeonato do Mundo. O nome vem dos doze cavaleiros de Camões.|Os Magriços vão à Inglaterra|É a primeira vez de Portugal em uma Copa. O apelido vem dos doze cavaleiros de Camões.
+Angola|2006|Festa em Luanda|A capital despediu-se da selecção com uma enorme festa antes da viagem para a Alemanha.|Festa em Luanda|A capital se despediu da seleção com uma festa enorme antes da viagem para a Alemanha.

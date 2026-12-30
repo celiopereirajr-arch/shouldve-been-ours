@@ -1,0 +1,248 @@
+=fr
+R|{n1} : un record|{n1} dispute la Coupe du monde numéro {2}. Personne n'en compte autant pour le pays.
+I|Angleterre
+M|La Gazette du Ballon
+C|Sélection|Édition du matin|Photo de notre envoyé spécial|Dépêches|Actualités|à l'instant|reviennent de la Coupe du monde {1}|revient de la Coupe du monde {1}|vont à leur première Coupe du monde|va à sa première Coupe du monde|de retour, après leur absence en {1}|de retour, après son absence en {1}|ont déjà joué une Coupe du monde pour une autre sélection|a déjà joué une Coupe du monde pour une autre sélection|{n1} : Coupe du monde numéro {2}.|Les sélectionnés|Le pays n'avait plus joué de Coupe du monde depuis {1}.|Le sélectionneur a changé tout le groupe.|{1} : une première Coupe du monde|Les joueurs
+E|1958|{p} : un onze tout neuf|{p} : les champions en route|Le onze vainqueur s'en va défendre la coupe.|{p} : du sang neuf dans le onze|Les sélectionneurs ont fait appel à bien des nouveaux.|{p} : les hommes de confiance|Les sélectionneurs s'en remettent aux anciens.|{p} : jeunes et anciens|Des joueurs éprouvés et de jeunes espoirs font le voyage ensemble.
+E|1998|{p} : que des nouveaux|{p} : les champions en veulent encore|Le groupe du titre part défendre son bien.|{p} : place aux jeunes|Le sélectionneur a misé sur le renouvellement.|{p} : on prend les mêmes|Le sélectionneur fait confiance aux cadres.|{p} : métier et jeunesse|Le sélectionneur a cherché le bon dosage.
+E|9999|{p} : la liste, que des novices|{p} : la liste, avec les champions du monde|Découvrez ceux qui défendront le titre.|{p} : la liste, beaucoup de nouveaux|La plupart découvriront la Coupe du monde.|{p} : la liste, sans surprise|Le sélectionneur garde l'ossature de la dernière édition.|{p} : la liste, un mélange de générations|Qui revient, qui débute ? Découvrez les noms.
+W|1930|Quinze jours de mer jusqu'à Montevideo|La délégation traverse l'Atlantique à bord du «Conte Verde», et les joueurs font leur culture physique sur le pont.
+T|L'Italie, l'Espagne, l'Allemagne et l'Angleterre n'envoient pas d'équipe.|La F.I.F.A. offre une coupe au vainqueur.
+W|1934|L'Uruguay ne viendra pas|Il a décliné l'invitation, en réponse aux Européens absents de Montevideo en 1930. Et cette fois, qui perd son premier match rentre chez lui.
+W|1938|L'Autriche et l'Espagne manquent à l'appel|L'Autriche, annexée par l'Allemagne, s'est retirée. L'Espagne, en pleine guerre civile, n'envoie pas d'équipe non plus.
+W|1954|La Coupe du monde arrive à la télévision|Pour la première fois, quelques pays d'Europe suivront les matches chez eux, au moment même où ils se jouent.
+W|1958|Les Soviétiques arrivent|C'est la première de l'U.R.S.S. Et, fait nouveau, les quatre équipes britanniques seront toutes là.
+W|1966|La coupe est retrouvée !|Volée dans une exposition à Londres, elle a été découverte par un chien, Pickles, au pied d'une haie.
+W|1970|En direct, par satellite|Cette Coupe du monde arrive à la télévision à l'heure du match. Et l'arbitre a deux cartons en poche : un jaune et un rouge.
+W|1974|Les deux Allemagnes dans le même groupe|Le tirage au sort a fixé leur rencontre à Hambourg. Une nouvelle coupe est aussi en jeu.
+W|1978|Deux nouveaux en Argentine|L'Iran et la Tunisie joueront leur première Coupe du monde. Seize équipes, cinq villes.
+W|1982|Ils sont désormais 24|Le Mundial espagnol compte huit équipes de plus. L'Algérie, le Cameroun, le Honduras, le Koweït et la Nouvelle-Zélande débutent.
+W|1986|Encore le Mexique|La Colombie a renoncé, et la Coupe du monde revient aux Mexicains, huit mois après le tremblement de terre.
+W|1990|L'Italie a mis de l'ordre|Douze villes accueillent les matches, avec des stades neufs à Turin et Bari. Le Costa Rica, l'Irlande et les Émirats débutent.
+W|1994|La victoire à trois points|La règle est nouvelle en Coupe du monde. Et les maillots portent le nom du joueur dans le dos.
+W|1998|Trente-deux équipes|Jamais la Coupe du monde n'a été aussi grande. En prolongation, le premier but fait gagner : c'est le but en or.
+W|2002|Le Mondial au bout du monde|Une première en Asie, et à deux pays : la Corée du Sud et le Japon. En Europe, les matches se joueront le matin et à midi.
+W|2006|La fête sur les places|Les villes allemandes installent des écrans géants pour ceux qui n'ont pas de billet. Douze villes, et la finale à Berlin.
+W|2010|Le premier Mondial en Afrique|L'Afrique du Sud accueille le monde au son des vuvuzelas.
+W|2014|Un œil électronique sur la ligne de but|Des caméras diront à l'arbitre si le ballon est entré. Il aura aussi une bombe pour marquer le mur.
+W|2018|Voici la VAR|Pour la première fois en Coupe du monde, l'arbitre pourra revoir l'action sur un écran.
+W|2022|Un Mondial en novembre|La chaleur du Qatar a chassé les matches de l'été. Chaque équipe emmène jusqu'à 26 joueurs.
+W|2026|Ils sont désormais 48|Trois pays se partagent l'accueil : États-Unis, Mexique et Canada. Il y aura 104 matches.
+=ptP
+R|{n1}: recorde de Mundiais|{n1} chega ao {2}.º Mundial. Ninguém foi a tantos por Portugal.
+M|Gazeta da Bola
+I|Inglaterra
+C|Convocatória|Edição da manhã|Fotografia do nosso enviado especial|Telegramas|Notícias|agora mesmo|regressam do Mundial de {1}|regressa do Mundial de {1}|vão ao primeiro Mundial|vai ao primeiro Mundial|estão de volta, depois de falharem {1}|está de volta, depois de falhar {1}|já jogaram um Mundial por outro país|já jogou um Mundial por outro país|{n1} vai ao {2}.º Mundial.|Os convocados|Portugal não ia a um Mundial desde {1}.|O seleccionador mudou o grupo todo.|{1}: o primeiro Mundial|Os jogadores
+E|1966|{p}: tudo gente nova|{p}: partem os campeões|A turma que venceu a taça vai defendê-la.|{p}: sangue novo na turma das quinas|O seleccionador chamou muita gente nova.|{p}: os homens de confiança|O seleccionador não quis novidades.|{p}: novos e veteranos|Gente feita e rapazes novos na mesma equipa.
+E|2010|{p}: só estreantes|{p}: os campeões querem mais|O grupo do título parte para defender a taça.|{p}: caras novas na selecção|O seleccionador apostou na renovação.|{p}: núcleo duro|O seleccionador confia em quem já lá esteve.|{p}: experiência e juventude|O seleccionador juntou veteranos e estreantes.
+E|9999|{p}: eis os eleitos, todos estreantes|{p}: eis os eleitos, com a base campeã|Saiba quem vai defender o título.|{p}: eis os eleitos, com muitas novidades|A maioria vai jogar o primeiro Mundial.|{p}: eis os eleitos, sem surpresas|O selecionador manteve a base do último Mundial.|{p}: eis os eleitos, uma mescla de gerações|Saiba quem regressa e quem se estreia.
+W|1966|A taça apareceu!|Roubada de uma exposição em Londres, foi encontrada por um cão, Pickles, junto a uma sebe.
+W|1986|Outra vez o México|A Colômbia desistiu da organização e o Mundial voltou aos mexicanos, oito meses depois do sismo.
+W|2002|O Mundial do outro lado do mundo|É o primeiro na Ásia e o primeiro com dois anfitriões, a Coreia do Sul e o Japão. Em Portugal, os jogos serão de manhã e ao almoço.
+W|2006|Festa nas praças|As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim.
+W|2010|O primeiro Mundial em África|A África do Sul recebe o mundo ao som das vuvuzelas.
+W|2014|Olho electrónico na linha de golo|As câmaras avisam o árbitro se a bola entrou. E ele leva um spray para marcar a barreira.
+W|2018|Vem aí o VAR|Pela primeira vez num Mundial, o árbitro pode rever o lance no monitor.
+W|2022|Mundial em novembro|O calor do Catar tirou os jogos do verão. Cada seleção leva até 26 jogadores.
+W|2026|Agora são 48|Três países dividem a organização: Estados Unidos, México e Canadá. Serão 104 jogos.
+=ptA
+R|{n1}: recorde de Mundiais|{n1} chega ao {2}.º Mundial. Ninguém foi a tantos pelo país.
+C|Convocatória|-|-|-|Notícias|agora mesmo|regressam do Mundial de {1}|regressa do Mundial de {1}|vão ao primeiro Mundial|vai ao primeiro Mundial|estão de volta, depois de falharem {1}|está de volta, depois de falhar {1}|já jogaram um Mundial por outro país|já jogou um Mundial por outro país|{n1} vai ao {2}.º Mundial.|Os Palancas Negras convocados|O país não ia a um Mundial desde {1}.|O seleccionador mudou o grupo todo.|Os Palancas Negras no primeiro Mundial|Os jogadores
+E|9999|Palancas Negras: só estreantes|Palancas Negras: a caminho do Mundial|O seleccionador nacional divulgou a convocatória.
+W|2006|Festa nas praças alemãs|As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim.
+=kea
+R|{n1}: rekordi|{n1}: Mundial númeru {2}. Ningen ka bai tantu Mundial pa país.
+C|Konvokason|-|-|-|Notísia|gósi li|sta volta di Mundial di {1}|sta volta di Mundial di {1}|ta bai ses primeru Mundial|ta bai se primeru Mundial|sta di volta, dipos di falta na {1}|sta di volta, dipos di falta na {1}|dja djuga Mundial pa otu país|dja djuga Mundial pa otu país|{n1}: Mundial númeru {2}.|Tubaron Azul konvokadu|Kabu Verdi ka ta baba Mundial disdi {1}.|Trenador troka tudu grupu.|Tubaron Azul: nos primeru Mundial|Jogadoris
+E|9999|Tubaron Azul: lista dja sai|Tubaron Azul: lista dja sai|Es é ki ta bai ripizenta Kabu Verdi na Mundial.
+W|2026|Gósi é 48|Tres país ta dividi Mundial: Stadus Unidus, Méxiku i Kanadá. Ta ten 104 jogu.
+=ht
+R|{n1}: yon rekò|{n1}: Mondyal nimewo {2}. Pèsonn pa janm fè tout sa pou peyi a.
+C|Seleksyon|-|-|-|Nouvèl|kounye a|tounen soti nan Mondyal {1}|tounen soti nan Mondyal {1}|pral nan premye Mondyal yo|pral nan premye Mondyal li|retounen, apre yo te manke {1}|retounen, apre li te manke {1}|te deja jwe Mondyal pou yon lòt peyi|te deja jwe Mondyal pou yon lòt peyi|{n1}: Mondyal nimewo {2}.|Lis Grenadye yo|Ayiti pa t ale nan Mondyal depi {1}.|Antrenè a chanje tout gwoup la.|{1}: premye Mondyal la|Jwè yo
+E|9999|Grenadye yo: lis la soti|Grenadye yo: lis la soti|Men jwè ki pral defann koulè Ayiti nan Mondyal la.
+W|2026|Kounye a yo se 48|Twa peyi ap resevwa Mondyal la: Etazini, Meksik ak Kanada. Ap gen 104 match.
+=pap
+R|{n1}: un rèkòrt|{n1}: Mundial number {2}. Niun hende no a bai asina tantu pa e pais.
+C|Selekshon|-|-|-|Notisia|awor akí|a bolbe for di Mundial {1}|a bolbe for di Mundial {1}|ta bai nan promé Mundial|ta bai su promé Mundial|ta bèk, despues di a falta na {1}|ta bèk, despues di a falta na {1}|a hunga Mundial kaba pa un otro pais|a hunga Mundial kaba pa un otro pais|{n1}: Mundial number {2}.|E hungadónan di Blue Wave|Kòrsou no a bai Mundial desde {1}.|E entrenadó a kambia henter e grupo.|{1}: nos promé Mundial|E hungadónan
+E|9999|Blue Wave: e lista a sali|Blue Wave: e lista a sali|Esakinan ta bai representá Kòrsou na Mundial.
+W|2026|Awor nan ta 48|Tres pais ta parti e organisashon: Merka, Méksiko i Kánada. Lo tin 104 wega.
+=sv
+R|{n1}: VM-rekord|{n1} åker till VM nummer {2}. Ingen har varit med om så många för landet.
+M|Fotbollsbladet
+C|Uttagning|Morgonupplaga|Foto av vår utsände|Telegram|Nyheter|just nu|är tillbaka från VM {1}|är tillbaka från VM {1}|åker till sitt första VM|åker till sitt första VM|är tillbaka efter att ha saknats {1}|är tillbaka efter att ha saknats {1}|har redan spelat VM för ett annat land|har redan spelat VM för ett annat land|{n1}: VM nummer {2}.|De uttagna|Laget hade inte spelat VM sedan {1}.|Tränaren har bytt ut hela truppen.|{1}: det första VM|Spelarna
+E|1958|{p}: idel nya män i laget|{p}: mästarna är redo|Laget som vann pokalen skall försvara den.|{p}: nytt blod i landslaget|Uttagningskommittén har valt många nya män.|{p}: de beprövade krafterna|Uttagningskommittén litar på rutinen.|{p}: rutin och ungdom|Beprövade spelare och unga krafter reser tillsammans.
+E|1994|{p}: bara nya ansikten|{p}: mästarna vill ha mer|Guldlaget åker för att försvara titeln.|{p}: nya killar i truppen|Förbundskaptenen satsar på nytt.|{p}: inga chansningar|Förbundskaptenen litar på rutinen.|{p}: rutin och ungdom|Förbundskaptenen har blandat gammalt och nytt.
+E|9999|{p}: truppen klar, bara debutanter|{p}: truppen klar, med världsmästarna|De ska försvara guldet.|{p}: truppen klar, många nya|För de flesta blir det första VM.|{p}: truppen klar, inga överraskningar|Förbundskaptenen behåller stommen från förra VM.|{p}: truppen klar, en blandning|Här är alla som återvänder och alla som debuterar.
+W|1934|Uruguay kommer icke|De avböjde inbjudan, som svar till européerna som uteblev från Montevideo 1930. Och den som förlorar första matchen får denna gång fara hem.
+W|1938|Österrike och Spanien saknas|Österrike har införlivats med Tyskland och dragit sig ur. Spanien, i inbördeskrig, sänder ej heller något lag.
+W|1950|Världens största stadion|Rio skyndar sig att få Stadsstadion färdig. Byggnadsställningarna står kvar.
+W|1958|Ryssarna kommer|Sovjetunionen gör sitt första VM. Och för första gången är alla fyra brittiska lagen med.
+W|1970|Direkt via satellit|Detta VM når televisionen medan det spelas. Och domaren har två kort i fickan: ett gult och ett rött.
+W|1974|Båda tyska lagen i samma grupp|Lottningen förlade mötet till Hamburg. Det spelas också om en ny pokal.
+W|1978|Två nykomlingar i Argentina|Iran och Tunisien spelar sitt första VM. Sexton lag i fem städer.
+W|1990|Italien har städat|Tolv städer tar emot matcherna, med nya arenor i Turin och Bari. Costa Rica, Irland och Emiraten debuterar.
+W|1994|Tre poäng för seger|Regeln är ny i VM. Och tröjorna bär spelarens namn på ryggen.
+W|2002|VM på andra sidan jorden|För första gången i Asien och med två värdar, Sydkorea och Japan. I Sverige spelas matcherna på morgonen och mitt på dagen.
+W|2006|Fest på torgen|Tyska städer sätter upp storbildsskärmar för alla utan biljett. Tolv spelorter, med final i Berlin.
+W|2018|Här kommer VAR|För första gången i ett VM kan domaren se om situationen på en skärm.
+W|2026|Nu är de 48|Tre länder delar på värdskapet: USA, Mexiko och Kanada. Det blir 104 matcher.
+=da
+R|{n1}: VM-rekord|{n1} skal til VM nummer {2}. Ingen har været med til så mange for landet.
+C|Udtagelse|-|-|-|Nyheder|lige nu|er tilbage fra VM {1}|er tilbage fra VM {1}|skal til deres første VM|skal til sit første VM|er tilbage efter at have manglet i {1}|er tilbage efter at have manglet i {1}|har allerede spillet VM for et andet land|har allerede spillet VM for et andet land|{n1}: VM nummer {2}.|De udtagne|Holdet havde ikke spillet VM siden {1}.|Træneren har skiftet hele truppen ud.|{1}: det første VM|Spillerne
+E|1998|{p}: lutter nye folk|{p}: mestrene vil have mere|Guldholdet rejser ud for at forsvare titlen.|{p}: nye navne i truppen|Landstræneren satser på nye kræfter.|{p}: den faste stok|Landstræneren stoler på rutinen.|{p}: rutine og ungdom|Landstræneren har blandet kortene.
+E|9999|{p}: truppen er klar, lutter debutanter|{p}: truppen er klar, med verdensmestrene|De skal forsvare titlen.|{p}: truppen er klar, mange nye|For de fleste bliver det første VM.|{p}: truppen er klar, ingen overraskelser|Landstræneren holder fast i stammen.|{p}: truppen er klar, en blanding|Se, hvem der vender tilbage, og hvem der debuterer.
+W|1986|Igen Mexico|Colombia opgav værtskabet, og VM vendte tilbage til mexicanerne, otte måneder efter jordskælvet.
+W|1998|Toogtredive hold|Det er det største VM til dato. I forlænget spilletid vinder den, der scorer først: golden goal.
+W|2002|VM på den anden side af jorden|For første gang i Asien og med to værter, Sydkorea og Japan. I Danmark spilles kampene om morgenen og midt på dagen.
+W|2010|Det første VM i Afrika|Sydafrika byder verden velkommen til lyden af vuvuzelaer.
+W|2018|Nu kommer VAR|For første gang ved et VM kan dommeren se situationen igen på en skærm.
+W|2022|VM i november|Varmen i Qatar flyttede kampene væk fra sommeren. Hvert hold har op til 26 spillere med.
+=no
+R|{n1}: VM-rekord|{n1} skal til VM nummer {2}. Ingen har vært med på så mange for landet.
+M|Fotballavisen
+C|Uttak|Morgenutgave|Foto av vår utsendte|Telegrammer|Nyheter|akkurat nå|er tilbake fra VM {1}|er tilbake fra VM {1}|skal til sitt første VM|skal til sitt første VM|er tilbake etter å ha manglet i {1}|er tilbake etter å ha manglet i {1}|har allerede spilt VM for et annet land|har allerede spilt VM for et annet land|{n1}: VM nummer {2}.|De uttatte|Laget hadde ikke spilt VM siden {1}.|Treneren har skiftet ut hele troppen.|{1}: det første VM|Spillerne
+E|1938|{p}: bare nye menn på laget|{p}: mestrene er klare|Laget som vant pokalen skal forsvare den.|{p}: nytt blod på landslaget|Uttagningskomiteen har valgt mange nye menn.|{p}: de prøvede kreftene|Uttagningskomiteen stoler på rutinen.|{p}: rutine og ungdom|Prøvede spillere og unge krefter reiser sammen.
+E|9999|{p}: troppen er klar, bare debutanter|{p}: troppen er klar, med verdensmesterne|De skal forsvare tittelen.|{p}: troppen er klar, mange nye|For de fleste blir det første VM.|{p}: troppen er klar, ingen overraskelser|Landslagssjefen holder på stammen.|{p}: troppen er klar, en blanding|Se hvem som er tilbake, og hvem som debuterer.
+W|1938|Østerrike og Spania mangler|Østerrike er innlemmet i Tyskland og har trukket seg. Spania, i borgerkrig, sender heller ikke noe lag.
+W|1994|Tre poeng for seier|Regelen er ny i VM. Og draktene har spillerens navn på ryggen.
+W|1998|Trettito lag|Dette er det største VM til nå. I ekstraomgangene vinner den som scorer først: golden goal.
+W|2026|Nå er de 48|Tre land deler vertskapet: USA, Mexico og Canada. Det blir 104 kamper.
+=sh
+R|{n1}: rekord|{n1} ide na prvenstvo broj {2}. Niko ih nema toliko za reprezentaciju.
+M|Fudbalske novine
+C|Spisak|Jutarnje izdanje|Snimak našeg specijalnog izveštača|Telegrami|Vesti|upravo sada|vraćaju se sa prvenstva {1}|vraća se sa prvenstva {1}|idu na svoje prvo prvenstvo|ide na svoje prvo prvenstvo|ponovo su tu, posle izostanka {1}|ponovo je tu, posle izostanka {1}|već su igrali prvenstvo za drugu reprezentaciju|već je igrao prvenstvo za drugu reprezentaciju|{n1}: prvenstvo broj {2}.|Pozvani igrači|Reprezentacije nije bilo na prvenstvu od {1}.|Trener je promenio ceo tim.|{1}: prvo svetsko prvenstvo|Igrači
+E|1974|{p}: tim samih novajlija|{p}: šampioni kreću na put|Jedanaestorica koja je osvojila pehar ide da ga brani.|{p}: sveža krv u timu|Selektor je pozvao mnogo novih ljudi.|{p}: provereni asovi|Selektor veruje iskusnima.|{p}: mladost i iskustvo|Zajedno putuju provereni asovi i mladi igrači.
+E|1998|{p}: sve sami debitanti|{p}: šampioni hoće još|Ekipa koja je osvojila titulu ide da je brani.|{p}: šansa za nove|Selektor se odlučio za nova imena.|{p}: provereni kadar|Selektor veruje iskusnima.|{p}: iskustvo i mladost|Selektor je spojio iskustvo i mladost.
+E|9999|{p}: spisak objavljen, sve sami debitanti|{p}: spisak objavljen, šampioni na okupu|Pogledajte ko će braniti titulu.|{p}: spisak objavljen, mnogo novih imena|Većini je ovo prvi Mundijal.|{p}: spisak objavljen, bez iznenađenja|Selektor je zadržao okosnicu sa prošlog Mundijala.|{p}: spisak objavljen, spoj generacija|Ko se vraća, a ko debituje?
+W|1930|Reprezentacija se ukrcava u Marselju|Putuje parobrodom «Florida», odvojeno od ostalih ekipa iz Evrope.
+T|Italija, Španija, Nemačka i Engleska ne šalju svoje timove.|FIFA daruje pehar pobedniku.
+W|1950|Najveći stadion na svetu|Rio žuri da završi Opštinski stadion. Skele još stoje.
+W|1954|Prvenstvo stiže na televiziju|Prvi put će neke zemlje Evrope gledati utakmice kod kuće, dok se igraju.
+W|1958|Stižu Sovjeti|Ovo je prvo prvenstvo za Sovjetski Savez. I prvi put će sva četiri britanska tima biti zajedno.
+W|1962|Čile je ostao na nogama|Dve godine posle velikog zemljotresa, zemlja je spremila stadione i čeka šesnaest reprezentacija.
+W|1974|Dve Nemačke u istoj grupi|Žreb je odredio susret u Hamburgu. Igra se i za novi pehar.
+W|1982|Sada ih je 24|Prvenstvo u Španiji ima osam timova više. Debituju Alžir, Kamerun, Honduras, Kuvajt i Novi Zeland.
+W|1990|Italija je spremna|Dvanaest gradova prima utakmice, sa novim stadionima u Torinu i Bariju. Debituju Kostarika, Irska i Emirati.
+W|1998|Trideset dva tima|Ovo je najveće prvenstvo do sada. U produžetku pobeđuje ko prvi da gol: to je zlatni gol.
+W|2006|Slavlje na trgovima|Nemački gradovi postavljaju velike ekrane za one bez karte. Dvanaest gradova, a finale je u Berlinu.
+W|2010|Prvi Mundijal u Africi|Južna Afrika dočekuje svet uz zvuk vuvuzela.
+W|2018|Stiže VAR|Prvi put na Mundijalu sudija će moći da pogleda snimak na monitoru.
+W|2022|Mundijal u novembru|Vrućina u Kataru pomerila je utakmice sa sredine godine. Svaki tim vodi do 26 igrača.
+=hr
+R|{n1}: rekord|{n1} ide na prvenstvo broj {2}. Nitko ih nema toliko za reprezentaciju.
+C|Popis|-|-|-|Vijesti|upravo sada|vraćaju se s prvenstva {1}|vraća se s prvenstva {1}|idu na svoje prvo prvenstvo|ide na svoje prvo prvenstvo|ponovno su tu, nakon izostanka {1}|ponovno je tu, nakon izostanka {1}|već su igrali prvenstvo za drugu reprezentaciju|već je igrao prvenstvo za drugu reprezentaciju|{n1}: prvenstvo broj {2}.|Pozvani igrači|Reprezentacije nije bilo na prvenstvu od {1}.|Izbornik je promijenio cijelu momčad.|{1}: prvo svjetsko prvenstvo|Igrači
+E|2006|{p}: sve sami debitanti|{p}: prvaci žele još|Sastav koji je osvojio naslov ide ga braniti.|{p}: prilika za nove|Izbornik se odlučio za nova imena.|{p}: provjereni kadar|Izbornik vjeruje iskusnima.|{p}: iskustvo i mladost|Izbornik je spojio iskustvo i mladost.
+E|9999|{p}: popis objavljen, sve sami debitanti|{p}: popis objavljen, prvaci na okupu|Pogledajte tko će braniti naslov.|{p}: popis objavljen, mnogo novih imena|Većini je ovo prvi Mundijal.|{p}: popis objavljen, bez iznenađenja|Izbornik je zadržao okosnicu s prošlog Mundijala.|{p}: popis objavljen, spoj generacija|Pogledajte tko se vraća, a tko debitira.
+W|1998|Trideset i dvije reprezentacije|Ovo je najveće prvenstvo dosad. U produžetku pobjeđuje tko prvi zabije: to je zlatni gol.
+W|2002|Prvenstvo na drugom kraju svijeta|Prvi put u Aziji i s dva domaćina, Južnom Korejom i Japanom. U Hrvatskoj će se utakmice gledati ujutro i oko podneva.
+W|2006|Slavlje na trgovima|Njemački gradovi postavljaju velike ekrane za one bez ulaznice. Dvanaest gradova, a finale je u Berlinu.
+W|2014|Elektroničko oko na crti gola|Kamere javljaju sucu je li lopta ušla. Nosi i sprej kojim označava živi zid.
+W|2018|Stiže VAR|Prvi put na Mundijalu sudac će moći pogledati snimku na monitoru.
+W|2022|Mundijal u studenom|Vrućina u Kataru maknula je utakmice iz ljeta. Svaka reprezentacija vodi do 26 igrača.
+W|2026|Sada ih je 48|Tri zemlje dijele domaćinstvo: SAD, Meksiko i Kanada. Igrat će se 104 utakmice.
+=sk
+R|{n1}: rekord|{n1} ide na majstrovstvá číslo {2}. Nikto ich nemá toľko.
+C|Nominácia|-|-|-|Správy|práve teraz|vracajú sa z majstrovstiev {1}|vracia sa z majstrovstiev {1}|idú na svoje prvé majstrovstvá|ide na svoje prvé majstrovstvá|sú späť, po absencii v roku {1}|je späť, po absencii v roku {1}|už hrali majstrovstvá za inú krajinu|už hral majstrovstvá za inú krajinu|{n1}: majstrovstvá číslo {2}.|Nominovaní|Tím nebol na majstrovstvách od roku {1}.|Tréner vymenil celý tím.|{1}: prvé majstrovstvá sveta|Hráči
+E|9999|{p}: samí nováčikovia|{p}: nominácia je známa|Títo hráči budú reprezentovať krajinu na majstrovstvách sveta.
+W|2010|Prvé majstrovstvá v Afrike|Južná Afrika víta svet za zvuku vuvuzel.
+=sl
+R|{n1}: rekord|{n1} gre na prvenstvo številka {2}. Nihče jih nima toliko.
+C|Seznam|-|-|-|Novice|pravkar|vračajo se s prvenstva {1}|vrača se s prvenstva {1}|gredo na svoje prvo prvenstvo|gre na svoje prvo prvenstvo|spet so tu, po odsotnosti leta {1}|spet je tu, po odsotnosti leta {1}|so že igrali prvenstvo za drugo državo|je že igral prvenstvo za drugo državo|{n1}: prvenstvo številka {2}.|Izbrani igralci|Reprezentance ni bilo na prvenstvu od leta {1}.|Selektor je zamenjal celo ekipo.|{1}: prvo svetovno prvenstvo|Igralci
+E|9999|{p}: sami novinci|{p}: prvaki želijo več|Ekipa z naslovom gre branit pokal.|{p}: seznam je znan, veliko novih|Za večino bo to prvo svetovno prvenstvo.|{p}: seznam brez presenečenj|Selektor zaupa izkušenim.|{p}: izkušnje in mladost|Selektor je združil generacije.
+W|2002|Prvenstvo na drugem koncu sveta|Prvič v Aziji in z dvema gostiteljicama, Južno Korejo in Japonsko. V Sloveniji bodo tekme dopoldne in opoldne.
+W|2010|Prvo prvenstvo v Afriki|Južna Afrika sprejema svet ob zvoku vuvuzel.
+=bg
+R|{n1}: рекорд|{n1} отива на първенство номер {2}. Никой не е бил на толкова за страната.
+M|Футболен вестник
+A|Сутрешно издание|Снимка на нашия специален пратеник|Телеграми
+I|Англия
+C|Състав|-|-|-|Новини|току-що|се завръщат от първенството през {1}|се завръща от първенството през {1}|отиват на първото си първенство|отива на първото си първенство|отново са тук, след отсъствие през {1}|отново е тук, след отсъствие през {1}|вече са играли за друга страна|вече е играл за друга страна|{n1}: първенство номер {2}.|Повиканите|Отборът не беше играл на първенство от {1}.|Треньорът смени целия състав.|{1}: първо световно първенство|Играчите
+E|1986|{p}: само новаци|{p}: шампионите тръгват|Отборът, спечелил купата, отива да я защити.|{p}: път на младите|Треньорите повикаха много нови имена.|{p}: изпитаните майстори|Треньорите се довериха на опита.|{p}: опит и младост|Изпитани майстори и млади играчи в един отбор.
+E|9999|{p}: само дебютанти|{p}: шампионите искат още|Отборът с титлата отива да я защити.|{p}: нови лица в състава|Треньорът заложи на новите.|{p}: познатата компания|Треньорът вярва на опитните.|{p}: опит и младост|Треньорът смеси поколенията.
+W|1962|Чили устоя|Две години след голямото земетресение стадионите са готови, а страната очаква шестнадесет отбора.
+W|1966|Купата е намерена!|Открадната от изложба в Лондон, тя бе открита от кучето Пикълс край един жив плет.
+W|1970|На живо, чрез спътник|Това първенство достига до телевизията, докато се играе. А съдията има два картона в джоба: жълт и червен.
+W|1974|Двете Германии в една група|Жребият определи срещата им в Хамбург. Играе се и за нова купа.
+W|1986|Отново Мексико|Колумбия се отказа от домакинството и първенството се върна при мексиканците, осем месеца след земетресението.
+W|1994|Три точки за победа|Правилото е ново за световни първенства. А на гърба на фланелките стои името на играча.
+W|1998|Тридесет и два отбора|Това е най-голямото първенство досега. В продължението печели отбелязалият пръв: златният гол.
+=uk
+R|{n1}: рекорд|{n1} їде на чемпіонат номер {2}. Ніхто не їздив на стільки за країну.
+C|Склад|-|-|-|Новини|щойно|повертаються після чемпіонату {1}|повертається після чемпіонату {1}|їдуть на свій перший чемпіонат|їде на свій перший чемпіонат|знову тут, після відсутності {1}|знову тут, після відсутності {1}|уже грали на чемпіонаті за іншу збірну|уже грав на чемпіонаті за іншу збірну|{n1}: чемпіонат номер {2}.|Склад збірної|Збірна не грала на чемпіонаті з {1}.|Тренер змінив усю команду.|{1}: перший чемпіонат світу|Гравці
+E|9999|{p}: самі дебютанти|{p}: склад названо|Ці гравці представлятимуть країну на чемпіонаті світу.
+W|2006|Свято на площах|Німецькі міста ставлять великі екрани для тих, хто без квитка. Дванадцять міст, а фінал у Берліні.
+=el
+R|{n1}: ρεκόρ|{n1}: Μουντιάλ νούμερο {2}. Κανείς δεν έχει πάει σε τόσα για τη χώρα.
+C|Αποστολή|-|-|-|Ειδήσεις|μόλις τώρα|επιστρέφουν από το Μουντιάλ του {1}|επιστρέφει από το Μουντιάλ του {1}|πάνε στο πρώτο τους Μουντιάλ|πάει στο πρώτο του Μουντιάλ|επιστρέφουν, μετά την απουσία του {1}|επιστρέφει, μετά την απουσία του {1}|έχουν παίξει ήδη με άλλη χώρα|έχει παίξει ήδη με άλλη χώρα|{n1}: Μουντιάλ νούμερο {2}.|Οι εκλεκτοί|Η ομάδα δεν είχε παίξει σε Μουντιάλ από το {1}.|Ο προπονητής άλλαξε όλη την ομάδα.|{1}: το πρώτο Μουντιάλ|Οι παίκτες
+E|9999|{p}: όλοι πρωτάρηδες|{p}: οι πρωταθλητές θέλουν κι άλλο|Η ομάδα του τίτλου πάει να τον υπερασπιστεί.|{p}: ανανέωση στην αποστολή|Για τους περισσότερους είναι το πρώτο Μουντιάλ.|{p}: χωρίς εκπλήξεις|Ο προπονητής εμπιστεύεται τους έμπειρους.|{p}: εμπειρία και νιάτα|Ο προπονητής ανακάτεψε τις γενιές.
+W|1994|Τρεις βαθμοί η νίκη|Ο κανόνας είναι νέος για Μουντιάλ. Και οι φανέλες έχουν στην πλάτη το όνομα του παίκτη.
+W|2010|Το πρώτο Μουντιάλ στην Αφρική|Η Νότια Αφρική υποδέχεται τον κόσμο με τον ήχο της βουβουζέλας.
+W|2014|Ηλεκτρονικό μάτι στη γραμμή του γκολ|Κάμερες λένε στον διαιτητή αν μπήκε η μπάλα. Έχει και σπρέι για να σημαδεύει το τείχος.
+=tr
+R|{n1}: rekor|{n1}: {2}. Dünya Kupası. Ülke adına kimse bu kadarına gitmedi.
+M|Futbol Gazetesi
+A|Sabah baskısı|Özel muhabirimizin fotoğrafı|Telgraflar
+C|Kadro|-|-|-|Haberler|şimdi|{1} Dünya Kupası'ndan dönüyor|{1} Dünya Kupası'ndan dönüyor|ilk Dünya Kupası'na gidiyor|ilk Dünya Kupası'na gidiyor|{1} yokluğunun ardından geri döndü|{1} yokluğunun ardından geri döndü|daha önce başka bir ülke için oynadı|daha önce başka bir ülke için oynadı|{n1}: {2}. Dünya Kupası.|Kadrodakiler|Takım {1} yılından beri Dünya Kupası'na gitmemişti.|Hoca bütün takımı değiştirdi.|{1}: ilk Dünya Kupası|Oyuncular
+E|1954|{p}: hepsi yeni|{p}: şampiyonlar yolda|Kupayı kazanan takım onu korumaya gidiyor.|{p}: millî takımda taze kan|Seçiciler birçok yeni isme yer verdi.|{p}: tecrübeli kadro|Seçiciler eskilere güvendi.|{p}: gençler ve tecrübeliler|Eskiler ve gençler birlikte yola çıkıyor.
+E|2002|{p}: hepsi ilk kez|{p}: şampiyonlar daha fazlasını istiyor|Kupayı kazanan ekip onu korumaya gidiyor.|{p}: yeni bir kuşak|Oyuncuların çoğu ilk kez Dünya Kupası görecek.|{p}: bildik kadro|Hoca tecrübeye güvendi.|{p}: tecrübe ve gençlik|Hoca kuşakları karıştırdı.
+E|9999|{p}: kadro açıklandı, hepsi ilk kez|{p}: kadro açıklandı, şampiyonlar burada|İşte unvanı koruyacak isimler.|{p}: kadro açıklandı, çok sayıda yeni isim|Çoğu için bu ilk Dünya Kupası.|{p}: kadro açıklandı, sürpriz yok|Hoca eski iskeleti korudu.|{p}: kadro açıklandı, kuşaklar bir arada|Kim döndü, kim yeni? İşte isimler.
+W|1954|Dünya Kupası televizyonda|Avrupa'nın bazı ülkeleri maçları ilk kez evlerinde, oynandığı anda görecek.
+W|2002|Dünyanın öbür ucunda bir kupa|İlk kez Asya'da ve iki ev sahibiyle: Güney Kore ve Japonya. Türkiye'de maçlar sabah ve öğlen saatlerinde.
+W|2026|Artık 48 takım var|Üç ülke ev sahipliğini paylaşıyor: ABD, Meksika ve Kanada. 104 maç oynanacak.
+=ko
+R|{n1}, 최다 출전 기록|{n1}, {2}번째 월드컵. 이 나라에서 이만큼 나선 선수는 없다.
+M|축구신문
+A|조간|본사 특파원 사진|전보
+I|잉글랜드
+C|대표 선발|-|-|-|뉴스|방금 전|{1}년 대회에 이어 다시 출전|{1}년 대회에 이어 다시 출전|첫 월드컵 출전|첫 월드컵 출전|{1}년 결장 뒤 복귀|{1}년 결장 뒤 복귀|다른 나라 대표로 이미 출전|다른 나라 대표로 이미 출전|{n1}: {2}번째 월드컵.|대표 선수 명단|{1}년 이후 처음 나서는 월드컵이다.|감독이 선수단을 모두 바꿨다.|{1}, 첫 월드컵|선수들
+E|1966|{p}, 모두가 새 얼굴|{p}, 우승팀이 떠난다|우승컵을 지키러 나선다.|{p}, 새 얼굴의 선수단|많은 선수가 처음으로 세계축구선수권대회에 나선다.|{p}, 믿음직한 선수들|경험 많은 선수들이 다시 나선다.|{p}, 노장과 신예|노장과 신예가 함께 떠난다.
+E|2006|{p}, 모두가 첫 출전|{p}, 챔피언의 도전|우승 멤버들이 타이틀을 지키러 간다.|{p}, 젊은 피 수혈|대부분이 처음 월드컵 무대를 밟는다.|{p}, 믿을 건 경험|감독은 노련한 선수들을 택했다.|{p}, 노장과 신예의 조화|감독이 경험과 패기를 섞었다.
+E|9999|{p} 최종 명단 발표, 모두 첫 출전|{p} 최종 명단 발표, 우승 멤버 주축|타이틀을 지킬 선수들은 누구?|{p} 최종 명단 발표, 새 얼굴 대거 합류|대부분에게 첫 월드컵이다.|{p} 최종 명단 발표, 이변은 없었다|감독은 지난 대회의 주축을 유지했다.|{p} 최종 명단 발표, 신구 조화|누가 돌아왔고 누가 처음인가?
+W|1954|텔레비전으로 보는 세계 대회|유럽의 몇몇 나라에서는 처음으로 집에서 경기를 동시에 볼 수 있다.
+W|1966|우승컵을 찾았다|런던의 전시회에서 도난당한 우승컵을 피클스라는 개가 산울타리 옆에서 찾아냈다.
+W|1986|다시 멕시코|콜롬비아가 개최를 포기해, 지진 여덟 달 뒤 대회가 다시 멕시코로 돌아왔다.
+W|1990|이탈리아, 손님맞이 끝|열두 도시에서 경기가 열리고, 토리노와 바리에 새 경기장이 섰다. 코스타리카, 아일랜드, 아랍에미리트가 처음 나선다.
+W|1994|이기면 승점 3점|월드컵에서는 처음 쓰는 규칙이다. 유니폼 등에는 선수 이름도 새겨진다.
+W|1998|서른두 나라|역대 가장 큰 월드컵이다. 연장전에서는 먼저 넣는 쪽이 이긴다. 골든골이다.
+W|2002|아시아에서 열리는 첫 월드컵|한국과 일본이 함께 여는 대회다. 두 나라가 공동 개최하는 것도 처음이다.
+W|2006|광장의 축제|독일의 도시들이 표를 구하지 못한 이들을 위해 대형 화면을 세운다. 개최 도시는 열둘, 결승은 베를린이다.
+W|2010|아프리카의 첫 월드컵|남아프리카공화국이 부부젤라 소리로 세계를 맞이한다.
+W|2014|골라인의 전자 눈|공이 들어갔는지 카메라가 심판에게 알려준다. 벽의 위치를 표시할 스프레이도 있다.
+W|2018|VAR이 온다|월드컵에서 처음으로 심판이 화면으로 장면을 다시 볼 수 있다.
+W|2022|11월의 월드컵|카타르의 더위 때문에 여름 대회가 아니다. 팀마다 최대 26명을 데려간다.
+W|2026|이제 48개 팀|미국, 멕시코, 캐나다 세 나라가 함께 연다. 모두 104경기다.
+=fa
+R|{n1}: یک رکورد|{n1}: جام جهانی شمارهٔ {2}. هیچ‌کس برای این کشور به این تعداد نرفته است.
+C|فهرست تیم|-|-|-|اخبار|همین حالا|از جام {1} برمی‌گردند|از جام {1} برمی‌گردد|به نخستین جام جهانی خود می‌روند|به نخستین جام جهانی خود می‌رود|پس از غیبت در {1} بازگشته‌اند|پس از غیبت در {1} بازگشته است|پیش‌تر برای کشور دیگری بازی کرده‌اند|پیش‌تر برای کشور دیگری بازی کرده است|{n1}: جام جهانی شمارهٔ {2}.|دعوت‌شدگان|تیم از سال {1} به جام جهانی نرفته بود.|مربی همهٔ تیم را عوض کرد.|{1}: نخستین جام جهانی|بازیکنان
+E|2006|{p}: همه تازه‌وارد|{p}: قهرمانان باز هم می‌خواهند|تیم قهرمان برای دفاع از عنوان می‌رود.|{p}: چهره‌های تازه در تیم ملی|سرمربی به نیروهای تازه میدان داد.|{p}: یاران همیشگی|سرمربی به باتجربه‌ها اعتماد کرد.|{p}: تجربه و جوانی|سرمربی نسل‌ها را در هم آمیخت.
+E|9999|{p}: فهرست نهایی اعلام شد، همه تازه‌وارد|{p}: فهرست نهایی با حضور قهرمانان|این بازیکنان از عنوان دفاع می‌کنند.|{p}: فهرست نهایی با چهره‌های تازه|برای بیشترشان نخستین جام جهانی است.|{p}: فهرست نهایی بدون شگفتی|سرمربی استخوان‌بندی جام پیش را نگه داشت.|{p}: فهرست نهایی، ترکیب نسل‌ها|چه کسانی برگشتند و چه کسانی تازه‌واردند؟
+W|1978|دو چهرهٔ تازه در آرژانتین|ایران و تونس نخستین جام جهانی خود را بازی می‌کنند. شانزده تیم در پنج شهر.
+W|1998|سی‌ودو تیم|این بزرگ‌ترین جام تا امروز است. در وقت اضافه هر که زودتر گل بزند برنده است: گل طلایی.
+W|2006|جشن در میدان‌ها|شهرهای آلمان برای کسانی که بلیت ندارند نمایشگرهای بزرگ برپا می‌کنند. دوازده شهر، و فینال در برلین.
+W|2014|چشم الکترونیکی روی خط دروازه|دوربین‌ها به داور می‌گویند توپ وارد شده یا نه. او اسپری هم برای نشان‌دادن جای دیوار دارد.
+W|2018|VAR از راه می‌رسد|برای نخستین بار در جام جهانی داور می‌تواند صحنه را در نمایشگر دوباره ببیند.
+W|2022|جام جهانی در نوامبر|گرمای قطر بازی‌ها را از تابستان بیرون برد. هر تیم تا ۲۶ بازیکن می‌برد.
+W|2026|حالا ۴۸ تیم|سه کشور میزبان‌اند: آمریکا، مکزیک و کانادا. ۱۰۴ بازی برگزار می‌شود.
+=he
+R|{n1}: שיא|{n1}: גביע עולם מספר {2}. איש לא היה בכל כך הרבה בעבור המדינה.
+C|הסגל|-|-|-|חדשות|עכשיו|חוזרים מגביע העולם {1}|חוזר מגביע העולם {1}|יוצאים לגביע העולם הראשון שלהם|יוצא לגביע העולם הראשון שלו|חוזרים אחרי שנעדרו ב-{1}|חוזר אחרי שנעדר ב-{1}|כבר שיחקו בעבור מדינה אחרת|כבר שיחק בעבור מדינה אחרת|{n1}: גביע עולם מספר {2}.|אנשי הסגל|הנבחרת לא שיחקה בגביע העולם מאז {1}.|המאמן החליף את כל הסגל.|{1}: גביע העולם הראשון|השחקנים
+E|9999|{p}: כולם חדשים|{p}: הנבחרת יוצאת לדרך|אלה השחקנים שייצגו את המדינה בגביע העולם.
+W|1970|בשידור ישיר, דרך לוויין|גביע העולם מגיע הפעם לטלוויזיה בזמן המשחק. ולשופט שני כרטיסים בכיס: צהוב ואדום.
+=is
+R|{n1}: met|{n1}: HM númer {2}. Enginn hefur farið á svo mörg fyrir landið.
+C|Hópurinn|-|-|-|Fréttir|rétt í þessu|snúa aftur frá HM {1}|snýr aftur frá HM {1}|fara á sitt fyrsta HM|fer á sitt fyrsta HM|eru komnir aftur eftir fjarveru {1}|er kominn aftur eftir fjarveru {1}|hafa áður leikið fyrir annað land|hefur áður leikið fyrir annað land|{n1}: HM númer {2}.|Landsliðshópurinn|Liðið hafði ekki leikið á HM síðan {1}.|Þjálfarinn skipti um allan hópinn.|{1}: fyrsta heimsmeistaramótið|Leikmenn
+E|9999|{p}: allir nýliðar|{p}: hópurinn er klár|Þessir leikmenn verða fulltrúar þjóðarinnar á HM.
+W|2018|VAR er mætt|Í fyrsta sinn á HM getur dómarinn skoðað atvikið aftur á skjá.
+=cy
+R|{n1}: record|{n1}: Cwpan y Byd rhif {2}. Does neb wedi bod mewn cynifer dros y wlad.
+M|Y Bêl-droed
+S|Suécia|Sweden
+A|Argraffiad y bore|Llun gan ein gohebydd arbennig|Telegramau
+C|Carfan|-|-|-|Newyddion|nawr|yn ôl o Gwpan y Byd {1}|yn ôl o Gwpan y Byd {1}|yn mynd i'w Cwpan y Byd cyntaf|yn mynd i'w Gwpan y Byd cyntaf|yn ôl, ar ôl colli {1}|yn ôl, ar ôl colli {1}|wedi chwarae i wlad arall|wedi chwarae i wlad arall|{n1}: Cwpan y Byd rhif {2}.|Y garfan|Nid oedd y tîm wedi chwarae yng Nghwpan y Byd ers {1}.|Newidiodd y rheolwr y garfan gyfan.|{1}: y Cwpan y Byd cyntaf|Y chwaraewyr
+E|9999|{p}: wynebau newydd i gyd|{p}: y garfan wedi ei chyhoeddi|Dyma'r chwaraewyr fydd yn cynrychioli'r wlad yng Nghwpan y Byd.
+W|1958|Mae'r Sofietiaid yn dod|Dyma Gwpan y Byd cyntaf yr Undeb Sofietaidd. Ac am y tro cyntaf bydd pedwar tîm Prydain yno gyda'i gilydd.
+W|2022|Cwpan y Byd ym mis Tachwedd|Symudodd gwres Qatar y gemau o'r haf. Caiff pob tîm fynd â hyd at 26 chwaraewr.
+=uz
+R|{n1}: rekord|{n1}: {2}-jahon chempionati. Mamlakat uchun hech kim bunchasida qatnashmagan.
+C|Tarkib|-|-|-|Yangiliklar|hozirgina|{1}-yilgi jahon chempionatidan qaytmoqda|{1}-yilgi jahon chempionatidan qaytmoqda|ilk jahon chempionatiga boradi|ilk jahon chempionatiga boradi|{1}-yildagi tanaffusdan so‘ng qaytdi|{1}-yildagi tanaffusdan so‘ng qaytdi|avval boshqa davlat uchun o‘ynagan|avval boshqa davlat uchun o‘ynagan|{n1}: {2}-jahon chempionati.|Terma jamoa tarkibi|Jamoa {1}-yildan beri jahon chempionatida qatnashmagan edi.|Murabbiy butun tarkibni almashtirdi.|{1}: ilk jahon chempionati|O‘yinchilar
+E|9999|{p}: barchasi yangi|{p}: tarkib e’lon qilindi|Bu futbolchilar jahon chempionatida mamlakat sharafini himoya qiladi.
+W|2026|Endi 48 ta jamoa|Uch davlat mezbonlik qiladi: AQSH, Meksika va Kanada. 104 ta o‘yin bo‘ladi.

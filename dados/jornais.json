@@ -1,0 +1,3376 @@
+{
+"q": {
+"es": {
+"t": "es-AR",
+"f": {},
+"e": [
+[
+1950,
+"{p}: un cuadro todo nuevo",
+[
+"{p}: marchan los campeones",
+"El cuadro que conquistó la copa sale a defender el título."
+],
+[
+"{p}: sangre nueva en el cuadro",
+"Abundan los nombres nuevos en el seleccionado."
+],
+[
+"{p}: el cuadro de siempre",
+"La comisión confía en los veteranos."
+],
+[
+"{p}: muchachos y veteranos",
+"Van juntos footballers de experiencia y muchachos nuevos."
+]
+],
+[
+1990,
+"{p}: pura cara nueva",
+[
+"{p}: los campeones van por más",
+"El plantel del título viaja a defender la copa."
+],
+[
+"{p}: plantel renovado",
+"El técnico se jugó por la gente nueva."
+],
+[
+"{p}: la base no se toca",
+"El técnico respaldó a los hombres de experiencia."
+],
+[
+"{p}: oficio y juventud",
+"El técnico mezcló hombres de oficio con pibes."
+]
+],
+[
+9999,
+"{p}: lista con todos debutantes",
+[
+"{p}: la base campeona, en la lista",
+"Mirá quiénes van a defender el título."
+],
+[
+"{p}: lista llena de novedades",
+"La mayoría va a jugar su primer Mundial."
+],
+[
+"{p}: lista sin sorpresas",
+"El DT mantuvo la base del último Mundial."
+],
+[
+"{p}: mezcla de generaciones",
+"Mirá quiénes vuelven y quiénes debutan."
+]
+]
+],
+"b": "es",
+"m": "Gaceta del Balón"
+},
+"esC": {
+"t": "es-CL",
+"f": {},
+"e": [
+[
+1950,
+"{p}: un cuadro todo nuevo",
+[
+"{p}: marchan los campeones",
+"El cuadro que conquistó la copa sale a defender el título."
+],
+[
+"{p}: sangre nueva en el cuadro",
+"Abundan los nombres nuevos en el seleccionado."
+],
+[
+"{p}: el cuadro de siempre",
+"La dirección técnica confía en los veteranos."
+],
+[
+"{p}: jóvenes y veteranos",
+"Van juntos hombres de experiencia y muchachos nuevos."
+]
+],
+[
+1990,
+"{p}: puras caras nuevas",
+[
+"{p}: los campeones van por más",
+"El plantel del título viaja a defender la copa."
+],
+[
+"{p}: plantel renovado",
+"El técnico apostó por la gente nueva."
+],
+[
+"{p}: la base se mantiene",
+"El técnico respaldó a los hombres de experiencia."
+],
+[
+"{p}: experiencia y juventud",
+"El técnico mezcló a los experimentados con los jóvenes."
+]
+],
+[
+9999,
+"{p}: lista con puros debutantes",
+[
+"{p}: la base campeona, en la lista",
+"Conoce a los que van a defender el título."
+],
+[
+"{p}: lista llena de novedades",
+"La mayoría jugará su primer Mundial."
+],
+[
+"{p}: lista sin sorpresas",
+"El técnico mantuvo la base del último Mundial."
+],
+[
+"{p}: mezcla de generaciones",
+"Conoce quiénes regresan y quiénes debutan."
+]
+]
+],
+"b": "es",
+"m": "Gaceta del Balón"
+},
+"esM": {
+"t": "es-MX",
+"f": {},
+"e": [
+[
+1970,
+"{p}: once de novatos",
+[
+"{p}: parten los campeones",
+"El cuadro que ganó la copa va a defenderla."
+],
+[
+"{p}: sangre nueva en el seleccionado",
+"El entrenador renovó casi toda la lista."
+],
+[
+"{p}: los hombres de confianza",
+"El entrenador no quiso novedades en el cuadro."
+],
+[
+"{p}: novatos y veteranos",
+"Muchachos nuevos y gente fogueada en el mismo cuadro."
+]
+],
+[
+2006,
+"{p}: puras caras nuevas",
+[
+"{p}: los campeones van por más",
+"El grupo del título viaja a defender la copa."
+],
+[
+"{p}: aires de renovación",
+"El técnico le apostó a la gente nueva."
+],
+[
+"{p}: grupo de confianza",
+"El técnico respaldó a los de experiencia."
+],
+[
+"{p}: experiencia y juventud",
+"El técnico combinó a los fogueados con los jóvenes."
+]
+],
+[
+9999,
+"{p}: lista con puros debutantes",
+[
+"{p}: la base campeona, en la lista",
+"Checa quiénes van a defender el título."
+],
+[
+"{p}: lista llena de novedades",
+"La mayoría jugará su primer Mundial."
+],
+[
+"{p}: lista sin sorpresas",
+"El técnico mantuvo la base del último Mundial."
+],
+[
+"{p}: mezcla de generaciones",
+"Checa quiénes regresan y quiénes debutan."
+]
+]
+],
+"b": "es",
+"m": "Gaceta del Balón"
+},
+"esE": {
+"t": "es-ES",
+"f": {},
+"e": [
+[
+1966,
+"{p}: un once de novatos",
+[
+"{p}: salen los campeones",
+"El once que ganó la copa acude a defenderla."
+],
+[
+"{p}: savia nueva en el once",
+"El seleccionador ha renovado casi toda la lista."
+],
+[
+"{p}: los hombres de confianza",
+"El seleccionador no ha querido novedades."
+],
+[
+"{p}: noveles y veteranos",
+"Muchachos noveles y hombres curtidos, en el mismo equipo."
+]
+],
+[
+1998,
+"{p}: todos novatos",
+[
+"{p}: los campeones quieren más",
+"El grupo del título viaja a defender la copa."
+],
+[
+"{p}: aire fresco",
+"El seleccionador apuesta por la gente nueva."
+],
+[
+"{p}: bloque cerrado",
+"El seleccionador confía en los que ya saben de qué va esto."
+],
+[
+"{p}: veteranía y juventud",
+"El seleccionador ha mezclado oficio y desparpajo."
+]
+],
+[
+9999,
+"{p}: lista de debutantes",
+[
+"{p}: la base campeona, en la lista",
+"Consulta quiénes defenderán el título."
+],
+[
+"{p}: lista con muchas novedades",
+"La mayoría jugará su primer Mundial."
+],
+[
+"{p}: lista sin sorpresas",
+"El seleccionador mantiene el bloque del último Mundial."
+],
+[
+"{p}: mezcla de generaciones",
+"Consulta quién repite y quién debuta."
+]
+]
+],
+"b": "es",
+"m": "La Gaceta del Balón"
+},
+"enG": {
+"t": "en-GB",
+"f": {},
+"e": [
+[
+1962,
+"{p}: a side of new caps",
+[
+"{p}: the holders set out",
+"The eleven that won the cup leave to defend it."
+],
+[
+"{p}: new blood in the party",
+"The selectors have made sweeping changes."
+],
+[
+"{p}: the old firm",
+"The selectors have kept faith with tried men."
+],
+[
+"{p}: youth and experience",
+"Seasoned men and youngsters travel in the same party."
+]
+],
+[
+1990,
+"{p}: all new boys",
+[
+"{p}: the champions are back",
+"The lads who won it are off to defend it."
+],
+[
+"{p}: the new boys get their chance",
+"The manager has rung the changes."
+],
+[
+"{p}: no surprises",
+"The manager sticks with the old guard."
+],
+[
+"{p}: old heads, young legs",
+"The manager has gone for a blend."
+]
+],
+[
+2006,
+"{p}: squad of first-timers",
+[
+"{p}: champions on a mission",
+"The men who won it are going for it again."
+],
+[
+"{p}: gaffer gambles on youth",
+"Most of the squad have never been to a World Cup."
+],
+[
+"{p}: gaffer sticks by his men",
+"The boss has gone with players he trusts."
+],
+[
+"{p}: mix of old and new",
+"The boss blends experience with fresh faces."
+]
+],
+[
+9999,
+"{p}: squad named, all of them newcomers",
+[
+"{p}: squad named, champions at its core",
+"See who will be defending the title."
+],
+[
+"{p}: squad named, with plenty of new faces",
+"Most of them are heading to a first World Cup."
+],
+[
+"{p}: squad named, no surprises",
+"The manager keeps the core of the last World Cup."
+],
+[
+"{p}: squad named, a mix of generations",
+"Who is back, and who is new? See the full squad."
+]
+]
+],
+"b": "en",
+"m": "The Football Gazette"
+},
+"enU": {
+"t": "en-US",
+"f": {
+"Os convocados": "The roster",
+"Recusou o convite, em resposta aos europeus que não foram a Montevidéo em 1930. E, desta vez, quem perder o primeiro jogo volta para casa.": "They declined the invitation, in answer to the Europeans who stayed away from Montevideo in 1930. And this time, whoever loses the first game goes home.",
+"Onze dias de mar até a Italia, com gymnastica no convés. Quem perder o primeiro jogo volta para casa.": "Eleven days at sea to Italy, with gymnastics on deck. Whoever loses the first game goes home.",
+"O radio vae irradiar os jogos": "Radio will carry the games",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "For the first time, some European countries will watch the games at home as they happen.",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "Twelve cities host the games, with new stadiums in Turin and Bari. Costa Rica, Ireland and the Emirates make their debuts.",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "The first in Asia and with two hosts, South Korea and Japan. In the Americas, games will be in the small hours.",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Qatar's heat moved the games from the middle of the year. Each team takes up to 26 players.",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Three countries share the hosting: United States, Mexico and Canada. There will be 104 games."
+},
+"e": [
+[
+1950,
+"{p}: an all-new eleven",
+[
+"{p}: title holders to sail",
+"The team that won the title will defend it."
+],
+[
+"{p}: new men on soccer eleven",
+"Newcomers fill most places on the team."
+],
+[
+"{p}: veterans picked again",
+"Officials put their trust in tried players."
+],
+[
+"{p}: veterans and youngsters picked",
+"Old hands and newcomers will make the trip together."
+]
+],
+[
+2006,
+"{p}: all rookies",
+[
+"{p}: champs are back",
+"The group that won it all will defend the title."
+],
+[
+"{p}: youth movement",
+"Most of the roster has never played in a World Cup."
+],
+[
+"{p}: coach goes with experience",
+"He is counting on players who have been there before."
+],
+[
+"{p}: vets and rookies",
+"The coach mixed experience with fresh legs."
+]
+],
+[
+9999,
+"{p}: roster is out, and it is all rookies",
+[
+"{p}: roster is out, led by the champions",
+"Here is who will defend the title."
+],
+[
+"{p}: roster is out, full of new faces",
+"Most of the group is headed to a first World Cup."
+],
+[
+"{p}: roster is out, no surprises",
+"The coach kept the core from the last World Cup."
+],
+[
+"{p}: roster is out, vets and rookies",
+"Who's back and who's new? Here is the full roster."
+]
+]
+],
+"b": "en",
+"m": "The Soccer Gazette"
+},
+"it": {
+"t": "it",
+"f": {},
+"e": [
+[
+1950,
+"{p}: undici tutto nuovo",
+[
+"{p}: i campioni tornano in campo",
+"L'undici che conquistò la Coppa va a difenderla."
+],
+[
+"{p}: forze nuove nell'undici",
+"Molti nomi nuovi tra i prescelti."
+],
+[
+"{p}: gli uomini fidati",
+"Il commissario tecnico si affida ai veterani."
+],
+[
+"{p}: giovani e anziani",
+"Uomini d'esperienza e forze giovani nella stessa squadra."
+]
+],
+[
+1990,
+"{p}: tutti debuttanti",
+[
+"{p}: i campioni ci riprovano",
+"Il gruppo del titolo parte per difendere la coppa."
+],
+[
+"{p}: si cambia",
+"Il c.t. ha puntato sui volti nuovi."
+],
+[
+"{p}: il blocco non si tocca",
+"Il c.t. conferma gli uomini di sempre."
+],
+[
+"{p}: vecchia guardia e giovani leve",
+"Il c.t. ha mescolato esperienza e freschezza."
+]
+],
+[
+9999,
+"{p}: la lista, tutti esordienti",
+[
+"{p}: la lista, c'è il blocco campione",
+"Ecco chi difenderà il titolo."
+],
+[
+"{p}: la lista, tante novità",
+"Per la maggior parte è il primo Mondiale."
+],
+[
+"{p}: la lista, nessuna sorpresa",
+"Il ct conferma il gruppo dell'ultimo Mondiale."
+],
+[
+"{p}: la lista, un mix di generazioni",
+"Ecco chi torna e chi esordisce."
+]
+]
+],
+"b": "it",
+"m": "Gazzetta del Pallone"
+},
+"de": {
+"t": "de",
+"f": {},
+"e": [
+[
+1938,
+"{p}: eine ganz neue Elf",
+[
+"{p}: der Weltmeister tritt an",
+"Die siegreiche Elf zieht aus, den Titel zu verteidigen."
+],
+[
+"{p}: frisches Blut in der Elf",
+"Viele neue Namen stehen im Aufgebot."
+],
+[
+"{p}: die bewährten Kräfte",
+"Der Verband vertraut den bewährten Spielern."
+],
+[
+"{p}: Jugend und Erfahrung",
+"Erprobte Spieler und junge Kräfte reisen gemeinsam."
+]
+],
+[
+1970,
+"{p}: lauter Neulinge",
+[
+"{p}: der Weltmeister ist bereit",
+"Die Elf, die den Cup gewann, will ihn verteidigen."
+],
+[
+"{p}: neue Männer im Aufgebot",
+"Der Trainer hat kräftig umgebaut."
+],
+[
+"{p}: die alten Hasen",
+"Der Trainer setzt auf seine bewährten Männer."
+],
+[
+"{p}: alte Hasen und junge Burschen",
+"Der Trainer mischt Routine mit Jugend."
+]
+],
+[
+1998,
+"{p}: nur neue Gesichter",
+[
+"{p}: die Weltmeister wollen mehr",
+"Der Kader des Titels soll ihn verteidigen."
+],
+[
+"{p}: der große Umbruch",
+"Der Trainer muß auf viele Neue bauen."
+],
+[
+"{p}: keine Experimente",
+"Der Trainer setzt auf Routine."
+],
+[
+"{p}: Routiniers und Talente",
+"Der Trainer hat auf die Mischung geachtet."
+]
+],
+[
+9999,
+"{p}: Kader steht, nur WM-Neulinge",
+[
+"{p}: Kader steht, mit den Weltmeistern",
+"Diese Spieler sollen den Titel verteidigen."
+],
+[
+"{p}: Kader steht, viele Neue dabei",
+"Für die meisten ist es die erste WM."
+],
+[
+"{p}: Kader steht, keine Überraschungen",
+"Der Trainer behält den Stamm der letzten WM."
+],
+[
+"{p}: Kader steht, Mix der Generationen",
+"Wer zurückkehrt und wer neu ist."
+]
+]
+],
+"b": "de",
+"m": "Fußball-Zeitung"
+},
+"deD": {
+"t": "de",
+"f": {},
+"e": [
+[
+9999,
+"{p}: Auswahl mit lauter WM-Neulingen",
+[
+"{p}: der Titelverteidiger ist bereit",
+"Das Kollektiv will den Erfolg wiederholen."
+],
+[
+"{p}: das Aufgebot steht",
+"Unsere Auswahl reist mit vielen jungen Spielern."
+],
+[
+"{p}: das bewährte Kollektiv",
+"Der Auswahltrainer vertraut seinen erfahrenen Spielern."
+],
+[
+"{p}: Erfahrung und Jugend",
+"Der Auswahltrainer hat ein ausgeglichenes Kollektiv geformt."
+]
+]
+],
+"b": "de",
+"m": "Fußball-Zeitung"
+},
+"nl": {
+"t": "nl",
+"f": {},
+"e": [
+[
+1938,
+"{p}: een geheel nieuw elftal",
+[
+"{p}: de kampioenen trekken uit",
+"Het zegevierende elftal gaat den beker verdedigen."
+],
+[
+"{p}: nieuw bloed in het elftal",
+"De keuzecommissie koos vele nieuwe namen."
+],
+[
+"{p}: de beproefde krachten",
+"De keuzecommissie vertrouwt op de ouderen."
+],
+[
+"{p}: jong en oud",
+"Beproefde spelers en jonge krachten reizen samen."
+]
+],
+[
+1998,
+"{p}: allemaal nieuwelingen",
+[
+"{p}: de wereldkampioen wil meer",
+"De groep van de titel gaat hem verdedigen."
+],
+[
+"{p}: de bondscoach vernieuwt",
+"Veel nieuwe namen in de selectie."
+],
+[
+"{p}: de vertrouwde kern",
+"De bondscoach kiest voor ervaring."
+],
+[
+"{p}: routine en jeugd",
+"De bondscoach zocht het in de mix."
+]
+],
+[
+9999,
+"{p}: selectie bekend, allemaal debutanten",
+[
+"{p}: selectie bekend, met de wereldkampioenen",
+"Deze spelers verdedigen de titel."
+],
+[
+"{p}: selectie bekend, veel nieuwe gezichten",
+"Voor de meesten is het hun eerste WK."
+],
+[
+"{p}: selectie bekend, geen verrassingen",
+"De bondscoach houdt vast aan de kern van het vorige WK."
+],
+[
+"{p}: selectie bekend, mix van generaties",
+"Wie keert terug en wie debuteert?"
+]
+]
+],
+"b": "nl",
+"m": "De Voetbalkrant"
+},
+"pl": {
+"t": "pl",
+"f": {},
+"e": [
+[
+1938,
+"{p}: jedenastka samych nowicjuszy",
+[
+"{p}: ruszają mistrzowie",
+"Zwycięska jedenastka jedzie bronić pucharu."
+],
+[
+"{p}: świeża krew w drużynie",
+"W reprezentacji wiele nowych nazwisk."
+],
+[
+"{p}: wypróbowani gracze",
+"Kapitan związkowy zaufał rutynie."
+],
+[
+"{p}: młodzież i rutyna",
+"Jadą razem gracze wypróbowani i młodzi."
+]
+],
+[
+1986,
+"{p}: sami debiutanci",
+[
+"{p}: mistrzowie bronią tytułu",
+"Zwycięski zespół znów rusza po puchar."
+],
+[
+"{p}: czas na młodych",
+"Selekcjoner postawił na nowych ludzi."
+],
+[
+"{p}: sprawdzona kadra",
+"Selekcjoner zaufał doświadczonym."
+],
+[
+"{p}: rutyna i młodość",
+"Selekcjoner połączył doświadczenie z młodością."
+]
+],
+[
+9999,
+"{p}: kadra ogłoszona, sami debiutanci",
+[
+"{p}: kadra ogłoszona, z mistrzami w składzie",
+"Zobacz, kto będzie bronił tytułu."
+],
+[
+"{p}: kadra ogłoszona, wiele nowych twarzy",
+"Dla większości to pierwszy mundial."
+],
+[
+"{p}: kadra ogłoszona, bez niespodzianek",
+"Selekcjoner zachował trzon z ostatniego mundialu."
+],
+[
+"{p}: kadra ogłoszona, mieszanka pokoleń",
+"Zobacz, kto wraca, a kto debiutuje."
+]
+]
+],
+"b": "pl",
+"m": "Gazeta Sportowa"
+},
+"cs": {
+"t": "cs",
+"f": {},
+"e": [
+[
+1962,
+"{p}: mužstvo samých nováčků",
+[
+"{p}: mistři vyrážejí",
+"Vítězné mužstvo jede obhájit pohár."
+],
+[
+"{p}: nová krev v mužstvu",
+"V sestavě je mnoho nových jmen."
+],
+[
+"{p}: osvědčení hráči",
+"Vedení důvěřuje zkušeným."
+],
+[
+"{p}: mládí a zkušenost",
+"Jedou spolu osvědčení hráči i mladíci."
+]
+],
+[
+1990,
+"{p}: samí nováčci",
+[
+"{p}: mistři chtějí víc",
+"Vítězný tým jede obhajovat."
+],
+[
+"{p}: šance pro nové",
+"Trenér vsadil na nové tváře."
+],
+[
+"{p}: osvědčený kádr",
+"Trenér důvěřuje zkušeným."
+],
+[
+"{p}: rutina a mládí",
+"Trenér sáhl po zkušených i mladých."
+]
+],
+[
+9999,
+"{p}: nominace je venku, samí nováčci",
+[
+"{p}: nominace je venku, s mistry v kádru",
+"Podívejte se, kdo bude obhajovat titul."
+],
+[
+"{p}: nominace je venku, plná nových tváří",
+"Pro většinu je to první mistrovství."
+],
+[
+"{p}: nominace bez překvapení",
+"Trenér zachoval kostru z minula."
+],
+[
+"{p}: nominace je venku, mix generací",
+"Kdo se vrací a kdo má premiéru?"
+]
+]
+],
+"b": "cs",
+"m": "Fotbalové noviny"
+},
+"hu": {
+"t": "hu",
+"f": {},
+"e": [
+[
+1938,
+"{p}: csupa újonc a csapatban",
+[
+"{p}: indulnak a bajnokok",
+"A győztes tizenegy a kupa megvédésére indul."
+],
+[
+"{p}: friss vér a csapatban",
+"Sok új név van a válogatottban."
+],
+[
+"{p}: a régi gárda",
+"A szövetségi kapitány a rutinos játékosokban bízik."
+],
+[
+"{p}: rutin és ifjúság",
+"Kipróbált játékosok és fiatalok utaznak együtt."
+]
+],
+[
+1966,
+"{p}: csupa újonc",
+[
+"{p}: a világbajnok indul",
+"A győztes csapat címét védi."
+],
+[
+"{p}: fiatalítás a válogatottban",
+"A kapitány új emberekre épít."
+],
+[
+"{p}: a kipróbált gárda",
+"A kapitány a tapasztaltakra szavazott."
+],
+[
+"{p}: rutin és fiatalság",
+"A kapitány összehangolta a régieket és a fiatalokat."
+]
+],
+[
+9999,
+"{p}: kihirdették a keretet, csupa újonc",
+[
+"{p}: a bajnokok újra ott vannak",
+"Ők védik meg a címet."
+],
+[
+"{p}: megújult keret",
+"A legtöbben először mennek vb-re."
+],
+[
+"{p}: marad a megszokott gárda",
+"A kapitány a rutinosokban bízik."
+],
+[
+"{p}: rutin és fiatalság",
+"A kapitány vegyítette a tapasztalatot és a lendületet."
+]
+]
+],
+"b": "hu",
+"m": "Futballújság"
+},
+"ro": {
+"t": "ro",
+"f": {},
+"e": [
+[
+1938,
+"{p}: un unsprezece cu totul nou",
+[
+"{p}: pornesc campionii",
+"Unsprezecele victorios merge să apere cupa."
+],
+[
+"{p}: sânge nou în echipă",
+"Multe nume noi în reprezentativă."
+],
+[
+"{p}: oamenii de încredere",
+"Selecționerul se bizuie pe veterani."
+],
+[
+"{p}: tineri și veterani",
+"Pleacă împreună jucători încercați și băieți tineri."
+]
+],
+[
+9999,
+"{p}: lot numai cu debutanți",
+[
+"{p}: campionii vor mai mult",
+"Lotul titlului pleacă să apere cupa."
+],
+[
+"{p}: lot întinerit",
+"Selecționerul a mizat pe oameni noi."
+],
+[
+"{p}: nucleul rămâne",
+"Selecționerul merge pe mâna celor cu experiență."
+],
+[
+"{p}: experiență și tinerețe",
+"Selecționerul a amestecat generațiile."
+]
+]
+],
+"b": "ro",
+"m": "Gazeta Fotbalului"
+},
+"ru": {
+"t": "ru",
+"f": {},
+"e": [
+[
+1990,
+"{p}: в составе одни новички",
+[
+"{p}: чемпионы готовы",
+"Коллектив, завоевавший титул, едет его защищать."
+],
+[
+"{p}: дорогу молодым",
+"Тренеры сборной сделали ставку на молодёжь."
+],
+[
+"{p}: проверенные мастера",
+"Тренеры доверились опытным мастерам."
+],
+[
+"{p}: опыт и молодость",
+"В одном коллективе мастера и молодёжь."
+]
+],
+[
+9999,
+"{p}: состав назван, одни дебютанты",
+[
+"{p}: состав назван, чемпионы на месте",
+"Вот кто будет защищать титул."
+],
+[
+"{p}: состав назван, много новых лиц",
+"Для большинства это первый чемпионат мира."
+],
+[
+"{p}: состав назван, без сюрпризов",
+"Тренер сохранил костяк прошлого чемпионата."
+],
+[
+"{p}: состав назван, опыт и молодость",
+"Кто вернулся, а кто дебютирует?"
+]
+]
+],
+"b": "ru",
+"m": "Футбольная газета"
+},
+"ar": {
+"t": "ar",
+"f": {},
+"e": [
+[
+1950,
+"{p}: فريق كله جديد",
+[
+"{p}: الأبطال يرحلون",
+"الفريق الفائز يسافر للدفاع عن الكأس."
+],
+[
+"{p}: دماء جديدة في الفريق",
+"أسماء جديدة كثيرة في المنتخب."
+],
+[
+"{p}: أصحاب الخبرة",
+"اعتمدت اللجنة على القدامى."
+],
+[
+"{p}: شباب وقدامى",
+"يسافر أهل الخبرة والشباب معًا."
+]
+],
+[
+1998,
+"{p}: وجوه جديدة كلها",
+[
+"{p}: الأبطال يريدون المزيد",
+"مجموعة اللقب تسافر للدفاع عنه."
+],
+[
+"{p}: دماء جديدة",
+"راهن المدرب على الوجوه الجديدة."
+],
+[
+"{p}: ثقة في الكبار",
+"تمسك المدرب بأصحاب الخبرة."
+],
+[
+"{p}: خبرة وشباب",
+"مزج المدرب بين المخضرمين والشباب."
+]
+],
+[
+9999,
+"{p}: إعلان القائمة وكلها وجوه جديدة",
+[
+"{p}: إعلان القائمة بنواة الأبطال",
+"تعرف على من سيدافع عن اللقب."
+],
+[
+"{p}: إعلان القائمة ومفاجآت كثيرة",
+"أول مونديال لمعظم اللاعبين."
+],
+[
+"{p}: إعلان القائمة بلا مفاجآت",
+"حافظ المدرب على نواة المونديال الماضي."
+],
+[
+"{p}: قائمة تمزج بين الأجيال",
+"تعرف على العائدين والوجوه الجديدة."
+]
+]
+],
+"b": "ar",
+"m": "جريدة الكرة"
+},
+"ja": {
+"t": "ja",
+"f": {},
+"e": [
+[
+2006,
+"{p}、全員が初の大舞台",
+[
+"{p}、王者が再び挑む",
+"前回の優勝メンバーが連覇を狙う。"
+],
+[
+"{p}、新戦力が続々",
+"代表の多くは初めてのワールドカップ。"
+],
+[
+"{p}、信頼の顔ぶれ",
+"監督は経験者を選んだ。"
+],
+[
+"{p}、ベテランと若手",
+"監督は経験と勢いを組み合わせた。"
+]
+],
+[
+9999,
+"{p}、メンバー発表 全員が初選出",
+[
+"{p}、メンバー発表 王者の主力そろう",
+"連覇に挑む顔ぶれは？"
+],
+[
+"{p}、メンバー発表 初出場が多数",
+"多くの選手が初めてのワールドカップへ。"
+],
+[
+"{p}、メンバー発表 サプライズなし",
+"監督は前回の主力を残した。"
+],
+[
+"{p}、メンバー発表 世代が融合",
+"復帰は誰か、初選出は誰か。"
+]
+]
+],
+"b": "ja"
+},
+"id": {
+"t": "id",
+"f": {
+"Edição da manhã": "Edisi pagi",
+"Foto do nosso enviado especial": "Foto wartawan choesoes kami",
+"Telegrammas": "Telegram",
+"Notícias": "Berita",
+"agora mesmo": "baroe sadja",
+"Os convocados": "Para pemain terpanggil",
+"A seleção não ia a uma Copa desde {1}.": "Tim ini tidak tampil di Piala Doenia sedjak {1}.",
+"O treinador trocou o grupo inteiro.": "Pelatih mengganti seloeroeh tim.",
+"{1}: a primeira Copa": "{1}: Piala Doenia pertama",
+"Os players": "Para pemain",
+"Faltam a Austria e a Hespanha": "Aoestria dan Spanjol absen",
+"A Austria foi annexada á Allemanha e desistiu. A Hespanha, em guerra civil, tambem não manda quadro.": "Aoestria dianeksasi Djerman dan moendoer. Spanjol, dalam perang saoedara, djoega tidak mengirim tim."
+},
+"e": [
+[
+9999,
+"{p}: kesebelasan serba baroe",
+[
+"{p}: kesebelasan djoeara berangkat",
+"Mereka akan mempertahankan piala."
+],
+[
+"{p}: kesebelasan berangkat",
+"Para pemain baroe dipertjaja membela negeri."
+],
+[
+"{p}: pemain lama dipertjaja",
+"Pengoeroes memilih pemain berpengalaman."
+],
+[
+"{p}: pemain lama dan baroe",
+"Mereka berangkat bersama."
+]
+]
+],
+"b": "id",
+"m": "Soeara Bola"
+},
+"zh": {
+"t": "zh-Hans",
+"f": {},
+"e": [
+[
+9999,
+"{p}：全是新面孔",
+[
+"{p}：冠军再出发",
+"夺冠班底将卫冕。"
+],
+[
+"{p}：二十三人名单公布",
+"多数人第一次站上世界杯舞台。"
+],
+[
+"{p}：老班底不变",
+"主教练信任有经验的球员。"
+],
+[
+"{p}：新老结合",
+"主教练让老将与新人搭配。"
+]
+]
+],
+"b": "zh"
+},
+"fr": {
+"t": "fr",
+"f": {
+"{n1}: recorde de Copas": "{n1} : un record",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} dispute la Coupe du monde numéro {2}. Personne n'en compte autant pour le pays.",
+"Inglaterra": "Angleterre",
+"Edição da manhã": "Édition du matin",
+"Foto do nosso enviado especial": "Photo de notre envoyé spécial",
+"Telegrammas": "Dépêches",
+"Notícias": "Actualités",
+"agora mesmo": "à l'instant",
+"Os convocados": "Les sélectionnés",
+"A seleção não ia a uma Copa desde {1}.": "Le pays n'avait plus joué de Coupe du monde depuis {1}.",
+"O treinador trocou o grupo inteiro.": "Le sélectionneur a changé tout le groupe.",
+"{1}: a primeira Copa": "{1} : une première Coupe du monde",
+"Os players": "Les joueurs",
+"Quinze dias de mar até Montevidéo": "Quinze jours de mer jusqu'à Montevideo",
+"A delegação atravessa o Atlantico no «Conte Verde», e os players fazem gymnastica no convés.": "La délégation traverse l'Atlantique à bord du «Conte Verde», et les joueurs font leur culture physique sur le pont.",
+"Italia, Hespanha, Allemanha e Inglaterra não mandam quadros ao certamen.": "L'Italie, l'Espagne, l'Allemagne et l'Angleterre n'envoient pas d'équipe.",
+"A FIFA offerece uma taça ao vencedor.": "La F.I.F.A. offre une coupe au vainqueur.",
+"O Uruguay não vem": "L'Uruguay ne viendra pas",
+"Recusou o convite, em resposta aos europeus que não foram a Montevidéo em 1930. E, desta vez, quem perder o primeiro jogo volta para casa.": "Il a décliné l'invitation, en réponse aux Européens absents de Montevideo en 1930. Et cette fois, qui perd son premier match rentre chez lui.",
+"Faltam a Austria e a Hespanha": "L'Autriche et l'Espagne manquent à l'appel",
+"A Austria foi annexada á Allemanha e desistiu. A Hespanha, em guerra civil, tambem não manda quadro.": "L'Autriche, annexée par l'Allemagne, s'est retirée. L'Espagne, en pleine guerre civile, n'envoie pas d'équipe non plus.",
+"A Copa chega à televisão": "La Coupe du monde arrive à la télévision",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "Pour la première fois, quelques pays d'Europe suivront les matches chez eux, au moment même où ils se jouent.",
+"Os soviéticos vêm": "Les Soviétiques arrivent",
+"É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.": "C'est la première de l'U.R.S.S. Et, fait nouveau, les quatre équipes britanniques seront toutes là.",
+"Acharam a taça!": "La coupe est retrouvée !",
+"Roubada de uma exposição em Londres, ela foi encontrada por um cachorro, Pickles, ao pé de uma cêrca viva.": "Volée dans une exposition à Londres, elle a été découverte par un chien, Pickles, au pied d'une haie.",
+"Ao vivo, via satélite": "En direct, par satellite",
+"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "Cette Coupe du monde arrive à la télévision à l'heure du match. Et l'arbitre a deux cartons en poche : un jaune et un rouge.",
+"As duas Alemanhas no mesmo grupo": "Les deux Allemagnes dans le même groupe",
+"O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.": "Le tirage au sort a fixé leur rencontre à Hambourg. Une nouvelle coupe est aussi en jeu.",
+"Duas caras novas na Argentina": "Deux nouveaux en Argentine",
+"Irã e Tunísia vão jogar a sua primeira Copa. São dezesseis seleções em cinco cidades.": "L'Iran et la Tunisie joueront leur première Coupe du monde. Seize équipes, cinq villes.",
+"Agora são 24": "Ils sont désormais 24",
+"A Copa da Espanha tem oito seleções a mais. Argélia, Camarões, Honduras, Kuwait e Nova Zelândia estréiam.": "Le Mundial espagnol compte huit équipes de plus. L'Algérie, le Cameroun, le Honduras, le Koweït et la Nouvelle-Zélande débutent.",
+"O México de novo": "Encore le Mexique",
+"A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.": "La Colombie a renoncé, et la Coupe du monde revient aux Mexicains, huit mois après le tremblement de terre.",
+"A Itália de casa arrumada": "L'Italie a mis de l'ordre",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "Douze villes accueillent les matches, avec des stades neufs à Turin et Bari. Le Costa Rica, l'Irlande et les Émirats débutent.",
+"Vitória vale três pontos": "La victoire à trois points",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "La règle est nouvelle en Coupe du monde. Et les maillots portent le nom du joueur dans le dos.",
+"Trinta e duas seleções": "Trente-deux équipes",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Jamais la Coupe du monde n'a été aussi grande. En prolongation, le premier but fait gagner : c'est le but en or.",
+"A Copa do outro lado do mundo": "Le Mondial au bout du monde",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "Une première en Asie, et à deux pays : la Corée du Sud et le Japon. En Europe, les matches se joueront le matin et à midi.",
+"Festa nas praças": "La fête sur les places",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Les villes allemandes installent des écrans géants pour ceux qui n'ont pas de billet. Douze villes, et la finale à Berlin.",
+"A primeira Copa na África": "Le premier Mondial en Afrique",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "L'Afrique du Sud accueille le monde au son des vuvuzelas.",
+"Olho eletrônico na linha do gol": "Un œil électronique sur la ligne de but",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "Des caméras diront à l'arbitre si le ballon est entré. Il aura aussi une bombe pour marquer le mur.",
+"Vem aí o VAR": "Voici la VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Pour la première fois en Coupe du monde, l'arbitre pourra revoir l'action sur un écran.",
+"Copa em novembro": "Un Mondial en novembre",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "La chaleur du Qatar a chassé les matches de l'été. Chaque équipe emmène jusqu'à 26 joueurs.",
+"Agora são 48": "Ils sont désormais 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Trois pays se partagent l'accueil : États-Unis, Mexique et Canada. Il y aura 104 matches."
+},
+"e": [
+[
+1958,
+"{p} : un onze tout neuf",
+[
+"{p} : les champions en route",
+"Le onze vainqueur s'en va défendre la coupe."
+],
+[
+"{p} : du sang neuf dans le onze",
+"Les sélectionneurs ont fait appel à bien des nouveaux."
+],
+[
+"{p} : les hommes de confiance",
+"Les sélectionneurs s'en remettent aux anciens."
+],
+[
+"{p} : jeunes et anciens",
+"Des joueurs éprouvés et de jeunes espoirs font le voyage ensemble."
+]
+],
+[
+1998,
+"{p} : que des nouveaux",
+[
+"{p} : les champions en veulent encore",
+"Le groupe du titre part défendre son bien."
+],
+[
+"{p} : place aux jeunes",
+"Le sélectionneur a misé sur le renouvellement."
+],
+[
+"{p} : on prend les mêmes",
+"Le sélectionneur fait confiance aux cadres."
+],
+[
+"{p} : métier et jeunesse",
+"Le sélectionneur a cherché le bon dosage."
+]
+],
+[
+9999,
+"{p} : la liste, que des novices",
+[
+"{p} : la liste, avec les champions du monde",
+"Découvrez ceux qui défendront le titre."
+],
+[
+"{p} : la liste, beaucoup de nouveaux",
+"La plupart découvriront la Coupe du monde."
+],
+[
+"{p} : la liste, sans surprise",
+"Le sélectionneur garde l'ossature de la dernière édition."
+],
+[
+"{p} : la liste, un mélange de générations",
+"Qui revient, qui débute ? Découvrez les noms."
+]
+]
+],
+"m": "La Gazette du Ballon"
+},
+"ptP": {
+"t": "pt-PT",
+"f": {
+"{n1}: recorde de Copas": "{n1}: recorde de Mundiais",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} chega ao {2}.º Mundial. Ninguém foi a tantos por Portugal.",
+"Inglaterra": "Inglaterra",
+"Edição da manhã": "Edição da manhã",
+"Foto do nosso enviado especial": "Fotografia do nosso enviado especial",
+"Telegrammas": "Telegramas",
+"Notícias": "Notícias",
+"agora mesmo": "agora mesmo",
+"Os convocados": "Os convocados",
+"A seleção não ia a uma Copa desde {1}.": "Portugal não ia a um Mundial desde {1}.",
+"O treinador trocou o grupo inteiro.": "O seleccionador mudou o grupo todo.",
+"{1}: a primeira Copa": "{1}: o primeiro Mundial",
+"Os players": "Os jogadores",
+"Acharam a taça!": "A taça apareceu!",
+"Roubada de uma exposição em Londres, ela foi encontrada por um cachorro, Pickles, ao pé de uma cêrca viva.": "Roubada de uma exposição em Londres, foi encontrada por um cão, Pickles, junto a uma sebe.",
+"O México de novo": "Outra vez o México",
+"A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.": "A Colômbia desistiu da organização e o Mundial voltou aos mexicanos, oito meses depois do sismo.",
+"A Copa do outro lado do mundo": "O Mundial do outro lado do mundo",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "É o primeiro na Ásia e o primeiro com dois anfitriões, a Coreia do Sul e o Japão. Em Portugal, os jogos serão de manhã e ao almoço.",
+"Festa nas praças": "Festa nas praças",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim.",
+"A primeira Copa na África": "O primeiro Mundial em África",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "A África do Sul recebe o mundo ao som das vuvuzelas.",
+"Olho eletrônico na linha do gol": "Olho electrónico na linha de golo",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "As câmaras avisam o árbitro se a bola entrou. E ele leva um spray para marcar a barreira.",
+"Vem aí o VAR": "Vem aí o VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Pela primeira vez num Mundial, o árbitro pode rever o lance no monitor.",
+"Copa em novembro": "Mundial em novembro",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "O calor do Catar tirou os jogos do verão. Cada seleção leva até 26 jogadores.",
+"Agora são 48": "Agora são 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Três países dividem a organização: Estados Unidos, México e Canadá. Serão 104 jogos."
+},
+"e": [
+[
+1966,
+"{p}: tudo gente nova",
+[
+"{p}: partem os campeões",
+"A turma que venceu a taça vai defendê-la."
+],
+[
+"{p}: sangue novo na turma das quinas",
+"O seleccionador chamou muita gente nova."
+],
+[
+"{p}: os homens de confiança",
+"O seleccionador não quis novidades."
+],
+[
+"{p}: novos e veteranos",
+"Gente feita e rapazes novos na mesma equipa."
+]
+],
+[
+2010,
+"{p}: só estreantes",
+[
+"{p}: os campeões querem mais",
+"O grupo do título parte para defender a taça."
+],
+[
+"{p}: caras novas na selecção",
+"O seleccionador apostou na renovação."
+],
+[
+"{p}: núcleo duro",
+"O seleccionador confia em quem já lá esteve."
+],
+[
+"{p}: experiência e juventude",
+"O seleccionador juntou veteranos e estreantes."
+]
+],
+[
+9999,
+"{p}: eis os eleitos, todos estreantes",
+[
+"{p}: eis os eleitos, com a base campeã",
+"Saiba quem vai defender o título."
+],
+[
+"{p}: eis os eleitos, com muitas novidades",
+"A maioria vai jogar o primeiro Mundial."
+],
+[
+"{p}: eis os eleitos, sem surpresas",
+"O selecionador manteve a base do último Mundial."
+],
+[
+"{p}: eis os eleitos, uma mescla de gerações",
+"Saiba quem regressa e quem se estreia."
+]
+]
+],
+"m": "Gazeta da Bola"
+},
+"ptA": {
+"t": "pt-AO",
+"f": {
+"{n1}: recorde de Copas": "{n1}: recorde de Mundiais",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} chega ao {2}.º Mundial. Ninguém foi a tantos pelo país.",
+"Notícias": "Notícias",
+"agora mesmo": "agora mesmo",
+"Os convocados": "Os Palancas Negras convocados",
+"A seleção não ia a uma Copa desde {1}.": "O país não ia a um Mundial desde {1}.",
+"O treinador trocou o grupo inteiro.": "O seleccionador mudou o grupo todo.",
+"{1}: a primeira Copa": "Os Palancas Negras no primeiro Mundial",
+"Os players": "Os jogadores",
+"Festa nas praças": "Festa nas praças alemãs",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim."
+},
+"e": [
+[
+9999,
+"Palancas Negras: só estreantes",
+[
+"Palancas Negras: a caminho do Mundial",
+"O seleccionador nacional divulgou a convocatória."
+],
+[
+"Palancas Negras: a caminho do Mundial",
+"O seleccionador nacional divulgou a convocatória."
+],
+[
+"Palancas Negras: a caminho do Mundial",
+"O seleccionador nacional divulgou a convocatória."
+],
+[
+"Palancas Negras: a caminho do Mundial",
+"O seleccionador nacional divulgou a convocatória."
+]
+]
+]
+},
+"kea": {
+"t": "kea",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekordi",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Mundial númeru {2}. Ningen ka bai tantu Mundial pa país.",
+"Notícias": "Notísia",
+"agora mesmo": "gósi li",
+"Os convocados": "Tubaron Azul konvokadu",
+"A seleção não ia a uma Copa desde {1}.": "Kabu Verdi ka ta baba Mundial disdi {1}.",
+"O treinador trocou o grupo inteiro.": "Trenador troka tudu grupu.",
+"{1}: a primeira Copa": "Tubaron Azul: nos primeru Mundial",
+"Os players": "Jogadoris",
+"Agora são 48": "Gósi é 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tres país ta dividi Mundial: Stadus Unidus, Méxiku i Kanadá. Ta ten 104 jogu."
+},
+"e": [
+[
+9999,
+"Tubaron Azul: lista dja sai",
+[
+"Tubaron Azul: lista dja sai",
+"Es é ki ta bai ripizenta Kabu Verdi na Mundial."
+],
+[
+"Tubaron Azul: lista dja sai",
+"Es é ki ta bai ripizenta Kabu Verdi na Mundial."
+],
+[
+"Tubaron Azul: lista dja sai",
+"Es é ki ta bai ripizenta Kabu Verdi na Mundial."
+],
+[
+"Tubaron Azul: lista dja sai",
+"Es é ki ta bai ripizenta Kabu Verdi na Mundial."
+]
+]
+]
+},
+"ht": {
+"t": "ht",
+"f": {
+"{n1}: recorde de Copas": "{n1}: yon rekò",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Mondyal nimewo {2}. Pèsonn pa janm fè tout sa pou peyi a.",
+"Notícias": "Nouvèl",
+"agora mesmo": "kounye a",
+"Os convocados": "Lis Grenadye yo",
+"A seleção não ia a uma Copa desde {1}.": "Ayiti pa t ale nan Mondyal depi {1}.",
+"O treinador trocou o grupo inteiro.": "Antrenè a chanje tout gwoup la.",
+"{1}: a primeira Copa": "{1}: premye Mondyal la",
+"Os players": "Jwè yo",
+"Agora são 48": "Kounye a yo se 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Twa peyi ap resevwa Mondyal la: Etazini, Meksik ak Kanada. Ap gen 104 match."
+},
+"e": [
+[
+9999,
+"Grenadye yo: lis la soti",
+[
+"Grenadye yo: lis la soti",
+"Men jwè ki pral defann koulè Ayiti nan Mondyal la."
+],
+[
+"Grenadye yo: lis la soti",
+"Men jwè ki pral defann koulè Ayiti nan Mondyal la."
+],
+[
+"Grenadye yo: lis la soti",
+"Men jwè ki pral defann koulè Ayiti nan Mondyal la."
+],
+[
+"Grenadye yo: lis la soti",
+"Men jwè ki pral defann koulè Ayiti nan Mondyal la."
+]
+]
+]
+},
+"pap": {
+"t": "pap",
+"f": {
+"{n1}: recorde de Copas": "{n1}: un rèkòrt",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Mundial number {2}. Niun hende no a bai asina tantu pa e pais.",
+"Notícias": "Notisia",
+"agora mesmo": "awor akí",
+"Os convocados": "E hungadónan di Blue Wave",
+"A seleção não ia a uma Copa desde {1}.": "Kòrsou no a bai Mundial desde {1}.",
+"O treinador trocou o grupo inteiro.": "E entrenadó a kambia henter e grupo.",
+"{1}: a primeira Copa": "{1}: nos promé Mundial",
+"Os players": "E hungadónan",
+"Agora são 48": "Awor nan ta 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tres pais ta parti e organisashon: Merka, Méksiko i Kánada. Lo tin 104 wega."
+},
+"e": [
+[
+9999,
+"Blue Wave: e lista a sali",
+[
+"Blue Wave: e lista a sali",
+"Esakinan ta bai representá Kòrsou na Mundial."
+],
+[
+"Blue Wave: e lista a sali",
+"Esakinan ta bai representá Kòrsou na Mundial."
+],
+[
+"Blue Wave: e lista a sali",
+"Esakinan ta bai representá Kòrsou na Mundial."
+],
+[
+"Blue Wave: e lista a sali",
+"Esakinan ta bai representá Kòrsou na Mundial."
+]
+]
+]
+},
+"sv": {
+"t": "sv",
+"f": {
+"{n1}: recorde de Copas": "{n1}: VM-rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} åker till VM nummer {2}. Ingen har varit med om så många för landet.",
+"Edição da manhã": "Morgonupplaga",
+"Foto do nosso enviado especial": "Foto av vår utsände",
+"Telegrammas": "Telegram",
+"Notícias": "Nyheter",
+"agora mesmo": "just nu",
+"Os convocados": "De uttagna",
+"A seleção não ia a uma Copa desde {1}.": "Laget hade inte spelat VM sedan {1}.",
+"O treinador trocou o grupo inteiro.": "Tränaren har bytt ut hela truppen.",
+"{1}: a primeira Copa": "{1}: det första VM",
+"Os players": "Spelarna",
+"O Uruguay não vem": "Uruguay kommer icke",
+"Recusou o convite, em resposta aos europeus que não foram a Montevidéo em 1930. E, desta vez, quem perder o primeiro jogo volta para casa.": "De avböjde inbjudan, som svar till européerna som uteblev från Montevideo 1930. Och den som förlorar första matchen får denna gång fara hem.",
+"Faltam a Austria e a Hespanha": "Österrike och Spanien saknas",
+"A Austria foi annexada á Allemanha e desistiu. A Hespanha, em guerra civil, tambem não manda quadro.": "Österrike har införlivats med Tyskland och dragit sig ur. Spanien, i inbördeskrig, sänder ej heller något lag.",
+"O maior estádio do mundo": "Världens största stadion",
+"O Rio corre para aprontar o Estádio Municipal. Os andaimes ainda estão de pé.": "Rio skyndar sig att få Stadsstadion färdig. Byggnadsställningarna står kvar.",
+"Os soviéticos vêm": "Ryssarna kommer",
+"É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.": "Sovjetunionen gör sitt första VM. Och för första gången är alla fyra brittiska lagen med.",
+"Ao vivo, via satélite": "Direkt via satellit",
+"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "Detta VM når televisionen medan det spelas. Och domaren har två kort i fickan: ett gult och ett rött.",
+"As duas Alemanhas no mesmo grupo": "Båda tyska lagen i samma grupp",
+"O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.": "Lottningen förlade mötet till Hamburg. Det spelas också om en ny pokal.",
+"Duas caras novas na Argentina": "Två nykomlingar i Argentina",
+"Irã e Tunísia vão jogar a sua primeira Copa. São dezesseis seleções em cinco cidades.": "Iran och Tunisien spelar sitt första VM. Sexton lag i fem städer.",
+"A Itália de casa arrumada": "Italien har städat",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "Tolv städer tar emot matcherna, med nya arenor i Turin och Bari. Costa Rica, Irland och Emiraten debuterar.",
+"Vitória vale três pontos": "Tre poäng för seger",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "Regeln är ny i VM. Och tröjorna bär spelarens namn på ryggen.",
+"A Copa do outro lado do mundo": "VM på andra sidan jorden",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "För första gången i Asien och med två värdar, Sydkorea och Japan. I Sverige spelas matcherna på morgonen och mitt på dagen.",
+"Festa nas praças": "Fest på torgen",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Tyska städer sätter upp storbildsskärmar för alla utan biljett. Tolv spelorter, med final i Berlin.",
+"Vem aí o VAR": "Här kommer VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "För första gången i ett VM kan domaren se om situationen på en skärm.",
+"Agora são 48": "Nu är de 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tre länder delar på värdskapet: USA, Mexiko och Kanada. Det blir 104 matcher."
+},
+"e": [
+[
+1958,
+"{p}: idel nya män i laget",
+[
+"{p}: mästarna är redo",
+"Laget som vann pokalen skall försvara den."
+],
+[
+"{p}: nytt blod i landslaget",
+"Uttagningskommittén har valt många nya män."
+],
+[
+"{p}: de beprövade krafterna",
+"Uttagningskommittén litar på rutinen."
+],
+[
+"{p}: rutin och ungdom",
+"Beprövade spelare och unga krafter reser tillsammans."
+]
+],
+[
+1994,
+"{p}: bara nya ansikten",
+[
+"{p}: mästarna vill ha mer",
+"Guldlaget åker för att försvara titeln."
+],
+[
+"{p}: nya killar i truppen",
+"Förbundskaptenen satsar på nytt."
+],
+[
+"{p}: inga chansningar",
+"Förbundskaptenen litar på rutinen."
+],
+[
+"{p}: rutin och ungdom",
+"Förbundskaptenen har blandat gammalt och nytt."
+]
+],
+[
+9999,
+"{p}: truppen klar, bara debutanter",
+[
+"{p}: truppen klar, med världsmästarna",
+"De ska försvara guldet."
+],
+[
+"{p}: truppen klar, många nya",
+"För de flesta blir det första VM."
+],
+[
+"{p}: truppen klar, inga överraskningar",
+"Förbundskaptenen behåller stommen från förra VM."
+],
+[
+"{p}: truppen klar, en blandning",
+"Här är alla som återvänder och alla som debuterar."
+]
+]
+],
+"m": "Fotbollsbladet"
+},
+"da": {
+"t": "da",
+"f": {
+"{n1}: recorde de Copas": "{n1}: VM-rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} skal til VM nummer {2}. Ingen har været med til så mange for landet.",
+"Notícias": "Nyheder",
+"agora mesmo": "lige nu",
+"Os convocados": "De udtagne",
+"A seleção não ia a uma Copa desde {1}.": "Holdet havde ikke spillet VM siden {1}.",
+"O treinador trocou o grupo inteiro.": "Træneren har skiftet hele truppen ud.",
+"{1}: a primeira Copa": "{1}: det første VM",
+"Os players": "Spillerne",
+"O México de novo": "Igen Mexico",
+"A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.": "Colombia opgav værtskabet, og VM vendte tilbage til mexicanerne, otte måneder efter jordskælvet.",
+"Trinta e duas seleções": "Toogtredive hold",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Det er det største VM til dato. I forlænget spilletid vinder den, der scorer først: golden goal.",
+"A Copa do outro lado do mundo": "VM på den anden side af jorden",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "For første gang i Asien og med to værter, Sydkorea og Japan. I Danmark spilles kampene om morgenen og midt på dagen.",
+"A primeira Copa na África": "Det første VM i Afrika",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Sydafrika byder verden velkommen til lyden af vuvuzelaer.",
+"Vem aí o VAR": "Nu kommer VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "For første gang ved et VM kan dommeren se situationen igen på en skærm.",
+"Copa em novembro": "VM i november",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Varmen i Qatar flyttede kampene væk fra sommeren. Hvert hold har op til 26 spillere med."
+},
+"e": [
+[
+1998,
+"{p}: lutter nye folk",
+[
+"{p}: mestrene vil have mere",
+"Guldholdet rejser ud for at forsvare titlen."
+],
+[
+"{p}: nye navne i truppen",
+"Landstræneren satser på nye kræfter."
+],
+[
+"{p}: den faste stok",
+"Landstræneren stoler på rutinen."
+],
+[
+"{p}: rutine og ungdom",
+"Landstræneren har blandet kortene."
+]
+],
+[
+9999,
+"{p}: truppen er klar, lutter debutanter",
+[
+"{p}: truppen er klar, med verdensmestrene",
+"De skal forsvare titlen."
+],
+[
+"{p}: truppen er klar, mange nye",
+"For de fleste bliver det første VM."
+],
+[
+"{p}: truppen er klar, ingen overraskelser",
+"Landstræneren holder fast i stammen."
+],
+[
+"{p}: truppen er klar, en blanding",
+"Se, hvem der vender tilbage, og hvem der debuterer."
+]
+]
+]
+},
+"no": {
+"t": "nb",
+"f": {
+"{n1}: recorde de Copas": "{n1}: VM-rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} skal til VM nummer {2}. Ingen har vært med på så mange for landet.",
+"Edição da manhã": "Morgenutgave",
+"Foto do nosso enviado especial": "Foto av vår utsendte",
+"Telegrammas": "Telegrammer",
+"Notícias": "Nyheter",
+"agora mesmo": "akkurat nå",
+"Os convocados": "De uttatte",
+"A seleção não ia a uma Copa desde {1}.": "Laget hadde ikke spilt VM siden {1}.",
+"O treinador trocou o grupo inteiro.": "Treneren har skiftet ut hele troppen.",
+"{1}: a primeira Copa": "{1}: det første VM",
+"Os players": "Spillerne",
+"Faltam a Austria e a Hespanha": "Østerrike og Spania mangler",
+"A Austria foi annexada á Allemanha e desistiu. A Hespanha, em guerra civil, tambem não manda quadro.": "Østerrike er innlemmet i Tyskland og har trukket seg. Spania, i borgerkrig, sender heller ikke noe lag.",
+"Vitória vale três pontos": "Tre poeng for seier",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "Regelen er ny i VM. Og draktene har spillerens navn på ryggen.",
+"Trinta e duas seleções": "Trettito lag",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Dette er det største VM til nå. I ekstraomgangene vinner den som scorer først: golden goal.",
+"Agora são 48": "Nå er de 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tre land deler vertskapet: USA, Mexico og Canada. Det blir 104 kamper."
+},
+"e": [
+[
+1938,
+"{p}: bare nye menn på laget",
+[
+"{p}: mestrene er klare",
+"Laget som vant pokalen skal forsvare den."
+],
+[
+"{p}: nytt blod på landslaget",
+"Uttagningskomiteen har valgt mange nye menn."
+],
+[
+"{p}: de prøvede kreftene",
+"Uttagningskomiteen stoler på rutinen."
+],
+[
+"{p}: rutine og ungdom",
+"Prøvede spillere og unge krefter reiser sammen."
+]
+],
+[
+9999,
+"{p}: troppen er klar, bare debutanter",
+[
+"{p}: troppen er klar, med verdensmesterne",
+"De skal forsvare tittelen."
+],
+[
+"{p}: troppen er klar, mange nye",
+"For de fleste blir det første VM."
+],
+[
+"{p}: troppen er klar, ingen overraskelser",
+"Landslagssjefen holder på stammen."
+],
+[
+"{p}: troppen er klar, en blanding",
+"Se hvem som er tilbake, og hvem som debuterer."
+]
+]
+],
+"m": "Fotballavisen"
+},
+"sh": {
+"t": "sr-Latn",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Niko ih nema toliko za reprezentaciju.",
+"Edição da manhã": "Jutarnje izdanje",
+"Foto do nosso enviado especial": "Snimak našeg specijalnog izveštača",
+"Telegrammas": "Telegrami",
+"Notícias": "Vesti",
+"agora mesmo": "upravo sada",
+"Os convocados": "Pozvani igrači",
+"A seleção não ia a uma Copa desde {1}.": "Reprezentacije nije bilo na prvenstvu od {1}.",
+"O treinador trocou o grupo inteiro.": "Trener je promenio ceo tim.",
+"{1}: a primeira Copa": "{1}: prvo svetsko prvenstvo",
+"Os players": "Igrači",
+"O seleccionado embarca em Marselha": "Reprezentacija se ukrcava u Marselju",
+"Segue no vapor «Florida», longe das outras delegações da Europa.": "Putuje parobrodom «Florida», odvojeno od ostalih ekipa iz Evrope.",
+"Italia, Hespanha, Allemanha e Inglaterra não mandam quadros ao certamen.": "Italija, Španija, Nemačka i Engleska ne šalju svoje timove.",
+"A FIFA offerece uma taça ao vencedor.": "FIFA daruje pehar pobedniku.",
+"O maior estádio do mundo": "Najveći stadion na svetu",
+"O Rio corre para aprontar o Estádio Municipal. Os andaimes ainda estão de pé.": "Rio žuri da završi Opštinski stadion. Skele još stoje.",
+"A Copa chega à televisão": "Prvenstvo stiže na televiziju",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "Prvi put će neke zemlje Evrope gledati utakmice kod kuće, dok se igraju.",
+"Os soviéticos vêm": "Stižu Sovjeti",
+"É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.": "Ovo je prvo prvenstvo za Sovjetski Savez. I prvi put će sva četiri britanska tima biti zajedno.",
+"O Chile ficou de pé": "Čile je ostao na nogama",
+"Dois anos depois do grande terremoto, o país aprontou os estádios e espera dezesseis seleções.": "Dve godine posle velikog zemljotresa, zemlja je spremila stadione i čeka šesnaest reprezentacija.",
+"As duas Alemanhas no mesmo grupo": "Dve Nemačke u istoj grupi",
+"O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.": "Žreb je odredio susret u Hamburgu. Igra se i za novi pehar.",
+"Agora são 24": "Sada ih je 24",
+"A Copa da Espanha tem oito seleções a mais. Argélia, Camarões, Honduras, Kuwait e Nova Zelândia estréiam.": "Prvenstvo u Španiji ima osam timova više. Debituju Alžir, Kamerun, Honduras, Kuvajt i Novi Zeland.",
+"A Itália de casa arrumada": "Italija je spremna",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "Dvanaest gradova prima utakmice, sa novim stadionima u Torinu i Bariju. Debituju Kostarika, Irska i Emirati.",
+"Trinta e duas seleções": "Trideset dva tima",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Ovo je najveće prvenstvo do sada. U produžetku pobeđuje ko prvi da gol: to je zlatni gol.",
+"Festa nas praças": "Slavlje na trgovima",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Nemački gradovi postavljaju velike ekrane za one bez karte. Dvanaest gradova, a finale je u Berlinu.",
+"A primeira Copa na África": "Prvi Mundijal u Africi",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južna Afrika dočekuje svet uz zvuk vuvuzela.",
+"Vem aí o VAR": "Stiže VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Prvi put na Mundijalu sudija će moći da pogleda snimak na monitoru.",
+"Copa em novembro": "Mundijal u novembru",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Vrućina u Kataru pomerila je utakmice sa sredine godine. Svaki tim vodi do 26 igrača."
+},
+"e": [
+[
+1974,
+"{p}: tim samih novajlija",
+[
+"{p}: šampioni kreću na put",
+"Jedanaestorica koja je osvojila pehar ide da ga brani."
+],
+[
+"{p}: sveža krv u timu",
+"Selektor je pozvao mnogo novih ljudi."
+],
+[
+"{p}: provereni asovi",
+"Selektor veruje iskusnima."
+],
+[
+"{p}: mladost i iskustvo",
+"Zajedno putuju provereni asovi i mladi igrači."
+]
+],
+[
+1998,
+"{p}: sve sami debitanti",
+[
+"{p}: šampioni hoće još",
+"Ekipa koja je osvojila titulu ide da je brani."
+],
+[
+"{p}: šansa za nove",
+"Selektor se odlučio za nova imena."
+],
+[
+"{p}: provereni kadar",
+"Selektor veruje iskusnima."
+],
+[
+"{p}: iskustvo i mladost",
+"Selektor je spojio iskustvo i mladost."
+]
+],
+[
+9999,
+"{p}: spisak objavljen, sve sami debitanti",
+[
+"{p}: spisak objavljen, šampioni na okupu",
+"Pogledajte ko će braniti titulu."
+],
+[
+"{p}: spisak objavljen, mnogo novih imena",
+"Većini je ovo prvi Mundijal."
+],
+[
+"{p}: spisak objavljen, bez iznenađenja",
+"Selektor je zadržao okosnicu sa prošlog Mundijala."
+],
+[
+"{p}: spisak objavljen, spoj generacija",
+"Ko se vraća, a ko debituje?"
+]
+]
+],
+"m": "Fudbalske novine"
+},
+"hr": {
+"t": "hr",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Nitko ih nema toliko za reprezentaciju.",
+"Notícias": "Vijesti",
+"agora mesmo": "upravo sada",
+"Os convocados": "Pozvani igrači",
+"A seleção não ia a uma Copa desde {1}.": "Reprezentacije nije bilo na prvenstvu od {1}.",
+"O treinador trocou o grupo inteiro.": "Izbornik je promijenio cijelu momčad.",
+"{1}: a primeira Copa": "{1}: prvo svjetsko prvenstvo",
+"Os players": "Igrači",
+"Trinta e duas seleções": "Trideset i dvije reprezentacije",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Ovo je najveće prvenstvo dosad. U produžetku pobjeđuje tko prvi zabije: to je zlatni gol.",
+"A Copa do outro lado do mundo": "Prvenstvo na drugom kraju svijeta",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "Prvi put u Aziji i s dva domaćina, Južnom Korejom i Japanom. U Hrvatskoj će se utakmice gledati ujutro i oko podneva.",
+"Festa nas praças": "Slavlje na trgovima",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Njemački gradovi postavljaju velike ekrane za one bez ulaznice. Dvanaest gradova, a finale je u Berlinu.",
+"Olho eletrônico na linha do gol": "Elektroničko oko na crti gola",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "Kamere javljaju sucu je li lopta ušla. Nosi i sprej kojim označava živi zid.",
+"Vem aí o VAR": "Stiže VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Prvi put na Mundijalu sudac će moći pogledati snimku na monitoru.",
+"Copa em novembro": "Mundijal u studenom",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Vrućina u Kataru maknula je utakmice iz ljeta. Svaka reprezentacija vodi do 26 igrača.",
+"Agora são 48": "Sada ih je 48",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tri zemlje dijele domaćinstvo: SAD, Meksiko i Kanada. Igrat će se 104 utakmice."
+},
+"e": [
+[
+2006,
+"{p}: sve sami debitanti",
+[
+"{p}: prvaci žele još",
+"Sastav koji je osvojio naslov ide ga braniti."
+],
+[
+"{p}: prilika za nove",
+"Izbornik se odlučio za nova imena."
+],
+[
+"{p}: provjereni kadar",
+"Izbornik vjeruje iskusnima."
+],
+[
+"{p}: iskustvo i mladost",
+"Izbornik je spojio iskustvo i mladost."
+]
+],
+[
+9999,
+"{p}: popis objavljen, sve sami debitanti",
+[
+"{p}: popis objavljen, prvaci na okupu",
+"Pogledajte tko će braniti naslov."
+],
+[
+"{p}: popis objavljen, mnogo novih imena",
+"Većini je ovo prvi Mundijal."
+],
+[
+"{p}: popis objavljen, bez iznenađenja",
+"Izbornik je zadržao okosnicu s prošlog Mundijala."
+],
+[
+"{p}: popis objavljen, spoj generacija",
+"Pogledajte tko se vraća, a tko debitira."
+]
+]
+]
+},
+"sk": {
+"t": "sk",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na majstrovstvá číslo {2}. Nikto ich nemá toľko.",
+"Notícias": "Správy",
+"agora mesmo": "práve teraz",
+"Os convocados": "Nominovaní",
+"A seleção não ia a uma Copa desde {1}.": "Tím nebol na majstrovstvách od roku {1}.",
+"O treinador trocou o grupo inteiro.": "Tréner vymenil celý tím.",
+"{1}: a primeira Copa": "{1}: prvé majstrovstvá sveta",
+"Os players": "Hráči",
+"A primeira Copa na África": "Prvé majstrovstvá v Afrike",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južná Afrika víta svet za zvuku vuvuzel."
+},
+"e": [
+[
+9999,
+"{p}: samí nováčikovia",
+[
+"{p}: nominácia je známa",
+"Títo hráči budú reprezentovať krajinu na majstrovstvách sveta."
+],
+[
+"{p}: nominácia je známa",
+"Títo hráči budú reprezentovať krajinu na majstrovstvách sveta."
+],
+[
+"{p}: nominácia je známa",
+"Títo hráči budú reprezentovať krajinu na majstrovstvách sveta."
+],
+[
+"{p}: nominácia je známa",
+"Títo hráči budú reprezentovať krajinu na majstrovstvách sveta."
+]
+]
+]
+},
+"sl": {
+"t": "sl",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} gre na prvenstvo številka {2}. Nihče jih nima toliko.",
+"Notícias": "Novice",
+"agora mesmo": "pravkar",
+"Os convocados": "Izbrani igralci",
+"A seleção não ia a uma Copa desde {1}.": "Reprezentance ni bilo na prvenstvu od leta {1}.",
+"O treinador trocou o grupo inteiro.": "Selektor je zamenjal celo ekipo.",
+"{1}: a primeira Copa": "{1}: prvo svetovno prvenstvo",
+"Os players": "Igralci",
+"A Copa do outro lado do mundo": "Prvenstvo na drugem koncu sveta",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "Prvič v Aziji in z dvema gostiteljicama, Južno Korejo in Japonsko. V Sloveniji bodo tekme dopoldne in opoldne.",
+"A primeira Copa na África": "Prvo prvenstvo v Afriki",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južna Afrika sprejema svet ob zvoku vuvuzel."
+},
+"e": [
+[
+9999,
+"{p}: sami novinci",
+[
+"{p}: prvaki želijo več",
+"Ekipa z naslovom gre branit pokal."
+],
+[
+"{p}: seznam je znan, veliko novih",
+"Za večino bo to prvo svetovno prvenstvo."
+],
+[
+"{p}: seznam brez presenečenj",
+"Selektor zaupa izkušenim."
+],
+[
+"{p}: izkušnje in mladost",
+"Selektor je združil generacije."
+]
+]
+]
+},
+"bg": {
+"t": "bg",
+"f": {
+"{n1}: recorde de Copas": "{n1}: рекорд",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} отива на първенство номер {2}. Никой не е бил на толкова за страната.",
+"Inglaterra": "Англия",
+"Notícias": "Новини",
+"agora mesmo": "току-що",
+"Os convocados": "Повиканите",
+"A seleção não ia a uma Copa desde {1}.": "Отборът не беше играл на първенство от {1}.",
+"O treinador trocou o grupo inteiro.": "Треньорът смени целия състав.",
+"{1}: a primeira Copa": "{1}: първо световно първенство",
+"Os players": "Играчите",
+"O Chile ficou de pé": "Чили устоя",
+"Dois anos depois do grande terremoto, o país aprontou os estádios e espera dezesseis seleções.": "Две години след голямото земетресение стадионите са готови, а страната очаква шестнадесет отбора.",
+"Acharam a taça!": "Купата е намерена!",
+"Roubada de uma exposição em Londres, ela foi encontrada por um cachorro, Pickles, ao pé de uma cêrca viva.": "Открадната от изложба в Лондон, тя бе открита от кучето Пикълс край един жив плет.",
+"Ao vivo, via satélite": "На живо, чрез спътник",
+"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "Това първенство достига до телевизията, докато се играе. А съдията има два картона в джоба: жълт и червен.",
+"As duas Alemanhas no mesmo grupo": "Двете Германии в една група",
+"O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.": "Жребият определи срещата им в Хамбург. Играе се и за нова купа.",
+"O México de novo": "Отново Мексико",
+"A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.": "Колумбия се отказа от домакинството и първенството се върна при мексиканците, осем месеца след земетресението.",
+"Vitória vale três pontos": "Три точки за победа",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "Правилото е ново за световни първенства. А на гърба на фланелките стои името на играча.",
+"Trinta e duas seleções": "Тридесет и два отбора",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Това е най-голямото първенство досега. В продължението печели отбелязалият пръв: златният гол.",
+"Edição da manhã": "Сутрешно издание",
+"Foto do nosso enviado especial": "Снимка на нашия специален пратеник",
+"Telegrammas": "Телеграми"
+},
+"e": [
+[
+1986,
+"{p}: само новаци",
+[
+"{p}: шампионите тръгват",
+"Отборът, спечелил купата, отива да я защити."
+],
+[
+"{p}: път на младите",
+"Треньорите повикаха много нови имена."
+],
+[
+"{p}: изпитаните майстори",
+"Треньорите се довериха на опита."
+],
+[
+"{p}: опит и младост",
+"Изпитани майстори и млади играчи в един отбор."
+]
+],
+[
+9999,
+"{p}: само дебютанти",
+[
+"{p}: шампионите искат още",
+"Отборът с титлата отива да я защити."
+],
+[
+"{p}: нови лица в състава",
+"Треньорът заложи на новите."
+],
+[
+"{p}: познатата компания",
+"Треньорът вярва на опитните."
+],
+[
+"{p}: опит и младост",
+"Треньорът смеси поколенията."
+]
+]
+],
+"m": "Футболен вестник"
+},
+"uk": {
+"t": "uk",
+"f": {
+"{n1}: recorde de Copas": "{n1}: рекорд",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} їде на чемпіонат номер {2}. Ніхто не їздив на стільки за країну.",
+"Notícias": "Новини",
+"agora mesmo": "щойно",
+"Os convocados": "Склад збірної",
+"A seleção não ia a uma Copa desde {1}.": "Збірна не грала на чемпіонаті з {1}.",
+"O treinador trocou o grupo inteiro.": "Тренер змінив усю команду.",
+"{1}: a primeira Copa": "{1}: перший чемпіонат світу",
+"Os players": "Гравці",
+"Festa nas praças": "Свято на площах",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Німецькі міста ставлять великі екрани для тих, хто без квитка. Дванадцять міст, а фінал у Берліні."
+},
+"e": [
+[
+9999,
+"{p}: самі дебютанти",
+[
+"{p}: склад названо",
+"Ці гравці представлятимуть країну на чемпіонаті світу."
+],
+[
+"{p}: склад названо",
+"Ці гравці представлятимуть країну на чемпіонаті світу."
+],
+[
+"{p}: склад названо",
+"Ці гравці представлятимуть країну на чемпіонаті світу."
+],
+[
+"{p}: склад названо",
+"Ці гравці представлятимуть країну на чемпіонаті світу."
+]
+]
+]
+},
+"el": {
+"t": "el",
+"f": {
+"{n1}: recorde de Copas": "{n1}: ρεκόρ",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Μουντιάλ νούμερο {2}. Κανείς δεν έχει πάει σε τόσα για τη χώρα.",
+"Notícias": "Ειδήσεις",
+"agora mesmo": "μόλις τώρα",
+"Os convocados": "Οι εκλεκτοί",
+"A seleção não ia a uma Copa desde {1}.": "Η ομάδα δεν είχε παίξει σε Μουντιάλ από το {1}.",
+"O treinador trocou o grupo inteiro.": "Ο προπονητής άλλαξε όλη την ομάδα.",
+"{1}: a primeira Copa": "{1}: το πρώτο Μουντιάλ",
+"Os players": "Οι παίκτες",
+"Vitória vale três pontos": "Τρεις βαθμοί η νίκη",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "Ο κανόνας είναι νέος για Μουντιάλ. Και οι φανέλες έχουν στην πλάτη το όνομα του παίκτη.",
+"A primeira Copa na África": "Το πρώτο Μουντιάλ στην Αφρική",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Η Νότια Αφρική υποδέχεται τον κόσμο με τον ήχο της βουβουζέλας.",
+"Olho eletrônico na linha do gol": "Ηλεκτρονικό μάτι στη γραμμή του γκολ",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "Κάμερες λένε στον διαιτητή αν μπήκε η μπάλα. Έχει και σπρέι για να σημαδεύει το τείχος."
+},
+"e": [
+[
+9999,
+"{p}: όλοι πρωτάρηδες",
+[
+"{p}: οι πρωταθλητές θέλουν κι άλλο",
+"Η ομάδα του τίτλου πάει να τον υπερασπιστεί."
+],
+[
+"{p}: ανανέωση στην αποστολή",
+"Για τους περισσότερους είναι το πρώτο Μουντιάλ."
+],
+[
+"{p}: χωρίς εκπλήξεις",
+"Ο προπονητής εμπιστεύεται τους έμπειρους."
+],
+[
+"{p}: εμπειρία και νιάτα",
+"Ο προπονητής ανακάτεψε τις γενιές."
+]
+]
+]
+},
+"tr": {
+"t": "tr",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekor",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: {2}. Dünya Kupası. Ülke adına kimse bu kadarına gitmedi.",
+"Notícias": "Haberler",
+"agora mesmo": "şimdi",
+"Os convocados": "Kadrodakiler",
+"A seleção não ia a uma Copa desde {1}.": "Takım {1} yılından beri Dünya Kupası'na gitmemişti.",
+"O treinador trocou o grupo inteiro.": "Hoca bütün takımı değiştirdi.",
+"{1}: a primeira Copa": "{1}: ilk Dünya Kupası",
+"Os players": "Oyuncular",
+"A Copa chega à televisão": "Dünya Kupası televizyonda",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "Avrupa'nın bazı ülkeleri maçları ilk kez evlerinde, oynandığı anda görecek.",
+"A Copa do outro lado do mundo": "Dünyanın öbür ucunda bir kupa",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "İlk kez Asya'da ve iki ev sahibiyle: Güney Kore ve Japonya. Türkiye'de maçlar sabah ve öğlen saatlerinde.",
+"Agora são 48": "Artık 48 takım var",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Üç ülke ev sahipliğini paylaşıyor: ABD, Meksika ve Kanada. 104 maç oynanacak.",
+"Edição da manhã": "Sabah baskısı",
+"Foto do nosso enviado especial": "Özel muhabirimizin fotoğrafı",
+"Telegrammas": "Telgraflar"
+},
+"e": [
+[
+1954,
+"{p}: hepsi yeni",
+[
+"{p}: şampiyonlar yolda",
+"Kupayı kazanan takım onu korumaya gidiyor."
+],
+[
+"{p}: millî takımda taze kan",
+"Seçiciler birçok yeni isme yer verdi."
+],
+[
+"{p}: tecrübeli kadro",
+"Seçiciler eskilere güvendi."
+],
+[
+"{p}: gençler ve tecrübeliler",
+"Eskiler ve gençler birlikte yola çıkıyor."
+]
+],
+[
+2002,
+"{p}: hepsi ilk kez",
+[
+"{p}: şampiyonlar daha fazlasını istiyor",
+"Kupayı kazanan ekip onu korumaya gidiyor."
+],
+[
+"{p}: yeni bir kuşak",
+"Oyuncuların çoğu ilk kez Dünya Kupası görecek."
+],
+[
+"{p}: bildik kadro",
+"Hoca tecrübeye güvendi."
+],
+[
+"{p}: tecrübe ve gençlik",
+"Hoca kuşakları karıştırdı."
+]
+],
+[
+9999,
+"{p}: kadro açıklandı, hepsi ilk kez",
+[
+"{p}: kadro açıklandı, şampiyonlar burada",
+"İşte unvanı koruyacak isimler."
+],
+[
+"{p}: kadro açıklandı, çok sayıda yeni isim",
+"Çoğu için bu ilk Dünya Kupası."
+],
+[
+"{p}: kadro açıklandı, sürpriz yok",
+"Hoca eski iskeleti korudu."
+],
+[
+"{p}: kadro açıklandı, kuşaklar bir arada",
+"Kim döndü, kim yeni? İşte isimler."
+]
+]
+],
+"m": "Futbol Gazetesi"
+},
+"ko": {
+"t": "ko",
+"f": {
+"{n1}: recorde de Copas": "{n1}, 최다 출전 기록",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}, {2}번째 월드컵. 이 나라에서 이만큼 나선 선수는 없다.",
+"Inglaterra": "잉글랜드",
+"Notícias": "뉴스",
+"agora mesmo": "방금 전",
+"Os convocados": "대표 선수 명단",
+"A seleção não ia a uma Copa desde {1}.": "{1}년 이후 처음 나서는 월드컵이다.",
+"O treinador trocou o grupo inteiro.": "감독이 선수단을 모두 바꿨다.",
+"{1}: a primeira Copa": "{1}, 첫 월드컵",
+"Os players": "선수들",
+"A Copa chega à televisão": "텔레비전으로 보는 세계 대회",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "유럽의 몇몇 나라에서는 처음으로 집에서 경기를 동시에 볼 수 있다.",
+"Acharam a taça!": "우승컵을 찾았다",
+"Roubada de uma exposição em Londres, ela foi encontrada por um cachorro, Pickles, ao pé de uma cêrca viva.": "런던의 전시회에서 도난당한 우승컵을 피클스라는 개가 산울타리 옆에서 찾아냈다.",
+"O México de novo": "다시 멕시코",
+"A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.": "콜롬비아가 개최를 포기해, 지진 여덟 달 뒤 대회가 다시 멕시코로 돌아왔다.",
+"A Itália de casa arrumada": "이탈리아, 손님맞이 끝",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "열두 도시에서 경기가 열리고, 토리노와 바리에 새 경기장이 섰다. 코스타리카, 아일랜드, 아랍에미리트가 처음 나선다.",
+"Vitória vale três pontos": "이기면 승점 3점",
+"A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.": "월드컵에서는 처음 쓰는 규칙이다. 유니폼 등에는 선수 이름도 새겨진다.",
+"Trinta e duas seleções": "서른두 나라",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "역대 가장 큰 월드컵이다. 연장전에서는 먼저 넣는 쪽이 이긴다. 골든골이다.",
+"A Copa do outro lado do mundo": "아시아에서 열리는 첫 월드컵",
+"Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "한국과 일본이 함께 여는 대회다. 두 나라가 공동 개최하는 것도 처음이다.",
+"Festa nas praças": "광장의 축제",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "독일의 도시들이 표를 구하지 못한 이들을 위해 대형 화면을 세운다. 개최 도시는 열둘, 결승은 베를린이다.",
+"A primeira Copa na África": "아프리카의 첫 월드컵",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "남아프리카공화국이 부부젤라 소리로 세계를 맞이한다.",
+"Olho eletrônico na linha do gol": "골라인의 전자 눈",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "공이 들어갔는지 카메라가 심판에게 알려준다. 벽의 위치를 표시할 스프레이도 있다.",
+"Vem aí o VAR": "VAR이 온다",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "월드컵에서 처음으로 심판이 화면으로 장면을 다시 볼 수 있다.",
+"Copa em novembro": "11월의 월드컵",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "카타르의 더위 때문에 여름 대회가 아니다. 팀마다 최대 26명을 데려간다.",
+"Agora são 48": "이제 48개 팀",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "미국, 멕시코, 캐나다 세 나라가 함께 연다. 모두 104경기다.",
+"Edição da manhã": "조간",
+"Foto do nosso enviado especial": "본사 특파원 사진",
+"Telegrammas": "전보"
+},
+"e": [
+[
+1966,
+"{p}, 모두가 새 얼굴",
+[
+"{p}, 우승팀이 떠난다",
+"우승컵을 지키러 나선다."
+],
+[
+"{p}, 새 얼굴의 선수단",
+"많은 선수가 처음으로 세계축구선수권대회에 나선다."
+],
+[
+"{p}, 믿음직한 선수들",
+"경험 많은 선수들이 다시 나선다."
+],
+[
+"{p}, 노장과 신예",
+"노장과 신예가 함께 떠난다."
+]
+],
+[
+2006,
+"{p}, 모두가 첫 출전",
+[
+"{p}, 챔피언의 도전",
+"우승 멤버들이 타이틀을 지키러 간다."
+],
+[
+"{p}, 젊은 피 수혈",
+"대부분이 처음 월드컵 무대를 밟는다."
+],
+[
+"{p}, 믿을 건 경험",
+"감독은 노련한 선수들을 택했다."
+],
+[
+"{p}, 노장과 신예의 조화",
+"감독이 경험과 패기를 섞었다."
+]
+],
+[
+9999,
+"{p} 최종 명단 발표, 모두 첫 출전",
+[
+"{p} 최종 명단 발표, 우승 멤버 주축",
+"타이틀을 지킬 선수들은 누구?"
+],
+[
+"{p} 최종 명단 발표, 새 얼굴 대거 합류",
+"대부분에게 첫 월드컵이다."
+],
+[
+"{p} 최종 명단 발표, 이변은 없었다",
+"감독은 지난 대회의 주축을 유지했다."
+],
+[
+"{p} 최종 명단 발표, 신구 조화",
+"누가 돌아왔고 누가 처음인가?"
+]
+]
+],
+"m": "축구신문"
+},
+"fa": {
+"t": "fa",
+"f": {
+"{n1}: recorde de Copas": "{n1}: یک رکورد",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: جام جهانی شمارهٔ {2}. هیچ‌کس برای این کشور به این تعداد نرفته است.",
+"Notícias": "اخبار",
+"agora mesmo": "همین حالا",
+"Os convocados": "دعوت‌شدگان",
+"A seleção não ia a uma Copa desde {1}.": "تیم از سال {1} به جام جهانی نرفته بود.",
+"O treinador trocou o grupo inteiro.": "مربی همهٔ تیم را عوض کرد.",
+"{1}: a primeira Copa": "{1}: نخستین جام جهانی",
+"Os players": "بازیکنان",
+"Duas caras novas na Argentina": "دو چهرهٔ تازه در آرژانتین",
+"Irã e Tunísia vão jogar a sua primeira Copa. São dezesseis seleções em cinco cidades.": "ایران و تونس نخستین جام جهانی خود را بازی می‌کنند. شانزده تیم در پنج شهر.",
+"Trinta e duas seleções": "سی‌ودو تیم",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "این بزرگ‌ترین جام تا امروز است. در وقت اضافه هر که زودتر گل بزند برنده است: گل طلایی.",
+"Festa nas praças": "جشن در میدان‌ها",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "شهرهای آلمان برای کسانی که بلیت ندارند نمایشگرهای بزرگ برپا می‌کنند. دوازده شهر، و فینال در برلین.",
+"Olho eletrônico na linha do gol": "چشم الکترونیکی روی خط دروازه",
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "دوربین‌ها به داور می‌گویند توپ وارد شده یا نه. او اسپری هم برای نشان‌دادن جای دیوار دارد.",
+"Vem aí o VAR": "VAR از راه می‌رسد",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "برای نخستین بار در جام جهانی داور می‌تواند صحنه را در نمایشگر دوباره ببیند.",
+"Copa em novembro": "جام جهانی در نوامبر",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "گرمای قطر بازی‌ها را از تابستان بیرون برد. هر تیم تا ۲۶ بازیکن می‌برد.",
+"Agora são 48": "حالا ۴۸ تیم",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "سه کشور میزبان‌اند: آمریکا، مکزیک و کانادا. ۱۰۴ بازی برگزار می‌شود."
+},
+"e": [
+[
+2006,
+"{p}: همه تازه‌وارد",
+[
+"{p}: قهرمانان باز هم می‌خواهند",
+"تیم قهرمان برای دفاع از عنوان می‌رود."
+],
+[
+"{p}: چهره‌های تازه در تیم ملی",
+"سرمربی به نیروهای تازه میدان داد."
+],
+[
+"{p}: یاران همیشگی",
+"سرمربی به باتجربه‌ها اعتماد کرد."
+],
+[
+"{p}: تجربه و جوانی",
+"سرمربی نسل‌ها را در هم آمیخت."
+]
+],
+[
+9999,
+"{p}: فهرست نهایی اعلام شد، همه تازه‌وارد",
+[
+"{p}: فهرست نهایی با حضور قهرمانان",
+"این بازیکنان از عنوان دفاع می‌کنند."
+],
+[
+"{p}: فهرست نهایی با چهره‌های تازه",
+"برای بیشترشان نخستین جام جهانی است."
+],
+[
+"{p}: فهرست نهایی بدون شگفتی",
+"سرمربی استخوان‌بندی جام پیش را نگه داشت."
+],
+[
+"{p}: فهرست نهایی، ترکیب نسل‌ها",
+"چه کسانی برگشتند و چه کسانی تازه‌واردند؟"
+]
+]
+]
+},
+"he": {
+"t": "he",
+"f": {
+"{n1}: recorde de Copas": "{n1}: שיא",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: גביע עולם מספר {2}. איש לא היה בכל כך הרבה בעבור המדינה.",
+"Notícias": "חדשות",
+"agora mesmo": "עכשיו",
+"Os convocados": "אנשי הסגל",
+"A seleção não ia a uma Copa desde {1}.": "הנבחרת לא שיחקה בגביע העולם מאז {1}.",
+"O treinador trocou o grupo inteiro.": "המאמן החליף את כל הסגל.",
+"{1}: a primeira Copa": "{1}: גביע העולם הראשון",
+"Os players": "השחקנים",
+"Ao vivo, via satélite": "בשידור ישיר, דרך לוויין",
+"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "גביע העולם מגיע הפעם לטלוויזיה בזמן המשחק. ולשופט שני כרטיסים בכיס: צהוב ואדום."
+},
+"e": [
+[
+9999,
+"{p}: כולם חדשים",
+[
+"{p}: הנבחרת יוצאת לדרך",
+"אלה השחקנים שייצגו את המדינה בגביע העולם."
+],
+[
+"{p}: הנבחרת יוצאת לדרך",
+"אלה השחקנים שייצגו את המדינה בגביע העולם."
+],
+[
+"{p}: הנבחרת יוצאת לדרך",
+"אלה השחקנים שייצגו את המדינה בגביע העולם."
+],
+[
+"{p}: הנבחרת יוצאת לדרך",
+"אלה השחקנים שייצגו את המדינה בגביע העולם."
+]
+]
+]
+},
+"is": {
+"t": "is",
+"f": {
+"{n1}: recorde de Copas": "{n1}: met",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: HM númer {2}. Enginn hefur farið á svo mörg fyrir landið.",
+"Notícias": "Fréttir",
+"agora mesmo": "rétt í þessu",
+"Os convocados": "Landsliðshópurinn",
+"A seleção não ia a uma Copa desde {1}.": "Liðið hafði ekki leikið á HM síðan {1}.",
+"O treinador trocou o grupo inteiro.": "Þjálfarinn skipti um allan hópinn.",
+"{1}: a primeira Copa": "{1}: fyrsta heimsmeistaramótið",
+"Os players": "Leikmenn",
+"Vem aí o VAR": "VAR er mætt",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Í fyrsta sinn á HM getur dómarinn skoðað atvikið aftur á skjá."
+},
+"e": [
+[
+9999,
+"{p}: allir nýliðar",
+[
+"{p}: hópurinn er klár",
+"Þessir leikmenn verða fulltrúar þjóðarinnar á HM."
+],
+[
+"{p}: hópurinn er klár",
+"Þessir leikmenn verða fulltrúar þjóðarinnar á HM."
+],
+[
+"{p}: hópurinn er klár",
+"Þessir leikmenn verða fulltrúar þjóðarinnar á HM."
+],
+[
+"{p}: hópurinn er klár",
+"Þessir leikmenn verða fulltrúar þjóðarinnar á HM."
+]
+]
+]
+},
+"cy": {
+"t": "cy",
+"f": {
+"{n1}: recorde de Copas": "{n1}: record",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Cwpan y Byd rhif {2}. Does neb wedi bod mewn cynifer dros y wlad.",
+"Suécia": "Sweden",
+"Notícias": "Newyddion",
+"agora mesmo": "nawr",
+"Os convocados": "Y garfan",
+"A seleção não ia a uma Copa desde {1}.": "Nid oedd y tîm wedi chwarae yng Nghwpan y Byd ers {1}.",
+"O treinador trocou o grupo inteiro.": "Newidiodd y rheolwr y garfan gyfan.",
+"{1}: a primeira Copa": "{1}: y Cwpan y Byd cyntaf",
+"Os players": "Y chwaraewyr",
+"Os soviéticos vêm": "Mae'r Sofietiaid yn dod",
+"É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.": "Dyma Gwpan y Byd cyntaf yr Undeb Sofietaidd. Ac am y tro cyntaf bydd pedwar tîm Prydain yno gyda'i gilydd.",
+"Copa em novembro": "Cwpan y Byd ym mis Tachwedd",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Symudodd gwres Qatar y gemau o'r haf. Caiff pob tîm fynd â hyd at 26 chwaraewr.",
+"Edição da manhã": "Argraffiad y bore",
+"Foto do nosso enviado especial": "Llun gan ein gohebydd arbennig",
+"Telegrammas": "Telegramau"
+},
+"e": [
+[
+9999,
+"{p}: wynebau newydd i gyd",
+[
+"{p}: y garfan wedi ei chyhoeddi",
+"Dyma'r chwaraewyr fydd yn cynrychioli'r wlad yng Nghwpan y Byd."
+],
+[
+"{p}: y garfan wedi ei chyhoeddi",
+"Dyma'r chwaraewyr fydd yn cynrychioli'r wlad yng Nghwpan y Byd."
+],
+[
+"{p}: y garfan wedi ei chyhoeddi",
+"Dyma'r chwaraewyr fydd yn cynrychioli'r wlad yng Nghwpan y Byd."
+],
+[
+"{p}: y garfan wedi ei chyhoeddi",
+"Dyma'r chwaraewyr fydd yn cynrychioli'r wlad yng Nghwpan y Byd."
+]
+]
+],
+"m": "Y Bêl-droed"
+},
+"uz": {
+"t": "uz",
+"f": {
+"{n1}: recorde de Copas": "{n1}: rekord",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: {2}-jahon chempionati. Mamlakat uchun hech kim bunchasida qatnashmagan.",
+"Notícias": "Yangiliklar",
+"agora mesmo": "hozirgina",
+"Os convocados": "Terma jamoa tarkibi",
+"A seleção não ia a uma Copa desde {1}.": "Jamoa {1}-yildan beri jahon chempionatida qatnashmagan edi.",
+"O treinador trocou o grupo inteiro.": "Murabbiy butun tarkibni almashtirdi.",
+"{1}: a primeira Copa": "{1}: ilk jahon chempionati",
+"Os players": "O‘yinchilar",
+"Agora são 48": "Endi 48 ta jamoa",
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Uch davlat mezbonlik qiladi: AQSH, Meksika va Kanada. 104 ta o‘yin bo‘ladi."
+},
+"e": [
+[
+9999,
+"{p}: barchasi yangi",
+[
+"{p}: tarkib e’lon qilindi",
+"Bu futbolchilar jahon chempionatida mamlakat sharafini himoya qiladi."
+],
+[
+"{p}: tarkib e’lon qilindi",
+"Bu futbolchilar jahon chempionatida mamlakat sharafini himoya qiladi."
+],
+[
+"{p}: tarkib e’lon qilindi",
+"Bu futbolchilar jahon chempionatida mamlakat sharafini himoya qiladi."
+],
+[
+"{p}: tarkib e’lon qilindi",
+"Bu futbolchilar jahon chempionatida mamlakat sharafini himoya qiladi."
+]
+]
+]
+},
+"sr": {
+"t": "sr-Cyrl",
+"f": {
+"{n1}: recorde de Copas": "{n1}: рекорд",
+"{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} иде на првенство број {2}. Нико их нема толико за репрезентацију.",
+"Notícias": "Вести",
+"agora mesmo": "управо сада",
+"Os convocados": "Позвани играчи",
+"A seleção não ia a uma Copa desde {1}.": "Репрезентације није било на првенству од {1}.",
+"O treinador trocou o grupo inteiro.": "Тренер је променио цео тим.",
+"{1}: a primeira Copa": "{1}: прво светско првенство",
+"Os players": "Играчи",
+"O seleccionado embarca em Marselha": "Репрезентација се укрцава у Марсељу",
+"Segue no vapor «Florida», longe das outras delegações da Europa.": "Путује паробродом «Флорида», одвојено од осталих екипа из Европе.",
+"Italia, Hespanha, Allemanha e Inglaterra não mandam quadros ao certamen.": "Италија, Шпанија, Немачка и Енглеска не шаљу своје тимове.",
+"A FIFA offerece uma taça ao vencedor.": "FIFA дарује пехар победнику.",
+"O maior estádio do mundo": "Највећи стадион на свету",
+"O Rio corre para aprontar o Estádio Municipal. Os andaimes ainda estão de pé.": "Рио жури да заврши Општински стадион. Скеле још стоје.",
+"A Copa chega à televisão": "Првенство стиже на телевизију",
+"Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.": "Први пут ће неке земље Европе гледати утакмице код куће, док се играју.",
+"Os soviéticos vêm": "Стижу Совјети",
+"É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.": "Ово је прво првенство за Совјетски Савез. И први пут ће сва четири британска тима бити заједно.",
+"O Chile ficou de pé": "Чиле је остао на ногама",
+"Dois anos depois do grande terremoto, o país aprontou os estádios e espera dezesseis seleções.": "Две године после великог земљотреса, земља је спремила стадионе и чека шеснаест репрезентација.",
+"As duas Alemanhas no mesmo grupo": "Две Немачке у истој групи",
+"O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.": "Жреб је одредио сусрет у Хамбургу. Игра се и за нови пехар.",
+"Agora são 24": "Сада их је 24",
+"A Copa da Espanha tem oito seleções a mais. Argélia, Camarões, Honduras, Kuwait e Nova Zelândia estréiam.": "Првенство у Шпанији има осам тимова више. Дебитују Алжир, Камерун, Хондурас, Кувајт и Нови Зеланд.",
+"A Itália de casa arrumada": "Италија је спремна",
+"Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.": "Дванаест градова прима утакмице, са новим стадионима у Торину и Барију. Дебитују Костарика, Ирска и Емирати.",
+"Trinta e duas seleções": "Тридесет два тима",
+"É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.": "Ово је највеће првенство до сада. У продужетку побеђује ко први да гол: то је златни гол.",
+"Festa nas praças": "Славље на трговима",
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Немачки градови постављају велике екране за оне без карте. Дванаест градова, а финале је у Берлину.",
+"A primeira Copa na África": "Први Мундијал у Африци",
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Јужна Африка дочекује свет уз звук вувузела.",
+"Vem aí o VAR": "Стиже VAR",
+"Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "Први пут на Мундијалу судија ће моћи да погледа снимак на монитору.",
+"Copa em novembro": "Мундијал у новембру",
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Врућина у Катару померила је утакмице са средине године. Сваки тим води до 26 играча."
+},
+"e": [
+[
+9999,
+"{p}: списак објављен, све сами дебитанти",
+[
+"{p}: списак објављен, шампиони на окупу",
+"Погледајте ко ће бранити титулу."
+],
+[
+"{p}: списак објављен, много нових имена",
+"Већини је ово први Мундијал."
+],
+[
+"{p}: списак објављен, без изненађења",
+"Селектор је задржао окосницу са прошлог Мундијала."
+],
+[
+"{p}: списак објављен, спој генерација",
+"Ко се враћа, а ко дебитује?"
+]
+]
+]
+}
+},
+"p": {
+"Brazil": [
+[
+1930,
+"pt",
+"Brasil"
+]
+],
+"Algeria": [
+[
+1930,
+"ar",
+"الجزائر"
+]
+],
+"Angola": [
+[
+1930,
+"ptA",
+"Angola"
+]
+],
+"Argentina": [
+[
+1930,
+"es",
+"Argentina"
+]
+],
+"Australia": [
+[
+1930,
+"enG",
+"Australia"
+]
+],
+"Austria": [
+[
+1930,
+"de",
+"Österreich"
+]
+],
+"Belgium": [
+[
+1930,
+"fr",
+"Belgique"
+],
+[
+1982,
+"nl",
+"België"
+]
+],
+"Bolivia": [
+[
+1930,
+"esC",
+"Bolivia"
+]
+],
+"Bosnia and Herzegovina": [
+[
+1930,
+"hr",
+"Bosna i Hercegovina"
+]
+],
+"Bulgaria": [
+[
+1930,
+"bg",
+"България"
+]
+],
+"Cameroon": [
+[
+1930,
+"fr",
+"Cameroun"
+]
+],
+"Canada": [
+[
+1930,
+"enU",
+"Canada"
+]
+],
+"Cape Verde": [
+[
+1930,
+"kea",
+"Kabu Verdi"
+]
+],
+"Chile": [
+[
+1930,
+"esC",
+"Chile"
+]
+],
+"China": [
+[
+1930,
+"zh",
+"中国"
+]
+],
+"Colombia": [
+[
+1930,
+"esC",
+"Colombia"
+]
+],
+"Costa Rica": [
+[
+1930,
+"esM",
+"Costa Rica"
+]
+],
+"Croatia": [
+[
+1930,
+"hr",
+"Hrvatska"
+]
+],
+"Cuba": [
+[
+1930,
+"esM",
+"Cuba"
+]
+],
+"Curaçao": [
+[
+1930,
+"pap",
+"Kòrsou"
+]
+],
+"Czech Republic": [
+[
+1930,
+"cs",
+"Česko"
+]
+],
+"Czechoslovakia": [
+[
+1930,
+"cs",
+"Československo"
+]
+],
+"DR Congo": [
+[
+1930,
+"fr",
+"RD Congo"
+]
+],
+"Denmark": [
+[
+1930,
+"da",
+"Danmark"
+]
+],
+"Dutch East Indies": [
+[
+1930,
+"id",
+"Hindia Belanda"
+]
+],
+"East Germany": [
+[
+1930,
+"deD",
+"DDR"
+]
+],
+"Ecuador": [
+[
+1930,
+"esC",
+"Ecuador"
+]
+],
+"Egypt": [
+[
+1930,
+"ar",
+"مصر"
+]
+],
+"El Salvador": [
+[
+1930,
+"esM",
+"El Salvador"
+]
+],
+"England": [
+[
+1930,
+"enG",
+"England"
+]
+],
+"France": [
+[
+1930,
+"fr",
+"France"
+]
+],
+"Germany": [
+[
+1930,
+"de",
+"Deutschland"
+]
+],
+"Ghana": [
+[
+1930,
+"enG",
+"Ghana"
+]
+],
+"Greece": [
+[
+1930,
+"el",
+"Ελλάδα"
+]
+],
+"Haiti": [
+[
+1930,
+"fr",
+"Haïti"
+],
+[
+2026,
+"ht",
+"Ayiti"
+]
+],
+"Honduras": [
+[
+1930,
+"esM",
+"Honduras"
+]
+],
+"Hungary": [
+[
+1930,
+"hu",
+"Magyarország"
+]
+],
+"Iceland": [
+[
+1930,
+"is",
+"Ísland"
+]
+],
+"Iran": [
+[
+1930,
+"fa",
+"ایران"
+]
+],
+"Iraq": [
+[
+1930,
+"ar",
+"العراق"
+]
+],
+"Israel": [
+[
+1930,
+"he",
+"ישראל"
+]
+],
+"Italy": [
+[
+1930,
+"it",
+"Italia"
+]
+],
+"Ivory Coast": [
+[
+1930,
+"fr",
+"Côte d'Ivoire"
+]
+],
+"Jamaica": [
+[
+1930,
+"enG",
+"Jamaica"
+]
+],
+"Japan": [
+[
+1930,
+"ja",
+"日本"
+]
+],
+"Jordan": [
+[
+1930,
+"ar",
+"الأردن"
+]
+],
+"Kuwait": [
+[
+1930,
+"ar",
+"الكويت"
+]
+],
+"Mexico": [
+[
+1930,
+"esM",
+"México"
+]
+],
+"Morocco": [
+[
+1930,
+"ar",
+"المغرب"
+]
+],
+"Netherlands": [
+[
+1930,
+"nl",
+"Nederland"
+]
+],
+"New Zealand": [
+[
+1930,
+"enG",
+"New Zealand"
+]
+],
+"Nigeria": [
+[
+1930,
+"enG",
+"Nigeria"
+]
+],
+"North Korea": [
+[
+1930,
+"ko",
+"조선"
+]
+],
+"Northern Ireland": [
+[
+1930,
+"enG",
+"Northern Ireland"
+]
+],
+"Norway": [
+[
+1930,
+"no",
+"Norge"
+]
+],
+"Panama": [
+[
+1930,
+"esM",
+"Panamá"
+]
+],
+"Paraguay": [
+[
+1930,
+"esC",
+"Paraguay"
+]
+],
+"Peru": [
+[
+1930,
+"esC",
+"Perú"
+]
+],
+"Poland": [
+[
+1930,
+"pl",
+"Polska"
+]
+],
+"Portugal": [
+[
+1930,
+"ptP",
+"Portugal"
+]
+],
+"Qatar": [
+[
+1930,
+"ar",
+"قطر"
+]
+],
+"Republic of Ireland": [
+[
+1930,
+"enG",
+"Ireland"
+]
+],
+"Romania": [
+[
+1930,
+"ro",
+"România"
+]
+],
+"Russia": [
+[
+1930,
+"ru",
+"Россия"
+]
+],
+"Saudi Arabia": [
+[
+1930,
+"ar",
+"السعودية"
+]
+],
+"Scotland": [
+[
+1930,
+"enG",
+"Scotland"
+]
+],
+"Senegal": [
+[
+1930,
+"fr",
+"Sénégal"
+]
+],
+"Serbia": [
+[
+1930,
+"sr",
+"Србија"
+]
+],
+"Serbia and Montenegro": [
+[
+1930,
+"sr",
+"Србија и Црна Гора"
+]
+],
+"Slovakia": [
+[
+1930,
+"sk",
+"Slovensko"
+]
+],
+"Slovenia": [
+[
+1930,
+"sl",
+"Slovenija"
+]
+],
+"South Africa": [
+[
+1930,
+"enG",
+"South Africa"
+]
+],
+"South Korea": [
+[
+1930,
+"ko",
+"한국"
+]
+],
+"Soviet Union": [
+[
+1930,
+"ru",
+"СССР"
+]
+],
+"Spain": [
+[
+1930,
+"esE",
+"España"
+]
+],
+"Sweden": [
+[
+1930,
+"sv",
+"Sverige"
+]
+],
+"Switzerland": [
+[
+1930,
+"de",
+"Schweiz"
+]
+],
+"Togo": [
+[
+1930,
+"fr",
+"Togo"
+]
+],
+"Trinidad and Tobago": [
+[
+1930,
+"enG",
+"Trinidad and Tobago"
+]
+],
+"Tunisia": [
+[
+1930,
+"ar",
+"تونس"
+]
+],
+"Turkey": [
+[
+1930,
+"tr",
+"Türkiye"
+]
+],
+"Ukraine": [
+[
+1930,
+"uk",
+"Україна"
+]
+],
+"United Arab Emirates": [
+[
+1930,
+"ar",
+"الإمارات"
+]
+],
+"United States": [
+[
+1930,
+"enU",
+"United States"
+]
+],
+"Uruguay": [
+[
+1930,
+"es",
+"Uruguay"
+]
+],
+"Uzbekistan": [
+[
+1930,
+"uz",
+"O‘zbekiston"
+]
+],
+"Wales": [
+[
+1930,
+"cy",
+"Cymru"
+]
+],
+"West Germany": [
+[
+1930,
+"de",
+"Deutschland"
+]
+],
+"Yugoslavia": [
+[
+1930,
+"sh",
+"Jugoslavija"
+]
+],
+"Zaire": [
+[
+1930,
+"fr",
+"Zaïre"
+]
+]
+},
+"l": {
+"England": {
+"1950": [
+"By air to Rio",
+"The party leaves London Airport for the World Cup, and a long flight lies ahead.",
+"De avião para o Rio",
+"A delegação sai do Aeroporto de Londres para a Copa, com um longo vôo pela frente."
+]
+},
+"United States": {
+"1930": [
+"U.S. soccer team to compete for world's title",
+"The Americans travel by steamer to Montevideo. The Mexican team is aboard as well.",
+"Seleção de soccer vai disputar o título mundial",
+"Os americanos viajam de navio para Montevidéo. O quadro mexicano vae a bordo."
+]
+},
+"Uruguay": {
+"1930": [
+"Montevideo aguarda a las delegaciones",
+"El país celebra el centenario de su Constitución, y no se detienen las obras del gran Estadio.",
+"",
+""
+]
+},
+"Portugal": {
+"1966": [
+"Os Magriços vão a Inglaterra",
+"É a primeira presença de Portugal num Campeonato do Mundo. O nome vem dos doze cavaleiros de Camões.",
+"Os Magriços vão à Inglaterra",
+"É a primeira vez de Portugal em uma Copa. O apelido vem dos doze cavaleiros de Camões."
+]
+},
+"Angola": {
+"2006": [
+"Festa em Luanda",
+"A capital despediu-se da selecção com uma enorme festa antes da viagem para a Alemanha.",
+"Festa em Luanda",
+"A capital se despediu da seleção com uma festa enorme antes da viagem para a Alemanha."
+]
+}
+}
+}

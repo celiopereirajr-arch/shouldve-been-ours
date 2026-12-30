@@ -1,0 +1,86 @@
+=es
+M|Gaceta del Balón
+E|1950|{p}: un cuadro todo nuevo|{p}: marchan los campeones|El cuadro que conquistó la copa sale a defender el título.|{p}: sangre nueva en el cuadro|Abundan los nombres nuevos en el seleccionado.|{p}: el cuadro de siempre|La comisión confía en los veteranos.|{p}: muchachos y veteranos|Van juntos footballers de experiencia y muchachos nuevos.
+E|1990|{p}: pura cara nueva|{p}: los campeones van por más|El plantel del título viaja a defender la copa.|{p}: plantel renovado|El técnico se jugó por la gente nueva.|{p}: la base no se toca|El técnico respaldó a los hombres de experiencia.|{p}: oficio y juventud|El técnico mezcló hombres de oficio con pibes.
+E|9999|{p}: lista con todos debutantes|{p}: la base campeona, en la lista|Mirá quiénes van a defender el título.|{p}: lista llena de novedades|La mayoría va a jugar su primer Mundial.|{p}: lista sin sorpresas|El DT mantuvo la base del último Mundial.|{p}: mezcla de generaciones|Mirá quiénes vuelven y quiénes debutan.
+=esC
+M|Gaceta del Balón
+E|1950|{p}: un cuadro todo nuevo|{p}: marchan los campeones|El cuadro que conquistó la copa sale a defender el título.|{p}: sangre nueva en el cuadro|Abundan los nombres nuevos en el seleccionado.|{p}: el cuadro de siempre|La dirección técnica confía en los veteranos.|{p}: jóvenes y veteranos|Van juntos hombres de experiencia y muchachos nuevos.
+E|1990|{p}: puras caras nuevas|{p}: los campeones van por más|El plantel del título viaja a defender la copa.|{p}: plantel renovado|El técnico apostó por la gente nueva.|{p}: la base se mantiene|El técnico respaldó a los hombres de experiencia.|{p}: experiencia y juventud|El técnico mezcló a los experimentados con los jóvenes.
+E|9999|{p}: lista con puros debutantes|{p}: la base campeona, en la lista|Conoce a los que van a defender el título.|{p}: lista llena de novedades|La mayoría jugará su primer Mundial.|{p}: lista sin sorpresas|El técnico mantuvo la base del último Mundial.|{p}: mezcla de generaciones|Conoce quiénes regresan y quiénes debutan.
+=esM
+M|Gaceta del Balón
+E|1970|{p}: once de novatos|{p}: parten los campeones|El cuadro que ganó la copa va a defenderla.|{p}: sangre nueva en el seleccionado|El entrenador renovó casi toda la lista.|{p}: los hombres de confianza|El entrenador no quiso novedades en el cuadro.|{p}: novatos y veteranos|Muchachos nuevos y gente fogueada en el mismo cuadro.
+E|2006|{p}: puras caras nuevas|{p}: los campeones van por más|El grupo del título viaja a defender la copa.|{p}: aires de renovación|El técnico le apostó a la gente nueva.|{p}: grupo de confianza|El técnico respaldó a los de experiencia.|{p}: experiencia y juventud|El técnico combinó a los fogueados con los jóvenes.
+E|9999|{p}: lista con puros debutantes|{p}: la base campeona, en la lista|Checa quiénes van a defender el título.|{p}: lista llena de novedades|La mayoría jugará su primer Mundial.|{p}: lista sin sorpresas|El técnico mantuvo la base del último Mundial.|{p}: mezcla de generaciones|Checa quiénes regresan y quiénes debutan.
+=esE
+M|La Gaceta del Balón
+E|1966|{p}: un once de novatos|{p}: salen los campeones|El once que ganó la copa acude a defenderla.|{p}: savia nueva en el once|El seleccionador ha renovado casi toda la lista.|{p}: los hombres de confianza|El seleccionador no ha querido novedades.|{p}: noveles y veteranos|Muchachos noveles y hombres curtidos, en el mismo equipo.
+E|1998|{p}: todos novatos|{p}: los campeones quieren más|El grupo del título viaja a defender la copa.|{p}: aire fresco|El seleccionador apuesta por la gente nueva.|{p}: bloque cerrado|El seleccionador confía en los que ya saben de qué va esto.|{p}: veteranía y juventud|El seleccionador ha mezclado oficio y desparpajo.
+E|9999|{p}: lista de debutantes|{p}: la base campeona, en la lista|Consulta quiénes defenderán el título.|{p}: lista con muchas novedades|La mayoría jugará su primer Mundial.|{p}: lista sin sorpresas|El seleccionador mantiene el bloque del último Mundial.|{p}: mezcla de generaciones|Consulta quién repite y quién debuta.
+=enG
+M|The Football Gazette
+E|1962|{p}: a side of new caps|{p}: the holders set out|The eleven that won the cup leave to defend it.|{p}: new blood in the party|The selectors have made sweeping changes.|{p}: the old firm|The selectors have kept faith with tried men.|{p}: youth and experience|Seasoned men and youngsters travel in the same party.
+E|1990|{p}: all new boys|{p}: the champions are back|The lads who won it are off to defend it.|{p}: the new boys get their chance|The manager has rung the changes.|{p}: no surprises|The manager sticks with the old guard.|{p}: old heads, young legs|The manager has gone for a blend.
+E|2006|{p}: squad of first-timers|{p}: champions on a mission|The men who won it are going for it again.|{p}: gaffer gambles on youth|Most of the squad have never been to a World Cup.|{p}: gaffer sticks by his men|The boss has gone with players he trusts.|{p}: mix of old and new|The boss blends experience with fresh faces.
+E|9999|{p}: squad named, all of them newcomers|{p}: squad named, champions at its core|See who will be defending the title.|{p}: squad named, with plenty of new faces|Most of them are heading to a first World Cup.|{p}: squad named, no surprises|The manager keeps the core of the last World Cup.|{p}: squad named, a mix of generations|Who is back, and who is new? See the full squad.
+=enU
+M|The Soccer Gazette
+E|1950|{p}: an all-new eleven|{p}: title holders to sail|The team that won the title will defend it.|{p}: new men on soccer eleven|Newcomers fill most places on the team.|{p}: veterans picked again|Officials put their trust in tried players.|{p}: veterans and youngsters picked|Old hands and newcomers will make the trip together.
+E|2006|{p}: all rookies|{p}: champs are back|The group that won it all will defend the title.|{p}: youth movement|Most of the roster has never played in a World Cup.|{p}: coach goes with experience|He is counting on players who have been there before.|{p}: vets and rookies|The coach mixed experience with fresh legs.
+E|9999|{p}: roster is out, and it is all rookies|{p}: roster is out, led by the champions|Here is who will defend the title.|{p}: roster is out, full of new faces|Most of the group is headed to a first World Cup.|{p}: roster is out, no surprises|The coach kept the core from the last World Cup.|{p}: roster is out, vets and rookies|Who's back and who's new? Here is the full roster.
+=it
+M|Gazzetta del Pallone
+E|1950|{p}: undici tutto nuovo|{p}: i campioni tornano in campo|L'undici che conquistò la Coppa va a difenderla.|{p}: forze nuove nell'undici|Molti nomi nuovi tra i prescelti.|{p}: gli uomini fidati|Il commissario tecnico si affida ai veterani.|{p}: giovani e anziani|Uomini d'esperienza e forze giovani nella stessa squadra.
+E|1990|{p}: tutti debuttanti|{p}: i campioni ci riprovano|Il gruppo del titolo parte per difendere la coppa.|{p}: si cambia|Il c.t. ha puntato sui volti nuovi.|{p}: il blocco non si tocca|Il c.t. conferma gli uomini di sempre.|{p}: vecchia guardia e giovani leve|Il c.t. ha mescolato esperienza e freschezza.
+E|9999|{p}: la lista, tutti esordienti|{p}: la lista, c'è il blocco campione|Ecco chi difenderà il titolo.|{p}: la lista, tante novità|Per la maggior parte è il primo Mondiale.|{p}: la lista, nessuna sorpresa|Il ct conferma il gruppo dell'ultimo Mondiale.|{p}: la lista, un mix di generazioni|Ecco chi torna e chi esordisce.
+=de
+M|Fußball-Zeitung
+E|1938|{p}: eine ganz neue Elf|{p}: der Weltmeister tritt an|Die siegreiche Elf zieht aus, den Titel zu verteidigen.|{p}: frisches Blut in der Elf|Viele neue Namen stehen im Aufgebot.|{p}: die bewährten Kräfte|Der Verband vertraut den bewährten Spielern.|{p}: Jugend und Erfahrung|Erprobte Spieler und junge Kräfte reisen gemeinsam.
+E|1970|{p}: lauter Neulinge|{p}: der Weltmeister ist bereit|Die Elf, die den Cup gewann, will ihn verteidigen.|{p}: neue Männer im Aufgebot|Der Trainer hat kräftig umgebaut.|{p}: die alten Hasen|Der Trainer setzt auf seine bewährten Männer.|{p}: alte Hasen und junge Burschen|Der Trainer mischt Routine mit Jugend.
+E|1998|{p}: nur neue Gesichter|{p}: die Weltmeister wollen mehr|Der Kader des Titels soll ihn verteidigen.|{p}: der große Umbruch|Der Trainer muß auf viele Neue bauen.|{p}: keine Experimente|Der Trainer setzt auf Routine.|{p}: Routiniers und Talente|Der Trainer hat auf die Mischung geachtet.
+E|9999|{p}: Kader steht, nur WM-Neulinge|{p}: Kader steht, mit den Weltmeistern|Diese Spieler sollen den Titel verteidigen.|{p}: Kader steht, viele Neue dabei|Für die meisten ist es die erste WM.|{p}: Kader steht, keine Überraschungen|Der Trainer behält den Stamm der letzten WM.|{p}: Kader steht, Mix der Generationen|Wer zurückkehrt und wer neu ist.
+=deD
+M|Fußball-Zeitung
+E|9999|{p}: Auswahl mit lauter WM-Neulingen|{p}: der Titelverteidiger ist bereit|Das Kollektiv will den Erfolg wiederholen.|{p}: das Aufgebot steht|Unsere Auswahl reist mit vielen jungen Spielern.|{p}: das bewährte Kollektiv|Der Auswahltrainer vertraut seinen erfahrenen Spielern.|{p}: Erfahrung und Jugend|Der Auswahltrainer hat ein ausgeglichenes Kollektiv geformt.
+=nl
+M|De Voetbalkrant
+E|1938|{p}: een geheel nieuw elftal|{p}: de kampioenen trekken uit|Het zegevierende elftal gaat den beker verdedigen.|{p}: nieuw bloed in het elftal|De keuzecommissie koos vele nieuwe namen.|{p}: de beproefde krachten|De keuzecommissie vertrouwt op de ouderen.|{p}: jong en oud|Beproefde spelers en jonge krachten reizen samen.
+E|1998|{p}: allemaal nieuwelingen|{p}: de wereldkampioen wil meer|De groep van de titel gaat hem verdedigen.|{p}: de bondscoach vernieuwt|Veel nieuwe namen in de selectie.|{p}: de vertrouwde kern|De bondscoach kiest voor ervaring.|{p}: routine en jeugd|De bondscoach zocht het in de mix.
+E|9999|{p}: selectie bekend, allemaal debutanten|{p}: selectie bekend, met de wereldkampioenen|Deze spelers verdedigen de titel.|{p}: selectie bekend, veel nieuwe gezichten|Voor de meesten is het hun eerste WK.|{p}: selectie bekend, geen verrassingen|De bondscoach houdt vast aan de kern van het vorige WK.|{p}: selectie bekend, mix van generaties|Wie keert terug en wie debuteert?
+=pl
+M|Gazeta Sportowa
+E|1938|{p}: jedenastka samych nowicjuszy|{p}: ruszają mistrzowie|Zwycięska jedenastka jedzie bronić pucharu.|{p}: świeża krew w drużynie|W reprezentacji wiele nowych nazwisk.|{p}: wypróbowani gracze|Kapitan związkowy zaufał rutynie.|{p}: młodzież i rutyna|Jadą razem gracze wypróbowani i młodzi.
+E|1986|{p}: sami debiutanci|{p}: mistrzowie bronią tytułu|Zwycięski zespół znów rusza po puchar.|{p}: czas na młodych|Selekcjoner postawił na nowych ludzi.|{p}: sprawdzona kadra|Selekcjoner zaufał doświadczonym.|{p}: rutyna i młodość|Selekcjoner połączył doświadczenie z młodością.
+E|9999|{p}: kadra ogłoszona, sami debiutanci|{p}: kadra ogłoszona, z mistrzami w składzie|Zobacz, kto będzie bronił tytułu.|{p}: kadra ogłoszona, wiele nowych twarzy|Dla większości to pierwszy mundial.|{p}: kadra ogłoszona, bez niespodzianek|Selekcjoner zachował trzon z ostatniego mundialu.|{p}: kadra ogłoszona, mieszanka pokoleń|Zobacz, kto wraca, a kto debiutuje.
+=cs
+M|Fotbalové noviny
+E|1962|{p}: mužstvo samých nováčků|{p}: mistři vyrážejí|Vítězné mužstvo jede obhájit pohár.|{p}: nová krev v mužstvu|V sestavě je mnoho nových jmen.|{p}: osvědčení hráči|Vedení důvěřuje zkušeným.|{p}: mládí a zkušenost|Jedou spolu osvědčení hráči i mladíci.
+E|1990|{p}: samí nováčci|{p}: mistři chtějí víc|Vítězný tým jede obhajovat.|{p}: šance pro nové|Trenér vsadil na nové tváře.|{p}: osvědčený kádr|Trenér důvěřuje zkušeným.|{p}: rutina a mládí|Trenér sáhl po zkušených i mladých.
+E|9999|{p}: nominace je venku, samí nováčci|{p}: nominace je venku, s mistry v kádru|Podívejte se, kdo bude obhajovat titul.|{p}: nominace je venku, plná nových tváří|Pro většinu je to první mistrovství.|{p}: nominace bez překvapení|Trenér zachoval kostru z minula.|{p}: nominace je venku, mix generací|Kdo se vrací a kdo má premiéru?
+=hu
+M|Futballújság
+E|1938|{p}: csupa újonc a csapatban|{p}: indulnak a bajnokok|A győztes tizenegy a kupa megvédésére indul.|{p}: friss vér a csapatban|Sok új név van a válogatottban.|{p}: a régi gárda|A szövetségi kapitány a rutinos játékosokban bízik.|{p}: rutin és ifjúság|Kipróbált játékosok és fiatalok utaznak együtt.
+E|1966|{p}: csupa újonc|{p}: a világbajnok indul|A győztes csapat címét védi.|{p}: fiatalítás a válogatottban|A kapitány új emberekre épít.|{p}: a kipróbált gárda|A kapitány a tapasztaltakra szavazott.|{p}: rutin és fiatalság|A kapitány összehangolta a régieket és a fiatalokat.
+E|9999|{p}: kihirdették a keretet, csupa újonc|{p}: a bajnokok újra ott vannak|Ők védik meg a címet.|{p}: megújult keret|A legtöbben először mennek vb-re.|{p}: marad a megszokott gárda|A kapitány a rutinosokban bízik.|{p}: rutin és fiatalság|A kapitány vegyítette a tapasztalatot és a lendületet.
+=ro
+M|Gazeta Fotbalului
+E|1938|{p}: un unsprezece cu totul nou|{p}: pornesc campionii|Unsprezecele victorios merge să apere cupa.|{p}: sânge nou în echipă|Multe nume noi în reprezentativă.|{p}: oamenii de încredere|Selecționerul se bizuie pe veterani.|{p}: tineri și veterani|Pleacă împreună jucători încercați și băieți tineri.
+E|9999|{p}: lot numai cu debutanți|{p}: campionii vor mai mult|Lotul titlului pleacă să apere cupa.|{p}: lot întinerit|Selecționerul a mizat pe oameni noi.|{p}: nucleul rămâne|Selecționerul merge pe mâna celor cu experiență.|{p}: experiență și tinerețe|Selecționerul a amestecat generațiile.
+=ru
+M|Футбольная газета
+E|1990|{p}: в составе одни новички|{p}: чемпионы готовы|Коллектив, завоевавший титул, едет его защищать.|{p}: дорогу молодым|Тренеры сборной сделали ставку на молодёжь.|{p}: проверенные мастера|Тренеры доверились опытным мастерам.|{p}: опыт и молодость|В одном коллективе мастера и молодёжь.
+E|9999|{p}: состав назван, одни дебютанты|{p}: состав назван, чемпионы на месте|Вот кто будет защищать титул.|{p}: состав назван, много новых лиц|Для большинства это первый чемпионат мира.|{p}: состав назван, без сюрпризов|Тренер сохранил костяк прошлого чемпионата.|{p}: состав назван, опыт и молодость|Кто вернулся, а кто дебютирует?
+=ar
+M|جريدة الكرة
+E|1950|{p}: فريق كله جديد|{p}: الأبطال يرحلون|الفريق الفائز يسافر للدفاع عن الكأس.|{p}: دماء جديدة في الفريق|أسماء جديدة كثيرة في المنتخب.|{p}: أصحاب الخبرة|اعتمدت اللجنة على القدامى.|{p}: شباب وقدامى|يسافر أهل الخبرة والشباب معًا.
+E|1998|{p}: وجوه جديدة كلها|{p}: الأبطال يريدون المزيد|مجموعة اللقب تسافر للدفاع عنه.|{p}: دماء جديدة|راهن المدرب على الوجوه الجديدة.|{p}: ثقة في الكبار|تمسك المدرب بأصحاب الخبرة.|{p}: خبرة وشباب|مزج المدرب بين المخضرمين والشباب.
+E|9999|{p}: إعلان القائمة وكلها وجوه جديدة|{p}: إعلان القائمة بنواة الأبطال|تعرف على من سيدافع عن اللقب.|{p}: إعلان القائمة ومفاجآت كثيرة|أول مونديال لمعظم اللاعبين.|{p}: إعلان القائمة بلا مفاجآت|حافظ المدرب على نواة المونديال الماضي.|{p}: قائمة تمزج بين الأجيال|تعرف على العائدين والوجوه الجديدة.
+=ja
+E|2006|{p}、全員が初の大舞台|{p}、王者が再び挑む|前回の優勝メンバーが連覇を狙う。|{p}、新戦力が続々|代表の多くは初めてのワールドカップ。|{p}、信頼の顔ぶれ|監督は経験者を選んだ。|{p}、ベテランと若手|監督は経験と勢いを組み合わせた。
+E|9999|{p}、メンバー発表 全員が初選出|{p}、メンバー発表 王者の主力そろう|連覇に挑む顔ぶれは？|{p}、メンバー発表 初出場が多数|多くの選手が初めてのワールドカップへ。|{p}、メンバー発表 サプライズなし|監督は前回の主力を残した。|{p}、メンバー発表 世代が融合|復帰は誰か、初選出は誰か。
+=id
+M|Soeara Bola
+E|9999|{p}: kesebelasan serba baru|{p}: kesebelasan juara berangkat|Mereka akan mempertahankan piala.|{p}: kesebelasan berangkat|Para pemain baru dipercaya membela negeri.|{p}: pemain lama dipercaya|Pengurus memilih pemain berpengalaman.|{p}: pemain lama dan baru|Mereka berangkat bersama.
+=zh
+E|9999|{p}：全是新面孔|{p}：冠军再出发|夺冠班底将卫冕。|{p}：二十三人名单公布|多数人第一次站上世界杯舞台。|{p}：老班底不变|主教练信任有经验的球员。|{p}：新老结合|主教练让老将与新人搭配。
