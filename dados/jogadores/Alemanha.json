@@ -140,7 +140,7 @@
 {"id":3061,"nome":"Hansi Müller","nasc":1957,"linha":"M","auge":86},
 {"id":3062,"nome":"Rudolf Kargus","nasc":1952,"linha":"G"},
 {"id":3063,"nome":"Dieter Burdenski","nasc":1950,"linha":"G"},
-{"id":3452,"nome":"Harald Schumacher","nasc":1954,"linha":"G","auge":89},
+{"id":3452,"nome":"Harald Schumacher","nasc":1954,"linha":"G","auge":89,"pe":"direito"},
 {"id":3453,"nome":"Hans-Peter Briegel","nasc":1955,"linha":"D","posicao":"LE","tambem":["ZAG"]},
 {"id":3454,"nome":"Karlheinz Förster","nasc":1958,"linha":"D","posicao":"ZAG"},
 {"id":3455,"nome":"Bernd Förster","nasc":1956,"linha":"D","posicao":"LE"},

@@ -151,7 +151,7 @@
 {"id":3636,"nome":"Daniel Xuereb","nasc":1959,"linha":"A","posicao":"CA"},
 {"id":3637,"nome":"Philippe Bergeroo","nasc":1954,"linha":"G"},
 {"id":3638,"nome":"Albert Rust","nasc":1953,"linha":"G"},
-{"id":4915,"nome":"Bernard Lama","nasc":1963,"linha":"G","boneco":"b","auge":88,"notas":{"2002":77}},
+{"id":4915,"nome":"Bernard Lama","nasc":1963,"linha":"G","boneco":"b","auge":88,"notas":{"2002":77},"pe":"direito"},
 {"id":4916,"nome":"Vincent Candela","nasc":1973,"linha":"D","posicao":"LE","notas":{"2006":79},"pe":"os dois"},
 {"id":4917,"nome":"Bixente Lizarazu","nasc":1969,"linha":"D","posicao":"LE","auge":89,"notas":{"2006":75,"2010":65},"pe":"esquerdo"},
 {"id":4918,"nome":"Patrick Vieira","nasc":1976,"linha":"M","posicao":"VOL","tambem":["MC"],"auge":91,"notas":{"2010":81,"2014":68},"pe":"direito"},

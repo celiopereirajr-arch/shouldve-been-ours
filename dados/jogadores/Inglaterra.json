@@ -143,7 +143,7 @@
 {"id":4075,"nome":"David Platt","nasc":1966,"linha":"M","posicao":"MO","tambem":["MC"],"auge":87,"notas":{"1998":75,"2002":69,"2006":64},"pe":"direito"},
 {"id":4076,"nome":"Paul Gascoigne","nasc":1967,"linha":"M","posicao":"MO","tambem":["MC"],"auge":91,"notas":{"1998":86,"2002":81,"2006":70},"pe":"direito"},
 {"id":4077,"nome":"Steve Bull","nasc":1965,"linha":"A","notas":{"1998":70,"2002":64}},
-{"id":4078,"nome":"David Seaman","nasc":1963,"linha":"G","auge":89},
+{"id":4078,"nome":"David Seaman","nasc":1963,"linha":"G","auge":89,"pe":"direito"},
 {"id":4894,"nome":"Sol Campbell","nasc":1974,"linha":"D","posicao":"ZAG","tambem":["LE","LD","VOL"],"auge":88,"notas":{"2010":78,"2014":65},"pe":"direito"},
 {"id":4895,"nome":"Graeme Le Saux","nasc":1968,"linha":"D","posicao":"LE","tambem":["VOL","ME"],"ala":true,"notas":{"2002":81,"2006":75},"pe":"esquerdo"},
 {"id":4896,"nome":"Paul Ince","nasc":1967,"linha":"M","posicao":"MC","tambem":["VOL"],"auge":87,"notas":{"2002":83,"2006":75},"pe":"direito"},

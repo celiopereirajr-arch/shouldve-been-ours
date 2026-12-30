@@ -89,7 +89,7 @@
 {"id":3763,"nome":"Ramón Hicks","nasc":1959,"linha":"A"},
 {"id":3764,"nome":"Faustino Alonso","nasc":1961,"linha":"A"},
 {"id":3765,"nome":"Julián Coronel","nasc":1958,"linha":"G"},
-{"id":5094,"nome":"José Luis Chilavert","nasc":1965,"linha":"G","auge":90,"notas":{"1994":93,"2006":66}},
+{"id":5094,"nome":"José Luis Chilavert","nasc":1965,"linha":"G","auge":90,"notas":{"1994":93,"2006":66},"pe":"esquerdo"},
 {"id":5095,"nome":"Francisco Arce","nasc":1971,"linha":"D","posicao":"LD","tambem":["MD"],"ala":true,"auge":87,"notas":{"2006":72,"2010":66},"pe":"direito"},
 {"id":5096,"nome":"Catalino Rivarola","nasc":1965,"linha":"D","posicao":"ZAG"},
 {"id":5097,"nome":"Carlos Gamarra","nasc":1971,"linha":"D","posicao":"ZAG","auge":90,"notas":{"2010":69},"pe":"direito"},

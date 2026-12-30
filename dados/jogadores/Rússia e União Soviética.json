@@ -65,7 +65,7 @@
 {"id":2424,"nome":"Givi Nodia","nasc":1948,"linha":"A"},
 {"id":2425,"nome":"Anatoliy Puzach","nasc":1941,"linha":"A"},
 {"id":2426,"nome":"Vitaly Khmelnitsky","nasc":1943,"linha":"A","posicao":"PE"},
-{"id":3414,"nome":"Rinat Dasayev","nasc":1957,"linha":"G","auge":91},
+{"id":3414,"nome":"Rinat Dasayev","nasc":1957,"linha":"G","auge":91,"pe":"direito"},
 {"id":3415,"nome":"Tengiz Sulakvelidze","nasc":1956,"linha":"D","posicao":"ZAG"},
 {"id":3416,"nome":"Aleksandr Chivadze","nasc":1955,"linha":"D","posicao":"ZAG","auge":87},
 {"id":3417,"nome":"Vagiz Khidiyatullin","nasc":1959,"linha":"D","posicao":"ZAG"},

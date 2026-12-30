@@ -117,7 +117,7 @@
 {"id":3449,"nome":"Tente Sánchez","nasc":1956,"linha":"M"},
 {"id":3450,"nome":"Ricardo Gallego","nasc":1959,"linha":"M","posicao":"VOL"},
 {"id":3451,"nome":"Pedro Uralde","nasc":1958,"linha":"A","posicao":"CA"},
-{"id":3848,"nome":"Andoni Zubizarreta","nasc":1961,"linha":"G","auge":89,"notas":{"2002":76}},
+{"id":3848,"nome":"Andoni Zubizarreta","nasc":1961,"linha":"G","auge":89,"notas":{"2002":76},"pe":"direito"},
 {"id":3849,"nome":"Tomás","nasc":1960,"linha":"D"},
 {"id":3850,"nome":"Víctor","nasc":1957,"linha":"M","posicao":"VOL"},
 {"id":3851,"nome":"Juan Antonio Señor","nasc":1958,"linha":"M"},
