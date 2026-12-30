@@ -3,3 +3,6 @@ United States|1930|U.S. soccer team to compete for world's title|The Americans t
 Uruguay|1930|Montevideo aguarda a las delegaciones|El país celebra el centenario de su Constitución, y no se detienen las obras del gran Estadio.||
 Portugal|1966|Os Magriços vão a Inglaterra|É a primeira presença de Portugal num Campeonato do Mundo. O nome vem dos doze cavaleiros de Camões.|Os Magriços vão à Inglaterra|É a primeira vez de Portugal em uma Copa. O apelido vem dos doze cavaleiros de Camões.
 Angola|2006|Festa em Luanda|A capital despediu-se da selecção com uma enorme festa antes da viagem para a Alemanha.|Festa em Luanda|A capital se despediu da seleção com uma festa enorme antes da viagem para a Alemanha.
+Japan|2002|アジア初のワールドカップ|韓国と日本が共に迎える大会。二か国での開催も史上初めてだ。|A primeira Copa na Ásia|Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos.
+China|2002|亚洲的第一届世界杯|韩国和日本共同承办，这也是第一次由两个国家一起举办。|A primeira Copa na Ásia|Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos.
+Saudi Arabia|2002|أول كأس عالم في آسيا|تتقاسم كوريا الجنوبية واليابان الاستضافة، وهي أول مرة ينظمها بلدان معًا.|A primeira Copa na Ásia|Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos.

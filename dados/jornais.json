@@ -1103,7 +1103,8 @@
 ]
 ]
 ],
-"b": "ja"
+"b": "ja",
+"m": "蹴球新聞"
 },
 "id": {
 "t": "id",
@@ -1171,7 +1172,8 @@
 ]
 ]
 ],
-"b": "zh"
+"b": "zh",
+"m": "球迷报"
 },
 "fr": {
 "t": "fr",
@@ -1414,7 +1416,10 @@
 "{1}: a primeira Copa": "Os Palancas Negras no primeiro Mundial",
 "Os players": "Os jogadores",
 "Festa nas praças": "Festa nas praças alemãs",
-"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim."
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "As cidades alemãs montam ecrãs gigantes para quem ficou sem bilhete. São doze cidades e a final joga-se em Berlim.",
+"Edição da manhã": "Edição da manhã",
+"Foto do nosso enviado especial": "Fotografia do nosso enviado especial",
+"Telegrammas": "Telegramas"
 },
 "e": [
 [
@@ -1437,7 +1442,8 @@
 "O seleccionador nacional divulgou a convocatória."
 ]
 ]
-]
+],
+"m": "Gazeta da Bola"
 },
 "kea": {
 "t": "kea",
@@ -1687,7 +1693,10 @@
 "Vem aí o VAR": "Nu kommer VAR",
 "Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.": "For første gang ved et VM kan dommeren se situationen igen på en skærm.",
 "Copa em novembro": "VM i november",
-"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Varmen i Qatar flyttede kampene væk fra sommeren. Hvert hold har op til 26 spillere med."
+"O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Varmen i Qatar flyttede kampene væk fra sommeren. Hvert hold har op til 26 spillere med.",
+"Edição da manhã": "Morgenudgave",
+"Foto do nosso enviado especial": "Foto af vores udsendte",
+"Telegrammas": "Telegrammer"
 },
 "e": [
 [
@@ -1730,7 +1739,8 @@
 "Se, hvem der vender tilbage, og hvem der debuterer."
 ]
 ]
-]
+],
+"m": "Fodboldavisen"
 },
 "no": {
 "t": "nb",
@@ -1806,7 +1816,7 @@
 "f": {
 "Doze anos sem Copa": "Dvanaest godina bez prvenstva",
 "A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "Rat je odneo turnire 1942. i 1946, a cela jedna generacija nije zaigrala.",
-"De volta depois de {1} anos": "Povratak posle duge pauze, u godinama: {1}",
+"De volta depois de {1} anos": "Povratak posle {1} god.",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Niko ih nema toliko za reprezentaciju.",
 "Edição da manhã": "Jutarnje izdanje",
@@ -1915,7 +1925,7 @@
 "hr": {
 "t": "hr",
 "f": {
-"De volta depois de {1} anos": "Povratak nakon duge stanke, u godinama: {1}",
+"De volta depois de {1} anos": "Povratak nakon {1} god.",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Nitko ih nema toliko za reprezentaciju.",
 "Notícias": "Vijesti",
@@ -1938,7 +1948,10 @@
 "Copa em novembro": "Mundijal u studenom",
 "O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "Vrućina u Kataru maknula je utakmice iz ljeta. Svaka reprezentacija vodi do 26 igrača.",
 "Agora são 48": "Sada ih je 48",
-"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tri zemlje dijele domaćinstvo: SAD, Meksiko i Kanada. Igrat će se 104 utakmice."
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "Tri zemlje dijele domaćinstvo: SAD, Meksiko i Kanada. Igrat će se 104 utakmice.",
+"Edição da manhã": "Jutarnje izdanje",
+"Foto do nosso enviado especial": "Snimka našeg posebnog izvjestitelja",
+"Telegrammas": "Telegrami"
 },
 "e": [
 [
@@ -1981,7 +1994,8 @@
 "Pogledajte tko se vraća, a tko debitira."
 ]
 ]
-]
+],
+"m": "Nogometne novine"
 },
 "sk": {
 "t": "sk",
@@ -1996,7 +2010,10 @@
 "{1}: a primeira Copa": "{1}: prvé majstrovstvá sveta",
 "Os players": "Hráči",
 "A primeira Copa na África": "Prvé majstrovstvá v Afrike",
-"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južná Afrika víta svet za zvuku vuvuzel."
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južná Afrika víta svet za zvuku vuvuzel.",
+"Edição da manhã": "Ranné vydanie",
+"Foto do nosso enviado especial": "Foto nášho osobitného spravodajcu",
+"Telegrammas": "Telegramy"
 },
 "e": [
 [
@@ -2019,12 +2036,13 @@
 "Títo hráči budú reprezentovať krajinu na majstrovstvách sveta."
 ]
 ]
-]
+],
+"m": "Futbalové noviny"
 },
 "sl": {
 "t": "sl",
 "f": {
-"De volta depois de {1} anos": "Vrnitev po dolgem premoru, v letih: {1}",
+"De volta depois de {1} anos": "Vrnitev po {1} letih",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} gre na prvenstvo številka {2}. Nihče jih nima toliko.",
 "Notícias": "Novice",
@@ -2037,7 +2055,10 @@
 "A Copa do outro lado do mundo": "Prvenstvo na drugem koncu sveta",
 "Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.": "Prvič v Aziji in z dvema gostiteljicama, Južno Korejo in Japonsko. V Sloveniji bodo tekme dopoldne in opoldne.",
 "A primeira Copa na África": "Prvo prvenstvo v Afriki",
-"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južna Afrika sprejema svet ob zvoku vuvuzel."
+"A África do Sul recebe o mundo ao som das vuvuzelas.": "Južna Afrika sprejema svet ob zvoku vuvuzel.",
+"Edição da manhã": "Jutranja izdaja",
+"Foto do nosso enviado especial": "Fotografija našega posebnega poročevalca",
+"Telegrammas": "Telegrami"
 },
 "e": [
 [
@@ -2060,7 +2081,8 @@
 "Selektor je združil generacije."
 ]
 ]
-]
+],
+"m": "Nogometne novice"
 },
 "bg": {
 "t": "bg",
@@ -2151,7 +2173,10 @@
 "{1}: a primeira Copa": "{1}: перший чемпіонат світу",
 "Os players": "Гравці",
 "Festa nas praças": "Свято на площах",
-"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Німецькі міста ставлять великі екрани для тих, хто без квитка. Дванадцять міст, а фінал у Берліні."
+"As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.": "Німецькі міста ставлять великі екрани для тих, хто без квитка. Дванадцять міст, а фінал у Берліні.",
+"Edição da manhã": "Ранковий випуск",
+"Foto do nosso enviado especial": "Фото нашого спеціального кореспондента",
+"Telegrammas": "Телеграми"
 },
 "e": [
 [
@@ -2174,7 +2199,8 @@
 "Ці гравці представлятимуть країну на чемпіонаті світу."
 ]
 ]
-]
+],
+"m": "Футбольна газета"
 },
 "el": {
 "t": "el",
@@ -2194,7 +2220,10 @@
 "A primeira Copa na África": "Το πρώτο Μουντιάλ στην Αφρική",
 "A África do Sul recebe o mundo ao som das vuvuzelas.": "Η Νότια Αφρική υποδέχεται τον κόσμο με τον ήχο της βουβουζέλας.",
 "Olho eletrônico na linha do gol": "Ηλεκτρονικό μάτι στη γραμμή του γκολ",
-"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "Κάμερες λένε στον διαιτητή αν μπήκε η μπάλα. Έχει και σπρέι για να σημαδεύει το τείχος."
+"Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.": "Κάμερες λένε στον διαιτητή αν μπήκε η μπάλα. Έχει και σπρέι για να σημαδεύει το τείχος.",
+"Edição da manhã": "Πρωινή έκδοση",
+"Foto do nosso enviado especial": "Φωτογραφία του απεσταλμένου μας",
+"Telegrammas": "Τηλεγραφήματα"
 },
 "e": [
 [
@@ -2217,7 +2246,8 @@
 "Ο προπονητής ανακάτεψε τις γενιές."
 ]
 ]
-]
+],
+"m": "Εφημερίδα της Μπάλας"
 },
 "tr": {
 "t": "tr",
@@ -2440,7 +2470,10 @@
 "Copa em novembro": "جام جهانی در نوامبر",
 "O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.": "گرمای قطر بازی‌ها را از تابستان بیرون برد. هر تیم تا ۲۶ بازیکن می‌برد.",
 "Agora são 48": "حالا ۴۸ تیم",
-"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "سه کشور میزبان‌اند: آمریکا، مکزیک و کانادا. ۱۰۴ بازی برگزار می‌شود."
+"Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.": "سه کشور میزبان‌اند: آمریکا، مکزیک و کانادا. ۱۰۴ بازی برگزار می‌شود.",
+"Edição da manhã": "چاپ صبح",
+"Foto do nosso enviado especial": "عکس از فرستادهٔ ویژهٔ ما",
+"Telegrammas": "تلگراف‌ها"
 },
 "e": [
 [
@@ -2483,7 +2516,8 @@
 "چه کسانی برگشتند و چه کسانی تازه‌واردند؟"
 ]
 ]
-]
+],
+"m": "روزنامهٔ توپ"
 },
 "he": {
 "t": "he",
@@ -2498,7 +2532,10 @@
 "{1}: a primeira Copa": "{1}: גביע העולם הראשון",
 "Os players": "השחקנים",
 "Ao vivo, via satélite": "בשידור ישיר, דרך לוויין",
-"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "גביע העולם מגיע הפעם לטלוויזיה בזמן המשחק. ולשופט שני כרטיסים בכיס: צהוב ואדום."
+"Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.": "גביע העולם מגיע הפעם לטלוויזיה בזמן המשחק. ולשופט שני כרטיסים בכיס: צהוב ואדום.",
+"Edição da manhã": "מהדורת הבוקר",
+"Foto do nosso enviado especial": "צילום: שליחנו המיוחד",
+"Telegrammas": "מברקים"
 },
 "e": [
 [
@@ -2521,7 +2558,8 @@
 "אלה השחקנים שייצגו את המדינה בגביע העולם."
 ]
 ]
-]
+],
+"m": "עיתון הכדור"
 },
 "is": {
 "t": "is",
@@ -2647,12 +2685,16 @@
 },
 "sr": {
 "t": "sr-Cyrl",
+"m": "Фудбалске новине",
 "f": {
 "Doze anos sem Copa": "Дванаест година без првенства",
 "A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "Рат је однео турнире 1942. и 1946, а цела једна генерација није заиграла.",
-"De volta depois de {1} anos": "Повратак после дуге паузе, у годинама: {1}",
+"De volta depois de {1} anos": "Повратак после {1} год.",
 "{n1}: recorde de Copas": "{n1}: рекорд",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} иде на првенство број {2}. Нико их нема толико за репрезентацију.",
+"Edição da manhã": "Јутарње издање",
+"Foto do nosso enviado especial": "Снимак нашег специјалног извештача",
+"Telegrammas": "Телеграми",
 "Notícias": "Вести",
 "agora mesmo": "управо сада",
 "Os convocados": "Позвани играчи",
@@ -3394,6 +3436,30 @@
 "A capital despediu-se da selecção com uma enorme festa antes da viagem para a Alemanha.",
 "Festa em Luanda",
 "A capital se despediu da seleção com uma festa enorme antes da viagem para a Alemanha."
+]
+},
+"Japan": {
+"2002": [
+"アジア初のワールドカップ",
+"韓国と日本が共に迎える大会。二か国での開催も史上初めてだ。",
+"A primeira Copa na Ásia",
+"Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos."
+]
+},
+"China": {
+"2002": [
+"亚洲的第一届世界杯",
+"韩国和日本共同承办，这也是第一次由两个国家一起举办。",
+"A primeira Copa na Ásia",
+"Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos."
+]
+},
+"Saudi Arabia": {
+"2002": [
+"أول كأس عالم في آسيا",
+"تتقاسم كوريا الجنوبية واليابان الاستضافة، وهي أول مرة ينظمها بلدان معًا.",
+"A primeira Copa na Ásia",
+"Coréia do Sul e Japão dividem a casa. É também a primeira vez com dois países organizando juntos."
 ]
 }
 }

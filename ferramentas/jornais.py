@@ -47,7 +47,7 @@ def cir(t):
         for a,b in(('lj','љ'),('nj','њ'),('dž','џ')):z=z.replace(a,b).replace(a.capitalize(),b.upper())
         return''.join(L.get(q) or (L[q.lower()].upper() if q.lower() in L else q) for q in z)
     return re.sub(r'\{\w+\}|\w+',w,t)
-a=P['sh'];P['sr']=dict(t='sr-Cyrl',f={k:cir(v) for k,v in a['f'].items() if k not in CH[1:4]},e=cir([e for e in a['e'] if e[0]>1998]))
+a=P['sh'];P['sr']=dict(t='sr-Cyrl',m=cir(a['m']),f={k:cir(v) for k,v in a['f'].items()},e=cir([e for e in a['e'] if e[0]>1998]))
 # americano: o resto do inglês com game e roster
 en=json.load(open(D+'idiomas/en.json'));KS=CH[1:6]+CH[15:]+[t for v in V.values() for t in v]
 for k in KS:
@@ -87,7 +87,8 @@ for n,ys in sorted(part.items()):
         c=[q for q in PA[n] if q[0]<=y][-1][1];p=P[c]
         if y>1930 and 'b' not in p and V[str(y)][0] not in p['f'] and not LO.get(n,{}).get(str(y)):print('falta',n,y,c)
         if y>1930 and 'b' not in p and V[str(y)][1] not in p['f'] and not LO.get(n,{}).get(str(y)):print('falta t',n,y)
-        if y<1970 and 'Edição da manhã' not in p['f'] and 'b' not in p:print('falta papel',n,y,c)
+        if y<2018 and 'm' not in p:print('sem nome de jornal',n,y,c)
+        if y<2014 and 'Edição da manhã' not in p['f'] and 'b' not in p:print('falta papel',n,y,c)
         if not[e for e in p['e'] if e[0]>=y]:print('sem voz',n,y)
 json.dump({'q':P,'p':PA,'l':LO},open(D+'jornais.json','w'),ensure_ascii=False,indent=0)
 print(len(P),'edições',len(PA),'países',P['id']['e'][0][2],PA['Dutch East Indies'],P['sr']['e'][-1][1],PA['Serbia'])

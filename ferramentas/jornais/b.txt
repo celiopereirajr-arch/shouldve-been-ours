@@ -48,6 +48,8 @@ W|2018|Vem aí o VAR|Pela primeira vez num Mundial, o árbitro pode rever o lanc
 W|2022|Mundial em novembro|O calor do Catar tirou os jogos do verão. Cada seleção leva até 26 jogadores.
 W|2026|Agora são 48|Três países dividem a organização: Estados Unidos, México e Canadá. Serão 104 jogos.
 =ptA
+M|Gazeta da Bola
+A|Edição da manhã|Fotografia do nosso enviado especial|Telegramas
 R|{n1}: recorde de Mundiais|{n1} chega ao {2}.º Mundial. Ninguém foi a tantos pelo país.
 C|Convocatória|-|-|-|Notícias|agora mesmo|regressam do Mundial de {1}|regressa do Mundial de {1}|vão ao primeiro Mundial|vai ao primeiro Mundial|estão de volta, depois de falharem {1}|está de volta, depois de falhar {1}|já jogaram um Mundial por outro país|já jogou um Mundial por outro país|{n1} vai ao {2}.º Mundial.|Os Palancas Negras convocados|O país não ia a um Mundial desde {1}.|O seleccionador mudou o grupo todo.|Os Palancas Negras no primeiro Mundial|Os jogadores
 E|9999|Palancas Negras: só estreantes|Palancas Negras: a caminho do Mundial|O seleccionador nacional divulgou a convocatória.
@@ -90,6 +92,8 @@ W|2006|Fest på torgen|Tyska städer sätter upp storbildsskärmar för alla uta
 W|2018|Här kommer VAR|För första gången i ett VM kan domaren se om situationen på en skärm.
 W|2026|Nu är de 48|Tre länder delar på värdskapet: USA, Mexiko och Kanada. Det blir 104 matcher.
 =da
+M|Fodboldavisen
+A|Morgenudgave|Foto af vores udsendte|Telegrammer
 G|--|--|Tilbage efter {1} år
 R|{n1}: VM-rekord|{n1} skal til VM nummer {2}. Ingen har været med til så mange for landet.
 C|Udtagelse|-|-|-|Nyheder|lige nu|er tilbage fra VM {1}|er tilbage fra VM {1}|skal til deres første VM|skal til sit første VM|er tilbage efter at have manglet i {1}|er tilbage efter at have manglet i {1}|har allerede spillet VM for et andet land|har allerede spillet VM for et andet land|{n1}: VM nummer {2}.|De udtagne|Holdet havde ikke spillet VM siden {1}.|Træneren har skiftet hele truppen ud.|{1}: det første VM|Spillerne
@@ -113,7 +117,7 @@ W|1994|Tre poeng for seier|Regelen er ny i VM. Og draktene har spillerens navn p
 W|1998|Trettito lag|Dette er det største VM til nå. I ekstraomgangene vinner den som scorer først: golden goal.
 W|2026|Nå er de 48|Tre land deler vertskapet: USA, Mexico og Canada. Det blir 104 kamper.
 =sh
-G|Dvanaest godina bez prvenstva|Rat je odneo turnire 1942. i 1946, a cela jedna generacija nije zaigrala.|Povratak posle duge pauze, u godinama: {1}
+G|Dvanaest godina bez prvenstva|Rat je odneo turnire 1942. i 1946, a cela jedna generacija nije zaigrala.|Povratak posle {1} god.
 R|{n1}: rekord|{n1} ide na prvenstvo broj {2}. Niko ih nema toliko za reprezentaciju.
 M|Fudbalske novine
 C|Spisak|Jutarnje izdanje|Snimak našeg specijalnog izveštača|Telegrami|Vesti|upravo sada|vraćaju se sa prvenstva {1}|vraća se sa prvenstva {1}|idu na svoje prvo prvenstvo|ide na svoje prvo prvenstvo|ponovo su tu, posle izostanka {1}|ponovo je tu, posle izostanka {1}|već su igrali prvenstvo za drugu reprezentaciju|već je igrao prvenstvo za drugu reprezentaciju|{n1}: prvenstvo broj {2}.|Pozvani igrači|Reprezentacije nije bilo na prvenstvu od {1}.|Trener je promenio ceo tim.|{1}: prvo svetsko prvenstvo|Igrači
@@ -135,7 +139,9 @@ W|2010|Prvi Mundijal u Africi|Južna Afrika dočekuje svet uz zvuk vuvuzela.
 W|2018|Stiže VAR|Prvi put na Mundijalu sudija će moći da pogleda snimak na monitoru.
 W|2022|Mundijal u novembru|Vrućina u Kataru pomerila je utakmice sa sredine godine. Svaki tim vodi do 26 igrača.
 =hr
-G|--|--|Povratak nakon duge stanke, u godinama: {1}
+M|Nogometne novine
+A|Jutarnje izdanje|Snimka našeg posebnog izvjestitelja|Telegrami
+G|--|--|Povratak nakon {1} god.
 R|{n1}: rekord|{n1} ide na prvenstvo broj {2}. Nitko ih nema toliko za reprezentaciju.
 C|Popis|-|-|-|Vijesti|upravo sada|vraćaju se s prvenstva {1}|vraća se s prvenstva {1}|idu na svoje prvo prvenstvo|ide na svoje prvo prvenstvo|ponovno su tu, nakon izostanka {1}|ponovno je tu, nakon izostanka {1}|već su igrali prvenstvo za drugu reprezentaciju|već je igrao prvenstvo za drugu reprezentaciju|{n1}: prvenstvo broj {2}.|Pozvani igrači|Reprezentacije nije bilo na prvenstvu od {1}.|Izbornik je promijenio cijelu momčad.|{1}: prvo svjetsko prvenstvo|Igrači
 E|2006|{p}: sve sami debitanti|{p}: prvaci žele još|Sastav koji je osvojio naslov ide ga braniti.|{p}: prilika za nove|Izbornik se odlučio za nova imena.|{p}: provjereni kadar|Izbornik vjeruje iskusnima.|{p}: iskustvo i mladost|Izbornik je spojio iskustvo i mladost.
@@ -148,12 +154,16 @@ W|2018|Stiže VAR|Prvi put na Mundijalu sudac će moći pogledati snimku na moni
 W|2022|Mundijal u studenom|Vrućina u Kataru maknula je utakmice iz ljeta. Svaka reprezentacija vodi do 26 igrača.
 W|2026|Sada ih je 48|Tri zemlje dijele domaćinstvo: SAD, Meksiko i Kanada. Igrat će se 104 utakmice.
 =sk
+M|Futbalové noviny
+A|Ranné vydanie|Foto nášho osobitného spravodajcu|Telegramy
 R|{n1}: rekord|{n1} ide na majstrovstvá číslo {2}. Nikto ich nemá toľko.
 C|Nominácia|-|-|-|Správy|práve teraz|vracajú sa z majstrovstiev {1}|vracia sa z majstrovstiev {1}|idú na svoje prvé majstrovstvá|ide na svoje prvé majstrovstvá|sú späť, po absencii v roku {1}|je späť, po absencii v roku {1}|už hrali majstrovstvá za inú krajinu|už hral majstrovstvá za inú krajinu|{n1}: majstrovstvá číslo {2}.|Nominovaní|Tím nebol na majstrovstvách od roku {1}.|Tréner vymenil celý tím.|{1}: prvé majstrovstvá sveta|Hráči
 E|9999|{p}: samí nováčikovia|{p}: nominácia je známa|Títo hráči budú reprezentovať krajinu na majstrovstvách sveta.
 W|2010|Prvé majstrovstvá v Afrike|Južná Afrika víta svet za zvuku vuvuzel.
 =sl
-G|--|--|Vrnitev po dolgem premoru, v letih: {1}
+M|Nogometne novice
+A|Jutranja izdaja|Fotografija našega posebnega poročevalca|Telegrami
+G|--|--|Vrnitev po {1} letih
 R|{n1}: rekord|{n1} gre na prvenstvo številka {2}. Nihče jih nima toliko.
 C|Seznam|-|-|-|Novice|pravkar|vračajo se s prvenstva {1}|vrača se s prvenstva {1}|gredo na svoje prvo prvenstvo|gre na svoje prvo prvenstvo|spet so tu, po odsotnosti leta {1}|spet je tu, po odsotnosti leta {1}|so že igrali prvenstvo za drugo državo|je že igral prvenstvo za drugo državo|{n1}: prvenstvo številka {2}.|Izbrani igralci|Reprezentance ni bilo na prvenstvu od leta {1}.|Selektor je zamenjal celo ekipo.|{1}: prvo svetovno prvenstvo|Igralci
 E|9999|{p}: sami novinci|{p}: prvaki želijo več|Ekipa z naslovom gre branit pokal.|{p}: seznam je znan, veliko novih|Za večino bo to prvo svetovno prvenstvo.|{p}: seznam brez presenečenj|Selektor zaupa izkušenim.|{p}: izkušnje in mladost|Selektor je združil generacije.
@@ -176,11 +186,15 @@ W|1986|Отново Мексико|Колумбия се отказа от до�
 W|1994|Три точки за победа|Правилото е ново за световни първенства. А на гърба на фланелките стои името на играча.
 W|1998|Тридесет и два отбора|Това е най-голямото първенство досега. В продължението печели отбелязалият пръв: златният гол.
 =uk
+M|Футбольна газета
+A|Ранковий випуск|Фото нашого спеціального кореспондента|Телеграми
 R|{n1}: рекорд|{n1} їде на чемпіонат номер {2}. Ніхто не їздив на стільки за країну.
 C|Склад|-|-|-|Новини|щойно|повертаються після чемпіонату {1}|повертається після чемпіонату {1}|їдуть на свій перший чемпіонат|їде на свій перший чемпіонат|знову тут, після відсутності {1}|знову тут, після відсутності {1}|уже грали на чемпіонаті за іншу збірну|уже грав на чемпіонаті за іншу збірну|{n1}: чемпіонат номер {2}.|Склад збірної|Збірна не грала на чемпіонаті з {1}.|Тренер змінив усю команду.|{1}: перший чемпіонат світу|Гравці
 E|9999|{p}: самі дебютанти|{p}: склад названо|Ці гравці представлятимуть країну на чемпіонаті світу.
 W|2006|Свято на площах|Німецькі міста ставлять великі екрани для тих, хто без квитка. Дванадцять міст, а фінал у Берліні.
 =el
+M|Εφημερίδα της Μπάλας
+A|Πρωινή έκδοση|Φωτογραφία του απεσταλμένου μας|Τηλεγραφήματα
 G|--|--|Επιστροφή μετά από {1} χρόνια
 R|{n1}: ρεκόρ|{n1}: Μουντιάλ νούμερο {2}. Κανείς δεν έχει πάει σε τόσα για τη χώρα.
 C|Αποστολή|-|-|-|Ειδήσεις|μόλις τώρα|επιστρέφουν από το Μουντιάλ του {1}|επιστρέφει από το Μουντιάλ του {1}|πάνε στο πρώτο τους Μουντιάλ|πάει στο πρώτο του Μουντιάλ|επιστρέφουν, μετά την απουσία του {1}|επιστρέφει, μετά την απουσία του {1}|έχουν παίξει ήδη με άλλη χώρα|έχει παίξει ήδη με άλλη χώρα|{n1}: Μουντιάλ νούμερο {2}.|Οι εκλεκτοί|Η ομάδα δεν είχε παίξει σε Μουντιάλ από το {1}.|Ο προπονητής άλλαξε όλη την ομάδα.|{1}: το πρώτο Μουντιάλ|Οι παίκτες
@@ -224,6 +238,8 @@ W|2018|VAR이 온다|월드컵에서 처음으로 심판이 화면으로 장면�
 W|2022|11월의 월드컵|카타르의 더위 때문에 여름 대회가 아니다. 팀마다 최대 26명을 데려간다.
 W|2026|이제 48개 팀|미국, 멕시코, 캐나다 세 나라가 함께 연다. 모두 104경기다.
 =fa
+M|روزنامهٔ توپ
+A|چاپ صبح|عکس از فرستادهٔ ویژهٔ ما|تلگراف‌ها
 G|--|--|بازگشت پس از {1} سال
 R|{n1}: یک رکورد|{n1}: جام جهانی شمارهٔ {2}. هیچ‌کس برای این کشور به این تعداد نرفته است.
 C|فهرست تیم|-|-|-|اخبار|همین حالا|از جام {1} برمی‌گردند|از جام {1} برمی‌گردد|به نخستین جام جهانی خود می‌روند|به نخستین جام جهانی خود می‌رود|پس از غیبت در {1} بازگشته‌اند|پس از غیبت در {1} بازگشته است|پیش‌تر برای کشور دیگری بازی کرده‌اند|پیش‌تر برای کشور دیگری بازی کرده است|{n1}: جام جهانی شمارهٔ {2}.|دعوت‌شدگان|تیم از سال {1} به جام جهانی نرفته بود.|مربی همهٔ تیم را عوض کرد.|{1}: نخستین جام جهانی|بازیکنان
@@ -237,6 +253,8 @@ W|2018|VAR از راه می‌رسد|برای نخستین بار در جام ج
 W|2022|جام جهانی در نوامبر|گرمای قطر بازی‌ها را از تابستان بیرون برد. هر تیم تا ۲۶ بازیکن می‌برد.
 W|2026|حالا ۴۸ تیم|سه کشور میزبان‌اند: آمریکا، مکزیک و کانادا. ۱۰۴ بازی برگزار می‌شود.
 =he
+M|עיתון הכדור
+A|מהדורת הבוקר|צילום: שליחנו המיוחד|מברקים
 R|{n1}: שיא|{n1}: גביע עולם מספר {2}. איש לא היה בכל כך הרבה בעבור המדינה.
 C|הסגל|-|-|-|חדשות|עכשיו|חוזרים מגביע העולם {1}|חוזר מגביע העולם {1}|יוצאים לגביע העולם הראשון שלהם|יוצא לגביע העולם הראשון שלו|חוזרים אחרי שנעדרו ב-{1}|חוזר אחרי שנעדר ב-{1}|כבר שיחקו בעבור מדינה אחרת|כבר שיחק בעבור מדינה אחרת|{n1}: גביע עולם מספר {2}.|אנשי הסגל|הנבחרת לא שיחקה בגביע העולם מאז {1}.|המאמן החליף את כל הסגל.|{1}: גביע העולם הראשון|השחקנים
 E|9999|{p}: כולם חדשים|{p}: הנבחרת יוצאת לדרך|אלה השחקנים שייצגו את המדינה בגביע העולם.
