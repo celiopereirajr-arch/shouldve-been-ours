@@ -27,6 +27,7 @@ for arq in 'ab':
     elif k=='W':
         o=MAR[c] if x[0]=='1930' else V[x[0]];assert len(x)==3,(c,x);cur['f'][o[0]]=x[1];cur['f'][o[1]]=x[2]
     elif k=='R':cur['f'].update(zip(['{n1}: recorde de Copas','{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.'],x))
+    elif k=='G':cur['f'].update({a:b for a,b in zip(['Doze anos sem Copa', 'A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.', 'De volta depois de {1} anos'],x) if b!='--'})
     elif k=='S':cur['f'][x[0]]=x[1]
     elif k=='A':cur['A']=x
     elif k=='I':cur['f']['Inglaterra']=x[0]

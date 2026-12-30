@@ -1176,6 +1176,9 @@
 "fr": {
 "t": "fr",
 "f": {
+"Doze anos sem Copa": "Douze ans sans Coupe du monde",
+"A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "La guerre a emporté les tournois de 1942 et 1946, et toute une génération n'a pas joué.",
+"De volta depois de {1} anos": "De retour après {1} ans",
 "{n1}: recorde de Copas": "{n1} : un record",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} dispute la Coupe du monde numéro {2}. Personne n'en compte autant pour le pays.",
 "Inglaterra": "Angleterre",
@@ -1301,6 +1304,7 @@
 "ptP": {
 "t": "pt-PT",
 "f": {
+"De volta depois de {1} anos": "De volta ao fim de {1} anos",
 "{n1}: recorde de Copas": "{n1}: recorde de Mundiais",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} chega ao {2}.º Mundial. Ninguém foi a tantos por Portugal.",
 "Inglaterra": "Inglaterra",
@@ -1476,6 +1480,7 @@
 "ht": {
 "t": "ht",
 "f": {
+"De volta depois de {1} anos": "Tounen apre {1} ane",
 "{n1}: recorde de Copas": "{n1}: yon rekò",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Mondyal nimewo {2}. Pèsonn pa janm fè tout sa pou peyi a.",
 "Notícias": "Nouvèl",
@@ -1552,6 +1557,9 @@
 "sv": {
 "t": "sv",
 "f": {
+"Doze anos sem Copa": "Tolv år utan VM",
+"A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "Kriget tog turneringarna 1942 och 1946, och en hel generation gick miste om dem.",
+"De volta depois de {1} anos": "Tillbaka efter {1} år",
 "{n1}: recorde de Copas": "{n1}: VM-rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} åker till VM nummer {2}. Ingen har varit med om så många för landet.",
 "Edição da manhã": "Morgonupplaga",
@@ -1658,6 +1666,7 @@
 "da": {
 "t": "da",
 "f": {
+"De volta depois de {1} anos": "Tilbage efter {1} år",
 "{n1}: recorde de Copas": "{n1}: VM-rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} skal til VM nummer {2}. Ingen har været med til så mange for landet.",
 "Notícias": "Nyheder",
@@ -1726,6 +1735,7 @@
 "no": {
 "t": "nb",
 "f": {
+"De volta depois de {1} anos": "Tilbake etter {1} år",
 "{n1}: recorde de Copas": "{n1}: VM-rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} skal til VM nummer {2}. Ingen har vært med på så mange for landet.",
 "Edição da manhã": "Morgenutgave",
@@ -1794,6 +1804,9 @@
 "sh": {
 "t": "sr-Latn",
 "f": {
+"Doze anos sem Copa": "Dvanaest godina bez prvenstva",
+"A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "Rat je odneo turnire 1942. i 1946, a cela jedna generacija nije zaigrala.",
+"De volta depois de {1} anos": "Povratak posle duge pauze, u godinama: {1}",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Niko ih nema toliko za reprezentaciju.",
 "Edição da manhã": "Jutarnje izdanje",
@@ -1902,6 +1915,7 @@
 "hr": {
 "t": "hr",
 "f": {
+"De volta depois de {1} anos": "Povratak nakon duge stanke, u godinama: {1}",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} ide na prvenstvo broj {2}. Nitko ih nema toliko za reprezentaciju.",
 "Notícias": "Vijesti",
@@ -2010,6 +2024,7 @@
 "sl": {
 "t": "sl",
 "f": {
+"De volta depois de {1} anos": "Vrnitev po dolgem premoru, v letih: {1}",
 "{n1}: recorde de Copas": "{n1}: rekord",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} gre na prvenstvo številka {2}. Nihče jih nima toliko.",
 "Notícias": "Novice",
@@ -2050,6 +2065,7 @@
 "bg": {
 "t": "bg",
 "f": {
+"De volta depois de {1} anos": "Завръщане след {1} години",
 "{n1}: recorde de Copas": "{n1}: рекорд",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} отива на първенство номер {2}. Никой не е бил на толкова за страната.",
 "Inglaterra": "Англия",
@@ -2163,6 +2179,7 @@
 "el": {
 "t": "el",
 "f": {
+"De volta depois de {1} anos": "Επιστροφή μετά από {1} χρόνια",
 "{n1}: recorde de Copas": "{n1}: ρεκόρ",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Μουντιάλ νούμερο {2}. Κανείς δεν έχει πάει σε τόσα για τη χώρα.",
 "Notícias": "Ειδήσεις",
@@ -2205,6 +2222,7 @@
 "tr": {
 "t": "tr",
 "f": {
+"De volta depois de {1} anos": "{1} yıl sonra yeniden",
 "{n1}: recorde de Copas": "{n1}: rekor",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: {2}. Dünya Kupası. Ülke adına kimse bu kadarına gitmedi.",
 "Notícias": "Haberler",
@@ -2291,6 +2309,7 @@
 "ko": {
 "t": "ko",
 "f": {
+"De volta depois de {1} anos": "{1}년 만의 복귀",
 "{n1}: recorde de Copas": "{n1}, 최다 출전 기록",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}, {2}번째 월드컵. 이 나라에서 이만큼 나선 선수는 없다.",
 "Inglaterra": "잉글랜드",
@@ -2398,6 +2417,7 @@
 "fa": {
 "t": "fa",
 "f": {
+"De volta depois de {1} anos": "بازگشت پس از {1} سال",
 "{n1}: recorde de Copas": "{n1}: یک رکورد",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: جام جهانی شمارهٔ {2}. هیچ‌کس برای این کشور به این تعداد نرفته است.",
 "Notícias": "اخبار",
@@ -2544,6 +2564,7 @@
 "cy": {
 "t": "cy",
 "f": {
+"De volta depois de {1} anos": "Yn ôl ar ôl {1} o flynyddoedd",
 "{n1}: recorde de Copas": "{n1}: record",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1}: Cwpan y Byd rhif {2}. Does neb wedi bod mewn cynifer dros y wlad.",
 "Suécia": "Sweden",
@@ -2627,6 +2648,9 @@
 "sr": {
 "t": "sr-Cyrl",
 "f": {
+"Doze anos sem Copa": "Дванаест година без првенства",
+"A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.": "Рат је однео турнире 1942. и 1946, а цела једна генерација није заиграла.",
+"De volta depois de {1} anos": "Повратак после дуге паузе, у годинама: {1}",
 "{n1}: recorde de Copas": "{n1}: рекорд",
 "{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.": "{n1} иде на првенство број {2}. Нико их нема толико за репрезентацију.",
 "Notícias": "Вести",
