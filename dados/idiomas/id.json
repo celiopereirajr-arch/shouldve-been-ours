@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Sikap menyerang hampir sepanjang laga, dengan tim penuh tenaga.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Tempat terbaik merebut bola adalah dekat gawang mereka.",
  "Ponta do pé trocado": "Sayap kaki terbalik",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Pemain kanan bermain di sayap kiri, atau sebaliknya.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Pemain kaki kanan di sayap kiri, atau pemain kaki kiri di sayap kanan.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Dari satu sisi, umpan silang. Dari sisi lain, menusuk ke dalam.",
  "Volante que arma": "Gelandang bertahan pengatur",
  "Um meia de criação jogando de volante, na frente da zaga.": "Gelandang kreatif bermain sebagai gelandang bertahan, di depan bek.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "belum pernah bermain begitu",
  "leva jeito para líbero": "berbakat jadi libero",
  "já jogou de líbero": "pernah bermain sebagai libero",
+ "destro": "kaki kanan",
+ "canhoto": "kaki kiri",
+ "ambidestro": "dua kaki",
  "D (derrotas)": "K"
 }

@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Aanvallende instelling bijna de hele wedstrijd, met een elftal vol energie.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "De beste plek om de bal te veroveren is dicht bij hun doel.",
  "Ponta do pé trocado": "De buitenspeler op het verkeerde been",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Een rechtse man als linksbuiten, of andersom.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Een rechtsbenige op de linkervleugel, of een linksbenige op rechts.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Van de ene kant geef je voor. Van de andere kom je naar binnen.",
  "Volante que arma": "De spelmaker van achteruit",
  "Um meia de criação jogando de volante, na frente da zaga.": "Een creatieve middenvelder als verdedigende middenvelder, voor de verdediging.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "heeft nooit zo gespeeld",
  "leva jeito para líbero": "heeft het in zich als libero",
  "já jogou de líbero": "heeft al libero gespeeld",
+ "destro": "rechtsbenig",
+ "canhoto": "linksbenig",
+ "ambidestro": "tweebenig",
  "D (derrotas)": "V"
 }

@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "लगभग पूरे मैच आक्रामक रुख़, और टीम ऊर्जा से भरी।",
  "O melhor lugar para roubar a bola é perto do gol deles.": "गेंद छीनने की सबसे अच्छी जगह उनके गोल के पास है।",
  "Ponta do pé trocado": "उल्टे पैर का विंगर",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "दाएँ का खिलाड़ी बाएँ विंग पर, या इसका उलटा।",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "बाएँ विंग पर दाएँ पैर का खिलाड़ी, या दाएँ विंग पर बाएँ पैर का।",
  "De um lado se cruza. Do outro, se corta para dentro.": "एक तरफ़ से क्रॉस होता है। दूसरी तरफ़ से अंदर कट किया जाता है।",
  "Volante que arma": "खेल रचने वाला होल्डिंग मिडफ़ील्डर",
  "Um meia de criação jogando de volante, na frente da zaga.": "एक रचनात्मक मिडफ़ील्डर रक्षा के आगे होल्डिंग भूमिका में।",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "कभी ऐसे नहीं खेला",
  "leva jeito para líbero": "लिबेरो बन सकता है",
  "já jogou de líbero": "लिबेरो खेल चुका है",
+ "destro": "दायाँ पैर",
+ "canhoto": "बायाँ पैर",
+ "ambidestro": "दोनों पैर",
  "D (derrotas)": "हा"
 }

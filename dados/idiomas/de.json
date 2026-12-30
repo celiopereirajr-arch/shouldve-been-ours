@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Offensive Ausrichtung fast das ganze Spiel, mit einer Mannschaft voller Kraft.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Am besten erobert man den Ball nah an ihrem Tor.",
  "Ponta do pé trocado": "Der inverse Flügelspieler",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Ein Mann für rechts spielt Linksaußen, oder umgekehrt.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Ein Rechtsfuß auf dem linken Flügel oder ein Linksfuß auf dem rechten.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Von der einen Seite flankt man. Von der anderen zieht man nach innen.",
  "Volante que arma": "Der tiefe Spielmacher",
  "Um meia de criação jogando de volante, na frente da zaga.": "Ein kreativer Mittelfeldspieler als Sechser vor der Abwehr.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "hat nie so gespielt",
  "leva jeito para líbero": "hat das Zeug zum Libero",
  "já jogou de líbero": "hat schon Libero gespielt",
+ "destro": "Rechtsfuß",
+ "canhoto": "Linksfuß",
+ "ambidestro": "beidfüßig",
  "D (derrotas)": "N"
 }

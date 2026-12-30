@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "几乎全场采取进攻姿态，全队体力充沛。",
  "O melhor lugar para roubar a bola é perto do gol deles.": "抢球的最佳位置就在对方球门附近。",
  "Ponta do pé trocado": "逆足边锋",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "让右路球员踢左边锋，或者反过来。",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "右脚球员打左边锋，或左脚球员打右边锋。",
  "De um lado se cruza. Do outro, se corta para dentro.": "从一边是传中，从另一边是内切。",
  "Volante que arma": "组织型后腰",
  "Um meia de criação jogando de volante, na frente da zaga.": "让创造型中场在防线前踢后腰。",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "从未这样踢过",
  "leva jeito para líbero": "有自由人的潜质",
  "já jogou de líbero": "踢过自由人",
+ "destro": "右脚",
+ "canhoto": "左脚",
+ "ambidestro": "双脚",
  "D (derrotas)": "负"
 }

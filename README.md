@@ -38,6 +38,7 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | `posicao` | A de origem: `ZAG` `LE` `LD` · `VOL` `MC` `MO` `ME` `MD` · `PE` `PD` `SA` `CA`. Pode faltar. |
 | `tambem` | Outras funções em que jogou a sério, como `["LD"]`. Rende quase como na de origem |
 | `ala` | `true` se foi ala de verdade na carreira |
+| `pe` | `direito`, `esquerdo` ou `os dois`. Se não se sabe, o campo não aparece |
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
 | `indisponivel` | Ano a partir do qual já não pode ser chamado |

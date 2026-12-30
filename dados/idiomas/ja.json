@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "体力十分のチームで、ほぼ試合を通して攻撃的に戦う。",
  "O melhor lugar para roubar a bola é perto do gol deles.": "ボールを奪うのに一番いい場所は、相手ゴールの近くだ。",
  "Ponta do pé trocado": "逆足ウイング",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "右の選手を左ウイングに置く。またはその逆。",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "左サイドに右利き、または右サイドに左利きを置く。",
  "De um lado se cruza. Do outro, se corta para dentro.": "片側からはクロス。反対側からは中へ切り込む。",
  "Volante que arma": "組み立てるボランチ",
  "Um meia de criação jogando de volante, na frente da zaga.": "創造的なMFを守備の前のボランチに置く。",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "経験なし",
  "leva jeito para líbero": "リベロの素質あり",
  "já jogou de líbero": "リベロの経験あり",
+ "destro": "右利き",
+ "canhoto": "左利き",
+ "ambidestro": "両利き",
  "D (derrotas)": "敗"
 }

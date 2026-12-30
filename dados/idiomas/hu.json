@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Támadó felfogás szinte végig, energiával teli csapattal.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "A labdát a kapujukhoz közel a legjobb megszerezni.",
  "Ponta do pé trocado": "Fordított lábú szélső",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Egy jobb oldali ember a bal szélen, vagy fordítva.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Jobblábas a bal szélen, vagy ballábas a jobb szélen.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Az egyik oldalról beadnak. A másikról befelé törnek.",
  "Volante que arma": "A mélységi irányító",
  "Um meia de criação jogando de volante, na frente da zaga.": "Egy kreatív középpályás védekező szerepben, a védelem előtt.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "sosem játszott így",
  "leva jeito para líbero": "lehet belőle söprögető",
  "já jogou de líbero": "már játszott söprögetőt",
+ "destro": "jobblábas",
+ "canhoto": "ballábas",
+ "ambidestro": "kétlábas",
  "D (derrotas)": "V"
 }

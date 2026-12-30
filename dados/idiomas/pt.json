@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.",
  "O melhor lugar para roubar a bola é perto do gol deles.",
  "Ponta do pé trocado",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.",
  "De um lado se cruza. Do outro, se corta para dentro.",
  "Volante que arma",
  "Um meia de criação jogando de volante, na frente da zaga.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim",
  "leva jeito para líbero",
  "já jogou de líbero",
+ "destro",
+ "canhoto",
+ "ambidestro",
  "D (derrotas)"
 ]

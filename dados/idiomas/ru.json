@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Атакующий настрой почти весь матч и команда, полная сил.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Лучше всего отбирать мяч рядом с их воротами.",
  "Ponta do pé trocado": "Вингер с «чужой» ногой",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Правый игрок на левом фланге атаки или наоборот.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Правша на левом фланге или левша на правом.",
  "De um lado se cruza. Do outro, se corta para dentro.": "С одной стороны навешивают. С другой смещаются в центр.",
  "Volante que arma": "Опорник-дирижёр",
  "Um meia de criação jogando de volante, na frente da zaga.": "Созидающий полузащитник в роли опорного, перед защитой.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "никогда так не играл",
  "leva jeito para líbero": "мог бы стать либеро",
  "já jogou de líbero": "уже играл либеро",
+ "destro": "правша",
+ "canhoto": "левша",
+ "ambidestro": "обе ноги",
  "D (derrotas)": "П"
 }

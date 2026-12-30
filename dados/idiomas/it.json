@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Atteggiamento offensivo per quasi tutta la partita, con la squadra piena di energie.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Il posto migliore per rubare palla è vicino alla loro porta.",
  "Ponta do pé trocado": "L'ala a piede invertito",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Un uomo di destra che gioca ala sinistra, o il contrario.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Un destro largo a sinistra, o un mancino a destra.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Da un lato si crossa. Dall'altro si rientra.",
  "Volante que arma": "Il regista arretrato",
  "Um meia de criação jogando de volante, na frente da zaga.": "Un centrocampista di fantasia davanti alla difesa.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "non ha mai giocato così",
  "leva jeito para líbero": "può fare il libero",
  "já jogou de líbero": "ha già fatto il libero",
+ "destro": "destro",
+ "canhoto": "mancino",
+ "ambidestro": "ambidestro",
  "D (derrotas)": "P"
 }

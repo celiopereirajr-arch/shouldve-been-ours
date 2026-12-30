@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Útočné pojetí téměř celý zápas a tým plný sil.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Nejlepší místo pro zisk míče je blízko jejich branky.",
  "Ponta do pé trocado": "Křídlo na opačné noze",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Pravý hráč na levém křídle, nebo naopak.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Pravák na levém křídle, nebo levák na pravém.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Z jedné strany se centruje. Z druhé se táhne do středu.",
  "Volante que arma": "Stažený tvůrce hry",
  "Um meia de criação jogando de volante, na frente da zaga.": "Tvořivý záložník hrající jako defenzivní, před obranou.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "nikdy tak nehrál",
  "leva jeito para líbero": "má na to být liberem",
  "já jogou de líbero": "už hrál libera",
+ "destro": "pravák",
+ "canhoto": "levák",
+ "ambidestro": "obounohý",
  "D (derrotas)": "P"
 }

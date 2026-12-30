@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Attacking approach for most of the match, with a team full of energy.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "The best place to win the ball is close to their goal.",
  "Ponta do pé trocado": "The inverted winger",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "A right-sided man playing on the left wing, or the other way round.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "A right-footer out on the left wing, or a left-footer on the right.",
  "De um lado se cruza. Do outro, se corta para dentro.": "From one side you cross. From the other, you cut inside.",
  "Volante que arma": "The deep playmaker",
  "Um meia de criação jogando de volante, na frente da zaga.": "A creative midfielder playing as holding midfielder, in front of the defence.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "has never played there",
  "leva jeito para líbero": "could make a sweeper",
  "já jogou de líbero": "has played as sweeper",
+ "destro": "right-footed",
+ "canhoto": "left-footed",
+ "ambidestro": "two-footed",
  "D (derrotas)": "L"
 }

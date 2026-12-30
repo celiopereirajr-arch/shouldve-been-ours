@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "أسلوب هجومي طوال المباراة تقريبًا، بفريق مليء بالطاقة.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "أفضل مكان لخطف الكرة هو قرب مرماهم.",
  "Ponta do pé trocado": "جناح بالقدم المعاكسة",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "لاعب من اليمين يلعب جناحًا أيسر، أو العكس.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "لاعب أيمن على الجناح الأيسر، أو أعسر على الجناح الأيمن.",
  "De um lado se cruza. Do outro, se corta para dentro.": "من جهة تُرسل العرضية، ومن الأخرى يُقطع إلى الداخل.",
  "Volante que arma": "محور يصنع اللعب",
  "Um meia de criação jogando de volante, na frente da zaga.": "لاعب وسط مبدع يلعب محورًا أمام الدفاع.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "لم يلعب هكذا قط",
  "leva jeito para líbero": "يصلح ليكون ليبرو",
  "já jogou de líbero": "سبق أن لعب ليبرو",
+ "destro": "يمين القدم",
+ "canhoto": "أعسر",
+ "ambidestro": "يلعب بالقدمين",
  "D (derrotas)": "خ"
 }

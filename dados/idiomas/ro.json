@@ -1051,7 +1051,7 @@
  "Postura ofensiva quase o jogo todo, com o time cheio de fôlego.": "Atitudine ofensivă aproape tot meciul, cu echipa plină de energie.",
  "O melhor lugar para roubar a bola é perto do gol deles.": "Cel mai bun loc să furi mingea e aproape de poarta lor.",
  "Ponta do pé trocado": "Extrema pe picior schimbat",
- "Um homem da direita jogando na ponta esquerda, ou o contrário.": "Un om de dreapta jucând extremă stânga, sau invers.",
+ "Um destro aberto na ponta esquerda, ou um canhoto na direita.": "Un dreptaci pe aripa stângă sau un stângaci pe dreapta.",
  "De um lado se cruza. Do outro, se corta para dentro.": "Dintr-o parte se centrează. Din cealaltă se intră spre interior.",
  "Volante que arma": "Închizătorul care creează",
  "Um meia de criação jogando de volante, na frente da zaga.": "Un mijlocaș creativ jucând închizător, în fața apărării.",
@@ -1094,5 +1094,8 @@
  "nunca jogou assim": "n-a jucat niciodată așa",
  "leva jeito para líbero": "are stofă de libero",
  "já jogou de líbero": "a mai jucat libero",
+ "destro": "dreptaci",
+ "canhoto": "stângaci",
+ "ambidestro": "ambidextru",
  "D (derrotas)": "Î"
 }
