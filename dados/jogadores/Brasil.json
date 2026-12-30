@@ -432,7 +432,7 @@
 {"id":50073,"nome":"Tarciso","nasc":1951,"linha":"A","posicao":"PD","forca":83},
 {"id":50074,"nome":"Zenon","nasc":1954,"linha":"M","posicao":"MO","forca":85},
 {"id":50075,"nome":"Pita","nasc":1958,"linha":"M","posicao":"MO","forca":85},
-{"id":50076,"nome":"Adílio","nasc":1956,"linha":"M","posicao":"MC","forca":86},
+{"id":50076,"nome":"Adílio","nasc":1956,"linha":"M","posicao":"MC","forca":86,"pe":"direito"},
 {"id":50077,"nome":"Andrade","nasc":1957,"linha":"M","posicao":"VOL","forca":87,"pe":"direito"},
 {"id":50078,"nome":"Nunes","nasc":1954,"linha":"A","posicao":"CA","forca":86,"pe":"os dois"},
 {"id":50079,"nome":"Mário Sérgio","nasc":1950,"linha":"M","posicao":"MO","forca":86},
