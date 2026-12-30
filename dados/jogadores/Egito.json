@@ -29,7 +29,7 @@
 {"id":4051,"nome":"Ashraf Kasem","nasc":1966,"linha":"D"},
 {"id":4052,"nome":"Ismail Youssef","nasc":1964,"linha":"M"},
 {"id":4053,"nome":"Magdi Abdelghani","nasc":1959,"linha":"M","posicao":"VOL"},
-{"id":4054,"nome":"Hossam Hassan","nasc":1966,"linha":"A","posicao":"CA","auge":85,"notas":{"2006":62}},
+{"id":4054,"nome":"Hossam Hassan","nasc":1966,"linha":"A","posicao":"CA","auge":85,"notas":{"2006":62},"pe":"direito"},
 {"id":4055,"nome":"Gamal Abdel-Hamid","nasc":1957,"linha":"M"},
 {"id":4056,"nome":"Tarek Soliman","nasc":1962,"linha":"M"},
 {"id":4057,"nome":"Taher Abouzeid","nasc":1962,"linha":"M"},

@@ -20,7 +20,7 @@
 {"id":2600,"nome":"Joseph-Marion Leandré","nasc":1945,"linha":"M"},
 {"id":2601,"nome":"Claude Barthélemy","nasc":1945,"linha":"A"},
 {"id":2602,"nome":"Jean-Herbert Austin","nasc":1950,"linha":"D"},
-{"id":2603,"nome":"Emmanuel Sanon","nasc":1951,"linha":"A","posicao":"CA"},
+{"id":2603,"nome":"Emmanuel Sanon","nasc":1951,"linha":"A","posicao":"CA","pe":"direito"},
 {"id":2604,"nome":"Wilner Piquant","nasc":1951,"linha":"G","boneco":"b"},
 {"id":2605,"nome":"Gérard Joseph","nasc":1949,"linha":"G","boneco":"b"},
 {"id":8631,"nome":"Johny Placide","nasc":1988,"linha":"G","boneco":"b","notas":{"2010":71,"2014":73,"2018":65,"2022":70},"margem":{"2010":11},"pe":"direito"},

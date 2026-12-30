@@ -1,7 +1,7 @@
 {
 "pais":"Saudi Arabia",
 "jogadores":[
-{"id":4625,"nome":"Mohamed Al-Deayea","nasc":1972,"linha":"G","auge":85,"notas":{"2010":66}},
+{"id":4625,"nome":"Mohamed Al-Deayea","nasc":1972,"linha":"G","auge":85,"notas":{"2010":66},"pe":"direito"},
 {"id":4626,"nome":"Abdullah Al-Dosari","nasc":1969,"linha":"D"},
 {"id":4627,"nome":"Mohammed Al-Khilaiwi","nasc":1971,"linha":"D","posicao":"ZAG"},
 {"id":4628,"nome":"Abdullah Sulaiman Zubromawi","nasc":1973,"linha":"D","posicao":"ZAG"},

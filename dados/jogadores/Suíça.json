@@ -119,7 +119,7 @@
 {"id":4699,"nome":"Alain Sutter","nasc":1968,"linha":"M","posicao":"VOL","notas":{"1998":81,"2002":77}},
 {"id":4700,"nome":"Christophe Ohrel","nasc":1968,"linha":"D","posicao":"LD","tambem":["LE","VOL","MD"],"ala":true,"notas":{"1998":77,"2002":72}},
 {"id":4701,"nome":"Adrian Knup","nasc":1968,"linha":"A","posicao":"CA","tambem":["SA"],"notas":{"1998":78,"2002":73}},
-{"id":4702,"nome":"Ciriaco Sforza","nasc":1970,"linha":"M","posicao":"MC","notas":{"1998":91,"2002":87}},
+{"id":4702,"nome":"Ciriaco Sforza","nasc":1970,"linha":"M","posicao":"MC","notas":{"1998":91,"2002":87},"pe":"direito"},
 {"id":4703,"nome":"Stéphane Chapuisat","nasc":1969,"linha":"A","posicao":"CA","tambem":["SA"],"auge":88,"notas":{"1990":85,"1998":85,"2002":81,"2006":70,"2010":64},"pe":"esquerdo"},
 {"id":4704,"nome":"Stephan Lehmann","nasc":1963,"linha":"G","notas":{"1998":74,"2002":68}},
 {"id":4705,"nome":"André Egli","nasc":1958,"linha":"D","posicao":"ZAG","tambem":["LE"],"notas":{"1998":74}},

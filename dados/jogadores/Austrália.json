@@ -31,7 +31,7 @@
 {"id":5836,"nome":"Tony Popovic","nasc":1973,"linha":"D","posicao":"ZAG","notas":{"2002":79,"2010":63,"2014":58}},
 {"id":5837,"nome":"Brett Emerton","nasc":1979,"linha":"D","posicao":"LD","ala":true,"notas":{"2002":76,"2014":75,"2018":58},"pe":"direito"},
 {"id":5838,"nome":"Josip Skoko","nasc":1975,"linha":"M","posicao":"MC"},
-{"id":5839,"nome":"Mark Viduka","nasc":1975,"linha":"A","posicao":"CA","auge":87,"notas":{"2002":86,"2010":72,"2014":65}},
+{"id":5839,"nome":"Mark Viduka","nasc":1975,"linha":"A","posicao":"CA","auge":87,"notas":{"2002":86,"2010":72,"2014":65},"pe":"direito"},
 {"id":5840,"nome":"Harry Kewell","nasc":1978,"linha":"A","posicao":"PE","tambem":["LE","SA"],"auge":87,"notas":{"1998":75,"2002":82,"2014":74,"2018":62},"pe":"esquerdo"},
 {"id":5841,"nome":"Stan Lazaridis","nasc":1972,"linha":"D","posicao":"LE","notas":{"1998":69,"2002":70,"2010":58},"pe":"esquerdo"},
 {"id":5842,"nome":"Ante Covic","nasc":1975,"linha":"G","notas":{"2002":69,"2010":66,"2014":67},"pe":"esquerdo"},

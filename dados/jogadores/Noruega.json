@@ -40,7 +40,7 @@
 {"id":4571,"nome":"Karl Petter Løken","nasc":1966,"linha":"D","posicao":"LD","tambem":["MD"],"notas":{"1998":83,"2002":77}},
 {"id":4572,"nome":"Gøran Sørloth","nasc":1962,"linha":"A","posicao":"CA"},
 {"id":4573,"nome":"Dan Eggen","nasc":1970,"linha":"D","posicao":"ZAG","tambem":["LE","LD"],"notas":{"2002":72}},
-{"id":4574,"nome":"Alf-Inge Håland","nasc":1972,"linha":"D","posicao":"LD","tambem":["ZAG","LE","VOL","MD"],"notas":{"1998":69,"2002":66}},
+{"id":4574,"nome":"Alf-Inge Håland","nasc":1972,"linha":"D","posicao":"LD","tambem":["ZAG","LE","VOL","MD"],"notas":{"1998":69,"2002":66},"pe":"direito"},
 {"id":4575,"nome":"Roar Strand","nasc":1970,"linha":"M","posicao":"MC","notas":{"2002":71,"2006":77,"2010":71}},
 {"id":4576,"nome":"Henning Berg","nasc":1969,"linha":"D","posicao":"LD","tambem":["ZAG"],"notas":{"2002":75},"pe":"direito"},
 {"id":4577,"nome":"Sigurd Rushfeldt","nasc":1972,"linha":"A","posicao":"CA","notas":{"1998":68,"2002":72,"2006":74,"2010":71}},

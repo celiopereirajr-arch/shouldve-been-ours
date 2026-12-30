@@ -48,7 +48,7 @@
 {"id":4501,"nome":"Tahar El Khalej","nasc":1968,"linha":"M","posicao":"VOL","tambem":["ZAG"],"notas":{"2002":63}},
 {"id":4502,"nome":"Smahi Triki","nasc":1967,"linha":"D","posicao":"ZAG","tambem":["LE"],"notas":{"2002":68}},
 {"id":4503,"nome":"Noureddine Naybet","nasc":1970,"linha":"D","posicao":"ZAG","tambem":["LE","LD"],"auge":88,"notas":{"2002":81,"2006":75,"2010":66},"pe":"direito"},
-{"id":4504,"nome":"Mustapha Hadji","nasc":1971,"linha":"M","posicao":"MO","tambem":["MC","ME"],"auge":87,"notas":{"2002":81,"2006":75,"2010":73}},
+{"id":4504,"nome":"Mustapha Hadji","nasc":1971,"linha":"M","posicao":"MO","tambem":["MC","ME"],"auge":87,"notas":{"2002":81,"2006":75,"2010":73},"pe":"direito"},
 {"id":4505,"nome":"Rachid Azzouzi","nasc":1971,"linha":"M","posicao":"VOL","notas":{"2002":70}},
 {"id":4506,"nome":"Mohammed Chaouch","nasc":1966,"linha":"A","posicao":"SA","tambem":["CA"],"notas":{"1998":75,"2002":70}},
 {"id":4507,"nome":"Rachid Daoudi","nasc":1966,"linha":"M","posicao":"MC"},

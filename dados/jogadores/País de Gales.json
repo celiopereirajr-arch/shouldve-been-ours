@@ -9,7 +9,7 @@
 {"id":1630,"nome":"Dave Bowen","nasc":1928,"linha":"M"},
 {"id":1631,"nome":"Terry Medwin","nasc":1932,"linha":"A"},
 {"id":1632,"nome":"Ron Hewitt","nasc":1928,"linha":"A"},
-{"id":1633,"nome":"John Charles","nasc":1931,"linha":"A","posicao":"CA","auge":93},
+{"id":1633,"nome":"John Charles","nasc":1931,"linha":"A","posicao":"CA","auge":93,"pe":"direito"},
 {"id":1634,"nome":"Ivor Allchurch","nasc":1929,"linha":"A","posicao":"SA","auge":88,"notas":{"1966":83}},
 {"id":1635,"nome":"Cliff Jones","nasc":1935,"linha":"A","posicao":"PE","auge":88},
 {"id":1636,"nome":"Ken Jones","nasc":1936,"linha":"G"},

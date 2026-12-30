@@ -7,7 +7,7 @@
 {"id":4118,"nome":"Mick McCarthy","nasc":1959,"linha":"D","posicao":"ZAG"},
 {"id":4119,"nome":"Kevin Moran","nasc":1956,"linha":"D","posicao":"ZAG"},
 {"id":4120,"nome":"Ronnie Whelan","nasc":1961,"linha":"M","posicao":"ME"},
-{"id":4121,"nome":"Paul McGrath","nasc":1959,"linha":"D","posicao":"ZAG","auge":89,"notas":{"1998":74}},
+{"id":4121,"nome":"Paul McGrath","nasc":1959,"linha":"D","posicao":"ZAG","auge":89,"notas":{"1998":74},"pe":"direito"},
 {"id":4122,"nome":"Ray Houghton","nasc":1962,"linha":"M","posicao":"MC","tambem":["MO","MD"],"notas":{"1998":64,"2002":58}},
 {"id":4123,"nome":"John Aldridge","nasc":1958,"linha":"A","posicao":"CA","tambem":["SA"],"auge":86,"notas":{"1998":70}},
 {"id":4124,"nome":"Tony Cascarino","nasc":1962,"linha":"A","posicao":"CA","tambem":["SA"],"notas":{"1998":73,"2002":67}},
