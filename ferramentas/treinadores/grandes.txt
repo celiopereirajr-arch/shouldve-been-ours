@@ -109,3 +109,18 @@ Argentina|1958|Victorio Spinetto|Símbolo do Vélez, o time da garra.
 Brazil|1930|Ramón Platero|Uruguaio, campeão carioca com o Fluminense e com o Vasco.
 France|1954|Albert Batteux|Bicampeão francês com o Reims.
 Italy|1950|Alfredo Foni|Campeão do mundo como jogador em 1938.
+Soviet Union|1958|Mikhail Yakushin|Multicampeão soviético com o Dínamo de Moscou de Yashin.
+Soviet Union|1958|Boris Arkadyev|Cinco vezes campeão soviético com o CDKA, o time dos tenentes.
+Greece|1994|Dušan Bajević|Bósnio, tricampeão grego com o AEK.
+Russia|1994|Oleg Romantsev|Bicampeão russo com o Spartak.
+Russia|1994|Valeriy Lobanovskyi|Vice da Eurocopa de 1988 com a União Soviética.
+Russia|2018|Leonid Slutsky|Tricampeão russo com o CSKA.
+Senegal|2018|Claude Le Roy|Francês, campeão africano com Camarões em 1988.
+Senegal|2022|Alain Giresse|Francês, craque do quadrado mágico de 1984.
+Ivory Coast|2026|Patrice Beaumelle|Francês, auxiliar de Renard em dois títulos africanos.
+Norway|1994|Tord Grip|Sueco. Dirigiu a Noruega no fim dos anos 80.
+Norway|1998|Nils Johan Semb|Comanda a sub-21 da Noruega.
+Norway|1998|Åge Hareide|Campeão da copa com o Molde em 1994.
+Norway|2026|Kjetil Knutsen|Levou o Bodø/Glimt, do Ártico, à semifinal da Liga Europa.
+South Africa|2010|Gavin Hunt|Tricampeão sul-africano com o SuperSport United.
+South Africa|2026|Pitso Mosimane|Tricampeão da Champions africana.

@@ -171,6 +171,26 @@
     "1921 a 1930",
     "Argentino que trabalha no Paraguai desde 1921."
    ]
+  ],
+  "Peru": [
+   [
+    "Pedro Olivieri",
+    "c",
+    "1927",
+    null
+   ],
+   [
+    "Julio Borelli",
+    "c",
+    "1929",
+    null
+   ],
+   [
+    "Francisco Bru",
+    "c",
+    "1930",
+    "Espanhol, prata olímpica com a Espanha em 1920."
+   ]
   ]
  },
  "1934": {
@@ -411,6 +431,28 @@
     "1934",
     "Austríaco, o Tanque do Rapid Viena."
    ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Karel Petrů",
+    "c",
+    "1932 a 1934",
+    null
+   ]
+  ],
+  "Egypt": [
+   [
+    "James McCrae",
+    "c",
+    "1934",
+    null
+   ],
+   [
+    "Hussein Hegazi",
+    "a",
+    "1920 a 1924",
+    "O pai do futebol egípcio. Jogou na Inglaterra e em duas Olimpíadas."
+   ]
   ]
  },
  "1938": {
@@ -620,6 +662,28 @@
     "c",
     "1934 a 1935",
     "Escocês que rodou a Europa. Dirigiu a França em 1928."
+   ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Josef Fanta",
+    "c",
+    "1935 a 1937",
+    null
+   ],
+   [
+    "Josef Meissner",
+    "c",
+    "1938",
+    null
+   ]
+  ],
+  "Norway": [
+   [
+    "Asbjørn Halvorsen",
+    "c",
+    "1936 a 1938",
+    "Bronze olímpico em 1936, depois de tirar a Alemanha na frente de Hitler."
    ]
   ]
  },
@@ -1084,6 +1148,26 @@
     "Capitão do Wunderteam dos anos 30."
    ]
   ],
+  "Czechoslovakia": [
+   [
+    "Ladislav Ženíšek",
+    "c",
+    "1950 a 1952",
+    null
+   ],
+   [
+    "Karol Borhy",
+    "c",
+    "1953 a 1954",
+    null
+   ],
+   [
+    "Antonín Rýgr",
+    "c",
+    "1954",
+    null
+   ]
+  ],
   "West Germany": [
    [
     "Sepp Herberger",
@@ -1324,6 +1408,46 @@
     "a",
     "1945 a 1950, 1953",
     "O Bruxo. Campeão da Copa América de 1953 e tri carioca com o Flamengo."
+   ]
+  ],
+  "Soviet Union": [
+   [
+    "Gavriil Kachalin",
+    "c",
+    "1955 a 1958",
+    "Ouro olímpico em 1956."
+   ],
+   [
+    "Boris Arkadyev",
+    "a",
+    "1952",
+    "Cinco vezes campeão soviético com o CDKA, o time dos tenentes."
+   ],
+   [
+    "Mikhail Yakushin",
+    "m",
+    "",
+    "Multicampeão soviético com o Dínamo de Moscou de Yashin."
+   ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Antonín Rýgr",
+    "c",
+    "1954 a 1957",
+    "Classificou a Tchecoslováquia para a Copa de 1958."
+   ],
+   [
+    "Karel Kolský",
+    "c",
+    "1956 a 1958",
+    "Campeão com o Dukla de Masopust."
+   ],
+   [
+    "Rudolf Vytlačil",
+    "c",
+    "1958",
+    null
    ]
   ],
   "West Germany": [
@@ -1588,6 +1712,66 @@
     "Multicampeão colombiano com o Millonarios."
    ]
   ],
+  "Soviet Union": [
+   [
+    "Gavriil Kachalin",
+    "c",
+    "1955 a 1958, 1960 a 1962",
+    "Primeiro campeão da Europa, em 1960, e ouro olímpico em 1956."
+   ],
+   [
+    "Mikhail Yakushin",
+    "c",
+    "1959",
+    "Multicampeão soviético com o Dínamo de Moscou de Yashin."
+   ],
+   [
+    "Boris Arkadyev",
+    "a",
+    "1952",
+    "Cinco vezes campeão soviético com o CDKA, o time dos tenentes."
+   ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Rudolf Vytlačil",
+    "c",
+    "1958 a 1962",
+    "Terceiro lugar na Eurocopa de 1960."
+   ],
+   [
+    "Karel Kolský",
+    "a",
+    "1956 a 1958",
+    "Campeão com o Dukla de Masopust."
+   ],
+   [
+    "Antonín Rýgr",
+    "a",
+    "1954 a 1957",
+    "Classificou a Tchecoslováquia para a Copa de 1958."
+   ]
+  ],
+  "Bulgaria": [
+   [
+    "Krum Milev",
+    "c",
+    "1954 a 1960",
+    "Nove vezes campeão búlgaro com o CSKA, em seguida."
+   ],
+   [
+    "Georgi Pachedzhiev",
+    "c",
+    "1955 a 1962",
+    "Tirou a França da Copa de 1962."
+   ],
+   [
+    "Stoyan Ormandzhiev",
+    "a",
+    "1950 a 1953",
+    "Bronze olímpico em 1956."
+   ]
+  ],
   "West Germany": [
    [
     "Sepp Herberger",
@@ -1844,6 +2028,46 @@
     "Goleador dos Cinco Violinos do Sporting."
    ]
   ],
+  "Soviet Union": [
+   [
+    "Konstantin Beskov",
+    "c",
+    "1963 a 1964",
+    "Vice da Eurocopa de 1964."
+   ],
+   [
+    "Nikolai Morozov",
+    "c",
+    "1964 a 1966",
+    "Classificou a União Soviética para 1966."
+   ],
+   [
+    "Gavriil Kachalin",
+    "a",
+    "1955 a 1958, 1960 a 1962",
+    "Primeiro campeão da Europa, em 1960, e ouro olímpico em 1956."
+   ]
+  ],
+  "Bulgaria": [
+   [
+    "Stoyan Ormandzhiev",
+    "c",
+    "1950 a 1953, 1963",
+    "Bronze olímpico em 1956."
+   ],
+   [
+    "Béla Volentik",
+    "c",
+    "1963 a 1965",
+    null
+   ],
+   [
+    "Rudolf Vytlačil",
+    "c",
+    "1965 a 1966",
+    "Tchecoslovaco, vice do mundo em 1962."
+   ]
+  ],
   "West Germany": [
    [
     "Sepp Herberger",
@@ -2046,6 +2270,34 @@
     "c",
     "1973 a 1974",
     "Fez do pequeno St Johnstone um time de Europa."
+   ]
+  ],
+  "Bulgaria": [
+   [
+    "Vasil Spasov",
+    "c",
+    "1970 a 1972",
+    "Campeão búlgaro com o Levski."
+   ],
+   [
+    "Hristo Mladenov",
+    "c",
+    "1972 a 1974",
+    "Classificou a Bulgária para a Copa de 1974."
+   ],
+   [
+    "Stefan Bozhkov",
+    "a",
+    "1967 a 1970",
+    "Prata olímpica em 1968."
+   ]
+  ],
+  "Australia": [
+   [
+    "Rale Rasic",
+    "c",
+    "1970 a 1974",
+    "Iugoslavo de nascimento. Levou a Austrália à sua primeira Copa."
    ]
   ],
   "West Germany": [
@@ -2302,6 +2554,42 @@
     "m",
     "",
     "Campeão da Europa com o Feyenoord em 1970."
+   ]
+  ],
+  "Iran": [
+   [
+    "Heshmat Mohajerani",
+    "c",
+    "1976 a 1978",
+    "Campeão da Ásia com o Irã em 1976."
+   ],
+   [
+    "Frank O'Farrell",
+    "c",
+    "1974 a 1975",
+    "Irlandês, ex-técnico do Manchester United."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Abdelmajid Chetali",
+    "c",
+    "1975 a 1978",
+    "Ex-capitão da seleção. Levou a Tunísia à sua primeira Copa."
+   ]
+  ],
+  "Peru": [
+   [
+    "Marcos Calderón",
+    "c",
+    "1975 a 1978",
+    "Campeão da Copa América de 1975."
+   ],
+   [
+    "Juan José Tan",
+    "c",
+    "1977",
+    null
    ]
   ],
   "West Germany": [
@@ -2598,6 +2886,86 @@
     "c",
     "1982",
     "Francês, terceiro na Copa de 1958 e campeão com o Nantes."
+   ]
+  ],
+  "Soviet Union": [
+   [
+    "Konstantin Beskov",
+    "c",
+    "1963 a 1964, 1979 a 1982",
+    "Campeão soviético com o Spartak em 1979. Vice da Euro de 1964."
+   ],
+   [
+    "Nikita Simonyan",
+    "c",
+    "1977 a 1979",
+    "Campeão soviético com o Spartak e com o Ararat."
+   ],
+   [
+    "Valeriy Lobanovskyi",
+    "c",
+    "1975 a 1976, 1982",
+    "Campeão da Recopa e da Supercopa com o Dínamo de Kiev em 1975."
+   ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Jozef Vengloš",
+    "c",
+    "1978 a 1982",
+    "Doutor. Terceiro lugar na Eurocopa de 1980."
+   ],
+   [
+    "Václav Ježek",
+    "a",
+    "1972 a 1978",
+    "Campeão da Europa em 1976, com a cavadinha de Panenka."
+   ]
+  ],
+  "Peru": [
+   [
+    "Tim",
+    "c",
+    "1980 a 1982",
+    "Brasileiro. Tirou o Uruguai da Copa. Joga futebol de botão para explicar tática."
+   ],
+   [
+    "José Chiarella",
+    "c",
+    "1979",
+    "Formador de jogadores no futebol peruano."
+   ],
+   [
+    "Marcos Calderón",
+    "a",
+    "1975 a 1978",
+    "Campeão da Copa América de 1975."
+   ]
+  ],
+  "Algeria": [
+   [
+    "Rachid Mekhloufi",
+    "c",
+    "1979, 1982",
+    "Largou a França em 1958 para jogar pela Argélia livre."
+   ],
+   [
+    "Mahieddine Khalef",
+    "c",
+    "1979 a 1982",
+    "Multicampeão argelino com o JS Kabylie. Vice africano em 1980."
+   ],
+   [
+    "Evgeni Rogov",
+    "c",
+    "1981",
+    "Soviético que ajudou a classificar a Argélia."
+   ],
+   [
+    "Rabah Saâdane",
+    "c",
+    "1981 a 1982",
+    "Auxiliar na campanha de 1982 e formador de jovens."
    ]
   ],
   "West Germany": [
@@ -2954,6 +3322,66 @@
     "m",
     "",
     "Uruguaio, campeão da Libertadores e do mundo com o Olimpia em 1979."
+   ]
+  ],
+  "Soviet Union": [
+   [
+    "Valeriy Lobanovskyi",
+    "c",
+    "1975 a 1976, 1982 a 1983, 1986",
+    "Campeão da Recopa e da Supercopa com o Dínamo de Kiev em 1975."
+   ],
+   [
+    "Eduard Malofeev",
+    "c",
+    "1984 a 1986",
+    "Campeão soviético com o Dínamo de Minsk em 1982."
+   ],
+   [
+    "Konstantin Beskov",
+    "a",
+    "1963 a 1964, 1979 a 1982",
+    "Campeão soviético com o Spartak em 1979. Vice da Euro de 1964."
+   ]
+  ],
+  "Bulgaria": [
+   [
+    "Ivan Vutsov",
+    "c",
+    "1982 a 1986",
+    "Zagueiro da Copa de 1966. Classificou a Bulgária para 1986."
+   ],
+   [
+    "Hristo Mladenov",
+    "a",
+    "1972 a 1974",
+    "Classificou a Bulgária para a Copa de 1974."
+   ],
+   [
+    "Vasil Spasov",
+    "a",
+    "1970 a 1972",
+    "Campeão búlgaro com o Levski."
+   ]
+  ],
+  "Algeria": [
+   [
+    "Rabah Saâdane",
+    "c",
+    "1981 a 1982, 1984 a 1986",
+    "Levou a Argélia à Copa de 1986."
+   ],
+   [
+    "Rachid Mekhloufi",
+    "a",
+    "1979, 1982",
+    "Largou a França em 1958 para jogar pela Argélia livre."
+   ],
+   [
+    "Mahieddine Khalef",
+    "a",
+    "1979 a 1982",
+    "Multicampeão argelino com o JS Kabylie. Vice africano em 1980."
    ]
   ],
   "West Germany": [
@@ -3318,6 +3746,86 @@
     "Campeão do mundo em 1986, com Maradona."
    ]
   ],
+  "Soviet Union": [
+   [
+    "Valeriy Lobanovskyi",
+    "c",
+    "1975 a 1976, 1982 a 1983, 1986 a 1990",
+    "Vice da Eurocopa de 1988 e bicampeão da Recopa com o Dínamo de Kiev."
+   ],
+   [
+    "Eduard Malofeev",
+    "a",
+    "1984 a 1986",
+    "Campeão soviético com o Dínamo de Minsk em 1982."
+   ],
+   [
+    "Konstantin Beskov",
+    "a",
+    "1963 a 1964, 1979 a 1982",
+    "Campeão soviético com o Spartak em 1979. Vice da Euro de 1964."
+   ]
+  ],
+  "Czechoslovakia": [
+   [
+    "Jozef Vengloš",
+    "c",
+    "1978 a 1982, 1988 a 1990",
+    "Doutor. Terceiro lugar na Eurocopa de 1980."
+   ],
+   [
+    "Josef Masopust",
+    "c",
+    "1984 a 1987",
+    "Bola de Ouro em 1962 e vice do mundo."
+   ],
+   [
+    "František Havránek",
+    "a",
+    "1982 a 1984",
+    "Ouro olímpico em Moscou, em 1980."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Gustavo De Simone",
+    "c",
+    "1987 a 1989",
+    "Uruguaio que comandou o começo da campanha."
+   ],
+   [
+    "Marvin Rodríguez",
+    "c",
+    "1989 a 1990",
+    "Classificou a Costa Rica para a sua primeira Copa."
+   ],
+   [
+    "Bora Milutinović",
+    "c",
+    "1990",
+    "Iugoslavo. Levou o México às quartas em 1986."
+   ]
+  ],
+  "Egypt": [
+   [
+    "Mike Smith",
+    "c",
+    "1985 a 1988",
+    "Galês, campeão africano com o Egito em 1986."
+   ],
+   [
+    "Mahmoud El-Gohary",
+    "c",
+    "1988 a 1990",
+    "Levou o Egito à Copa depois de 56 anos."
+   ],
+   [
+    "Karl-Heinz Heddergott",
+    "a",
+    "1982 a 1984",
+    "Alemão, professor de treinadores."
+   ]
+  ],
   "West Germany": [
    [
     "Franz Beckenbauer",
@@ -3417,7 +3925,7 @@
     "Leo Beenhakker",
     "a",
     "1985 a 1986, 1990",
-    "Tricampeão espanhol com o Real Madrid."
+    "Holandês, tricampeão espanhol com o Real Madrid."
    ]
   ],
   "Belgium": [
@@ -3551,7 +4059,7 @@
     "Bora Milutinović",
     "c",
     "1991 a 1994",
-    "Iugoslavo, campeão mexicano com o Pumas."
+    "Iugoslavo. Levou o México às quartas em 1986."
    ],
    [
     "Lothar Osiander",
@@ -3658,6 +4166,126 @@
     "a",
     "1984",
     "Caimán. Goleiro de 1962 e vice da Copa América de 1975."
+   ]
+  ],
+  "Russia": [
+   [
+    "Pavel Sadyrin",
+    "c",
+    "1992 a 1994",
+    "Campeão soviético com o Zenit e com o CSKA."
+   ],
+   [
+    "Oleg Romantsev",
+    "c",
+    "1994",
+    "Bicampeão russo com o Spartak."
+   ],
+   [
+    "Valeriy Lobanovskyi",
+    "m",
+    "",
+    "Vice da Eurocopa de 1988 com a União Soviética."
+   ]
+  ],
+  "Bulgaria": [
+   [
+    "Ivan Vutsov",
+    "c",
+    "1982 a 1986, 1989 a 1991",
+    "Zagueiro da Copa de 1966. Classificou a Bulgária para 1986."
+   ],
+   [
+    "Dimitar Penev",
+    "c",
+    "1991 a 1994",
+    "Campeão búlgaro com o CSKA de Stoichkov."
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Candinho",
+    "c",
+    "1993",
+    "Brasileiro. Conduziu os sauditas nas Eliminatórias."
+   ],
+   [
+    "Leo Beenhakker",
+    "c",
+    "1994",
+    "Holandês, tricampeão espanhol com o Real Madrid."
+   ],
+   [
+    "Mohammed Al-Kharashy",
+    "c",
+    "1993 a 1994",
+    "O saudita chamado sempre que o cargo fica vago."
+   ],
+   [
+    "Jorge Solari",
+    "c",
+    "1994",
+    "Argentino, jogou a Copa de 1966."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Clemens Westerhof",
+    "c",
+    "1989 a 1994",
+    "Holandês. Transformou a Nigéria em potência."
+   ],
+   [
+    "Paul Hamilton",
+    "a",
+    "1989",
+    "Ex-atacante da seleção nigeriana."
+   ],
+   [
+    "Festus Onigbinde",
+    "a",
+    "1981 a 1984",
+    "Vice africano em 1984."
+   ]
+  ],
+  "Norway": [
+   [
+    "Egil Olsen",
+    "c",
+    "1990 a 1994",
+    "Drillo. Pôs a Noruega em segundo no ranking da Fifa."
+   ],
+   [
+    "Ingvar Stadheim",
+    "a",
+    "1988 a 1990",
+    "Treinador de clubes pequenos do litoral."
+   ],
+   [
+    "Tord Grip",
+    "m",
+    "1987 a 1988",
+    "Sueco. Dirigiu a Noruega no fim dos anos 80."
+   ]
+  ],
+  "Greece": [
+   [
+    "Alketas Panagoulias",
+    "c",
+    "1973 a 1981, 1992 a 1994",
+    "Levou a Grécia à sua primeira Copa."
+   ],
+   [
+    "Antonis Georgiadis",
+    "c",
+    "1989 a 1992",
+    "Formador de várias gerações no futebol grego."
+   ],
+   [
+    "Dušan Bajević",
+    "m",
+    "",
+    "Bósnio, tricampeão grego com o AEK."
    ]
   ]
  },
@@ -4085,7 +4713,7 @@
     "Tomislav Ivić",
     "a",
     "1994",
-    "Campeão em seis países. Ganhou o Mundial com o Porto em 1987."
+    "Croata, campeão em vários países. Ganhou o Mundial com o Porto em 1987."
    ]
   ],
   "Denmark": [
@@ -4147,6 +4775,152 @@
     "",
     "Uruguaio, bicampeão da Libertadores com o Olimpia."
    ]
+  ],
+  "Bulgaria": [
+   [
+    "Dimitar Penev",
+    "c",
+    "1991 a 1996",
+    "Quarto lugar na Copa de 1994, depois de eliminar a Alemanha."
+   ],
+   [
+    "Hristo Bonev",
+    "c",
+    "1996 a 1998",
+    "Maior craque búlgaro antes de Stoichkov."
+   ],
+   [
+    "Ivan Vutsov",
+    "a",
+    "1982 a 1986, 1989 a 1991",
+    "Zagueiro da Copa de 1966. Classificou a Bulgária para 1986."
+   ]
+  ],
+  "Iran": [
+   [
+    "Mayeli Kohan",
+    "c",
+    "1995 a 1997",
+    "Terceiro lugar na Copa da Ásia de 1996."
+   ],
+   [
+    "Valdeir Vieira",
+    "c",
+    "1997",
+    "Brasileiro que estava no banco no milagre de Melbourne."
+   ],
+   [
+    "Tomislav Ivić",
+    "c",
+    "1998",
+    "Croata, campeão em vários países. Ganhou o Mundial com o Porto em 1987."
+   ],
+   [
+    "Jalal Talebi",
+    "c",
+    "1998",
+    "Ex-jogador da seleção, vive nos Estados Unidos."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Henryk Kasperczak",
+    "c",
+    "1994 a 1998",
+    "Polonês, vice africano com a Tunísia em 1996."
+   ],
+   [
+    "Francesco Scoglio",
+    "c",
+    "1998",
+    null
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Carlos Alberto Parreira",
+    "c",
+    "1988 a 1989, 1998",
+    "Campeão do mundo em 1994, depois de 24 anos de espera."
+   ],
+   [
+    "Mohammed Al-Kharashy",
+    "c",
+    "1993 a 1995",
+    "O saudita chamado sempre que o cargo fica vago."
+   ],
+   [
+    "Nelo Vingada",
+    "c",
+    "1996 a 1997",
+    "Português, campeão da Ásia com os sauditas em 1996."
+   ],
+   [
+    "Otto Pfister",
+    "c",
+    "1997",
+    "Alemão, campeão mundial sub-17 com Gana em 1991."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Jo Bonfrère",
+    "c",
+    "1995 a 1996",
+    "Holandês, ouro olímpico com a Nigéria em 1996."
+   ],
+   [
+    "Philippe Troussier",
+    "c",
+    "1997",
+    "Francês. O Feiticeiro Branco do futebol africano."
+   ],
+   [
+    "Bora Milutinović",
+    "c",
+    "1997 a 1998",
+    "Levou três seleções diferentes às oitavas em três Copas seguidas."
+   ]
+  ],
+  "Norway": [
+   [
+    "Egil Olsen",
+    "c",
+    "1990 a 1998",
+    "Drillo. Ganhou do Brasil por 4 a 2 em 1997."
+   ],
+   [
+    "Ingvar Stadheim",
+    "a",
+    "1988 a 1990",
+    "Treinador de clubes pequenos do litoral."
+   ],
+   [
+    "Nils Johan Semb",
+    "m",
+    "",
+    "Comanda a sub-21 da Noruega."
+   ]
+  ],
+  "South Africa": [
+   [
+    "Clive Barker",
+    "c",
+    "1994 a 1997",
+    "Campeão africano com a África do Sul em 1996."
+   ],
+   [
+    "Jomo Sono",
+    "c",
+    "1998",
+    "Craque, dono e técnico do Jomo Cosmos."
+   ],
+   [
+    "Philippe Troussier",
+    "c",
+    "1998",
+    "Francês. O Feiticeiro Branco do futebol africano."
+   ]
   ]
  },
  "2002": {
@@ -4201,7 +4975,7 @@
     "Javier Clemente",
     "a",
     "1992 a 1998",
-    "Bicampeão espanhol com o Athletic Bilbao."
+    "Espanhol, bicampeão espanhol com o Athletic Bilbao."
    ],
    [
     "Vicente Miera",
@@ -4549,6 +5323,184 @@
     "2002",
     "Italiano. Levou a Itália às quartas em 1998. Pai do Paolo."
    ]
+  ],
+  "Russia": [
+   [
+    "Oleg Romantsev",
+    "c",
+    "1994 a 1996, 1999 a 2002",
+    "Oito vezes campeão russo com o Spartak."
+   ],
+   [
+    "Boris Ignatyev",
+    "a",
+    "1996 a 1998",
+    "Campeão europeu sub-18 com a União Soviética."
+   ],
+   [
+    "Anatoliy Byshovets",
+    "a",
+    "1998",
+    "Soviético, ouro olímpico em 1988."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Francesco Scoglio",
+    "c",
+    "1998 a 2001",
+    "Italiano, o Professor. Fez carreira no Genoa."
+   ],
+   [
+    "Eckhard Krautzun",
+    "c",
+    "2001",
+    "Alemão que já trabalhou em quatro continentes."
+   ],
+   [
+    "Henri Michel",
+    "c",
+    "2001 a 2002",
+    "Francês, ouro olímpico em 1984. Três Copas como técnico."
+   ],
+   [
+    "Ammar Souayah",
+    "c",
+    "2002",
+    "Ex-jogador e técnico do Sfaxien."
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Milan Máčala",
+    "c",
+    "1999 a 2000",
+    "Tcheco. Rodou o Golfo inteiro."
+   ],
+   [
+    "Nasser Al-Johar",
+    "c",
+    "2000 a 2002",
+    "Vice da Copa da Ásia de 2000."
+   ],
+   [
+    "Slobodan Santrač",
+    "c",
+    "2001",
+    "Sérvio. Levou a Iugoslávia às oitavas em 1998."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Marvin Rodríguez",
+    "c",
+    "1989 a 1990, 1999 a 2000",
+    "Classificou a Costa Rica para a sua primeira Copa."
+   ],
+   [
+    "Francisco Maturana",
+    "c",
+    "1998 a 1999",
+    "Colombiano, campeão da Copa América de 2001."
+   ],
+   [
+    "Gílson Nunes",
+    "c",
+    "2000",
+    "Brasileiro, ex-ponta do Fluminense."
+   ],
+   [
+    "Alexandre Guimarães",
+    "c",
+    "2001 a 2002",
+    "Brasileiro de nascimento. Jogou a Copa de 1990 pela Costa Rica."
+   ],
+   [
+    "Steve Sampson",
+    "c",
+    "2002",
+    "Levou os Estados Unidos à semifinal da Copa América de 1995."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Jo Bonfrère",
+    "c",
+    "1995 a 1996, 1999 a 2001",
+    "Holandês, ouro olímpico com a Nigéria em 1996."
+   ],
+   [
+    "Shuaibu Amodu",
+    "c",
+    "1996 a 1997, 2001 a 2002",
+    "Classificou a Nigéria para a Copa de 2002."
+   ],
+   [
+    "Festus Onigbinde",
+    "c",
+    "1981 a 1984, 2002",
+    "Vice africano em 1984."
+   ]
+  ],
+  "Ecuador": [
+   [
+    "Hernán Darío Gómez",
+    "c",
+    "1999 a 2002",
+    "Bolillo. Colombiano, levou a Colômbia à Copa de 1998."
+   ],
+   [
+    "Carlos Sevilla",
+    "c",
+    "1999",
+    null
+   ],
+   [
+    "Francisco Maturana",
+    "a",
+    "1995 a 1997",
+    "Colombiano, campeão da Copa América de 2001."
+   ]
+  ],
+  "South Africa": [
+   [
+    "Jomo Sono",
+    "c",
+    "1998, 2002",
+    "Craque, dono e técnico do Jomo Cosmos. Vice africano em 1998."
+   ],
+   [
+    "Trott Moloto",
+    "c",
+    "1998 a 2000",
+    "Terceiro lugar na Copa Africana de 2000."
+   ],
+   [
+    "Carlos Queiroz",
+    "c",
+    "2000 a 2002",
+    "Bicampeão mundial sub-20 com Portugal."
+   ]
+  ],
+  "Senegal": [
+   [
+    "Peter Schnittger",
+    "c",
+    "1995 a 2000",
+    "Alemão que dedicou a carreira à África."
+   ],
+   [
+    "Bruno Metsu",
+    "c",
+    "2000 a 2002",
+    "Francês. Levou Senegal à sua primeira Copa."
+   ],
+   [
+    "Claude Le Roy",
+    "a",
+    "1989 a 1992",
+    "Francês, campeão africano com Camarões em 1988."
+   ]
   ]
  },
  "2006": {
@@ -4729,7 +5681,7 @@
     "Roger Lemerre",
     "a",
     "1998 a 2002",
-    "Campeão da Europa em 2000 e da Copa das Confederações em 2001."
+    "Francês, campeão da Europa em 2000 e da África em 2004."
    ]
   ],
   "Sweden": [
@@ -4783,7 +5735,7 @@
     "Steve Sampson",
     "a",
     "1995 a 1998",
-    "Levou os Estados Unidos à semifinal da Copa América de 1995."
+    "Americano. Dirigiu os Estados Unidos na Copa de 1998."
    ],
    [
     "Bora Milutinović",
@@ -4910,6 +5862,168 @@
     "a",
     "1999 a 2001",
     "Uruguaio. Levou o Paraguai à Copa de 2002."
+   ]
+  ],
+  "Australia": [
+   [
+    "Frank Farina",
+    "c",
+    "1999 a 2005",
+    "Ganhou do Brasil e terminou em terceiro na Copa das Confederações de 2001."
+   ],
+   [
+    "Guus Hiddink",
+    "c",
+    "2005 a 2006",
+    "Holandês, quarto lugar em duas Copas. Campeão da Europa com o PSV."
+   ],
+   [
+    "Graham Arnold",
+    "c",
+    "",
+    null
+   ]
+  ],
+  "Iran": [
+   [
+    "Branko Ivanković",
+    "c",
+    "2002 a 2006",
+    "Croata, terceiro na Copa da Ásia de 2004."
+   ],
+   [
+    "Amir Ghalenoei",
+    "c",
+    "",
+    null
+   ],
+   [
+    "Miroslav Blažević",
+    "a",
+    "2001",
+    "O técnico dos técnicos. Terceiro lugar na Copa de 1998."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Roger Lemerre",
+    "c",
+    "2002 a 2006",
+    "Francês, campeão da Europa em 2000 e da África em 2004."
+   ],
+   [
+    "Henri Michel",
+    "a",
+    "2001 a 2002",
+    "Francês. Já levou três seleções à Copa."
+   ],
+   [
+    "Ammar Souayah",
+    "a",
+    "2002",
+    "Ex-jogador e técnico do Sfaxien."
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Gerard van der Lem",
+    "c",
+    "2002 a 2004",
+    "Holandês, ex-auxiliar de Van Gaal no Ajax e no Barcelona."
+   ],
+   [
+    "Gabriel Calderón",
+    "c",
+    "2004 a 2005",
+    "Argentino. Classificou os sauditas sem perder."
+   ],
+   [
+    "Marcos Paquetá",
+    "c",
+    "2006",
+    "Brasileiro, campeão mundial sub-17 e sub-20 no mesmo ano, em 2003."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Alexandre Guimarães",
+    "c",
+    "2001 a 2002, 2005 a 2006",
+    "Brasileiro de nascimento. Levou a Costa Rica à Copa de 2002."
+   ],
+   [
+    "Steve Sampson",
+    "c",
+    "2002 a 2004",
+    "Americano. Dirigiu os Estados Unidos na Copa de 1998."
+   ],
+   [
+    "Jorge Luis Pinto",
+    "c",
+    "2004 a 2005",
+    "Colombiano, bicampeão costarriquenho com a Alajuelense."
+   ]
+  ],
+  "Ecuador": [
+   [
+    "Hernán Darío Gómez",
+    "c",
+    "1999 a 2004",
+    "Bolillo. Levou o Equador à sua primeira Copa."
+   ],
+   [
+    "Luis Fernando Suárez",
+    "c",
+    "2004 a 2006",
+    "Colombiano, campeão com o Atlético Nacional em 1999."
+   ],
+   [
+    "Francisco Maturana",
+    "a",
+    "1995 a 1997",
+    "Colombiano, campeão da Copa América de 2001."
+   ]
+  ],
+  "Ghana": [
+   [
+    "Ratomir Dujković",
+    "c",
+    "2004 a 2006",
+    "Sérvio. Levou Gana à sua primeira Copa."
+   ]
+  ],
+  "Ivory Coast": [
+   [
+    "Henri Michel",
+    "c",
+    "2004 a 2006",
+    "Francês. Já levou três seleções à Copa."
+   ],
+   [
+    "Robert Nouzaret",
+    "c",
+    "2002 a 2004",
+    "Francês, treinou o Saint-Étienne."
+   ]
+  ],
+  "Serbia and Montenegro": [
+   [
+    "Dejan Savićević",
+    "c",
+    "2001 a 2003",
+    "O Gênio. Dois títulos europeus, pelo Estrela Vermelha e pelo Milan."
+   ],
+   [
+    "Ilija Petković",
+    "c",
+    "2003 a 2006",
+    "Passou pelas Eliminatórias sofrendo só um gol."
+   ],
+   [
+    "Vujadin Boškov",
+    "a",
+    "1999 a 2000",
+    "Campeão espanhol com o Real Madrid e italiano com a Sampdoria."
    ]
   ]
  },
@@ -5171,7 +6285,7 @@
     "Steve Sampson",
     "a",
     "1995 a 1998",
-    "Levou os Estados Unidos à semifinal da Copa América de 1995."
+    "Americano. Dirigiu os Estados Unidos na Copa de 1998."
    ]
   ],
   "South Korea": [
@@ -5185,7 +6299,7 @@
     "Pim Verbeek",
     "c",
     "2006 a 2007",
-    "Holandês, foi auxiliar de Hiddink na Copa de 2002."
+    "Holandês. Classificou a Austrália com folga."
    ],
    [
     "Dick Advocaat",
@@ -5293,6 +6407,154 @@
     "2002",
     "Italiano. Levou a Itália às quartas em 1998. Pai do Paolo."
    ]
+  ],
+  "Australia": [
+   [
+    "Graham Arnold",
+    "c",
+    "2006 a 2007",
+    null
+   ],
+   [
+    "Pim Verbeek",
+    "c",
+    "2007 a 2010",
+    "Holandês. Classificou a Austrália com folga."
+   ],
+   [
+    "Holger Osieck",
+    "c",
+    "2010",
+    "Alemão, campeão da Ásia com o Urawa Reds. Auxiliar de Beckenbauer em 1990."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Shuaibu Amodu",
+    "c",
+    "1996 a 1997, 2001 a 2002, 2008 a 2010",
+    "Classificou a Nigéria para duas Copas."
+   ],
+   [
+    "Berti Vogts",
+    "c",
+    "2007 a 2008",
+    "Alemão, campeão da Europa com a Alemanha em 1996."
+   ],
+   [
+    "Augustine Eguavoen",
+    "c",
+    "2005 a 2007",
+    "Campeão africano como jogador em 1994."
+   ],
+   [
+    "Lars Lagerbäck",
+    "c",
+    "2010",
+    "Sueco. Levou a Suécia a cinco torneios seguidos."
+   ]
+  ],
+  "Algeria": [
+   [
+    "Rabah Saâdane",
+    "c",
+    "1981 a 1982, 1984 a 1986, 2007 a 2010",
+    "Classificou a Argélia depois de 24 anos, naquele jogo contra o Egito."
+   ],
+   [
+    "Jean-Michel Cavalli",
+    "c",
+    "2006 a 2007",
+    "Francês que rodou os clubes do sul da França."
+   ]
+  ],
+  "Ghana": [
+   [
+    "Claude Le Roy",
+    "c",
+    "2006 a 2008",
+    "Francês, campeão africano com Camarões em 1988."
+   ],
+   [
+    "Milovan Rajevac",
+    "c",
+    "2008 a 2010",
+    "Sérvio. Classificou Gana para 2010."
+   ],
+   [
+    "Ratomir Dujković",
+    "a",
+    "2004 a 2006",
+    "Sérvio. Levou Gana à sua primeira Copa."
+   ]
+  ],
+  "South Africa": [
+   [
+    "Carlos Alberto Parreira",
+    "c",
+    "2007 a 2008, 2009 a 2010",
+    "Tetracampeão do mundo em 1994. Ganhou a Copa América de 2004 e a das Confederações de 2005."
+   ],
+   [
+    "Joel Santana",
+    "c",
+    "2008 a 2009",
+    "Brasileiro, campeão carioca pelos quatro grandes do Rio."
+   ],
+   [
+    "Carlos Queiroz",
+    "a",
+    "2000 a 2002",
+    "Bicampeão mundial sub-20 com Portugal."
+   ]
+  ],
+  "Ivory Coast": [
+   [
+    "Uli Stielike",
+    "c",
+    "2007 a 2008",
+    "Vice do mundo em 1982 como jogador e ídolo do Real Madrid."
+   ],
+   [
+    "Vahid Halilhodžić",
+    "c",
+    "2008 a 2010",
+    "Bósnio. Levou o Lille da segunda divisão à Champions."
+   ],
+   [
+    "Sven-Göran Eriksson",
+    "c",
+    "2010",
+    "Sueco. Levou a Inglaterra às quartas em duas Copas."
+   ]
+  ],
+  "Greece": [
+   [
+    "Otto Rehhagel",
+    "c",
+    "2001 a 2010",
+    "Alemão, campeão da Europa com a Grécia em 2004."
+   ]
+  ],
+  "Serbia": [
+   [
+    "Javier Clemente",
+    "c",
+    "2006 a 2007",
+    "Espanhol, bicampeão espanhol com o Athletic Bilbao."
+   ],
+   [
+    "Miroslav Đukić",
+    "c",
+    "2007 a 2008",
+    null
+   ],
+   [
+    "Radomir Antić",
+    "c",
+    "2008 a 2010",
+    "Campeonato e copa com o Atlético de Madrid em 1996."
+   ]
   ]
  },
  "2014": {
@@ -5361,7 +6623,7 @@
     "Guus Hiddink",
     "c",
     "1995 a 1998",
-    "Quarto lugar em duas Copas seguidas, com a Holanda e com a Coreia do Sul."
+    "Semifinalista da Eurocopa de 2008 com a Rússia."
    ],
    [
     "Louis van Gaal",
@@ -5481,7 +6743,7 @@
     "Fabio Capello",
     "c",
     "2008 a 2012",
-    "Italiano, campeão na Itália e na Espanha, com quatro gigantes."
+    "Italiano, multicampeão com o Milan, a Roma e o Real Madrid."
    ],
    [
     "Roy Hodgson",
@@ -5561,7 +6823,7 @@
     "Bob Bradley",
     "c",
     "2007 a 2011",
-    "Vice da Copa das Confederações de 2009, depois de vencer a Espanha."
+    "Americano. Ganhou o grupo da Inglaterra na Copa de 2010."
    ],
    [
     "Jürgen Klinsmann",
@@ -5607,7 +6869,7 @@
     "Carlos Queiroz",
     "a",
     "2008 a 2010",
-    "Bicampeão mundial sub-20 com Portugal."
+    "Português, bicampeão mundial sub-20. Levou Portugal à Copa de 2010."
    ],
    [
     "Luiz Felipe Scolari",
@@ -5621,7 +6883,7 @@
     "Javier Clemente",
     "c",
     "2010 a 2011",
-    "Bicampeão espanhol com o Athletic Bilbao."
+    "Espanhol, bicampeão espanhol com o Athletic Bilbao."
    ],
    [
     "Volker Finke",
@@ -5694,6 +6956,200 @@
     "a",
     "2006 a 2008",
     "Estudioso. Campeão na Colômbia, no Peru e na Costa Rica."
+   ]
+  ],
+  "Russia": [
+   [
+    "Dick Advocaat",
+    "c",
+    "2010 a 2012",
+    "Campeão da Copa da UEFA com o Zenit em 2008."
+   ],
+   [
+    "Fabio Capello",
+    "c",
+    "2012 a 2014",
+    "Italiano, multicampeão com o Milan, a Roma e o Real Madrid."
+   ],
+   [
+    "Guus Hiddink",
+    "a",
+    "2006 a 2010",
+    "Semifinalista da Eurocopa de 2008 com a Rússia."
+   ]
+  ],
+  "Australia": [
+   [
+    "Holger Osieck",
+    "c",
+    "2010 a 2013",
+    "Alemão, campeão da Ásia com o Urawa Reds. Auxiliar de Beckenbauer em 1990."
+   ],
+   [
+    "Ange Postecoglou",
+    "c",
+    "2013 a 2014",
+    "Bicampeão australiano com o Brisbane Roar."
+   ],
+   [
+    "Pim Verbeek",
+    "a",
+    "2007 a 2010",
+    "Holandês. Classificou a Austrália com folga."
+   ]
+  ],
+  "Iran": [
+   [
+    "Afshin Ghotbi",
+    "c",
+    "2009 a 2011",
+    "Campeão iraniano com o Persepolis em 2008."
+   ],
+   [
+    "Carlos Queiroz",
+    "c",
+    "2011 a 2014",
+    "Português, bicampeão mundial sub-20. Levou Portugal à Copa de 2010."
+   ],
+   [
+    "Ali Daei",
+    "a",
+    "2008 a 2009",
+    "Mais de cem gols pela seleção."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Jorge Luis Pinto",
+    "c",
+    "2004 a 2005, 2011 a 2014",
+    "Estudioso. Campeão na Colômbia, no Peru e na Costa Rica."
+   ],
+   [
+    "Ricardo La Volpe",
+    "c",
+    "2010 a 2011",
+    "Argentino. Dirigiu o México na Copa de 2006."
+   ],
+   [
+    "Alexandre Guimarães",
+    "a",
+    "2001 a 2002, 2005 a 2006",
+    "Brasileiro de nascimento. Levou a Costa Rica à Copa de 2002."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Samson Siasia",
+    "c",
+    "2010 a 2011",
+    "Prata olímpica em 2008 como técnico."
+   ],
+   [
+    "Stephen Keshi",
+    "c",
+    "2011 a 2014",
+    "Campeão africano como jogador e como técnico."
+   ],
+   [
+    "Shuaibu Amodu",
+    "a",
+    "1996 a 1997, 2001 a 2002, 2008 a 2010",
+    "Classificou a Nigéria para duas Copas."
+   ]
+  ],
+  "Algeria": [
+   [
+    "Abdelhak Benchikha",
+    "c",
+    "2010 a 2011",
+    null
+   ],
+   [
+    "Vahid Halilhodžić",
+    "c",
+    "2011 a 2014",
+    "Bósnio. Levou o Lille da segunda divisão à Champions."
+   ],
+   [
+    "Rabah Saâdane",
+    "a",
+    "1981 a 1982, 1984 a 1986, 2007 a 2010",
+    "Classificou a Argélia depois de 24 anos, naquele jogo contra o Egito."
+   ]
+  ],
+  "Ecuador": [
+   [
+    "Reinaldo Rueda",
+    "c",
+    "2010 a 2014",
+    "Colombiano. Levou Honduras a 2010 e o Equador a 2014."
+   ],
+   [
+    "Sixto Vizuete",
+    "a",
+    "2007 a 2010",
+    "Ouro no Pan de 2007 com os jovens do Equador."
+   ],
+   [
+    "Luis Fernando Suárez",
+    "a",
+    "2004 a 2007",
+    "Colombiano. Levou o Equador às oitavas em 2006."
+   ]
+  ],
+  "Ghana": [
+   [
+    "Goran Stevanović",
+    "c",
+    "2011 a 2012",
+    "Sérvio, quarto na Copa Africana de 2012."
+   ],
+   [
+    "James Kwesi Appiah",
+    "c",
+    "2012 a 2014",
+    "Ex-capitão da seleção de Gana."
+   ],
+   [
+    "Avram Grant",
+    "c",
+    "2014",
+    "Israelense, finalista da Champions com o Chelsea em 2008."
+   ]
+  ],
+  "Ivory Coast": [
+   [
+    "François Zahoui",
+    "c",
+    "2010 a 2012",
+    "Vice africano em 2012 sem sofrer gol nem perder com a bola rolando."
+   ],
+   [
+    "Sabri Lamouchi",
+    "c",
+    "2012 a 2014",
+    "Francês, ex-meia da seleção e do Monaco campeão."
+   ],
+   [
+    "Vahid Halilhodžić",
+    "a",
+    "2008 a 2010",
+    "Bósnio. Levou o Lille da segunda divisão à Champions."
+   ]
+  ],
+  "Greece": [
+   [
+    "Fernando Santos",
+    "c",
+    "2010 a 2014",
+    "Português. Levou a Grécia às quartas da Eurocopa de 2012."
+   ],
+   [
+    "Otto Rehhagel",
+    "a",
+    "2001 a 2010",
+    "Alemão, campeão da Europa com a Grécia em 2004."
    ]
   ]
  },
@@ -5895,7 +7351,7 @@
     "Lars Lagerbäck",
     "a",
     "2000 a 2009",
-    "Passou pelo Grupo da Morte em 2002."
+    "Sueco. Levou a Islândia às quartas da Eurocopa de 2016."
    ]
   ],
   "Switzerland": [
@@ -6069,7 +7525,233 @@
     "Jorge Luis Pinto",
     "a",
     "2006 a 2008",
-    "Estudioso. Campeão na Colômbia, no Peru e na Costa Rica."
+    "Colombiano. Levou a Costa Rica às quartas em 2014."
+   ]
+  ],
+  "Russia": [
+   [
+    "Fabio Capello",
+    "c",
+    "2012 a 2015",
+    "Italiano, multicampeão com o Milan, a Roma e o Real Madrid."
+   ],
+   [
+    "Leonid Slutsky",
+    "c",
+    "2015 a 2016",
+    "Tricampeão russo com o CSKA."
+   ],
+   [
+    "Stanislav Cherchesov",
+    "c",
+    "2016 a 2018",
+    "Campeão e da copa com o Legia Varsóvia em 2016."
+   ]
+  ],
+  "Australia": [
+   [
+    "Graham Arnold",
+    "c",
+    "2006 a 2007, 2018",
+    "Campeão australiano com o Central Coast e com o Sydney."
+   ],
+   [
+    "Ange Postecoglou",
+    "c",
+    "2013 a 2017",
+    "Campeão da Ásia com a Austrália em 2015."
+   ],
+   [
+    "Bert van Marwijk",
+    "c",
+    "2018",
+    "Holandês, vice do mundo em 2010. Classificou os sauditas para 2018."
+   ]
+  ],
+  "Iran": [
+   [
+    "Carlos Queiroz",
+    "c",
+    "2011 a 2018",
+    "Português. Bicampeão mundial sub-20 e técnico do Irã em Copas."
+   ],
+   [
+    "Afshin Ghotbi",
+    "a",
+    "2009 a 2011",
+    "Campeão iraniano com o Persepolis em 2008."
+   ],
+   [
+    "Ali Daei",
+    "a",
+    "2008 a 2009",
+    "Mais de cem gols pela seleção."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Henryk Kasperczak",
+    "c",
+    "1994 a 1998, 2015 a 2017",
+    "Polonês, tricampeão com o Wisła Cracóvia. Vice africano com a Tunísia."
+   ],
+   [
+    "Georges Leekens",
+    "c",
+    "2014 a 2015",
+    "Campeão belga com o Club Brugge em 1990."
+   ],
+   [
+    "Nabil Maâloul",
+    "c",
+    "2017 a 2018",
+    "Campeão da África com o Espérance em 2011."
+   ],
+   [
+    "Alain Giresse",
+    "c",
+    "2018",
+    "Francês, terceiro na Copa Africana de 2012 com o Mali."
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Bert van Marwijk",
+    "c",
+    "2015 a 2017",
+    "Holandês, vice do mundo em 2010. Classificou os sauditas para 2018."
+   ],
+   [
+    "Edgardo Bauza",
+    "c",
+    "2017",
+    "Campeão da Libertadores com a LDU e com o San Lorenzo."
+   ],
+   [
+    "Juan Antonio Pizzi",
+    "c",
+    "2018",
+    "Campeão da Copa América Centenário com o Chile em 2016."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Paulo Wanchope",
+    "c",
+    "2014 a 2015",
+    "Dois gols na Alemanha na abertura da Copa de 2006."
+   ],
+   [
+    "Óscar Ramírez",
+    "c",
+    "2015 a 2018",
+    "Machillo. Cinco títulos com a Alajuelense."
+   ],
+   [
+    "Jorge Luis Pinto",
+    "a",
+    "2004 a 2005, 2011 a 2014",
+    "Colombiano. Levou a Costa Rica às quartas em 2014."
+   ]
+  ],
+  "Nigeria": [
+   [
+    "Sunday Oliseh",
+    "c",
+    "2015 a 2016",
+    "Autor daquele golaço contra a Espanha em 1998."
+   ],
+   [
+    "Gernot Rohr",
+    "c",
+    "2016 a 2018",
+    "Alemão, finalista da Copa da UEFA com o Bordeaux."
+   ],
+   [
+    "Samson Siasia",
+    "a",
+    "2010 a 2011",
+    "Prata olímpica em 2008 como técnico."
+   ]
+  ],
+  "Peru": [
+   [
+    "Ricardo Gareca",
+    "c",
+    "2015 a 2018",
+    "Argentino. Levou o Peru à Copa depois de 36 anos."
+   ],
+   [
+    "Pablo Bengoechea",
+    "a",
+    "2014",
+    "Uruguaio, herói da Copa América de 1995 como jogador."
+   ],
+   [
+    "Sergio Markarián",
+    "a",
+    "2010 a 2013",
+    "Uruguaio. Terceiro na Copa América de 2011 com o Peru."
+   ]
+  ],
+  "Egypt": [
+   [
+    "Héctor Cúper",
+    "c",
+    "2015 a 2018",
+    "Argentino. Levou o Egito à Copa depois de 28 anos."
+   ],
+   [
+    "Shawky Gharieb",
+    "a",
+    "2013 a 2014",
+    "Auxiliar de Shehata nos três títulos africanos."
+   ],
+   [
+    "Bob Bradley",
+    "a",
+    "2011 a 2013",
+    "Americano. Ganhou o grupo da Inglaterra na Copa de 2010."
+   ]
+  ],
+  "Senegal": [
+   [
+    "Alain Giresse",
+    "c",
+    "2013 a 2015",
+    "Francês, terceiro na Copa Africana de 2012 com o Mali."
+   ],
+   [
+    "Aliou Cissé",
+    "c",
+    "2015 a 2018",
+    "Capitão de Senegal na Copa de 2002."
+   ],
+   [
+    "Amara Traoré",
+    "a",
+    "2009 a 2012",
+    "Classificou Senegal para a Copa Africana."
+   ]
+  ],
+  "Serbia": [
+   [
+    "Radovan Ćurčić",
+    "c",
+    "2014 a 2016",
+    "Conhece a casa como poucos."
+   ],
+   [
+    "Slavoljub Muslin",
+    "c",
+    "2016 a 2017",
+    "Levou a Sérvia à Copa de 2018."
+   ],
+   [
+    "Mladen Krstajić",
+    "c",
+    "2017 a 2018",
+    "Zagueiro campeão alemão com o Werder Bremen em 2004."
    ]
   ]
  },
@@ -6472,6 +8154,186 @@
     "a",
     "2000 a 2015",
     "Capitão da Dinamáquina. Tirou a França da Copa de 2002."
+   ]
+  ],
+  "Australia": [
+   [
+    "Graham Arnold",
+    "c",
+    "2006 a 2007, 2018 a 2022",
+    "Campeão australiano com o Central Coast e com o Sydney."
+   ],
+   [
+    "Bert van Marwijk",
+    "a",
+    "2018",
+    "Holandês, vice do mundo em 2010. Classificou os sauditas para 2018."
+   ],
+   [
+    "Ange Postecoglou",
+    "a",
+    "2013 a 2017",
+    "Campeão da Ásia com a Austrália em 2015."
+   ]
+  ],
+  "Iran": [
+   [
+    "Carlos Queiroz",
+    "c",
+    "2011 a 2019, 2022",
+    "Português. Levou o Irã a duas Copas seguidas."
+   ],
+   [
+    "Marc Wilmots",
+    "c",
+    "2019",
+    "Levou a Bélgica às quartas da Copa de 2014."
+   ],
+   [
+    "Dragan Skočić",
+    "c",
+    "2020 a 2022",
+    "Croata. Classificou o Irã para 2022 com sobra."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Alain Giresse",
+    "c",
+    "2018 a 2019",
+    "Francês, terceiro na Copa Africana de 2012 com o Mali."
+   ],
+   [
+    "Mondher Kebaier",
+    "c",
+    "2019 a 2022",
+    null
+   ],
+   [
+    "Jalel Kadri",
+    "c",
+    "2022",
+    null
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Juan Antonio Pizzi",
+    "c",
+    "2018 a 2019",
+    "Campeão da Copa América Centenário com o Chile em 2016."
+   ],
+   [
+    "Hervé Renard",
+    "c",
+    "2019 a 2022",
+    "Francês, campeão africano com Zâmbia e com a Costa do Marfim."
+   ],
+   [
+    "Bert van Marwijk",
+    "a",
+    "2015 a 2017",
+    "Holandês, vice do mundo em 2010. Classificou os sauditas para 2018."
+   ]
+  ],
+  "Costa Rica": [
+   [
+    "Gustavo Matosas",
+    "c",
+    "2018 a 2019",
+    null
+   ],
+   [
+    "Rónald González",
+    "c",
+    "2019 a 2021",
+    "Zagueiro da Costa Rica na Copa de 1990."
+   ],
+   [
+    "Luis Fernando Suárez",
+    "c",
+    "2021 a 2022",
+    "Colombiano. Levou o Equador às oitavas em 2006."
+   ]
+  ],
+  "Ecuador": [
+   [
+    "Hernán Darío Gómez",
+    "c",
+    "1999 a 2004, 2018 a 2019",
+    "Bolillo. Levou o Equador à sua primeira Copa."
+   ],
+   [
+    "Jorge Célico",
+    "c",
+    "2019 a 2020",
+    null
+   ],
+   [
+    "Gustavo Alfaro",
+    "c",
+    "2020 a 2022",
+    "Argentino, campeão da Sul-Americana com o Arsenal de Sarandí."
+   ]
+  ],
+  "Ghana": [
+   [
+    "Milovan Rajevac",
+    "c",
+    "2008 a 2010, 2021 a 2022",
+    "Sérvio. Levou Gana às quartas em 2010."
+   ],
+   [
+    "James Kwesi Appiah",
+    "c",
+    "2012 a 2014, 2017 a 2019",
+    "Ex-capitão da seleção de Gana."
+   ],
+   [
+    "Otto Addo",
+    "c",
+    "2022",
+    "Jogou a Copa de 2006 por Gana."
+   ]
+  ],
+  "Senegal": [
+   [
+    "Aliou Cissé",
+    "c",
+    "2015 a 2022",
+    "Capitão em 2002. Campeão africano como técnico em 2021."
+   ],
+   [
+    "Alain Giresse",
+    "a",
+    "2013 a 2015",
+    "Francês, craque do quadrado mágico de 1984."
+   ],
+   [
+    "Amara Traoré",
+    "a",
+    "2009 a 2012",
+    "Classificou Senegal para a Copa Africana."
+   ]
+  ],
+  "Serbia": [
+   [
+    "Mladen Krstajić",
+    "c",
+    "2017 a 2019",
+    "Zagueiro campeão alemão com o Werder Bremen em 2004."
+   ],
+   [
+    "Ljubiša Tumbaković",
+    "c",
+    "2019 a 2020",
+    "Seis vezes campeão com o Partizan."
+   ],
+   [
+    "Dragan Stojković",
+    "c",
+    "2021 a 2022",
+    "Piksi. Craque de 1990 e campeão japonês com o Nagoya."
    ]
   ]
  },
@@ -6914,6 +8776,252 @@
     "c",
     "2024 a 2026",
     "Argentino. Levou o Equador à Copa de 2022."
+   ]
+  ],
+  "Australia": [
+   [
+    "Graham Arnold",
+    "c",
+    "2006 a 2007, 2018 a 2024",
+    "Levou a Austrália às oitavas em 2022."
+   ],
+   [
+    "Tony Popovic",
+    "c",
+    "2024 a 2026",
+    "Campeão da Ásia com o Western Sydney em 2014."
+   ],
+   [
+    "Bert van Marwijk",
+    "a",
+    "2018",
+    "Holandês, vice do mundo em 2010. Classificou os sauditas para 2018."
+   ]
+  ],
+  "Iran": [
+   [
+    "Amir Ghalenoei",
+    "c",
+    "2006 a 2007, 2023 a 2026",
+    "Cinco vezes campeão iraniano."
+   ],
+   [
+    "Dragan Skočić",
+    "a",
+    "2020 a 2022",
+    "Croata. Classificou o Irã para 2022 com sobra."
+   ],
+   [
+    "Carlos Queiroz",
+    "a",
+    "2011 a 2019, 2022",
+    "Português. Levou o Irã a duas Copas seguidas."
+   ]
+  ],
+  "Tunisia": [
+   [
+    "Sami Trabelsi",
+    "c",
+    "2011 a 2013, 2025 a 2026",
+    "Capitão da Tunísia na Copa de 1998. Campeão africano de nações em 2011."
+   ],
+   [
+    "Jalel Kadri",
+    "c",
+    "2022 a 2024",
+    "Classificou a Tunísia para a Copa de 2022."
+   ],
+   [
+    "Sabri Lamouchi",
+    "c",
+    "2026",
+    "Francês. Dirigiu a Costa do Marfim na Copa de 2014."
+   ],
+   [
+    "Hervé Renard",
+    "c",
+    "2026",
+    "Francês. Ganhou da Argentina com a Arábia Saudita em 2022."
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    "Hervé Renard",
+    "c",
+    "2019 a 2023, 2024 a 2026",
+    "Francês. Ganhou da Argentina com a Arábia Saudita em 2022."
+   ],
+   [
+    "Roberto Mancini",
+    "c",
+    "2023 a 2024",
+    "Italiano, campeão da Europa com a Itália em 2020."
+   ],
+   [
+    "Georgios Donis",
+    "c",
+    "2026",
+    "Grego, conhecido no futebol saudita desde o Al-Hilal."
+   ]
+  ],
+  "Algeria": [
+   [
+    "Djamel Belmadi",
+    "c",
+    "2018 a 2024",
+    "Campeão africano com a Argélia em 2019."
+   ],
+   [
+    "Vladimir Petković",
+    "c",
+    "2024 a 2026",
+    "Tirou a França da Eurocopa de 2020."
+   ],
+   [
+    "Vahid Halilhodžić",
+    "a",
+    "2011 a 2014",
+    "Bósnio. Levou a Argélia às oitavas em 2014."
+   ]
+  ],
+  "Ecuador": [
+   [
+    "Gustavo Alfaro",
+    "c",
+    "2020 a 2023",
+    "Argentino. Levou o Equador à Copa de 2022."
+   ],
+   [
+    "Félix Sánchez",
+    "c",
+    "2023 a 2024",
+    "Espanhol, campeão da Ásia com o Catar em 2019."
+   ],
+   [
+    "Sebastián Beccacece",
+    "c",
+    "2024 a 2026",
+    "Argentino. Só sofreu cinco gols nas Eliminatórias."
+   ]
+  ],
+  "Ghana": [
+   [
+    "Otto Addo",
+    "c",
+    "2022, 2024 a 2026",
+    "Jogou a Copa de 2006 por Gana."
+   ],
+   [
+    "Chris Hughton",
+    "c",
+    "2023 a 2024",
+    "Subiu o Newcastle e o Brighton para a Premier League."
+   ],
+   [
+    "Carlos Queiroz",
+    "c",
+    "2026",
+    "Português. Levou o Irã a duas Copas seguidas."
+   ]
+  ],
+  "Egypt": [
+   [
+    "Rui Vitória",
+    "c",
+    "2022 a 2024",
+    "Português, bicampeão com o Benfica."
+   ],
+   [
+    "Hossam Hassan",
+    "c",
+    "2024 a 2026",
+    "Maior artilheiro da história da seleção egípcia."
+   ],
+   [
+    "Carlos Queiroz",
+    "a",
+    "2021 a 2022",
+    "Português. Levou o Irã a duas Copas seguidas."
+   ]
+  ],
+  "Norway": [
+   [
+    "Ståle Solbakken",
+    "c",
+    "2020 a 2026",
+    "Classificou a Noruega depois de 28 anos, com oito vitórias em oito jogos."
+   ],
+   [
+    "Lars Lagerbäck",
+    "a",
+    "2017 a 2020",
+    "Sueco. Levou a Islândia às quartas da Eurocopa de 2016."
+   ],
+   [
+    "Kjetil Knutsen",
+    "m",
+    "",
+    "Levou o Bodø/Glimt, do Ártico, à semifinal da Liga Europa."
+   ]
+  ],
+  "South Africa": [
+   [
+    "Hugo Broos",
+    "c",
+    "2021 a 2026",
+    "Belga, campeão africano com Camarões em 2017."
+   ],
+   [
+    "Molefi Ntseki",
+    "a",
+    "2019 a 2021",
+    "Vem da base da seleção."
+   ],
+   [
+    "Stuart Baxter",
+    "a",
+    "2017 a 2019",
+    "Escocês, bicampeão sul-africano com o Kaizer Chiefs."
+   ]
+  ],
+  "Senegal": [
+   [
+    "Aliou Cissé",
+    "c",
+    "2015 a 2024",
+    "Capitão em 2002. Campeão africano como técnico em 2021."
+   ],
+   [
+    "Pape Thiaw",
+    "c",
+    "2024 a 2026",
+    "Campeão africano de nações em 2022."
+   ],
+   [
+    "Alain Giresse",
+    "a",
+    "2013 a 2015",
+    "Francês, terceiro na Copa Africana de 2012 com o Mali."
+   ]
+  ],
+  "Ivory Coast": [
+   [
+    "Jean-Louis Gasset",
+    "c",
+    "2022 a 2024",
+    "Francês, quarto colocado com o Saint-Étienne."
+   ],
+   [
+    "Emerse Faé",
+    "c",
+    "2024 a 2026",
+    "Assumiu no meio da Copa Africana de 2023 e foi campeão."
+   ],
+   [
+    "Patrice Beaumelle",
+    "a",
+    "2020 a 2022",
+    "Francês, auxiliar de Renard em dois títulos africanos."
    ]
   ]
  }
