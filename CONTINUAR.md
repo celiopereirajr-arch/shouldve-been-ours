@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.2.1** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.3** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -32,6 +32,7 @@ Resumo do que foi decidido até a versão **11.2.1** (31/12/2026). O jogo está 
 - Jovens têm potencial escondido, e a carreira muda conforme são usados. A força mostra como o jogador era visto na época.
 - Ordem das posições: G LD ZAG LE ALD VOL ALE MD MC ME MO PD PE SA CA.
 - O botão de líbero fica.
+- "Lateral por dentro" (11.3): rende 20% a mais quando o ponta do lado do lateral tem o pé daquele lado (`abreCampo`). Só conta pé conhecido.
 
 **Técnicos (Diretor de Seleções)**
 - O técnico escolhido não muda nada em campo: só história, jornal e ranking.
@@ -58,13 +59,13 @@ Em `ferramentas/treinadores/`:
 
 ## O que falta
 
+- Pé bom do Washington (Casal 20, id 50085): nenhuma fonte informa. Fica sem o campo até aparecer uma.
 - As 13 línguas de 11.2 foram conferidas por amostra, não por quem fala a língua.
 
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
-- Cartão tático "Lateral por dentro", a partir de 2010.
 - Rever a dificuldade geral: ele disse "depois".
 
-**Para mais tarde:** contas e carreiras guardadas na nuvem.
+**Para mais tarde:** contas e carreiras guardadas na nuvem; troféus.
 
 ## Cuidados com fontes
 
