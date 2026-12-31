@@ -6,7 +6,7 @@ Aimé Jacquet|1991|Transfermarkt
 Akira Nishino|2015|Transfermarkt
 Alain Giresse|2000|Transfermarkt
 Albert Batteux|1979|Transfermarkt
-Alberto Zaccheroni|2019|sem fonte
+Alberto Zaccheroni|2019|web
 Alejandro Sabella|2011|Transfermarkt
 Alex Ferguson|2013|Transfermarkt
 Alex McLeish|2015|Transfermarkt
@@ -94,7 +94,7 @@ Djamel Belmadi|2026|Transfermarkt
 Domenico Tedesco|2022|Transfermarkt
 Don Revie|1974|Transfermarkt
 Dorival Júnior|2025|Transfermarkt
-Dragan Stojković|9999|sem fonte
+Dragan Stojković|9999|web
 Dušan Bajević|2010|Transfermarkt
 Eckhard Krautzun|2000|Transfermarkt
 Edgardo Bauza|2015|Transfermarkt
@@ -227,7 +227,7 @@ John Adshead|2006|Transfermarkt
 John Herdman|2023|Transfermarkt
 Johnny Giles|1985|Transfermarkt
 Jon Dahl Tomasson|2023|Transfermarkt
-Jorge Fossati|9999|sem fonte
+Jorge Fossati|9999|web
 Jorge Luis Pinto|2021|RSSSF
 Jorge Sampaoli|2025|Transfermarkt
 Jorge Solari|1997|Transfermarkt
@@ -268,7 +268,7 @@ Lajos Czeizler|1952|Transfermarkt
 Laurent Blanc|2023|Transfermarkt
 Leo Beenhakker|2004|Transfermarkt
 Leonid Buryak|1997|Transfermarkt
-Leonid Slutsky|9999|sem fonte
+Leonid Slutsky|9999|web
 Leopold Šťastný|1968|Transfermarkt
 Ljubiša Tumbaković|2009|Transfermarkt
 Lothar Osiander|2000|Transfermarkt
@@ -288,7 +288,7 @@ Marcello Lippi|2019|Sky Sport
 Marcelo Bielsa|2021|Transfermarkt
 Marco van Basten|2014|Transfermarkt
 Marcos Paquetá|2015|Transfermarkt
-Matjaž Kek|9999|sem fonte
+Matjaž Kek|9999|web
 Matt Busby|1971|Transfermarkt
 Mauricio Pochettino|2024|Transfermarkt
 Mauro Biello|2017|Transfermarkt
@@ -330,8 +330,8 @@ Patrice Beaumelle|2025|Transfermarkt
 Paul Le Guen|2022|Transfermarkt
 Paul Van Himst|1985|Transfermarkt
 Paulo Bento|2009|Transfermarkt
-Paulo César Carpegiani|2018|sem fonte
-Paulo Roberto Falcão|2016|sem fonte
+Paulo César Carpegiani|2018|web
+Paulo Roberto Falcão|2016|web
 Paulo Sousa|9999|Transfermarkt
 Pavel Sadyrin|2000|Transfermarkt
 Paweł Janas|2012|Transfermarkt
@@ -340,7 +340,7 @@ Peter Doherty|1962|Wikipedia
 Peter Farmer|1934|Transfermarkt
 Philippe Troussier|2024|AFC
 Pierre Pibarot|1967|Transfermarkt
-Pim Verbeek|2019|sem fonte
+Pim Verbeek|2019|web
 Prvoslav Mihajlović|1967|Transfermarkt
 Rachid Mekhloufi|1969|Transfermarkt
 Radomir Antić|2013|Transfermarkt
@@ -351,7 +351,7 @@ Raymond Goethals|1993|Transfermarkt
 Reinaldo Rueda|2017|Transfermarkt
 René Hauss|1989|Transfermarkt
 Renê Simões|2011|Transfermarkt
-Ricardo Gareca|9999|sem fonte
+Ricardo Gareca|9999|web
 Ricardo La Volpe|2019|Transfermarkt
 Richard Schneider|1970|Transfermarkt
 Ricki Herbert|2012|Transfermarkt
@@ -396,12 +396,12 @@ Stan Cullis|1964|Transfermarkt
 Stanislav Cherchesov|9999|Transfermarkt
 Stefan Kuntz|2003|Transfermarkt
 Steve Clarke|2019|Transfermarkt
-Steve McClaren|9999|sem fonte
+Steve McClaren|9999|web
 Steve Sampson|2005|Transfermarkt
 Stuart Baxter|2025|Transfermarkt
 Ståle Solbakken|2018|Transfermarkt
 Sunday Oliseh|2017|Transfermarkt
-Sven-Göran Eriksson|2019|sem fonte
+Sven-Göran Eriksson|2019|web
 Sébastien Desabre|2022|Transfermarkt
 Takeshi Okada|2013|Transfermarkt
 Ted Drake|1961|Transfermarkt
