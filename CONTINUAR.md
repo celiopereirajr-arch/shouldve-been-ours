@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.2** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.2.1** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -58,7 +58,7 @@ Em `ferramentas/treinadores/`:
 
 ## O que falta
 
-- Conferir 68 textos de títulos de técnicos que não estão na base usada (`conferidos.txt` diz o que já foi visto). Em 130 comparados, só um estava errado.
+- Buscar fonte para os 16 nomes de títulos relidos sem fonte nova (lista na quarta conferência de `conferidos.txt`). Os outros já foram vistos.
 - As 13 línguas de 11.2 foram conferidas por amostra, não por quem fala a língua.
 
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):

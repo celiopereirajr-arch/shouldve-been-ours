@@ -11,8 +11,6 @@ vicemistr|vicemistr {}|vicemistr Afriky|finalista Copy América|vicemistr Evropy
 [comp]
 na MS {}|na Euru {}|na Copě América {}|na Africkém poháru národů {}|na Asijském poháru {}|na Zlatém poháru {}|na Konfederačním poháru {}|na mistrovství Jižní Ameriky {}|na olympijských hrách {}|na Poháru zálivu {}
 [regra]
-campeão da Europa com {c} e {p}=vítěz Poháru mistrů s klubem {1} a mistr Evropy s reprezentací {2}
-campeão em {p} com {c} e {p}=mistr {1} s klubem {2} a mistr {3}
 n2=dvojnásobný {}
 n3=trojnásobný {}
 n4=čtyřnásobný {}
@@ -127,6 +125,7 @@ asistent trenéra {1g}, přezdívaný {2}
 asistent u reprezentace {1}
 asistent v kampani {1}
 dvojnásobný mistr Rakouska jako trenér klubu {1}
+dvojnásobný mistr Rakouska a finalista evropského poháru
 dvojnásobný mistr Brazílie s klubem {1}, mistr
 dvojnásobný mistr Ria jako trenér klubu {1}
 dvojnásobný mistr s klubem {1}, který nevyhrál od roku {2}
@@ -141,8 +140,8 @@ bronz na olympijských hrách {1}, první medaile bulharského fotbalu
 olympijský bronz
 olympijský bronz {1i}
 olympijský bronz v roce {1} jako hráč
-olympijský bronz v roce {1}, po vyřazení týmu {2} před Hitlerovýma očima
 @76
+olympijský bronz v roce {1}, po vyřazení týmu {2} před Hitlerovýma očima
 titul a pohár
 titul a pohár s klubem {1} v roce {2} a k tomu Pohár vítězů pohárů
 titul a pohár v jednom roce
@@ -152,7 +151,6 @@ mistr Afriky jako trenér
 mistr a vítěz poháru v Německu
 mistr Argentiny s klubem {1} z roku {2}, který hrál jako z not
 mistr Austrálie s kluby Central Coast a {1}
-mistr Belgie s klubem {1}, neporaženým {2} zápasů
 mistr Ria se všemi čtyřmi velkokluby města
 mistr Chile s klubem Universidad de Chile
 mistr Chile s klubem {1}, neporaženým {2} zápasů
@@ -171,6 +169,7 @@ vítěz poháru {1i}
 @101
 vítěz poháru {1i} v roce {2} jako hráč klubu {3}
 vítěz Poháru mistrů s klubem {1} a mistr ve třech zemích
+vítěz Poháru mistrů s klubem {1} a mistr Evropy s reprezentací {2}
 mistr Evropy v roce {1} a vítěz Konfederačního poháru
 mistr Evropy v roce {1} a mistr Afriky
 mistr Evropy v roce {1}, povolaný na poslední chvíli
@@ -193,8 +192,8 @@ mistr světa jako hráč
 mistr světa v roce {1} a vítěz Konfederačního poháru
 mistr světa v roce {1} a mistr Evropy
 mistr světa v roce {1} a olympijský vítěz
-mistr světa v roce {1}, s výsledkem {2}:{3} po cestě
 @126
+mistr světa v roce {1}, s výsledkem {2}:{3} po cestě
 mistr světa v roce {1}, se sedmi výhrami v sedmi zápasech
 mistr světa v roce {1}, ve věku {2} let
 mistr světa v roce {1}, po {2} letech čekání
@@ -204,7 +203,7 @@ mistr světa v roce {1}, v Bernském zázraku
 mistr světa v roce {1}, po výhrách nad týmy {2}, {3}, {4} a {5}
 mistr v několika zemích
 mistr v několika zemích, mimo jiné {1i}
-mistr {1i}
+mistr {1} s klubem {2} a mistr {3}
 mistr {1i} a {2i}, se čtyřmi velkokluby
 mistr {1i}, {2i} a {3i}
 mistr Evropy do 16 a do 18 let
@@ -219,8 +218,8 @@ mistr světa do 17 a do 20 let v jednom roce
 mistr ve všech třech skandinávských zemích
 mistr Jižní Ameriky v roce {1} s reprezentací {2}, ještě jako hráč
 kapitán
-kapitán týmu Danish Dynamite
 @151
+kapitán týmu Danish Dynamite
 kapitán na Euru {1}
 kapitán týmu s olympijským stříbrem {1}
 kapitán reprezentace
@@ -245,8 +244,8 @@ dovedl zemi na první MS v historii, přes týmy {1} a {2}
 dovedl Saúdy na MS {1}
 postoupil se Saúdy bez porážky
 postoupil s reprezentací {1}
-snadno postoupil s reprezentací {1}
 @176
+snadno postoupil s reprezentací {1}
 s přehledem postoupil s reprezentací {1}
 postoupil s reprezentací {1} po {2} letech, s osmi výhrami v osmi zápasech
 postoupil s reprezentací {1} po {2} letech, v tom pověstném zápase
@@ -271,8 +270,8 @@ vedl komisi při olympijském zlatu {1}
 vedl tým k olympijskému zlatu {1}
 vedl první oficiální zápas reprezentace {1}
 vedl reprezentaci {1} v kvalifikaci {2}
-vedl kvalifikaci, dokud ho srdce nedonutilo přestat
 @201
+vedl kvalifikaci, dokud ho srdce nedonutilo přestat
 vedl Saúdy v kvalifikaci
 zná to tu jako málokdo
 zná každého hráče v týmu
@@ -297,8 +296,8 @@ mozek klubu {1}
 nepustil Eusébiův tým {1} na MS, s míčem po zemi
 objevitel talentů: právě on přivedl do reprezentace Puskáse
 objevil Dwighta Yorka
-vrátil reprezentaci {1} na MS
 @226
+vrátil reprezentaci {1} na MS
 deset let vybírá reprezentaci
 osmnáct skotských titulů
 osmnáct výher ve {1} zápasech
@@ -323,8 +322,8 @@ dva Poháry UEFA {1i}
 dvě olympijské medaile s ženskou reprezentací
 dvojnásobný držitel Zlatého míče
 učí ostatní trenéry
-přednáší s tlumočníkem
 @251
+přednáší s tlumočníkem
 zvolen nejlepším hráčem historie klubu {1}
 vyřadil tým {1}
 vyřadil týmy {1} a {2} na cestě na MS
@@ -349,8 +348,8 @@ bývalý kapitán reprezentace {1} a klubu {2}
 bývalý brankář
 bývalý brankář anglické reprezentace
 bývalý hráč
-bývalý reprezentant, žije {1i}
 @276
+bývalý reprezentant, žije {1i}
 bývalý hráč klubu {1}
 bývalý hráč, bývalý rozhodčí a novinář
 bývalý záložník reprezentace a mistrovského klubu {1}
@@ -375,8 +374,8 @@ dal tři góly na MS {1}, jako hráč
 naučil klub {1} útočit beze strachu
 dovedl reprezentaci {1} k výhře nad týmem {2} {3i}
 porazil tým {3} {1}:{2}
-porazil tým {3} {1}:{2} {4i}
 @301
+porazil tým {3} {1}:{2} {4i}
 roky neporažený s univerzitou {1}
 MS {1} mu uteklo jen o skóre
 syn hvězdy jménem {1}
@@ -401,8 +400,8 @@ vychovává trenéry
 vychoval několik generací řeckého fotbalu
 Francouz, který prošel kluby na jihu {1}
 zakladatel a obránce klubu {1}
-vyhrál Copu América {1} jako trenér
 @326
+vyhrál Copu América {1} jako trenér
 vyhrál Copu América {1} a Konfederační pohár {2}
 vyhrál Copu América {1} a Konfederační pohár {2}
 vyhrál Mezinárodní pohár {1} a rozdrtil tým {2} {3i}
@@ -427,8 +426,8 @@ vyhrál Panamerické hry {1} s týmem samých gaúchů
 vyhrál skupinu s týmem {1}
 vyhrál skupinu s týmy {1} a {2}
 vyhrál všech šest trofejí roku {1}
-vyhrál všechny tři trofeje {1i}
 @351
+vyhrál všechny tři trofeje {1i}
 vyhrál všechno
 vyhrál {1} z {2} přáteláků s reprezentací
 kanonýr týmu {1}
@@ -453,8 +452,8 @@ Maďar, který cestuje po světě a všude vyhrává
 Angličan z klubu {1}
 Angličan, který pomohl vytvořit Wunderteam {1}
 Angličan, který naučil střední Evropu krátkou přihrávku
-Angličan, který udělal z klubu {1} nejlepší tým {2}
 @376
+Angličan, který udělal z klubu {1} nejlepší tým {2}
 vymyslel systém WM
 vymyslel staženého středního útočníka
 vymyslel závoru, s volným mužem vzadu
@@ -479,8 +478,8 @@ hrál {1}krát za reprezentaci {2}
 novinář a průkopník švédského fotbalu
 už vedl reprezentaci
 už vedl reprezentaci na dvou MS
-už byl brankářem i rozhodčím
 @401
+už byl brankářem i rozhodčím
 už dovedl na MS tři reprezentace
 už trénoval klub {1}
 uvedl do reprezentace Cruyffa
@@ -505,8 +504,8 @@ dovedl reprezentaci {1} na dvě MS za sebou
 dovedl reprezentaci {1} na jedno Euro a jedno MS
 dovedl reprezentaci {1} na MS {2} a tým {3} na MS {4}
 dovedl reprezentaci {1} na páté místo
-dovedl reprezentaci {1} na olympijské hry {2}
 @426
+dovedl reprezentaci {1} na olympijské hry {2}
 vrátil reprezentaci {1} na MS
 dovedl reprezentace {1} a {2} na MS
 dovedl reprezentaci {1} na MS
@@ -531,8 +530,8 @@ dovedl reprezentaci {1} do čtvrtfinále Afrického poháru národů {2}
 dovedl reprezentaci {1} do čtvrtfinále na dvou MS
 dovedl reprezentaci {1} do čtvrtfinále v roce {2} a k olympijskému stříbru v roce {3}
 dovedl reprezentaci {1} do čtvrtfinále v roce {2}, v deseti
-dovedl reprezentaci {1} do čtvrtfinále Asijského poháru
 @451
+dovedl reprezentaci {1} do čtvrtfinále Asijského poháru
 nejlepší střelec historie egyptské reprezentace
 nejlepší střelec historie jugoslávské ligy
 největší bulharská hvězda před Stoičkovem
@@ -557,8 +556,8 @@ mnohonásobný mistr
 mnohonásobný mistr Alžírska
 mnohonásobný mistr Argentiny
 mnohonásobný mistr Kolumbie
-mnohonásobný mistr s kluby {1}, {2}
 @476
+mnohonásobný mistr s kluby {1}, {2}
 mnohonásobný mistr Paraguaye
 mnohonásobný mistr s klubem {1}
 mnohonásobný sovětský mistr
@@ -578,7 +577,6 @@ muž Bernského zázraku: mistr světa
 nejlepší belgický hráč století, čtyřnásobný držitel Zlaté kopačky
 nejlepší hráč Asie
 nejlepší mexický hráč historie
-nejúspěšnější v zemi: trojnásobný mistr
 největší idol mexického fotbalu {1}. let
 otec totálního fotbalu
 otec Wunderteamu, neporaženého {1} zápasů
@@ -698,7 +696,6 @@ trénoval klub {1}
 trénoval klub {1} osm let
 trénoval klub {1}, třetí v Anglii v roce {2}
 třináct gólů na jediném MS
-trojnásobný mistr Rakouska a finalista evropského poháru
 trojnásobný vítěz Copy América ve {1}. letech
 trojnásobný vítěz Poháru mistrů, naposledy
 přinesl do reprezentace zónovou obranu a presink
@@ -714,8 +711,8 @@ trenér reprezentace
 trenér týmu do 21 let
 trenér klubu {1}
 trenér reprezentace {1} na MS
-@626
 přísný trenér
+@626
 jeden z velkých maďarských útočníků začátku století, v klubu {1}
 jeden z nejlepších útočníků historie {1}
 jeden z otců libera {1i}
@@ -740,8 +737,8 @@ finalista Eura {1}, po zlatém gólu
 vicemistr Evropy v roce {1}, s reprezentací {2}
 stříbro z Panamerických her {1}, s týmem gaúchů
 vicemistr světa v roce {1} jako hráč
-@651
 vicemistr světa v roce {1}, s týmem čtyři roky neporaženým
+@651
 vicemistr světa v roce {1}, po penaltách
 druhý na dvou MS jako hráč
 druhý na dvou Eurech za sebou
@@ -758,7 +755,6 @@ obránce reprezentace v {1}. letech
 obránce reprezentace v {1}. a {2}. letech
 obránce na čtyřech MS
 obránce klubu {1}, mistra Belgie, a reprezentace
-obránce klubu {1}, vítěze Veletržního poháru
 obránce klubu {1}, mnohonásobného mistra
 obránce reprezentace {1}
 obránce reprezentace {1}, který udělal kariéru {2i}
@@ -766,9 +762,9 @@ obránce týmu ze třetího místa
 {1} z roku {2}
 {1}, dvojnásobný vítěz Poháru mistrů
 {1}, hvězda klubu {2}
-@676
 {1}, obránce z MS {2} a {3}
 {1} zápasů za reprezentaci jako hráč
+@676
 =
 je trenérem klubu {1}
 je také předsedou federace

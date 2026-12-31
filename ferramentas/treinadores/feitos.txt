@@ -141,7 +141,7 @@ Danny Blind|1995|Capitão do Ajax campeão da Europa em 1995.
 William Maxwell|1920|Escocês, ouro olímpico com a Bélgica em 1920.
 Hector Goetinck|1920|Craque do Club Brugge, campeão belga em 1920.
 Jack Butler|1927|Inglês, zagueiro central do Arsenal de Herbert Chapman.
-François Demol|1935|Campeão belga com o Union Saint-Gilloise dos 60 jogos sem perder.
+François Demol|1927|Zagueiro do Union Saint-Gilloise campeão belga e da seleção.
 Bill Gormlie|1950|Inglês, campeão belga com o Anderlecht.
 Doug Livingstone|1953|Escocês. Levou a Bélgica à Copa de 1954.
 Guy Thys|1980|Vice da Eurocopa de 1980.
@@ -194,6 +194,7 @@ Vicente Feola|1949|Bicampeão paulista com o São Paulo em 1948 e 1949.
 Fernando Riera|1957|Primeiro chileno a jogar na Europa. Voltou do Belenenses para comandar a seleção.
 Lajos Baróti|1957|Campeão húngaro com o Vasas em 1957.
 Rudolf Illovszky|1965|Três vezes campeão húngaro com o Vasas.
+Rudolf Illovszky|1977|Quatro vezes campeão húngaro com o Vasas.
 Claudio Borghi|2010|Tetracampeão chileno com o Colo-Colo e campeão argentino com o Argentinos Juniors.
 Pedro Morales|1979|Campeão chileno com o Huachipato, o Everton e o Colo-Colo.
 Caupolicán Peña|1978|Campeão chileno com o Palestino, que ficou 44 jogos sem perder.
@@ -462,7 +463,7 @@ Aleksandar Tirnanić|1952|Fez gol no Brasil na Copa de 1930. Foi da comissão da
 Aleksandar Tirnanić|1956|Levou a Iugoslávia às quartas em 1954 e à prata olímpica de 1956.
 Ljubomir Lovrić|1960|Ex-goleiro. Comandou o ouro olímpico de 1960.
 Rajko Mitić|1968|Vice da Eurocopa de 1968. Primeira estrela do Estrela Vermelha.
-Vujadin Boškov|1966|Campeão iugoslavo com o Vojvodina em 1966.
+Vujadin Boškov|1958|57 jogos pela seleção como jogador.
 Miljan Miljanić|1973|Quatro vezes campeão iugoslavo com o Estrela Vermelha.
 Miljan Miljanić|1976|Bicampeão espanhol com o Real Madrid.
 Tomislav Ivić|1973|Campeão iugoslavo com o Hajduk em 1974.
@@ -595,9 +596,9 @@ Walid Regragui|2023|Semifinalista da Copa de 2022, o primeiro africano a chegar 
 Mohamed Ouahbi|2025|Campeão mundial sub-20 com Marrocos em 2025.
 Miroslav Blažević|1982|O técnico dos técnicos. Campeão iugoslavo com o Dinamo Zagreb em 1982.
 Miroslav Blažević|1998|O técnico dos técnicos. Terceiro lugar na Copa de 1998.
-Vlatko Marković|1970|Zagueiro do Dinamo Zagreb campeão da Copa das Feiras.
-Otto Barić|1995|Tricampeão austríaco e finalista europeu com o Salzburg.
-Zlatko Kranjčar|2003|Bicampeão croata com o Dinamo e o NK Zagreb.
+Vlatko Marković|1962|Jogou a Copa de 1962 pela Iugoslávia.
+Otto Barić|1995|Bicampeão austríaco e finalista europeu com o Salzburg.
+Zlatko Kranjčar|2003|Três vezes campeão croata, com o Dinamo e o NK Zagreb.
 Slaven Bilić|2008|Terceiro em 1998 como jogador. Tirou a Inglaterra da Euro de 2008.
 Igor Štimac|1998|Zagueiro do terceiro lugar em 1998.
 Niko Kovač|2012|Capitão da Croácia em duas Copas.
@@ -678,7 +679,8 @@ Josef Masopust|1962|Bola de Ouro em 1962 e vice do mundo.
 Krum Milev|1956|Nove vezes campeão búlgaro com o CSKA, em seguida.
 Georgi Pachedzhiev|1961|Tirou a França da Copa de 1962.
 Stoyan Ormandzhiev|1956|Bronze olímpico em 1956.
-Vasil Spasov|1970|Campeão búlgaro com o Levski.
+Vasil Spasov|1970|17 jogos pela seleção como jogador.
+Vasil Spasov|1977|Campeão búlgaro com o Levski.
 Hristo Mladenov|1973|Classificou a Bulgária para a Copa de 1974.
 Stefan Bozhkov|1968|Prata olímpica em 1968.
 Ivan Vutsov|1966|Zagueiro da Copa de 1966. Classificou a Bulgária para 1986.

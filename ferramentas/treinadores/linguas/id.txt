@@ -11,8 +11,6 @@ runner-up|runner-up {}|runner-up Afrika|runner-up Copa América|runner-up Eropa|
 [comp]
 di Piala Dunia {}|di Piala Eropa {}|di Copa América {}|di Piala Afrika {}|di Piala Asia {}|di Piala Emas {}|di Piala Konfederasi {}|di Kejuaraan Amerika Selatan {}|di Olimpiade {}|di Piala Teluk {}
 [regra]
-campeão da Europa com {c} e {p}=juara Eropa bersama {1} dan bersama {2}
-campeão em {p} com {c} e {p}=juara di {1} bersama {2} dan di {3}
 n2=dua kali {}
 n3=tiga kali {}
 n4=empat kali {}
@@ -100,6 +98,7 @@ asisten {1}, {2}
 asisten {1}
 asisten pada kampanye {1}
 dua kali juara Austria sebagai pelatih {1}
+dua kali juara Austria dan finalis Eropa
 dua kali juara Brasil bersama {1}, juara
 dua kali juara Rio sebagai pelatih {1}
 dua kali juara bersama {1}, yang tak pernah juara sejak {2}
@@ -114,8 +113,8 @@ perunggu di Olimpiade {1}, medali pertama sepak bola Bulgaria
 perunggu Olimpiade
 perunggu Olimpiade {1i}
 perunggu Olimpiade {1} sebagai pemain
-perunggu Olimpiade {1}, setelah menyingkirkan {2} di depan {3}
 @76
+perunggu Olimpiade {1}, setelah menyingkirkan {2} di depan {3}
 juara liga dan piala
 juara liga dan piala bersama {1} pada {2}, dan Piala Winners
 juara liga dan piala pada tahun yang sama
@@ -125,7 +124,6 @@ juara Afrika sebagai pelatih
 juara liga dan piala Jerman
 juara Argentina bersama {1} {2}, yang bermain seindah musik
 juara Australia bersama Central Coast dan {1}
-juara Belgia bersama {1} yang tak kalah dalam {2} laga
 juara Rio bersama empat klub besar kota itu
 juara Cile bersama Universidad de Chile
 juara Cile bersama {1}, yang tak kalah dalam {2} laga
@@ -144,6 +142,7 @@ juara Piala {1}
 @101
 juara Piala {1} {2} sebagai pemain {3}
 juara Eropa bersama {1} dan juara liga di tiga negara
+juara Eropa bersama {1} dan bersama {2}
 juara Eropa pada {1} dan juara Piala Konfederasi
 juara Eropa pada {1} dan juara Afrika
 juara Eropa pada {1}, dipanggil di saat terakhir
@@ -166,8 +165,8 @@ juara dunia sebagai pemain
 juara dunia pada {1} dan juara Piala Konfederasi
 juara dunia pada {1} dan juara Eropa
 juara dunia pada {1} dan juara Olimpiade
-juara dunia pada {1}, dengan skor {2}-{3} di perjalanan
 @126
+juara dunia pada {1}, dengan skor {2}-{3} di perjalanan
 juara dunia pada {1}, dengan tujuh kemenangan dalam tujuh laga
 juara dunia pada {1}, di usia {2} tahun
 juara dunia pada {1}, setelah menunggu {2} tahun
@@ -177,7 +176,7 @@ juara dunia pada {1}, dalam Keajaiban Bern
 juara dunia pada {1}, mengalahkan {2}, {3}, {4}, dan {5}
 juara di banyak negara
 juara di banyak negara, termasuk {1}
-juara di {1}
+juara di {1} bersama {2} dan di {3}
 juara di {1} dan {2}, bersama empat klub raksasa
 juara di {1}, {2}, dan {3}
 juara Eropa U-16 dan U-18
@@ -192,8 +191,8 @@ juara dunia U-17 dan U-20 pada tahun yang sama
 juara di tiga negara Skandinavia
 juara Amerika Selatan pada {1} bersama {2}, saat masih pemain
 kapten
-kapten Danish Dynamite
 @151
+kapten Danish Dynamite
 kapten di Piala Eropa {1}
 kapten peraih perak Olimpiade {1}
 kapten timnas
@@ -218,8 +217,8 @@ membawa negaranya ke Piala Dunia pertama dalam sejarah, melewati {1} dan {2}
 meloloskan Arab Saudi ke Piala Dunia {1}
 meloloskan Arab Saudi tanpa kalah
 meloloskan {1}
-meloloskan {1} dengan mudah
 @176
+meloloskan {1} dengan mudah
 meloloskan {1} dengan nyaman
 meloloskan {1} setelah {2} tahun, dengan delapan kemenangan dalam delapan laga
 meloloskan {1} setelah {2} tahun, dalam laga itu
@@ -244,8 +243,8 @@ memimpin komisi peraih emas Olimpiade {1}
 memimpin tim peraih emas Olimpiade {1}
 memimpin laga resmi pertama {1}
 memimpin {1} di kualifikasi {2}
-memimpin kualifikasi sampai jantungnya memaksanya berhenti
 @201
+memimpin kualifikasi sampai jantungnya memaksanya berhenti
 memimpin Arab Saudi di kualifikasi
 mengenal rumah ini lebih dari siapa pun
 mengenal setiap pemain di skuad
@@ -270,8 +269,8 @@ otak {1}
 menyingkirkan {1} milik Eusébio dari Piala Dunia dengan bola di kaki
 penemu bakat: dialah yang mengorbitkan {1} di timnas
 penemu {1}
-mengembalikan {1} ke Piala Dunia
 @226
+mengembalikan {1} ke Piala Dunia
 sepuluh tahun memilih timnas
 delapan belas gelar Skotlandia
 delapan belas kemenangan dalam {1} laga
@@ -296,8 +295,8 @@ dua Piala UEFA di {1}
 dua medali Olimpiade bersama timnas putri
 dua kali peraih Bola Emas
 mengajar para pelatih lain
-berceramah lewat penerjemah
 @251
+berceramah lewat penerjemah
 terpilih sebagai pemain terbaik sepanjang sejarah {1}
 menyingkirkan {1}
 menyingkirkan {1} dan {2} untuk sampai ke Piala Dunia
@@ -322,8 +321,8 @@ mantan kapten {1} dan {2}
 mantan kiper
 mantan kiper timnas Inggris
 mantan pemain
-mantan pemain timnas, tinggal di {1}
 @276
+mantan pemain timnas, tinggal di {1}
 mantan pemain {1}
 mantan pemain, mantan wasit, dan wartawan
 mantan gelandang timnas dan {1} saat juara
@@ -348,8 +347,8 @@ mencetak tiga gol di Piala Dunia {1}, sebagai pemain
 membuat {1} menyerang tanpa takut
 membawa {1} menang atas {2} {3i}
 menang {1}-{2} atas {3}
-menang {1}-{2} atas {3} {4i}
 @301
+menang {1}-{2} atas {3} {4i}
 bertahun-tahun tak kalah bersama universitas {1}
 gagal ke Piala Dunia {1} hanya karena selisih gol
 putra bintang {1}
@@ -374,8 +373,8 @@ pembina pelatih
 pembina beberapa generasi di sepak bola Yunani
 orang Prancis yang berkeliling klub-klub di selatan {1}
 pendiri dan bek {1}
-menjuarai Copa América {1} sebagai pelatih
 @326
+menjuarai Copa América {1} sebagai pelatih
 menjuarai Copa América {1} dan Piala Konfederasi {2}
 menjuarai Copa América {1} dan Piala Konfederasi {2}
 menjuarai Piala Internasional {1}, menggilas {2} {3i}
@@ -400,8 +399,8 @@ menjuarai Pan-Amerika {1} dengan tim yang semuanya gaúcho
 memuncaki grup {1}
 memuncaki grup {1} dan {2}
 memenangi enam gelar {1}
-memenangi tiga gelar {1}
 @351
+memenangi tiga gelar {1}
 memenangi segalanya
 memenangi {1} dari {2} laga persahabatan bersama timnas
 pencetak gol {1}
@@ -426,8 +425,8 @@ orang Hongaria yang keliling dunia dan juara di mana pun
 orang Inggris dari {1}
 orang Inggris yang ikut membangun Wunderteam {1}
 orang Inggris yang mengajarkan umpan pendek ke Eropa Tengah
-orang Inggris yang menjadikan {1} tim terbaik {2}
 @376
+orang Inggris yang menjadikan {1} tim terbaik {2}
 menciptakan formasi WM
 menciptakan penyerang tengah yang turun ke belakang
 menciptakan sistem gerendel, dengan satu orang bebas di belakang
@@ -452,8 +451,8 @@ bermain {1} kali untuk {2}
 wartawan dan perintis sepak bola Swedia
 pernah memimpin timnas
 pernah memimpin timnas di dua Piala Dunia
-pernah menjadi kiper dan wasit
 @401
+pernah menjadi kiper dan wasit
 sudah membawa tiga timnas ke Piala Dunia
 pernah melatih {1}
 mengorbitkan {1} di timnas
@@ -478,8 +477,8 @@ membawa {1} ke dua Piala Dunia beruntun
 membawa {1} ke satu Piala Eropa dan satu Piala Dunia
 membawa {1} ke Piala Dunia {2} dan {3} ke Piala Dunia {4}
 membawa {1} ke peringkat kelima
-membawa {1} ke Olimpiade {2}
 @426
+membawa {1} ke Olimpiade {2}
 membawa {1} kembali ke Piala Dunia
 membawa {1} dan {2} ke Piala Dunia
 membawa {1} ke Piala Dunia
@@ -504,8 +503,8 @@ membawa {1} ke perempat final Piala Afrika {2}
 membawa {1} ke perempat final di dua Piala Dunia
 membawa {1} ke perempat final pada {2} dan perak Olimpiade {3}
 membawa {1} ke perempat final pada {2}, dengan sepuluh pemain
-membawa {1} ke perempat final Piala Asia
 @451
+membawa {1} ke perempat final Piala Asia
 pencetak gol terbanyak sepanjang sejarah timnas Mesir
 pencetak gol terbanyak sepanjang sejarah liga Yugoslavia
 bintang terbesar Bulgaria sebelum {1}
@@ -530,8 +529,8 @@ berkali-kali juara
 berkali-kali juara Aljazair
 berkali-kali juara Argentina
 berkali-kali juara Kolombia
-berkali-kali juara bersama {1}, {2}
 @476
+berkali-kali juara bersama {1}, {2}
 berkali-kali juara Paraguay
 berkali-kali juara bersama {1}
 berkali-kali juara Soviet
@@ -551,7 +550,6 @@ tokoh Keajaiban Bern: juara dunia
 pemain Belgia terbaik abad ini, empat kali Sepatu Emas
 pemain terbaik Asia
 pemain Meksiko terbaik sepanjang sejarah
-pelatih tersukses negeri ini: tiga kali juara
 idola terbesar sepak bola Meksiko era {1}-an
 bapak Total Football
 bapak Wunderteam, yang tak kalah dalam {1} laga
@@ -671,7 +669,6 @@ pernah melatih {1}
 melatih {1} selama delapan tahun
 melatih {1}, peringkat ketiga di Inggris pada {2}
 tiga belas gol dalam satu Piala Dunia
-tiga kali juara Austria dan finalis Eropa
 tiga kali juara Copa América era {1}-an
 tiga kali juara Eropa, yang terakhir
 membawa penjagaan zona dan pressing ke timnas
@@ -687,8 +684,8 @@ pelatih timnas
 pelatih tim U-21
 pelatih {1}
 pelatih {1} di Piala Dunia
-@626
 pelatih bertangan besi
+@626
 salah satu penyerang besar Hongaria awal abad, bersama {1}
 salah satu penyerang terbaik dalam sejarah {1}
 salah satu bapak libero di {1}
@@ -713,8 +710,8 @@ runner-up Piala Eropa {1}, lewat gol emas
 runner-up Eropa pada {1}, bersama {2}
 perak Pan-Amerika {1}, dengan tim gaúcho
 runner-up dunia pada {1} sebagai pemain
-@651
 runner-up dunia pada {1}, dengan tim yang empat tahun tak kalah
+@651
 runner-up dunia pada {1}, lewat adu penalti
 runner-up di dua Piala Dunia sebagai pemain
 runner-up di dua Piala Eropa beruntun
@@ -731,7 +728,6 @@ bek timnas era {1}-an
 bek timnas era {1}-an dan {2}-an
 bek di empat Piala Dunia
 bek {1} juara Belgia dan bek timnas
-bek {1} juara Piala Fairs
 bek {1} yang berkali-kali juara
 bek {1}
 bek {1} yang berkarier di {2}
@@ -739,9 +735,9 @@ bek tim peringkat ketiga
 {1} {2}
 {1}, dua kali juara Eropa
 {1}, bintang {2}
-@676
 {1}, bek di Piala Dunia {2} dan {3}
 {1} laga untuk timnas sebagai pemain
+@676
 =
 melatih {1}
 juga ketua federasi

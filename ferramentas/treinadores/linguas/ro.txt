@@ -11,8 +11,6 @@ vicecampion|vicecampion {i}|vicecampion al Africii|finalist al Copei América|vi
 [comp]
 la Mondialul din {}|la Euro {}|la Copa América {}|la Cupa Africii {}|la Cupa Asiei {}|la Cupa de Aur {}|la Cupa Confederațiilor {}|la Campionatul Sud-American din {}|la Olimpiada din {}|la Cupa Golfului {}
 [regra]
-campeão da Europa com {c} e {p}=campion al Europei cu {1} și cu {2}
-campeão em {p} com {c} e {p}=campion {1i} cu {2} și {3i}
 lg=ro
 n2=de două ori {}
 n3=de trei ori {}
@@ -103,6 +101,7 @@ secundul lui {1}, {2}
 secund la naționala {1g}
 secund în campania din {1}
 de două ori campion al Austriei ca antrenor la {1}
+de două ori campion al Austriei și finalist european
 de două ori campion al Braziliei cu {1}, campion
 de două ori campion la Rio ca antrenor la {1}
 de două ori campion cu {1}, care nu mai câștigase din {2}
@@ -117,8 +116,8 @@ bronz la Olimpiada din {1}, prima medalie a fotbalului bulgar
 bronz olimpic
 bronz olimpic {1i}
 bronz olimpic în {1} ca jucător
-bronz olimpic în {1}, după ce a eliminat {2} sub ochii lui {3}
 @76
+bronz olimpic în {1}, după ce a eliminat {2} sub ochii lui {3}
 campionat și cupă
 campionat și cupă cu {1} în {2}, plus Cupa Cupelor
 campionat și cupă în același an
@@ -128,7 +127,6 @@ campion al Africii ca antrenor
 campion și câștigător al cupei în Germania
 campion în Argentina cu {1} din {2}, care juca după note
 campion în Australia cu Central Coast și {1}
-campion în Belgia cu {1}, echipa celor {2} de meciuri fără înfrângere
 campion la Rio cu toate cele patru mari cluburi ale orașului
 campion în Chile cu Universidad de Chile
 campion în Chile cu {1}, neînvinsă {2} de meciuri
@@ -147,6 +145,7 @@ câștigător al Cupei {1g}
 @101
 câștigător al Cupei {1g} în {2} ca jucător la {3}
 campion al Europei cu {1} și campion național în trei țări
+campion al Europei cu {1} și cu {2}
 campion al Europei în {1} și câștigător al Cupei Confederațiilor
 campion al Europei în {1} și al Africii
 campion al Europei în {1}, chemat în ultima clipă
@@ -169,8 +168,8 @@ campion mondial ca jucător
 campion mondial în {1} și câștigător al Cupei Confederațiilor
 campion mondial în {1} și al Europei
 campion mondial în {1} și olimpic
-campion mondial în {1}, cu un {2}-{3} pe parcurs
 @126
+campion mondial în {1}, cu un {2}-{3} pe parcurs
 campion mondial în {1}, cu șapte victorii în șapte meciuri
 campion mondial în {1}, la {2} de ani
 campion mondial în {1}, după {2} de ani de așteptare
@@ -180,7 +179,7 @@ campion mondial în {1}, la Miracolul de la Berna
 campion mondial în {1}, învingând {2}, {3}, {4} și {5}
 campion în mai multe țări
 campion în mai multe țări, inclusiv {1i}
-campion {1i}
+campion {1i} cu {2} și {3i}
 campion {1i} și {2i}, cu patru cluburi uriașe
 campion {1i}, {2i} și {3i}
 campion european sub 16 și sub 18 ani
@@ -195,8 +194,8 @@ campion mondial sub 17 și sub 20 de ani în același an
 campion în toate cele trei țări scandinave
 campion al Americii de Sud în {1} cu {2}, încă jucător
 căpitan
-căpitanul echipei Danish Dynamite
 @151
+căpitanul echipei Danish Dynamite
 căpitan la Euro {1}
 căpitan la argintul olimpic din {1}
 căpitanul naționalei
@@ -221,8 +220,8 @@ a dus țara la primul Mondial din istorie, trecând de {1} și {2}
 i-a calificat pe saudiți la Mondialul din {1}
 i-a calificat pe saudiți fără înfrângere
 a calificat {1}
-a calificat {1} lejer
 @176
+a calificat {1} lejer
 a calificat {1} fără emoții
 a calificat {1} după {2} de ani, cu opt victorii în opt meciuri
 a calificat {1} după {2} de ani, în acel meci
@@ -247,8 +246,8 @@ a condus comisia aurului olimpic din {1}
 a condus echipa la aurul olimpic din {1}
 a condus primul meci oficial al {1g}
 a condus {1} în preliminariile din {2}
-a condus preliminariile până când inima l-a obligat să se oprească
 @201
+a condus preliminariile până când inima l-a obligat să se oprească
 i-a condus pe saudiți în preliminarii
 cunoaște casa ca puțini alții
 cunoaște fiecare jucător din lot
@@ -273,8 +272,8 @@ creierul echipei {1}
 a lăsat {1} lui Eusébio în afara Mondialului jucând cu mingea la picior
 descoperitor de talente: el l-a lansat pe {1} la națională
 descoperitorul lui {1}
-a readus {1} la Mondial
 @226
+a readus {1} la Mondial
 zece ani la selecția naționalei
 optsprezece titluri scoțiene
 optsprezece victorii în {1} de meciuri
@@ -299,8 +298,8 @@ două Cupe UEFA {1i}
 două medalii olimpice cu naționala feminină
 de două ori Balonul de Aur
 le predă celorlalți antrenori
-ține conferințe cu translator
 @251
+ține conferințe cu translator
 ales cel mai bun jucător din istoria clubului {1}
 a eliminat {1}
 a eliminat {1} și {2} în drumul spre Mondial
@@ -325,8 +324,8 @@ fost căpitan al {1g} și la {2}
 fost portar
 fost portar al naționalei Angliei
 fost jucător
-fost internațional, trăiește {1i}
 @276
+fost internațional, trăiește {1i}
 fost jucător la {1}
 fost jucător, fost arbitru și jurnalist
 fost mijlocaș al naționalei și al campioanei {1}
@@ -351,8 +350,8 @@ a marcat trei goluri la Mondialul din {1}, ca jucător
 a făcut {1} să atace fără teamă
 a dus {1} la victoria cu {2} {3i}
 a învins {3} cu {1}-{2}
-a învins {3} cu {1}-{2} {4i}
 @301
+a învins {3} cu {1}-{2} {4i}
 ani întregi neînvins cu universitatea {1}
 a ratat Mondialul din {1} doar la golaveraj
 fiul vedetei {1}
@@ -377,8 +376,8 @@ formator de antrenori
 formator al mai multor generații în fotbalul grec
 francez care a trecut pe la cluburile din sudul {1g}
 fondator și fundaș la {1}
-a câștigat Copa América {1} ca antrenor
 @326
+a câștigat Copa América {1} ca antrenor
 a câștigat Copa América {1} și Cupa Confederațiilor {2}
 a câștigat Copa América {1} și Cupa Confederațiilor {2}
 a câștigat Cupa Internațională {1}, zdrobind {2} {3i}
@@ -403,8 +402,8 @@ a câștigat Jocurile Panamericane {1} cu o echipă numai de gaúchos
 a câștigat grupa cu {1}
 a câștigat grupa cu {1} și {2}
 a câștigat cele șase trofee din {1}
-a câștigat cele trei trofee {1i}
 @351
+a câștigat cele trei trofee {1i}
 a câștigat tot
 a câștigat {1} din cele {2} amicale cu naționala
 golgheter la {1}
@@ -429,8 +428,8 @@ maghiar care cutreieră lumea și câștigă pe unde trece
 englez de la {1}
 englez care a ajutat la crearea Wunderteamului {1g}
 englez care a învățat Europa Centrală pasa scurtă
-englez care a făcut din {1} cea mai bună echipă din {2}
 @376
+englez care a făcut din {1} cea mai bună echipă din {2}
 a inventat sistemul WM
 a inventat atacantul central retras
 a inventat zăvorul, cu un om liber în spate
@@ -455,8 +454,8 @@ a jucat de {1} ori pentru {2}
 jurnalist și pionier al fotbalului suedez
 a mai condus naționala
 a condus deja naționala la două Mondiale
-a fost portar și arbitru
 @401
+a fost portar și arbitru
 a dus deja trei naționale la Mondial
 a antrenat {1}
 l-a lansat pe {1} la națională
@@ -481,8 +480,8 @@ a dus {1} la două Mondiale la rând
 a dus {1} la un Euro și la un Mondial
 a dus {1} la Mondialul din {2} și {3} la cel din {4}
 a dus {1} pe locul cinci
-a dus {1} la Jocurile Olimpice din {2}
 @426
+a dus {1} la Jocurile Olimpice din {2}
 a readus {1} la Mondial
 a dus {1} și {2} la Mondial
 a dus {1} la Mondial
@@ -507,8 +506,8 @@ a dus {1} în sferturile Cupei Africii {2}
 a dus {1} în sferturi la două Mondiale
 a dus {1} în sferturi în {2} și la argintul olimpic în {3}
 a dus {1} în sferturi în {2}, în zece oameni
-a dus {1} în sferturile Cupei Asiei
 @451
+a dus {1} în sferturile Cupei Asiei
 cel mai bun marcator din istoria naționalei Egiptului
 cel mai bun marcator din istoria campionatului iugoslav
 cea mai mare vedetă bulgară înainte de {1}
@@ -533,8 +532,8 @@ multiplu campion
 multiplu campion al Algeriei
 multiplu campion al Argentinei
 multiplu campion al Columbiei
-multiplu campion cu {1}, {2}
 @476
+multiplu campion cu {1}, {2}
 multiplu campion al Paraguayului
 multiplu campion cu {1}
 multiplu campion sovietic
@@ -554,7 +553,6 @@ omul Miracolului de la Berna: campion mondial
 cel mai bun jucător belgian al secolului, de patru ori Gheata de Aur
 cel mai bun jucător al Asiei
 cel mai bun jucător mexican din istorie
-cel mai titrat din țară: de trei ori campion
 cel mai mare idol al fotbalului mexican din anii {1}
 părintele Fotbalului Total
 părintele Wunderteamului, neînvins {1} meciuri
@@ -674,7 +672,6 @@ a antrenat {1}
 a antrenat {1} opt ani
 a antrenat {1}, locul trei în Anglia în {2}
 treisprezece goluri la un singur Mondial
-de trei ori campion al Austriei și finalist european
 de trei ori câștigător al Copei América în anii {1}
 de trei ori campion al Europei, ultima dată
 a adus apărarea în zonă și presingul la națională
@@ -690,8 +687,8 @@ antrenorul naționalei
 antrenorul naționalei sub 21 de ani
 antrenor la {1}
 antrenorul {1g} la Mondiale
-@626
 antrenor dur
+@626
 unul dintre marii atacanți maghiari de la începutul secolului, la {1}
 unul dintre cei mai buni atacanți din istoria {1g}
 unul dintre părinții liberoului {1i}
@@ -716,8 +713,8 @@ finalist la Euro {1}, la golul de aur
 vicecampion al Europei în {1}, cu {2}
 argint la Jocurile Panamericane {1}, cu o echipă de gaúchos
 vicecampion mondial în {1} ca jucător
-@651
 vicecampion mondial în {1}, cu echipa neînvinsă patru ani
+@651
 vicecampion mondial în {1}, la penaltyuri
 vicecampion la două Mondiale ca jucător
 vicecampion la două Euro la rând
@@ -734,7 +731,6 @@ fundașul naționalei în anii {1}
 fundașul naționalei în anii {1} și {2}
 fundaș la patru Mondiale
 fundaș la {1}, campioana Belgiei, și la națională
-fundaș la {1}, câștigătoarea Cupei Orașelor Târguri
 fundaș la multipla campioană {1}
 fundaș al {1g}
 fundaș al {1g} care a făcut carieră {2i}
@@ -742,9 +738,9 @@ fundaș la locul trei
 {1} din {2}
 {1}, de două ori campion al Europei
 {1}, vedetă la {2}
-@676
 {1}, fundaș la Mondialele din {2} și {3}
 {1} de meciuri la națională ca jucător
+@676
 =
 este antrenor la {1}
 este și președintele federației

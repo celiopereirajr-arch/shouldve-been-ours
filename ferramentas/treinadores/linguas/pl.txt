@@ -11,8 +11,6 @@ wicemistrz|wicemistrz {}|wicemistrz Afryki|finalista Copa América|wicemistrz Eu
 [comp]
 na mundialu {}|na Euro {}|na Copa América {}|w Pucharze Narodów Afryki {}|w Pucharze Azji {}|w Złotym Pucharze {}|w Pucharze Konfederacji {}|na mistrzostwach Ameryki Południowej {}|na igrzyskach {}|w Pucharze Zatoki {}
 [regra]
-campeão da Europa com {c} e {p}=zdobywca Pucharu Europy z klubem {1} i mistrz Europy z reprezentacją {2}
-campeão em {p} com {c} e {p}=mistrz {1} z klubem {2} i mistrz {3}
 n2=dwukrotny {}
 n3=trzykrotny {}
 n4=czterokrotny {}
@@ -127,6 +125,7 @@ asystent trenera {1g}, człowiek zwany {2}
 asystent w reprezentacji {1}
 asystent w kampanii {1}
 dwukrotny mistrz Austrii jako trener klubu {1}
+dwukrotny mistrz Austrii i finalista europejskiego pucharu
 dwukrotny mistrz Brazylii z klubem {1}, mistrz
 dwukrotny mistrz Rio jako trener klubu {1}
 dwukrotny mistrz z klubem {1}, który nie wygrał od {2} roku
@@ -141,8 +140,8 @@ brąz na igrzyskach {1}, pierwszy medal bułgarskiej piłki
 brąz olimpijski
 brąz olimpijski {1i}
 brąz olimpijski w {1} roku jako piłkarz
-brąz olimpijski w {1} roku, po wyeliminowaniu reprezentacji {2} na oczach Hitlera
 @76
+brąz olimpijski w {1} roku, po wyeliminowaniu reprezentacji {2} na oczach Hitlera
 mistrzostwo i puchar
 mistrzostwo i puchar z klubem {1} w {2} roku oraz Puchar Zdobywców Pucharów
 mistrzostwo i puchar w jednym roku
@@ -152,7 +151,6 @@ mistrz Afryki jako trener
 mistrz i zdobywca pucharu Niemiec
 mistrz Argentyny z klubem {1} z {2} roku, który grał jak z nut
 mistrz Australii z klubami Central Coast i {1}
-mistrz Belgii z klubem {1}, niepokonanym przez {2} meczów
 mistrz Rio z czterema wielkimi klubami miasta
 mistrz Chile z klubem Universidad de Chile
 mistrz Chile z klubem {1}, niepokonanym przez {2} mecze
@@ -171,6 +169,7 @@ zdobywca Pucharu {1}
 @101
 zdobywca Pucharu {1} w {2} roku jako piłkarz klubu {3}
 zdobywca Pucharu Europy z klubem {1} i mistrz trzech krajów
+zdobywca Pucharu Europy z klubem {1} i mistrz Europy z reprezentacją {2}
 mistrz Europy w {1} roku i zdobywca Pucharu Konfederacji
 mistrz Europy w {1} roku i mistrz Afryki
 mistrz Europy w {1} roku, powołany w ostatniej chwili
@@ -193,8 +192,8 @@ mistrz świata jako piłkarz
 mistrz świata w {1} roku i zdobywca Pucharu Konfederacji
 mistrz świata w {1} roku i mistrz Europy
 mistrz świata w {1} roku i mistrz olimpijski
-mistrz świata w {1} roku, z wynikiem {2}:{3} po drodze
 @126
+mistrz świata w {1} roku, z wynikiem {2}:{3} po drodze
 mistrz świata w {1} roku, siedem zwycięstw w siedmiu meczach
 mistrz świata w {1} roku, w wieku {2} lat
 mistrz świata w {1} roku, po {2} latach czekania
@@ -204,7 +203,7 @@ mistrz świata w {1} roku, w Cudzie w Bernie
 mistrz świata w {1} roku, po zwycięstwach nad reprezentacjami {2}, {3}, {4} i {5}
 mistrz wielu krajów
 mistrz wielu krajów, w tym {1}
-mistrz {1}
+mistrz {1} z klubem {2} i mistrz {3}
 mistrz {1} i {2}, z czterema wielkimi klubami
 mistrz {1}, {2} i {3}
 mistrz Europy do lat 16 i do lat 18
@@ -219,8 +218,8 @@ mistrz świata do lat 17 i do lat 20 w jednym roku
 mistrz trzech krajów skandynawskich
 mistrz Ameryki Południowej w {1} roku z reprezentacją {2}, jeszcze jako piłkarz
 kapitan
-kapitan drużyny Danish Dynamite
 @151
+kapitan drużyny Danish Dynamite
 kapitan na Euro {1}
 kapitan drużyny ze srebrem olimpijskim z {1} roku
 kapitan reprezentacji
@@ -245,8 +244,8 @@ wprowadził kraj na pierwszy mundial w historii, po meczach z reprezentacjami {1
 wprowadził Saudyjczyków na mundial {1}
 wprowadził Saudyjczyków na mundial bez porażki
 wywalczył awans z reprezentacją {1}
-wywalczył spokojny awans z reprezentacją {1}
 @176
+wywalczył spokojny awans z reprezentacją {1}
 wywalczył pewny awans z reprezentacją {1}
 wywalczył awans z reprezentacją {1} po {2} latach, z ośmioma zwycięstwami w ośmiu meczach
 wywalczył awans z reprezentacją {1} po {2} latach, w tamtym meczu
@@ -271,8 +270,8 @@ kierował komisją przy olimpijskim złocie z {1} roku
 prowadził drużynę po olimpijskie złoto z {1} roku
 prowadził pierwszy oficjalny mecz reprezentacji {1}
 prowadził reprezentację {1} w eliminacjach {2}
-prowadził eliminacje, aż serce zmusiło go do przerwy
 @201
+prowadził eliminacje, aż serce zmusiło go do przerwy
 prowadził Saudyjczyków w eliminacjach
 zna ten dom jak mało kto
 zna każdego piłkarza z kadry
@@ -297,8 +296,8 @@ mózg klubu {1}
 nie wpuścił Eusébio i reprezentacji {1} na mundial, grając piłką po ziemi
 odkrywca talentów: to on wprowadził Puskása do reprezentacji
 odkrywca Dwighta Yorke’a
-przywrócił reprezentację {1} na mundial
 @226
+przywrócił reprezentację {1} na mundial
 od dziesięciu lat wybiera reprezentację
 osiemnaście tytułów w Szkocji
 osiemnaście zwycięstw w {1} meczach
@@ -323,8 +322,8 @@ dwa Puchary UEFA {1i}
 dwa medale olimpijskie z reprezentacją kobiet
 dwukrotny zdobywca Złotej Piłki
 uczy innych trenerów
-prowadzi wykłady z tłumaczem
 @251
+prowadzi wykłady z tłumaczem
 wybrany najlepszym piłkarzem w historii klubu {1}
 wyeliminował reprezentację {1}
 wyeliminował reprezentacje {1} i {2} w drodze na mundial
@@ -349,8 +348,8 @@ były kapitan reprezentacji {1} i klubu {2}
 były bramkarz
 były bramkarz reprezentacji Anglii
 były piłkarz
-były reprezentant kraju, mieszka {1i}
 @276
+były reprezentant kraju, mieszka {1i}
 były piłkarz klubu {1}
 były piłkarz, były sędzia i dziennikarz
 były pomocnik reprezentacji i mistrzowskiego klubu {1}
@@ -375,8 +374,8 @@ strzelił trzy gole na mundialu {1}, jako piłkarz
 nauczył klub {1} atakować bez strachu
 poprowadził reprezentację {1} do zwycięstwa nad drużyną {2} {3i}
 pokonał reprezentację {3} {1}:{2}
-pokonał reprezentację {3} {1}:{2} {4i}
 @301
+pokonał reprezentację {3} {1}:{2} {4i}
 latami był niepokonany z uczelnią {1}
 nie pojechał na mundial {1} tylko przez bilans bramek
 syn gwiazdora, którym był {1}
@@ -401,8 +400,8 @@ nauczyciel trenerów
 wychowawca kilku pokoleń greckiej piłki
 Francuz, który objechał kluby na południu {1}
 założyciel i obrońca klubu {1}
-wygrał Copa América {1} jako trener
 @326
+wygrał Copa América {1} jako trener
 wygrał Copa América {1} i Puchar Konfederacji {2}
 wygrał Copa América {1} i Puchar Konfederacji {2}
 zdobył Puchar Internacional {1}, gromiąc reprezentację {2} {3i}
@@ -427,8 +426,8 @@ wygrał igrzyska panamerykańskie {1} z drużyną samych gaúchos
 wygrał grupę z reprezentacją {1}
 wygrał grupę z reprezentacjami {1} i {2}
 zdobył sześć trofeów w {1} roku
-zdobył trzy trofea {1i}
 @351
+zdobył trzy trofea {1i}
 wygrał wszystko
 wygrał {1} z {2} meczów towarzyskich z reprezentacją
 goleador drużyny {1}
@@ -453,8 +452,8 @@ Węgier, który krąży po świecie i wszędzie wygrywa
 Anglik z klubu {1}
 Anglik, który pomógł stworzyć Wunderteam {1}
 Anglik, który nauczył Europę Środkową krótkiego podania
-Anglik, który zrobił z klubu {1} najlepszą drużynę {2}
 @376
+Anglik, który zrobił z klubu {1} najlepszą drużynę {2}
 wymyślił system WM
 wymyślił cofniętego środkowego napastnika
 wymyślił rygiel, z wolnym obrońcą z tyłu
@@ -479,8 +478,8 @@ zagrał {1} razy w reprezentacji {2}
 dziennikarz i pionier szwedzkiej piłki
 prowadził już reprezentację
 prowadził już reprezentację na dwóch mundialach
-był już bramkarzem i sędzią
 @401
+był już bramkarzem i sędzią
 wprowadził już trzy reprezentacje na mundial
 trenował już drużynę {1}
 wprowadził Cruyffa do reprezentacji
@@ -505,8 +504,8 @@ wprowadził reprezentację {1} na dwa mundiale z rzędu
 wprowadził reprezentację {1} na Euro i na mundial
 wprowadził reprezentację {1} na mundial {2}, a drużynę {3} na mundial {4}
 doprowadził reprezentację {1} do piątego miejsca
-wprowadził reprezentację {1} na igrzyska olimpijskie {2}
 @426
+wprowadził reprezentację {1} na igrzyska olimpijskie {2}
 przywrócił reprezentację {1} na mundial
 wprowadził reprezentacje {1} i {2} na mundial
 wprowadził reprezentację {1} na mundial
@@ -531,8 +530,8 @@ doprowadził reprezentację {1} do ćwierćfinału Pucharu Narodów Afryki {2}
 doprowadził reprezentację {1} do ćwierćfinału na dwóch mundialach
 doprowadził reprezentację {1} do ćwierćfinału w {2} roku i do srebra olimpijskiego w {3} roku
 doprowadził reprezentację {1} do ćwierćfinału w {2} roku, w dziesiątkę
-doprowadził reprezentację {1} do ćwierćfinału Pucharu Azji
 @451
+doprowadził reprezentację {1} do ćwierćfinału Pucharu Azji
 najlepszy strzelec w historii reprezentacji Egiptu
 najlepszy strzelec w historii ligi jugosłowiańskiej
 największy bułgarski gwiazdor przed Stoiczkowem
@@ -557,8 +556,8 @@ wielokrotny mistrz
 wielokrotny mistrz Algierii
 wielokrotny mistrz Argentyny
 wielokrotny mistrz Kolumbii
-wielokrotny mistrz z klubami {1}, {2}
 @476
+wielokrotny mistrz z klubami {1}, {2}
 wielokrotny mistrz Paragwaju
 wielokrotny mistrz z klubem {1}
 wielokrotny mistrz ZSRR
@@ -578,7 +577,6 @@ człowiek Cudu w Bernie: mistrz świata
 najlepszy belgijski piłkarz stulecia, czterokrotny zdobywca Złotego Buta
 najlepszy piłkarz Azji
 najlepszy meksykański piłkarz w historii
-najbardziej utytułowany w kraju: trzykrotny mistrz
 największy idol meksykańskiej piłki lat {1}.
 ojciec futbolu totalnego
 ojciec Wunderteamu, niepokonanego przez {1} meczów
@@ -698,7 +696,6 @@ trenował klub {1}
 trenował klub {1} przez osiem lat
 trenował klub {1}, trzeci w Anglii w {2} roku
 trzynaście goli na jednym mundialu
-trzykrotny mistrz Austrii i finalista europejskiego pucharu
 trzykrotny zwycięzca Copa América w latach {1}.
 trzykrotny zdobywca Pucharu Europy, ostatni raz
 wprowadził do reprezentacji krycie strefą i pressing
@@ -714,8 +711,8 @@ trener reprezentacji
 trener kadry do lat 21
 trener klubu {1}
 trener reprezentacji {1} na mundialach
-@626
 surowy trener
+@626
 jeden z wielkich węgierskich napastników początku wieku, z klubu {1}
 jeden z najlepszych napastników w historii {1}
 jeden z ojców roli libero {1i}
@@ -740,8 +737,8 @@ finalista Euro {1}, po złotym golu
 wicemistrz Europy w {1} roku, z reprezentacją {2}
 srebro igrzysk panamerykańskich {1}, z drużyną gaúchos
 wicemistrz świata w {1} roku jako piłkarz
-@651
 wicemistrz świata w {1} roku, z drużyną niepokonaną przez cztery lata
+@651
 wicemistrz świata w {1} roku, po rzutach karnych
 wicemistrz na dwóch mundialach jako piłkarz
 wicemistrz na dwóch Euro z rzędu
@@ -758,7 +755,6 @@ obrońca reprezentacji w latach {1}.
 obrońca reprezentacji w latach {1}. i {2}.
 obrońca na czterech mundialach
 obrońca klubu {1}, mistrza Belgii, i reprezentacji
-obrońca klubu {1}, zdobywcy Pucharu Miast Targowych
 obrońca klubu {1}, wielokrotnego mistrza
 obrońca reprezentacji {1}
 obrońca reprezentacji {1}, który zrobił karierę {2i}
@@ -766,9 +762,9 @@ obrońca drużyny z trzeciego miejsca
 {1} z {2} roku
 {1}, dwukrotny zdobywca Pucharu Europy
 {1}, gwiazdor klubu {2}
-@676
 {1}, obrońca na mundialach {2} i {3}
 {1} meczów w reprezentacji jako piłkarz
+@676
 =
 jest trenerem klubu {1}
 jest też prezesem federacji

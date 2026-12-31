@@ -11,8 +11,6 @@ Vizemeister|Vizemeister {i}|Vize-Afrikameister|Copa-América-Finalist|Zweiter in
 [comp]
 bei der WM {}|bei der EM {}|bei der Copa América {}|beim Afrika-Cup {}|beim Asien-Cup {}|beim Gold Cup {}|beim Konföderationen-Pokal {}|bei der Südamerikameisterschaft {}|bei Olympia {}|beim Golfpokal {}
 [regra]
-campeão da Europa com {c} e {p}=Europapokalsieger mit {1} und Europameister mit {2d}
-campeão em {p} com {c} e {p}=Meister {1i} mit {2} und {3i}
 n2=zweimal {}
 n3=dreimal {}
 n4=viermal {}
@@ -103,6 +101,7 @@ Assistent von {1}, {2}
 Assistent bei {1d}
 Assistent bei der Kampagne {1}
 zweimal österreichischer Meister als Trainer von {1}
+zweimal österreichischer Meister und Europapokalfinalist
 zweimal brasilianischer Meister mit {1}, Meister
 zweimal Meister von Rio als Trainer von {1}
 zweimal Meister mit {1}, das seit {2} nicht mehr gewonnen hatte
@@ -117,8 +116,8 @@ Bronze bei Olympia {1}, die erste Medaille des bulgarischen Fußballs
 Olympiabronze
 Olympiabronze {1i}
 Olympiabronze {1} als Spieler
-Olympiabronze {1}, nachdem er {2a} vor den Augen von {3} ausgeschaltet hatte
 @76
+Olympiabronze {1}, nachdem er {2a} vor den Augen von {3} ausgeschaltet hatte
 Meisterschaft und Pokal
 Meisterschaft und Pokal mit {1} {2} und der Europapokal der Pokalsieger
 Meisterschaft und Pokal im selben Jahr
@@ -128,7 +127,6 @@ Afrikameister als Trainer
 deutscher Meister und Pokalsieger
 argentinischer Meister mit {1} {2}, das wie nach Noten spielte
 australischer Meister mit Central Coast und {1}
-belgischer Meister mit {1}, das {2} Spiele ungeschlagen blieb
 Meister von Rio mit allen vier großen Klubs der Stadt
 chilenischer Meister mit Universidad de Chile
 chilenischer Meister mit {1}, das {2} Spiele ungeschlagen blieb
@@ -147,6 +145,7 @@ Pokalsieger {1i}
 @101
 Pokalsieger {1i} {2} als Spieler von {3}
 Europapokalsieger mit {1} und Landesmeister in drei Ländern
+Europapokalsieger mit {1} und Europameister mit {2d}
 Europameister {1} und Sieger des Konföderationen-Pokals
 Europameister {1} und Afrikameister
 Europameister {1}, in letzter Minute berufen
@@ -169,8 +168,8 @@ Weltmeister als Spieler
 Weltmeister {1} und Sieger des Konföderationen-Pokals
 Weltmeister {1} und Europameister
 Weltmeister {1} und Olympiasieger
-Weltmeister {1}, mit einem {2}:{3} auf dem Weg
 @126
+Weltmeister {1}, mit einem {2}:{3} auf dem Weg
 Weltmeister {1}, mit sieben Siegen in sieben Spielen
 Weltmeister {1}, mit {2} Jahren
 Weltmeister {1}, nach {2} Jahren Warten
@@ -180,7 +179,7 @@ Weltmeister {1}, beim Wunder von Bern
 Weltmeister {1}, mit Siegen gegen {2a}, {3a}, {4a} und {5a}
 Meister in mehreren Ländern
 Meister in mehreren Ländern, auch {1i}
-Meister {1i}
+Meister {1i} mit {2} und {3i}
 Meister {1i} und {2i}, mit vier Großklubs
 Meister {1i}, {2i} und {3i}
 U16- und U18-Europameister
@@ -195,8 +194,8 @@ U17- und U20-Weltmeister im selben Jahr
 Meister in allen drei skandinavischen Ländern
 Südamerikameister {1} mit {2d}, noch als Spieler
 Kapitän
-Kapitän von Danish Dynamite
 @151
+Kapitän von Danish Dynamite
 Kapitän bei der EM {1}
 Kapitän der Olympiasilber-Elf {1}
 Kapitän der Nationalelf
@@ -221,8 +220,8 @@ führte das Land zur ersten WM seiner Geschichte, vorbei an {1d} und {2d}
 führte die Saudis zur WM {1}
 qualifizierte die Saudis ungeschlagen
 qualifizierte {1a}
-qualifizierte {1a} mühelos
 @176
+qualifizierte {1a} mühelos
 qualifizierte {1a} souverän
 qualifizierte {1a} nach {2} Jahren, mit acht Siegen in acht Spielen
 qualifizierte {1a} nach {2} Jahren, in jenem Spiel
@@ -247,8 +246,8 @@ leitete die Kommission beim Olympiagold {1}
 führte die Elf zum Olympiagold {1}
 leitete das erste offizielle Spiel von {1d}
 führte {1a} durch die Qualifikation {2}
-leitete die Qualifikation, bis sein Herz ihn zum Aufhören zwang
 @201
+leitete die Qualifikation, bis sein Herz ihn zum Aufhören zwang
 führte die Saudis durch die Qualifikation
 kennt das Haus wie kaum ein anderer
 kennt jeden Spieler im Kader
@@ -273,8 +272,8 @@ Kopf von {1}
 hielt {1a} mit Eusébio von der WM fern, mit dem Ball am Fuß
 Talententdecker: Er war es, der {1} in die Nationalelf holte
 Entdecker von {1}
-führte {1a} zurück zur WM
 @226
+führte {1a} zurück zur WM
 stellt seit zehn Jahren die Nationalelf auf
 achtzehn schottische Titel
 achtzehn Siege in {1} Spielen
@@ -299,8 +298,8 @@ zwei UEFA-Pokale {1i}
 zwei Olympiamedaillen mit den Frauen
 zweimal Gewinner des Ballon d'Or
 unterrichtet die anderen Trainer
-hält Vorträge mit Dolmetscher
 @251
+hält Vorträge mit Dolmetscher
 zum größten Spieler der Geschichte von {1} gewählt
 eliminierte {1a}
 eliminierte {1a} und {2a} auf dem Weg zur WM
@@ -325,8 +324,8 @@ ehemaliger Kapitän von {1d} und {2}
 ehemaliger Torwart
 ehemaliger englischer Nationaltorwart
 ehemaliger Spieler
-ehemaliger Nationalspieler, lebt {1i}
 @276
+ehemaliger Nationalspieler, lebt {1i}
 ehemaliger Spieler von {1}
 ehemaliger Spieler, ehemaliger Schiedsrichter und Journalist
 ehemaliger Mittelfeldmann der Nationalelf und des Meisters {1}
@@ -351,8 +350,8 @@ schoss drei Tore bei der WM {1}, als Spieler
 ließ {1} ohne Angst angreifen
 führte {1a} zum Sieg gegen {2a} {3i}
 schlug {3a} {1}:{2}
-schlug {3a} {1}:{2} {4i}
 @301
+schlug {3a} {1}:{2} {4i}
 blieb mit der Universität {1} jahrelang ungeschlagen
 verpasste die WM {1} nur wegen der Tordifferenz
 Sohn des Stars {1}
@@ -377,8 +376,8 @@ Trainerausbilder
 Ausbilder mehrerer Generationen im griechischen Fußball
 Franzose, der durch die Klubs im Süden von {1d} zog
 Gründer und Verteidiger von {1}
-gewann die Copa América {1} als Trainer
 @326
+gewann die Copa América {1} als Trainer
 gewann die Copa América {1} und den Konföderationen-Pokal {2}
 gewann die Copa América {1} und den Konföderationen-Pokal {2}
 gewann den Europapokal der Nationalmannschaften {1} mit einem Kantersieg gegen {2a} {3i}
@@ -403,8 +402,8 @@ gewann die Panamerikanischen Spiele {1} mit einer reinen Gaúcho-Elf
 gewann die Gruppe von {1d}
 gewann die Gruppe von {1d} und {2d}
 gewann alle sechs Titel {1}
-gewann alle drei Titel {1i}
 @351
+gewann alle drei Titel {1i}
 gewann alles
 gewann {1} der {2} Länderspiele unter seiner Leitung
 Torjäger der {1}
@@ -429,8 +428,8 @@ Ungar, der durch die Welt zieht und überall gewinnt
 Engländer von {1}
 Engländer, der das Wunderteam von {1d} mitschuf
 Engländer, der Mitteleuropa das Kurzpassspiel lehrte
-Engländer, der {1} zum besten Team {2i} machte
 @376
+Engländer, der {1} zum besten Team {2i} machte
 erfand das WM-System
 erfand den zurückhängenden Mittelstürmer
 erfand den Riegel, mit einem freien Mann hinten
@@ -455,8 +454,8 @@ spielte {1}-mal für {2a}
 Journalist und Pionier des schwedischen Fußballs
 betreute die Nationalelf schon
 betreute die Nationalelf schon bei zwei Weltmeisterschaften
-war schon Torwart und Schiedsrichter
 @401
+war schon Torwart und Schiedsrichter
 führte schon drei Nationalteams zur WM
 trainierte schon {1}
 holte {1} in die Nationalelf
@@ -481,8 +480,8 @@ führte {1a} zu zwei Weltmeisterschaften in Folge
 führte {1a} zu einer EM und einer WM
 führte {1a} zur WM {2} und {3a} zur WM {4}
 führte {1a} auf den fünften Platz
-führte {1a} zu den Olympischen Spielen {2}
 @426
+führte {1a} zu den Olympischen Spielen {2}
 führte {1a} zurück zur WM
 führte {1a} und {2a} zur WM
 führte {1a} zur WM
@@ -507,8 +506,8 @@ führte {1a} ins Viertelfinale des Afrika-Cups {2}
 führte {1a} bei zwei Weltmeisterschaften ins Viertelfinale
 führte {1a} {2} ins Viertelfinale und {3} zu Olympiasilber
 führte {1a} {2} ins Viertelfinale, zu zehnt
-führte {1a} ins Viertelfinale des Asien-Cups
 @451
+führte {1a} ins Viertelfinale des Asien-Cups
 Rekordtorschütze der ägyptischen Nationalelf
 Rekordtorschütze der jugoslawischen Liga
 größter bulgarischer Spieler vor {1}
@@ -533,8 +532,8 @@ vielfacher Meister
 vielfacher algerischer Meister
 vielfacher argentinischer Meister
 vielfacher kolumbianischer Meister
-vielfacher Meister mit {1}, {2}
 @476
+vielfacher Meister mit {1}, {2}
 vielfacher paraguayischer Meister
 vielfacher Meister mit {1}
 vielfacher sowjetischer Meister
@@ -554,7 +553,6 @@ der Mann vom Wunder von Bern: Weltmeister
 der größte belgische Spieler des Jahrhunderts, viermal Goldener Schuh
 der größte Spieler Asiens
 der größte mexikanische Spieler der Geschichte
-der erfolgreichste Trainer des Landes: dreimal Meister
 das größte Idol des mexikanischen Fußballs der {1}er Jahre
 der Vater des Totalen Fußballs
 der Vater des Wunderteams, das {1} Spiele ungeschlagen blieb
@@ -674,7 +672,6 @@ trainierte {1}
 trainierte {1} acht Jahre lang
 trainierte {1}, Dritter in England {2}
 dreizehn Tore bei einer einzigen WM
-dreimal österreichischer Meister und Europapokalfinalist
 dreimal Copa-América-Sieger in den {1}er Jahren
 dreimal Europapokalsieger, zuletzt
 brachte Raumdeckung und Pressing in die Nationalelf
@@ -690,8 +687,8 @@ Nationaltrainer
 Trainer der U21
 Trainer von {1}
 Trainer von {1d} bei Weltmeisterschaften
-@626
 strenger Trainer
+@626
 einer der großen ungarischen Stürmer des frühen Jahrhunderts, bei {1}
 einer der besten Stürmer in der Geschichte von {1d}
 einer der Väter des Liberos {1i}
@@ -716,8 +713,8 @@ Vizeeuropameister {1}, durch das Golden Goal
 Vizeeuropameister {1} mit {2d}
 Silber bei den Panamerikanischen Spielen {1}, mit einer Gaúcho-Elf
 Vizeweltmeister {1} als Spieler
-@651
 Vizeweltmeister {1}, mit der Elf, die vier Jahre ungeschlagen blieb
+@651
 Vizeweltmeister {1}, im Elfmeterschießen
 Zweiter bei zwei Weltmeisterschaften als Spieler
 Zweiter bei zwei Europameisterschaften in Folge
@@ -734,7 +731,6 @@ Nationalverteidiger in den {1}er Jahren
 Nationalverteidiger in den {1}er und {2}er Jahren
 Verteidiger bei vier Weltmeisterschaften
 Verteidiger von {1}, dem belgischen Meister, und der Nationalelf
-Verteidiger von {1}, dem Messepokalsieger
 Verteidiger des Seriensiegers {1}
 Verteidiger von {1d}
 Verteidiger von {1d}, der {2i} Karriere machte
@@ -742,9 +738,9 @@ Verteidiger der drittplatzierten Elf
 {1} von {2}
 {1}, zweimal Europapokalsieger
 {1}, Star von {2}
-@676
 {1}, Verteidiger bei den Weltmeisterschaften {2} und {3}
 {1} Länderspiele als Spieler
+@676
 =
 ist Trainer von {1}
 ist auch Verbandspräsident

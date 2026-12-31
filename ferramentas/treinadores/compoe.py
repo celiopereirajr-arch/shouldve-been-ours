@@ -120,7 +120,7 @@ if __name__=='__main__':
     g=sys.argv[1];G=carrega(g);T=textos();v=[monta(G,t) for t in T]
     ruim=[(t,x) for t,x in zip(T,v) if '{' in x or re.findall(r'\d{4}',t) and sorted(re.findall(r'\d{4}',t))!=sorted(re.findall(r'\d{4}',x))]
     print(g,len(v),'problemas',len(ruim),ruim[:4])
-    a,b,c=v[:560],v[560:1043],v[1043:]
+    a,b,c=v[:560],v[560:len(L("textos_pt.txt"))],v[len(L("textos_pt.txt")):]
     for f,x in zip('1 2 70'.split(),(a,b,c)):open(g+f+'.txt','w').write('\n'.join(x)+'\n')
     random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 1)
     for i in random.sample(range(len(T)),45 if len(sys.argv)<4 else int(sys.argv[3])):print(v[i],'  <<',T[i][:50])

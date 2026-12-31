@@ -11,8 +11,6 @@ második|{} ezüstérmes|Afrika-kupa-ezüstérmes|Copa América-döntős|Európa
 [comp]
 a(z) {}-es vb-n|a(z) {}-es Eb-n|a(z) {}-es Copa Américán|a(z) {}-es Afrika-kupán|a(z) {}-es Ázsia-kupán|a(z) {}-es Aranykupán|a(z) {}-es Konföderációs Kupán|a(z) {}-es Dél-Amerika-bajnokságon|a(z) {}-es olimpián|a(z) {}-es Öböl-kupán
 [regra]
-campeão da Europa com {c} e {p}=BEK-győztes a(z) {1} csapatával és Európa-bajnok a(z) {2} válogatottal
-campeão em {p} com {c} e {p}={3} bajnok, a(z) {2} csapatával {1} bajnok
 lg=hu
 sov=1
 sep= 
@@ -111,6 +109,7 @@ a(z) {3} válogatott elleni {1}–{2} atyja {4i}
 segédedző a(z) {1} válogatottnál
 segédedző a(z) {1}-es menetelésnél
 kétszeres osztrák bajnok a(z) {1} edzőjeként
+kétszeres osztrák bajnok és európai kupadöntős
 bajnok, a(z) {1} csapatával kétszeres brazil bajnok
 Rio kétszeres bajnoka a(z) {1} edzőjeként
 kétszeres bajnok a(z) {1} csapatával, amely {2} óta nem nyert
@@ -125,8 +124,8 @@ bronzérem a(z) {1}-es olimpián, a bolgár futball első érme
 olimpiai bronzérmes
 olimpiai bronzérmes {1i}
 olimpiai bronzérmes {1}-ban játékosként
-olimpiai bronzérmes {1}-ban, miután {3} szeme láttára kiejtette a(z) {2} válogatottat
 @76
+olimpiai bronzérmes {1}-ban, miután {3} szeme láttára kiejtette a(z) {2} válogatottat
 bajnokság és kupa
 bajnokság és kupa a(z) {1} csapatával {2}-ben, meg a KEK
 bajnokság és kupa egy évben
@@ -136,7 +135,6 @@ Afrika-bajnok edzőként
 német bajnok és kupagyőztes
 argentin bajnok a(z) {2}-as {1} csapatával, amely kottából játszott
 ausztrál bajnok a Central Coast és a(z) {1} csapatával
-belga bajnok a {2} meccsen át veretlen {1} csapatával
 Rio bajnoka a város mind a négy nagycsapatával
 chilei bajnok az Universidad de Chile csapatával
 chilei bajnok a {2} meccsen át veretlen {1} csapatával
@@ -155,6 +153,7 @@ az Aranykupa és a Nemzetek Ligája győztese
 @101
 {1} kupagyőztes {2}-ben a(z) {3} játékosaként
 BEK-győztes a(z) {1} csapatával és bajnok három országban
+BEK-győztes a(z) {1} csapatával és Európa-bajnok a(z) {2} válogatottal
 Európa-bajnok {1}-ben és Konföderációs Kupa-győztes
 Európa-bajnok {1}-ban és Afrika-bajnok
 Európa-bajnok {1}-ben, az utolsó pillanatban hívták
@@ -177,8 +176,8 @@ világbajnok játékosként
 világbajnok {1}-ben és Konföderációs Kupa-győztes
 világbajnok {1}-ben és Európa-bajnok
 világbajnok {1}-ban és olimpiai bajnok
-világbajnok {1}-ben, útközben egy {2}–{3}-gyel
 @126
+világbajnok {1}-ben, útközben egy {2}–{3}-gyel
 világbajnok {1}-ben, hét meccsen hét győzelemmel
 világbajnok {1}-ban, {2} évesen
 világbajnok {1}-ben, {2} év várakozás után
@@ -188,7 +187,7 @@ világbajnok {1}-ben, a berni csodával
 világbajnok {1}-ben, legyőzve a(z) {2}, {3}, {4} és {5} válogatottat
 több ország bajnoka
 több ország bajnoka, többek között {1i}
-bajnok {1i}
+{3} bajnok, a(z) {2} csapatával {1} bajnok
 bajnok {1i} és {2i}, négy óriásklubbal
 bajnok {1i}, {2i} és {3i}
 U16-os és U18-as Európa-bajnok
@@ -203,8 +202,8 @@ U17-es és U20-as világbajnok ugyanabban az évben
 bajnok mindhárom skandináv országban
 Dél-Amerika-bajnok {1}-ben a(z) {2} válogatottal, még játékosként
 csapatkapitány
-a Danish Dynamite csapatkapitánya
 @151
+a Danish Dynamite csapatkapitánya
 csapatkapitány a(z) {1}-os Eb-n
 a(z) {1}-es olimpiai ezüstérmes csapat kapitánya
 a válogatott csapatkapitánya
@@ -229,8 +228,8 @@ kivitte az országot története első vb-jére, legyőzve a(z) {1} és a(z) {2}
 kivitte a szaúdiakat a(z) {1}-es vb-re
 veretlenül jutott ki a szaúdiakkal
 kijutott a(z) {1} válogatottal
-könnyedén kijutott a(z) {1} válogatottal
 @176
+könnyedén kijutott a(z) {1} válogatottal
 simán kijutott a(z) {1} válogatottal
 {2} év után jutott ki a(z) {1} válogatottal, nyolc meccsen nyolc győzelemmel
 {2} év után jutott ki a(z) {1} válogatottal, azon a bizonyos meccsen
@@ -255,8 +254,8 @@ a(z) {1}-es olimpiai aranyérem bizottságát vezette
 olimpiai aranyra vezette a csapatot {1}-ben
 a(z) {1} válogatott első hivatalos meccsének edzője
 a(z) {2}-es selejtezőkben irányította a(z) {1} válogatottat
-végigvitte a selejtezőket, amíg a szíve megállásra nem kényszerítette
 @201
+végigvitte a selejtezőket, amíg a szíve megállásra nem kényszerítette
 a selejtezőkben irányította a szaúdiakat
 úgy ismeri a házat, mint kevesen
 a keret minden játékosát ismeri
@@ -281,8 +280,8 @@ a(z) {1} agya
 Eusébio {1} csapatát ütötte el a vb-től, földön tartott labdával
 tehetségkutató: ő vitte be Puskást a válogatottba
 {1} felfedezője
-visszavitte a(z) {1} válogatottat a vb-re
 @226
+visszavitte a(z) {1} válogatottat a vb-re
 tíz éve válogatja a nemzeti csapatot
 tizennyolc skót cím
 tizennyolc győzelem {1} meccsen
@@ -307,8 +306,8 @@ két UEFA-kupa {1i}
 két olimpiai érem a női válogatottal
 kétszeres aranylabdás
 a többi edzőt is tanítja
-tolmáccsal tart előadásokat
 @251
+tolmáccsal tart előadásokat
 a(z) {1} történetének legjobb játékosává választották
 kiejtette a(z) {1} válogatottat
 kiejtette a(z) {1} és a(z) {2} válogatottat a vb felé
@@ -333,8 +332,8 @@ a(z) {1} válogatott és a(z) {2} volt csapatkapitánya
 volt kapus
 az angol válogatott volt kapusa
 volt játékos
-volt válogatott játékos, {1i} él
 @276
+volt válogatott játékos, {1i} él
 a(z) {1} volt játékosa
 volt játékos, volt játékvezető és újságíró
 a válogatott és a bajnok {1} volt középpályása
@@ -359,8 +358,8 @@ három gólt lőtt az {1}-es vb-n, játékosként
 félelem nélkül támadó csapatot csinált a(z) {1} együtteséből
 {3i} győzelemre vezette a(z) {1} válogatottat a(z) {2} ellen
 {1}–{2}-ra verte a(z) {3} válogatottat
-{1}–{2}-ra verte a(z) {3} válogatottat {4i}
 @301
+{1}–{2}-ra verte a(z) {3} válogatottat {4i}
 évekig veretlen volt a(z) {1} egyetemi csapatával
 csak a gólkülönbség miatt maradt le a(z) {1}-es vb-ről
 a sztár {1} fia
@@ -385,8 +384,8 @@ edzők nevelője
 a görög futball több nemzedékének nevelője
 francia, aki végigjárta a dél-{1} klubokat
 a(z) {1} alapítója és védője
-edzőként nyerte meg az {1}-es Copa Américát
 @326
+edzőként nyerte meg az {1}-es Copa Américát
 megnyerte az {1}-es Copa Américát és a {2}-ös Konföderációs Kupát
 megnyerte az {1}-es Copa Américát és a {2}-ös Konföderációs Kupát
 megnyerte az {1}-es Európa-kupát, {3i} kiütve a(z) {2} válogatottat
@@ -411,8 +410,8 @@ csupa gaúcho játékossal nyerte meg az {1}-os Pánamerikai Játékokat
 megnyerte a csoportot a(z) {1} válogatott előtt
 megnyerte a csoportot a(z) {1} és a(z) {2} válogatott előtt
 megnyerte {1} mind a hat trófeáját
-megnyerte mindhárom trófeát {1i}
 @351
+megnyerte mindhárom trófeát {1i}
 mindent megnyert
 {2} barátságos meccséből {1}-t nyert meg a válogatottal
 a(z) {1} gólvágója
@@ -437,8 +436,8 @@ magyar, aki járja a világot, és mindenhol nyer
 angol, a(z) {1} neveltje
 angol, aki segített megteremteni a(z) {1} Wunderteamet
 angol, aki megtanította Közép-Európának a rövid passzt
-angol, aki {2} viszonylatban a legjobb csapattá tette a(z) {1} együttesét
 @376
+angol, aki {2} viszonylatban a legjobb csapattá tette a(z) {1} együttesét
 feltalálta a WM-rendszert
 feltalálta a hátravont középcsatárt
 feltalálta a reteszt, hátul egy szabad emberrel
@@ -463,8 +462,8 @@ három vb-n játszott a(z) {1} válogatottban
 újságíró, a svéd futball úttörője
 irányította már a válogatottat
 két vb-n irányította már a válogatottat
-volt már kapus és játékvezető
 @401
+volt már kapus és játékvezető
 három válogatottat vitt már ki a vb-re
 volt már a(z) {1} edzője
 ő mutatta be {1} játékát a válogatottban
@@ -489,8 +488,8 @@ két egymást követő vb-re vitte ki a(z) {1} válogatottat
 egy Eb-re és egy vb-re vitte ki a(z) {1} válogatottat
 a(z) {1} válogatottat a {2}-es, a(z) {3} válogatottat a {4}-es vb-re vitte ki
 az ötödik helyig vitte a(z) {1} válogatottat
-kivitte a(z) {1} válogatottat a(z) {2}-es olimpiára
 @426
+kivitte a(z) {1} válogatottat a(z) {2}-es olimpiára
 visszavitte a(z) {1} válogatottat a vb-re
 kivitte a(z) {1} és a(z) {2} válogatottat a vb-re
 kivitte a(z) {1} válogatottat a vb-re
@@ -515,8 +514,8 @@ a(z) {2}-es Afrika-kupa negyeddöntőjébe vitte a(z) {1} válogatottat
 két vb-n vitte a negyeddöntőbe a(z) {1} válogatottat
 {2}-ben a negyeddöntőbe, {3}-ban olimpiai ezüstig vitte a(z) {1} válogatottat
 {2}-ban tíz emberrel vitte a negyeddöntőbe a(z) {1} válogatottat
-az Ázsia-kupa negyeddöntőjébe vitte a(z) {1} válogatottat
 @451
+az Ázsia-kupa negyeddöntőjébe vitte a(z) {1} válogatottat
 az egyiptomi válogatott történetének gólkirálya
 a jugoszláv bajnokság történetének gólkirálya
 {1} előtt a legnagyobb bolgár sztár
@@ -541,8 +540,8 @@ sokszoros bajnok
 sokszoros algériai bajnok
 sokszoros argentin bajnok
 sokszoros kolumbiai bajnok
-sokszoros bajnok: {1}, {2}
 @476
+sokszoros bajnok: {1}, {2}
 sokszoros paraguayi bajnok
 sokszoros bajnok a(z) {1} csapatával
 sokszoros szovjet bajnok
@@ -562,7 +561,6 @@ a berni csoda embere: világbajnok
 az évszázad legjobb belga játékosa, négyszeres Aranycipős
 Ázsia legjobb játékosa
 minden idők legjobb mexikói játékosa
-az ország legeredményesebb edzője: háromszoros bajnok
 a mexikói futball legnagyobb bálványa a(z) {1}-es években
 a totális futball atyja
 a {1} meccsen át veretlen Wunderteam atyja
@@ -682,7 +680,6 @@ a(z) {1} edzője volt
 nyolc évig volt a(z) {1} edzője
 a(z) {1} edzője volt, harmadik Angliában {2}-ban
 tizenhárom gól egyetlen vb-n
-háromszoros osztrák bajnok és európai kupadöntős
 háromszoros Copa América-győztes a(z) {1}-es években
 harmadszor is BEK-győztes
 meghonosította a válogatottban a területvédekezést és a letámadást
@@ -698,8 +695,8 @@ a válogatott edzője
 az U21-es válogatott edzője
 a(z) {1} edzője
 a(z) {1} válogatott edzője vb-ken
-@626
 szigorú edző
+@626
 a századelő egyik nagy magyar csatára, a(z) {1} csapatában
 a(z) {1} történelem egyik legjobb csatára
 a söprögető egyik atyja {1i}
@@ -724,8 +721,8 @@ Eb-döntős {1}-ben, aranygóllal elveszítve
 Európa-ezüstérmes {1}-ban, a(z) {2} válogatottal
 ezüst az {1}-as Pánamerikai Játékokon, gaúcho csapattal
 világbajnoki ezüstérmes {1}-ben játékosként
-@651
 világbajnoki ezüstérmes {1}-ben, a négy évig veretlen csapattal
+@651
 világbajnoki ezüstérmes {1}-ben, tizenegyesekkel
 két vb ezüstérmese játékosként
 két egymást követő Eb ezüstérmese
@@ -742,7 +739,6 @@ a válogatott védője a(z) {1}-as években
 a válogatott védője a(z) {1}-as és a(z) {2}-es években
 négy vb védője
 a belga bajnok {1} és a válogatott védője
-a VVK-győztes {1} védője
 a sokszoros bajnok {1} védője
 a(z) {1} válogatott védője
 a(z) {1} válogatott védője, aki {2i} futott be pályát
@@ -750,9 +746,9 @@ a harmadik helyezett csapat védője
 {1}, {2}
 {1}, kétszeres BEK-győztes
 {1}, a(z) {2} sztárja
-@676
 {1}, a(z) {2}-es és a(z) {3}-os vb védője
 {1} válogatott meccs játékosként
+@676
 =
 a(z) {1} edzője
 a szövetség elnöke is

@@ -12,4 +12,10 @@ Rodada 3: Escócia, Bélgica, Polônia, Japão, Iugoslávia, Áustria (parte) e 
 - Títulos nacionais: 130 dos 198 textos comparados com o campeão e o técnico de cada temporada (Transfermarkt). Corrigido: Kasperczak, bicampeão e não tri com o Wisła.
 - Carreira de jogador: textos que citam Copas comparados com os convocados e gols reais do próprio jogo. Nenhum erro.
 - Eurocopas: finalistas e semifinalistas comparados com a lista de todas as edições. Nenhum erro.
-Falta: 68 textos de título que não estão nessa base. As 15 línguas estão completas desde a 11.2.
+As 15 línguas estão completas desde a 11.2.
+
+31/12, quarta conferência (11.2.1), dos títulos que não estão na base do Transfermarkt. A lista dos 68 não tinha sido guardada: todos os textos com título foram relidos e os duvidosos, pesquisados.
+- Corrigidos: Boškov (era diretor técnico no título de 1966; o técnico era Branko Stanković), Demol (foi campeão belga jogando, em 1923; o técnico dos 60 jogos era Charles Griffiths), Marković (saiu do Dinamo em 1965, antes da Copa das Feiras de 1967), Spasov em 1974 (o título com o Levski é de 1977), Illovszky em 1978 (já eram quatro), Barić (dois títulos com o Salzburg), Kranjčar (três títulos: dois no Dinamo, um no NK Zagreb), Calderón em 1970 (não era o maior vencedor sozinho).
+- Certos, com fonte: Kek, Carrasco, Ignatyev, Oană, Milev, Penev, Bukovi, Edi Bauer, Prohaska, Illovszky em 1966, Durán, Houghton, Hodgson.
+- Relidos sem erro aparente, mas sem fonte nova nesta rodada: Baróti (Vasas), Vejvoda e Kolský (Dukla), Bo Johansson, Hamrén, Hareide, Arena, Ochoa Uribe, García (Millonarios), Khalef, Faria, Blažević, Tumbaković, Jóhannesson, Ghotbi, Ghalenoei.
+Fontes: RSSSF, Wikipédia, UEFA, fkvojvodina.rs, Falter, siol.net, gazeta.ru, elsalvador.com.

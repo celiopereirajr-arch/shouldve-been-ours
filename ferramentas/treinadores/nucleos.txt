@@ -58,6 +58,7 @@ auxiliar de {n}, {c}
 auxiliar de {p}
 auxiliar na campanha de {y}
 bicampeão austríaco como técnico de {c}
+bicampeão austríaco e finalista europeu
 bicampeão brasileiro com {c}, campeão
 bicampeão carioca como técnico de {c}
 bicampeão com {c}, que não ganhava desde {y}
@@ -82,7 +83,6 @@ campeão africano como técnico
 campeão alemão e da copa
 campeão argentino com {c} de {y}, que jogava por música
 campeão australiano com o Central Coast e {c}
-campeão belga com {c} dos {y} jogos sem perder
 campeão carioca pelos quatro grandes do Rio
 campeão chileno com a Universidad de {p}
 campeão chileno com {c}, que ficou {y} jogos sem perder
@@ -100,6 +100,7 @@ campeão da Copa Ouro e da Liga das Nações
 campeão da Copa de {p}
 campeão da Copa de {p} de {y} como jogador de {c}
 campeão da Europa com {c} e nacional em três países
+campeão da Europa com {c} e {p}
 campeão da Europa em {y} e da Copa das Confederações
 campeão da Europa em {y} e da África
 campeão da Europa em {y}, chamado de última hora
@@ -132,7 +133,7 @@ campeão do mundo em {y}, no Milagre de Berna
 campeão do mundo em {y}, vencendo {p}, {p}, {p} e {p}
 campeão em vários países
 campeão em vários países, inclusive em {p}
-campeão em {p}
+campeão em {p} com {c} e {p}
 campeão em {p} e {p}, com quatro gigantes
 campeão em {p}, em {p} e {p}
 campeão europeu sub-16 e sub-18
@@ -492,7 +493,6 @@ o homem do Milagre de Berna: campeão do mundo
 o maior jogador belga do século, quatro vezes Chuteira de Ouro
 o maior jogador da Ásia
 o maior jogador mexicano da história
-o maior vencedor do país: três vezes campeão
 o maior ídolo do futebol mexicano nos anos {y}
 o pai do Futebol Total
 o pai do Wunderteam, que ficou {y} jogos sem perder
@@ -607,7 +607,6 @@ treinou {c}
 treinou {c} por oito anos
 treinou {c}, terceiro no Inglês de {y}
 treze gols numa Copa só
-tricampeão austríaco e finalista europeu
 tricampeão da Copa América nos anos {y}
 tricampeão da Europa, a última
 trouxe a marcação por zona e pressão para a seleção
@@ -665,7 +664,6 @@ zagueiro da seleção nos anos {y}
 zagueiro da seleção nos anos {y} e {y}
 zagueiro de quatro Copas
 zagueiro de {c} campeão belga e da seleção
-zagueiro de {c} campeão da Copa das Feiras
 zagueiro de {c} multicampeão
 zagueiro de {p}
 zagueiro de {p} que fez carreira em {p}

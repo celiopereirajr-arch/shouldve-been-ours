@@ -11,8 +11,6 @@ tweede|tweede van {}|tweede van Afrika|verliezend finalist van de Copa América|
 [comp]
 op het WK {}|op het EK {}|op de Copa América {}|op de Afrika Cup {}|op de Azië Cup {}|op de Gold Cup {}|op de Confederations Cup {}|op het Zuid-Amerikaans kampioenschap {}|op de Olympische Spelen {}|op de Golf Cup {}
 [regra]
-campeão da Europa com {c} e {p}=kampioen van Europa met {1} en met {2}
-campeão em {p} com {c} e {p}=kampioen in {1} met {2} en in {3}
 n2=tweemaal {}
 n3=driemaal {}
 n4=viermaal {}
@@ -98,6 +96,7 @@ assistent van {1}, {2}
 assistent bij {1}
 assistent in de campagne van {1}
 tweemaal kampioen van Oostenrijk als trainer van {1}
+tweemaal kampioen van Oostenrijk en Europees finalist
 tweemaal kampioen van Brazilië met {1}, kampioen
 tweemaal kampioen van Rio als trainer van {1}
 tweemaal kampioen met {1}, dat sinds {2} niet meer had gewonnen
@@ -112,8 +111,8 @@ brons op de Olympische Spelen {1}, de eerste medaille van het Bulgaarse voetbal
 olympisch brons
 olympisch brons {1i}
 olympisch brons in {1} als speler
-olympisch brons in {1}, na uitschakeling van {2} voor de ogen van {3}
 @76
+olympisch brons in {1}, na uitschakeling van {2} voor de ogen van {3}
 landstitel en beker
 landstitel en beker met {1} in {2}, en de Europacup II
 landstitel en beker in hetzelfde jaar
@@ -123,7 +122,6 @@ kampioen van Afrika als trainer
 kampioen van Duitsland en bekerwinnaar
 kampioen van Argentinië met het {1} van {2}, dat op muziek speelde
 kampioen van Australië met Central Coast en {1}
-kampioen van België met {1}, dat {2} duels ongeslagen bleef
 kampioen van Rio met de vier grote clubs van de stad
 kampioen van Chili met Universidad de Chile
 kampioen van Chili met {1}, dat {2} duels ongeslagen bleef
@@ -142,6 +140,7 @@ bekerwinnaar in {1}
 @101
 bekerwinnaar in {1} in {2} als speler van {3}
 kampioen van Europa met {1} en landskampioen in drie landen
+kampioen van Europa met {1} en met {2}
 kampioen van Europa in {1} en winnaar van de Confederations Cup
 kampioen van Europa in {1} en van Afrika
 kampioen van Europa in {1}, op het laatste moment opgeroepen
@@ -164,8 +163,8 @@ wereldkampioen als speler
 wereldkampioen in {1} en winnaar van de Confederations Cup
 wereldkampioen in {1} en kampioen van Europa
 wereldkampioen in {1} en olympisch kampioen
-wereldkampioen in {1}, met een {2}-{3} onderweg
 @126
+wereldkampioen in {1}, met een {2}-{3} onderweg
 wereldkampioen in {1}, met zeven zeges in zeven duels
 wereldkampioen in {1}, op zijn {2}e
 wereldkampioen in {1}, na {2} jaar wachten
@@ -175,7 +174,7 @@ wereldkampioen in {1}, bij het Wonder van Bern
 wereldkampioen in {1}, met zeges op {2}, {3}, {4} en {5}
 kampioen in verschillende landen
 kampioen in verschillende landen, ook in {1}
-kampioen in {1}
+kampioen in {1} met {2} en in {3}
 kampioen in {1} en {2}, met vier topclubs
 kampioen in {1}, {2} en {3}
 Europees kampioen onder 16 en onder 18
@@ -190,8 +189,8 @@ wereldkampioen onder 17 en onder 20 in hetzelfde jaar
 kampioen in de drie Scandinavische landen
 Zuid-Amerikaans kampioen in {1} met {2}, nog als speler
 aanvoerder
-aanvoerder van Danish Dynamite
 @151
+aanvoerder van Danish Dynamite
 aanvoerder op het EK {1}
 aanvoerder bij het olympisch zilver van {1}
 aanvoerder van het nationale elftal
@@ -216,8 +215,8 @@ bracht het land naar het eerste WK uit zijn geschiedenis, ten koste van {1} en {
 bracht de Saoedi's naar het WK van {1}
 plaatste de Saoedi's ongeslagen
 plaatste {1}
-plaatste {1} met gemak
 @176
+plaatste {1} met gemak
 plaatste {1} ruimschoots
 plaatste {1} na {2} jaar, met acht zeges in acht duels
 plaatste {1} na {2} jaar, in dat ene duel
@@ -242,8 +241,8 @@ leidde de commissie bij het olympisch goud van {1}
 leidde de ploeg naar het olympisch goud van {1}
 leidde het eerste officiële duel van {1}
 leidde {1} in de kwalificatie voor {2}
-leidde de kwalificatie tot zijn hart hem dwong te stoppen
 @201
+leidde de kwalificatie tot zijn hart hem dwong te stoppen
 leidde de Saoedi's in de kwalificatie
 kent het huis als geen ander
 kent elke speler van de groep
@@ -268,8 +267,8 @@ brein van {1}
 hield het {1} van Eusébio van het WK, met voetbal over de grond
 talentontdekker: hij was het die {1} in het nationale elftal bracht
 ontdekker van {1}
-bracht {1} terug op het WK
 @226
+bracht {1} terug op het WK
 kiest al tien jaar het nationale elftal
 achttien Schotse titels
 achttien zeges in {1} duels
@@ -294,8 +293,8 @@ twee UEFA Cups in {1}
 twee olympische medailles met de vrouwen
 tweemaal winnaar van de Gouden Bal
 geeft les aan de andere trainers
-geeft lezingen met een tolk
 @251
+geeft lezingen met een tolk
 gekozen tot beste speler uit de geschiedenis van {1}
 schakelde {1} uit
 schakelde {1} en {2} uit op weg naar het WK
@@ -320,8 +319,8 @@ oud-aanvoerder van {1} en {2}
 oud-keeper
 oud-keeper van Engeland
 oud-speler
-oud-international, woont in {1}
 @276
+oud-international, woont in {1}
 oud-speler van {1}
 oud-speler, oud-scheidsrechter en journalist
 oud-middenvelder van het nationale elftal en van kampioen {1}
@@ -346,8 +345,8 @@ maakte drie doelpunten op het WK {1}, als speler
 liet {1} zonder angst aanvallen
 liet {1} winnen van {2} {3i}
 versloeg {3} met {1}-{2}
-versloeg {3} met {1}-{2} {4i}
 @301
+versloeg {3} met {1}-{2} {4i}
 bleef jarenlang ongeslagen met de universiteit {1}
 miste het WK {1} alleen op doelsaldo
 zoon van de ster {1}
@@ -372,8 +371,8 @@ opleider van trainers
 opleider van meerdere generaties in het Griekse voetbal
 Fransman die langs de clubs in het zuiden van {1} trok
 oprichter en verdediger van {1}
-won de Copa América {1} als trainer
 @326
+won de Copa América {1} als trainer
 won de Copa América {1} en de Confederations Cup {2}
 won de Copa América {1} en de Confederations Cup {2}
 won de Internationale Cup {1}, met een monsterzege op {2} {3i}
@@ -398,8 +397,8 @@ won de Pan-Amerikaanse Spelen {1} met een ploeg van alleen gaúchos
 won de groep met {1}
 won de groep met {1} en {2}
 won de zes prijzen van {1}
-won de drie prijzen van {1}
 @351
+won de drie prijzen van {1}
 won alles
 won {1} van de {2} oefenduels als bondscoach
 doelpuntenmaker van {1}
@@ -424,8 +423,8 @@ Hongaar die de wereld rondtrekt en overal wint
 Engelsman van {1}
 Engelsman die het Wunderteam van {1} hielp opbouwen
 Engelsman die Midden-Europa de korte pass leerde
-Engelsman die van {1} de beste ploeg van {2} maakte
 @376
+Engelsman die van {1} de beste ploeg van {2} maakte
 bedacht het WM-systeem
 bedacht de teruggetrokken spits
 bedacht de grendel, met een vrije man achterin
@@ -450,8 +449,8 @@ speelde {1} keer voor {2}
 journalist en pionier van het Zweedse voetbal
 leidde het nationale elftal al eens
 leidde het nationale elftal al op twee WK's
-was al keeper en scheidsrechter
 @401
+was al keeper en scheidsrechter
 bracht al drie landen naar het WK
 trainde al {1}
 liet {1} debuteren in het nationale elftal
@@ -476,8 +475,8 @@ bracht {1} naar twee WK's op rij
 bracht {1} naar een EK en een WK
 bracht {1} naar het WK van {2} en {3} naar dat van {4}
 bracht {1} naar de vijfde plaats
-bracht {1} naar de Olympische Spelen {2}
 @426
+bracht {1} naar de Olympische Spelen {2}
 bracht {1} terug op het WK
 bracht {1} en {2} naar het WK
 bracht {1} naar het WK
@@ -502,8 +501,8 @@ bracht {1} naar de kwartfinale van de Afrika Cup {2}
 bracht {1} naar de kwartfinale op twee WK's
 bracht {1} naar de kwartfinale in {2} en olympisch zilver in {3}
 bracht {1} naar de kwartfinale in {2}, met tien man
-bracht {1} naar de kwartfinale van de Azië Cup
 @451
+bracht {1} naar de kwartfinale van de Azië Cup
 topscorer aller tijden van Egypte
 topscorer aller tijden van de Joegoslavische competitie
 grootste Bulgaarse speler vóór {1}
@@ -528,8 +527,8 @@ veelvoudig kampioen
 veelvoudig kampioen van Algerije
 veelvoudig kampioen van Argentinië
 veelvoudig kampioen van Colombia
-veelvoudig kampioen met {1}, {2}
 @476
+veelvoudig kampioen met {1}, {2}
 veelvoudig kampioen van Paraguay
 veelvoudig kampioen met {1}
 veelvoudig Sovjetkampioen
@@ -549,7 +548,6 @@ de man van het Wonder van Bern: wereldkampioen
 de beste Belgische speler van de eeuw, viermaal Gouden Schoen
 de beste speler van Azië
 de beste Mexicaanse speler uit de geschiedenis
-de succesvolste van het land: driemaal kampioen
 het grootste idool van het Mexicaanse voetbal in de jaren {1}
 de vader van het Totaalvoetbal
 de vader van het Wunderteam, dat {1} duels ongeslagen bleef
@@ -669,7 +667,6 @@ trainde {1}
 trainde {1} acht jaar lang
 trainde {1}, derde van Engeland in {2}
 dertien doelpunten op één WK
-driemaal kampioen van Oostenrijk en Europees finalist
 driemaal winnaar van de Copa América in de jaren {1}
 driemaal kampioen van Europa, de laatste keer
 bracht zonedekking en pressing in het nationale elftal
@@ -685,8 +682,8 @@ bondscoach
 trainer van onder 21
 trainer van {1}
 trainer van {1} op WK's
-@626
 strenge trainer
+@626
 een van de grote Hongaarse aanvallers van het begin van de eeuw, bij {1}
 een van de beste aanvallers uit de geschiedenis van {1}
 een van de vaders van de libero in {1}
@@ -711,8 +708,8 @@ tweede op het EK {1}, door een golden goal
 tweede van Europa in {1}, met {2}
 zilver op de Pan-Amerikaanse Spelen {1}, met een gaúcho-ploeg
 vicewereldkampioen in {1} als speler
-@651
 vicewereldkampioen in {1}, met de ploeg die vier jaar ongeslagen bleef
+@651
 vicewereldkampioen in {1}, na strafschoppen
 tweede op twee WK's als speler
 tweede op twee EK's op rij
@@ -729,7 +726,6 @@ verdediger van het nationale elftal in de jaren {1}
 verdediger van het nationale elftal in de jaren {1} en {2}
 verdediger op vier WK's
 verdediger van {1}, kampioen van België, en van het nationale elftal
-verdediger van {1}, winnaar van de Jaarbeursstedenbeker
 verdediger van veelvoudig kampioen {1}
 verdediger van {1}
 verdediger van {1} die carrière maakte in {2}
@@ -737,9 +733,9 @@ verdediger van de nummer drie
 {1} van {2}
 {1}, tweemaal kampioen van Europa
 {1}, ster van {2}
-@676
 {1}, verdediger op de WK's van {2} en {3}
 {1} interlands als speler
+@676
 =
 is de trainer van {1}
 is ook voorzitter van de bond

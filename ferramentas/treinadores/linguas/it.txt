@@ -11,8 +11,6 @@ vicecampione|vicecampione {s}|vicecampione d'Africa|finalista della Copa Améric
 [comp]
 ai Mondiali {}|agli Europei {}|alla Copa América {}|alla Coppa d'Africa {}|alla Coppa d'Asia {}|alla Gold Cup {}|alla Confederations Cup {}|al Campeonato Sudamericano {}|alle Olimpiadi {}|alla Coppa del Golfo {}
 [regra]
-campeão da Europa com {c} e {p}=campione d'Europa con {1} e con {2}
-campeão em {p} com {c} e {p}=campione {1i} con {2} e {3i}
 n2=due volte {}
 n3=tre volte {}
 n4=quattro volte {}
@@ -102,6 +100,7 @@ assistente di {1}, {2}
 assistente {1g}
 assistente nella campagna del {1}
 due volte campione d'Austria da allenatore dell'{1}
+due volte campione d'Austria e finalista europeo
 due volte campione del Brasile con {1}, campione
 due volte campione di Rio da allenatore del {1}
 due volte campione con {1}, che non vinceva dal {2}
@@ -116,8 +115,8 @@ bronzo alle Olimpiadi {1}, la prima medaglia del calcio bulgaro
 bronzo olimpico
 bronzo olimpico {1i}
 bronzo olimpico nel {1} da giocatore
-bronzo olimpico nel {1}, dopo aver eliminato {2} davanti a {3}
 @76
+bronzo olimpico nel {1}, dopo aver eliminato {2} davanti a {3}
 campionato e coppa
 campionato e coppa con {1} nel {2}, e la Coppa delle Coppe
 campionato e coppa nello stesso anno
@@ -127,7 +126,6 @@ campione d'Africa da allenatore
 campione di Germania e vincitore della coppa
 campione d'Argentina con l'{1} del {2}, che giocava a memoria
 campione d'Australia con Central Coast e {1}
-campione del Belgio con {1} delle {2} partite senza sconfitte
 campione di Rio con le quattro grandi della città
 campione del Cile con l'Universidad de Chile
 campione del Cile con {1}, rimasto {2} partite senza perdere
@@ -146,6 +144,7 @@ vincitore della coppa nazionale {1i}
 @101
 vincitore della coppa nazionale {1i} nel {2} da giocatore del {3}
 campione d'Europa con {1} e campione nazionale in tre paesi
+campione d'Europa con {1} e con {2}
 campione d'Europa nel {1} e vincitore della Confederations Cup
 campione d'Europa nel {1} e d'Africa
 campione d'Europa nel {1}, chiamato all'ultimo momento
@@ -168,8 +167,8 @@ campione del mondo da giocatore
 campione del mondo nel {1} e vincitore della Confederations Cup
 campione del mondo nel {1} e d'Europa
 campione del mondo nel {1} e olimpico
-campione del mondo nel {1}, con un {2} a {3} lungo la strada
 @126
+campione del mondo nel {1}, con un {2} a {3} lungo la strada
 campione del mondo nel {1}, con sette vittorie in sette partite
 campione del mondo nel {1}, a {2} anni
 campione del mondo nel {1}, dopo {2} anni di attesa
@@ -179,7 +178,7 @@ campione del mondo nel {1}, nel Miracolo di Berna
 campione del mondo nel {1}, battendo {2}, {3}, {4} e {5}
 campione in vari paesi
 campione in vari paesi, anche {1i}
-campione {1i}
+campione {1i} con {2} e {3i}
 campione {1i} e {2i}, con quattro giganti
 campione {1i}, {2i} e {3i}
 campione d'Europa Under 16 e Under 18
@@ -194,8 +193,8 @@ campione del mondo Under 17 e Under 20 nello stesso anno
 campione nei tre paesi scandinavi
 campione sudamericano nel {1} con {2}, ancora da giocatore
 capitano
-capitano della Danish Dynamite
 @151
+capitano della Danish Dynamite
 capitano agli Europei {1}
 capitano dell'argento olimpico del {1}
 capitano della nazionale
@@ -220,8 +219,8 @@ ha portato il paese al primo Mondiale della sua storia, superando {1} e {2}
 ha qualificato i sauditi per il {1}
 ha qualificato i sauditi senza perdere
 ha qualificato {1}
-ha qualificato {1} con comodo
 @176
+ha qualificato {1} con comodo
 ha qualificato {1} con margine
 ha qualificato {1} dopo {2} anni, con otto vittorie in otto partite
 ha qualificato {1} dopo {2} anni, in quella partita
@@ -246,8 +245,8 @@ ha guidato la commissione dell'oro olimpico del {1}
 ha guidato l'oro olimpico del {1}
 ha guidato la prima partita ufficiale {1g}
 ha guidato {1} nelle qualificazioni {2}
-ha condotto le qualificazioni finché il cuore non l'ha costretto a fermarsi
 @201
+ha condotto le qualificazioni finché il cuore non l'ha costretto a fermarsi
 ha condotto i sauditi nelle qualificazioni
 conosce la casa come pochi
 conosce ogni giocatore del gruppo
@@ -272,8 +271,8 @@ cervello del {1}
 ha lasciato {1} di Eusébio fuori dai Mondiali giocando palla a terra
 scopritore di talenti: è stato lui a lanciare {1} in nazionale
 scopritore di {1}
-ha riportato {1} ai Mondiali
 @226
+ha riportato {1} ai Mondiali
 dieci anni a scegliere la nazionale
 diciotto titoli scozzesi
 diciotto vittorie in {1} partite
@@ -298,8 +297,8 @@ due Coppe UEFA {1i}
 due medaglie olimpiche con la nazionale femminile
 due volte Pallone d'Oro
 dà lezione agli altri allenatori
-tiene conferenze con l'interprete
 @251
+tiene conferenze con l'interprete
 eletto miglior giocatore della storia del {1}
 ha eliminato {1}
 ha eliminato {1} e {2} per arrivare ai Mondiali
@@ -324,8 +323,8 @@ ex capitano {1g} e dell'{2}
 ex portiere
 ex portiere della nazionale inglese
 ex giocatore
-ex nazionale, vive {1i}
 @276
+ex nazionale, vive {1i}
 ex giocatore del {1}
 ex giocatore, ex arbitro e giornalista
 ex centrocampista della nazionale e del {1} campione
@@ -350,8 +349,8 @@ ha segnato tre gol ai Mondiali {1}, da giocatore
 ha fatto attaccare il {1} senza paura
 ha portato {1} a battere {2} {3i}
 ha battuto {3} per {1} a {2}
-ha battuto {3} per {1} a {2} {4i}
 @301
+ha battuto {3} per {1} a {2} {4i}
 anni senza perdere con l'università di {1}
 fuori dai Mondiali {1} solo per differenza reti
 figlio del fuoriclasse {1}
@@ -376,8 +375,8 @@ formatore di allenatori
 formatore di varie generazioni nel calcio greco
 francese che ha girato i club del sud {1g}
 fondatore e difensore dell'{1}
-ha vinto la Copa América {1} da allenatore
 @326
+ha vinto la Copa América {1} da allenatore
 ha vinto la Copa América {1} e la Confederations Cup {2}
 ha vinto la Copa América {1} e la Confederations Cup {2}
 ha vinto la Coppa Internazionale {1}, travolgendo {2} {3i}
@@ -402,8 +401,8 @@ ha vinto i Giochi Panamericani {1} con una squadra tutta di gaúchos
 ha vinto il girone {1g}
 ha vinto il girone di {1} e {2}
 ha vinto i sei titoli del {1}
-ha vinto i tre titoli {1g}
 @351
+ha vinto i tre titoli {1g}
 ha vinto tutto
 ha vinto {1} delle {2} amichevoli dirette in nazionale
 goleador dei {1}
@@ -428,8 +427,8 @@ ungherese che gira il mondo e vince dove passa
 inglese dell'{1}
 inglese che ha contribuito a creare il Wunderteam {1g}
 inglese che ha insegnato il passaggio corto all'Europa centrale
-inglese che ha reso l'{1} la migliore squadra {2g}
 @376
+inglese che ha reso l'{1} la migliore squadra {2g}
 ha inventato il WM
 ha inventato il centravanti arretrato
 ha inventato il catenaccio, con un uomo libero dietro
@@ -454,8 +453,8 @@ ha giocato {1} volte con {2}
 giornalista e pioniere del calcio svedese
 ha già guidato la nazionale
 ha già guidato la nazionale in due Mondiali
-è stato portiere e arbitro
 @401
+è stato portiere e arbitro
 ha già portato tre nazionali ai Mondiali
 ha già allenato {1}
 ha lanciato {1} in nazionale
@@ -480,8 +479,8 @@ ha portato {1} a due Mondiali di fila
 ha portato {1} a un Europeo e a un Mondiale
 ha portato {1} al {2} e {3} al {4}
 ha portato {1} al quinto posto
-ha portato {1} ai Giochi Olimpici {2}
 @426
+ha portato {1} ai Giochi Olimpici {2}
 ha riportato {1} ai Mondiali
 ha portato {1} e {2} ai Mondiali
 ha portato {1} ai Mondiali
@@ -506,8 +505,8 @@ ha portato {1} ai quarti di Coppa d'Africa nel {2}
 ha portato {1} ai quarti in due Mondiali
 ha portato {1} ai quarti nel {2} e all'argento olimpico nel {3}
 ha portato {1} ai quarti nel {2}, in dieci
-ha portato {1} ai quarti di Coppa d'Asia
 @451
+ha portato {1} ai quarti di Coppa d'Asia
 miglior marcatore della storia della nazionale egiziana
 miglior marcatore della storia del campionato jugoslavo
 il più grande bulgaro prima di {1}
@@ -532,8 +531,8 @@ pluricampione
 pluricampione d'Algeria
 pluricampione d'Argentina
 pluricampione di Colombia
-pluricampione con {1}, {2}
 @476
+pluricampione con {1}, {2}
 pluricampione del Paraguay
 pluricampione con {1}
 pluricampione sovietico
@@ -553,7 +552,6 @@ l'uomo del Miracolo di Berna: campione del mondo
 il miglior giocatore belga del secolo, quattro volte Scarpa d'Oro
 il miglior giocatore d'Asia
 il miglior giocatore messicano della storia
-il più vincente del paese: tre volte campione
 il più grande idolo del calcio messicano negli anni {1}
 il padre del Calcio Totale
 il padre del Wunderteam, rimasto {1} partite senza perdere
@@ -673,7 +671,6 @@ ha allenato {1}
 ha allenato {1} per otto anni
 ha allenato l'{1}, terzo in Inghilterra nel {2}
 tredici gol in un solo Mondiale
-tre volte campione d'Austria e finalista europeo
 tre volte vincitore della Copa América negli anni {1}
 tre volte campione d'Europa, l'ultima
 ha portato la marcatura a zona e il pressing in nazionale
@@ -689,8 +686,8 @@ allenatore della nazionale
 allenatore dell'Under 21
 allenatore del {1}
 allenatore {1g} ai Mondiali
-@626
 allenatore di ferro
+@626
 uno dei grandi attaccanti ungheresi d'inizio secolo, con {1}
 uno dei più grandi attaccanti della storia {1g}
 uno dei padri del libero {1i}
@@ -715,8 +712,8 @@ finalista degli Europei {1}, al golden gol
 vicecampione d'Europa nel {1}, con {2}
 argento ai Giochi Panamericani {1}, con una squadra di gaúchos
 vicecampione del mondo nel {1} da giocatore
-@651
 vicecampione del mondo nel {1}, con la squadra rimasta quattro anni senza perdere
+@651
 vicecampione del mondo nel {1}, ai rigori
 vicecampione in due Mondiali da giocatore
 vicecampione in due Europei di fila
@@ -732,8 +729,7 @@ difensore della nazionale ai Mondiali {1}, uno dei migliori del mondo
 difensore della nazionale negli anni {1}
 difensore della nazionale negli anni {1} e {2}
 difensore di quattro Mondiali
-difensore dello {1} campione del Belgio e della nazionale
-difensore della {1} vincitrice della Coppa delle Fiere
+difensore del club {1} campione del Belgio e della nazionale
 difensore del {1} pluricampione
 difensore {1g}
 difensore {1g} che ha fatto carriera {2i}
@@ -741,9 +737,9 @@ difensore del terzo posto
 {1} del {2}
 {1}, due volte campione d'Europa
 {1}, fuoriclasse del {2}
-@676
 {1}, difensore dei Mondiali {2} e {3}
 {1} partite in nazionale da giocatore
+@676
 =
 è l'allenatore del {1}
 è anche il presidente della federazione
