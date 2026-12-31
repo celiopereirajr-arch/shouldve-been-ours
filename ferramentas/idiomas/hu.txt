@@ -1119,7 +1119,7 @@ Elveszett, máris vissza
 Támadó felfogás fiatal lábakkal: a középpálya és a támadósor átlaga legfeljebb 26 év.
 A labda nélküli első másodpercek a legjobbak a visszaszerzésre.
 Szélső védő belül
-Egy szélső védő védekező vagy belső középpályásként.
+Egy szélső védő, aki belül játszik, plusz emberként a középpályán.
 A szélső védőnek nem kell a szélen laknia.
 A döntő kispad
 A meccs összes cseréjének felhasználása.
