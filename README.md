@@ -14,6 +14,7 @@ Os outros jogos mantêm os resultados reais. Os seus, quem decide é você.
 | `dados/jogadores/` | Um arquivo por país, com todos os jogadores. |
 | `dados/copas/` | Um arquivo por Copa: seleções, convocados, grupos, jogos e gols reais. |
 | `dados/escalacoes/` | Um arquivo por Copa: quem começou cada jogo real, em que esquema e em que lugar. Os adversários entram assim. |
+| `dados/treinadores/` | Os técnicos: `opcoes.json` (quem pode ser escolhido em cada Copa), `reais.json` (quem dirigiu cada seleção), `fim.json` (último ano de cada um no banco) e `textos-en.json`. |
 | `dados/anos.json` | O que muda em cada Copa: cor, trocas, esquema, nota, curiosidade e evolução tática. |
 | `dados/esquemas.json` | Os esquemas e quanto cada posição rende em cada função. |
 | `dados/paises.json` | Nome em português e cores de cada seleção. |
@@ -119,8 +120,16 @@ Para corrigir uma tradução, mude só o texto da direita. As marcas `{1}`, `{2}
 - **Esquemas de 1970 em diante**: contados a partir da posição de cada titular no jogo.
 - **Esquemas até 1966**: por seleção, a partir do que se conhece da época. Onde não há fonte, fica o esquema mais comum desse ano.
 
-## Sugestões de jogadores
+## Sugestões de jogadores e técnicos
 
-Quem adiciona um jogador à mão no site manda também o nome para uma lista privada (Vercel Blob `sbo-sugestoes`), sem dizer quem mandou: `api/sugestao.mjs`.
+Quem adiciona um jogador ou um técnico à mão no site manda também o nome para uma lista privada (Vercel Blob `sbo-sugestoes`), sem dizer quem mandou: `api/sugestao.mjs`.
 A cada montagem, `ferramentas/sugestoes.mjs` escreve no log do Vercel as que faltam decidir (linhas `SUGESTAO {…}`) e apaga as que já estão em `dados/sugestoes.json`, com `{"chave":"…","decisao":"adicionado" ou "recusado"}`.
 Rotina: ler o log de cada atualização, decidir com o Celito e registrar a decisão.
+
+## Técnicos
+
+Antes de cada Copa, quem joga escolhe o técnico da sua seleção. Ele não muda nada em campo: aparece na notícia, na História e no ranking.
+Um técnico escolhido volta como opção nas Copas seguintes, até o ano que está em `fim.json`.
+
+- **Quem dirigiu cada seleção nas Copas:** Fjelstul World Cup Database até 2022; 2026 e os outros técnicos de cada ciclo, Wikipédia e RSSSF.
+- **O que já foi conferido e o que falta:** `ferramentas/treinadores/conferidos.txt`.

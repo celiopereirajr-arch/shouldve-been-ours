@@ -90,6 +90,11 @@ for(const f of fs.readdirSync(R+'dados/idiomas').filter(f=>f.endsWith('.json')&&
 avisos.slice(0,20).forEach(a=>console.warn('aviso:',a));
 if(erros.length){console.error(`\n${erros.length} erro(s). O site não foi alterado.\n- `+erros.join('\n- '));process.exit(1)}
 
+// ---------- técnicos: dados/treinadores/. opcoes.json (quem pode ser escolhido em cada Copa), reais.json (quem dirigiu de verdade), fim.json (último ano no banco) e textos-en.json (os textos em inglês)
+const TEC={t:[],e:[],l:{},r:le('treinadores/reais.json'),f:le('treinadores/fim.json')};
+{const O=le('treinadores/opcoes.json'),E=le('treinadores/textos-en.json'),k=new Map();for(const c of COPAS){const y=c[0],o=TEC.l[y]={};for(const[s]of c[3]){const l=O[y]?.[s];if(!l||l.length<3){mal(`treinadores/opcoes.json: ${s} em ${y} precisa de pelo menos 3 técnicos`);continue}if(!TEC.r[y]?.[s]?.length)mal(`treinadores/reais.json: falta o técnico de ${s} em ${y}`);
+  o[s]=l.map(q=>{if(!q.nome||!q.texto||/[<>]/.test(q.nome+q.texto))mal(`treinadores/opcoes.json: ${s} em ${y}, ${q.nome}: falta o nome ou o texto`);if(!(TEC.f[q.nome]>=y))mal(`treinadores/fim.json: ${q.nome} aparece em ${y}, depois do último ano dele`);if(!k.has(q.texto)){if(!E[q.texto])avisos.push(`treinadores/textos-en.json: falta traduzir "${q.texto}"`);k.set(q.texto,TEC.t.length);TEC.t.push(q.texto);TEC.e.push(E[q.texto]||'')}return[q.nome,q.periodo||'',k.get(q.texto)]})}}}
+
 // ---------- dados.js compacto, o que o jogo lê
 const j=JSON.stringify,cj=(n,v)=>`const ${n}=${j(v)};\n`;
 const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${p.linha}`}).join('\n'))+cj('COPAS',COPAS)
@@ -109,7 +114,7 @@ const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${
   +cj('BON',Object.fromEntries(pares('boneco').map(i=>[i,J.get(i).boneco])))
   +cj('PENS98',Object.fromEntries(['gol','gol10','bola10','agarra10','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis98/${n}.webp`).toString('base64')])))
   +cj('PENS70',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis70/${n}.webp`).toString('base64')])))
-  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('MARG',Object.fromEntries(pares('margem').map(i=>[i,NANOS.map(y=>String(J.get(i).margem[y]||0).padStart(2,'0')).join('').replace(/(00)+$/,'')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('ESQ',ESQ)+cj('ESQR',ESQR)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS)+cj('JN',le('jornais.json'));
+  +cj('IRMAO',Object.fromEntries(pares('irmao').map(i=>[i,J.get(i).irmao])))+cj('NANOS',NANOS)+cj('NOTAS',Object.fromEntries(pares('notas').map(i=>[i,NANOS.map(y=>String(J.get(i).notas[y]||0).padStart(2,'0')).join('')])))+cj('MARG',Object.fromEntries(pares('margem').map(i=>[i,NANOS.map(y=>String(J.get(i).margem[y]||0).padStart(2,'0')).join('').replace(/(00)+$/,'')])))+cj('FORA',FORA)+cj('CH',CH)+cj('PAISES',Object.fromEntries(Object.entries(paises).map(([k,p])=>[k,[p.nome,...p.cores]])))+cj('ANOS',anos)+cj('TEC',TEC)+cj('ESQ',ESQ)+cj('ESQR',ESQR)+cj('APT',APT)+cj('IDIOMAS',IDIOMAS)+cj('JN',le('jornais.json'));
 if(dados.includes('</script'))throw new Error('texto proibido nos dados');
 if(process.argv[2]){fs.writeFileSync(process.argv[2],dados);console.log('dados escritos em',process.argv[2]);process.exit(0)}
 
