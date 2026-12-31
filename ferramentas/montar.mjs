@@ -1,4 +1,4 @@
-// Monta o jogo a partir dos JSON de dados/. Corre sozinho no Vercel a cada envio: node ferramentas/montar.mjs
+// Monta o jogo a partir dos JSON de dados/. Roda sozinho no Vercel a cada envio: node ferramentas/montar.mjs
 // Se algum dado estiver errado, para aqui com uma explicação, e o site fica na versão anterior.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,12 +28,12 @@ for(const f of fs.readdirSync(R+'dados/jogadores').filter(f=>f.endsWith('.json')
     for(const y in p.notas||{})if(!anos[y]||!(p.notas[y]>=50&&p.notas[y]<=99))mal(q+`: a nota de ${y} tem de ser de um ano de Copa e ficar entre 50 e 99`);
     if(p.id>=EX0&&p.forca==null)mal(q+' é convocável extra e precisa de forca');
     if(p.tambem!=null&&(!Array.isArray(p.tambem)||!p.posicao||p.tambem.some(s=>!L[s]||s===p.posicao||s[0]==='A')))mal(q+': "tambem" tem de ser uma lista de outras funções, como ["LD"]');
-    if(p.pe!=null&&!PE[p.pe])mal(q+': pe tem de ser "direito", "esquerdo" ou "os dois". Se não se sabe, apaga o campo');
+    if(p.pe!=null&&!PE[p.pe])mal(q+': pe tem de ser "direito", "esquerdo" ou "os dois". Se não se sabe, apague o campo');
     for(const k in p)if(!campos.has(k))mal(q+`: não conheço o campo "${k}"`);
     J.set(p.id,{...p,pais:d.pais})}}
 const ids=[...J.keys()].sort((a,b)=>a-b),pl=ids.filter(i=>i<EX0),ex=ids.filter(i=>i>=EX0);
 pl.forEach((i,k)=>{if(i!==k)mal(`Falta o id ${k}. Os números nunca se apagam nem se reaproveitam: as carreiras guardadas dependem deles.`)});
-ex.forEach((i,k)=>{if(i!==EX0+k)mal(`Falta o id ${EX0+k}. Um jogador novo leva o número a seguir ao último.`)});
+ex.forEach((i,k)=>{if(i!==EX0+k)mal(`Falta o id ${EX0+k}. Um jogador novo leva o número logo depois do último.`)});
 if(erros.length>40)erros.length=40;
 const marco=le('ids.json');if(pl.length!==marco.copas)mal(`Os jogadores de Copa são ${marco.copas} e apareceram ${pl.length}. Jogadores novos entram com id a partir de ${EX0+ex.length}.`);
 if(ex.length<marco.extras)mal(`Desapareceram jogadores extra: eram ${marco.extras}, agora são ${ex.length}.`);
@@ -56,7 +56,7 @@ for(const f of fs.readdirSync(R+'dados/copas').filter(f=>f.endsWith('.json')).so
   if(c.jogos.some(g=>g.cartoes)){if(!c.jogos.every(g=>g.cartoes?.length===3&&g.cartoes.every(n=>n>=0)))mal(`copas/${f}: ou todos os jogos têm cartoes [amarelos, segundos amarelos, diretas], ou nenhum tem`);COPAS.at(-1)[7]=c.jogos.map(g=>g.cartoes)}
   // quem levou cartão em cada jogo: [id, 0 amarelo, 1 expulso, n expulso com n jogos de suspensão]
   if(c.jogos.some(g=>g.advertidos)){const q=COPAS.at(-1);q[7]??=0;q[8]=c.jogos.map((g,j)=>(g.advertidos||[]).map(([i,k,min])=>{if(k&&!(min>0&&min<=120))mal(`copas/${f}: a expulsão do id ${i} no jogo ${j+1} precisa do minuto (1 a 120)`);if(!c.selecoes.some(s=>g.times.includes(s.nome)&&s.convocados.some(v=>v[0]===i)))mal(`copas/${f}: o id ${i} levou cartão no jogo ${j+1} sem ser de nenhuma das seleções`);return k?[i,k,min]:[i,k]}))}
-  // disciplina de cada seleção: [jogos, amarelos (null antes de 1970), expulsões]. As médias do ficheiro têm de bater certo com os jogos
+  // disciplina de cada seleção: [jogos, amarelos (null antes de 1970), expulsões]. As médias do arquivo têm que bater com os jogos
   {const D=c.disciplina,q=COPAS.at(-1),n=c.jogos.length,x=c.jogos.flatMap(g=>(g.advertidos||[]).filter(a=>a[1])).length;if(!D||T.some(k=>!D.times[k]))mal(`copas/${f}: falta a disciplina de alguma seleção`);if(Object.values(D.times).reduce((a,v)=>a+v[2],0)!==x||Math.abs(D.por_jogo.expulsoes-x/n)>.001)mal(`copas/${f}: as expulsões da disciplina não batem com as dos jogos (${x})`);q[7]??=0;q[8]??=0;q[9]??=0;q[10]=T.map(k=>D.times[k])}
   // lesões e suspensões históricas: jogo é a data em que aconteceu ("antes" = chegou assim à Copa), fora é quantos jogos falha (99 = o resto da Copa), conta é a história em português, sem o nome (opcional). por: "cartao" só junta a história a um cartão que já está em advertidos
   if(c.desfalques){const q=COPAS.at(-1);q[9]=c.desfalques.map(d=>{const s=c.selecoes.find(s=>s.nome===d.selecao),j=d.jogo==='antes'?-1:c.jogos.findIndex(g=>g.data===d.jogo&&g.times.includes(d.selecao));if(!s?.convocados.some(v=>v[0]===d.id&&v[1]===d.nome))mal(`copas/${f}: desfalque ${d.nome} não está nos convocados de ${d.selecao}`);if(j<0&&d.jogo!=='antes')mal(`copas/${f}: ${d.selecao} não jogou a ${d.jogo} (desfalque ${d.nome})`);if(!(d.fora>0||d.por==='cartao'&&d.conta)||!['suspensao','lesao','afastado','cartao'].includes(d.por))mal(`copas/${f}: o desfalque ${d.nome} precisa de fora (jogos) e por (lesao, suspensao ou afastado)`);return[j,d.id,d.fora,['suspensao','lesao','afastado','cartao'].indexOf(d.por),...(d.conta?[d.conta]:[])]})}}

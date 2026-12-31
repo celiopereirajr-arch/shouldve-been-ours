@@ -1,4 +1,4 @@
-# fontes antes de 2006: CM 97/98, lista CM 01/02, clubes, Bola de Ouro, prémios
+# fontes antes de 2006: CM 97/98, lista CM 01/02, clubes, Bola de Ouro, prêmios
 from aplica import *
 from premios import *
 CLU,CS=pickle.load(open('clu.pkl','rb'))

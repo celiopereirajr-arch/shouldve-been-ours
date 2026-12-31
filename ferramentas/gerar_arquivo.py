@@ -15,14 +15,14 @@ i=s.index('<link rel="stylesheet"');j=s.index('\n',i);s=s[:i]+'<style>'+css+'</s
 i=s.index('<meta name="claude:search"');j=s.index('\n',i);s=s[:i]+'<meta name="theme-color" content="#f3ead7">'+s[j:]
 assert '</script' not in d
 r('<script src="dados.js"></script>','<script>\n'+d+'\n</script>')
-r('<button data-a="imp">Carregar código</button></div>','<button data-a="imp">Carregar código</button></div><div class="f" style="margin-top:8px"><button data-a="fsave">Guardar em ficheiro</button><button data-a="fopen">Abrir ficheiro</button></div>')
-# abrir uma carreira guardada também a partir do ecrã inicial
-r('style="margin-top:10px">Recuperar carreira</button>','style="margin-top:10px">Recuperar carreira</button><button class="q" data-a="fopen">Abrir carreira guardada em ficheiro</button>')
-r("exp(){const c=$('cd')","""fsave(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack()],{type:'application/json'}));a.download='carreira-shouldve-been-ours.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9e3);say('Carreira guardada nas transferências.')},
-fopen(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json,text/plain';i.onchange=async()=>{if(!i.files[0])return;try{const o=JSON.parse(await i.files[0].text());if(!(o.v===1||o.v===2)||!o.nat||!o.C)throw 0;entra(o)}catch(e){say('Esse ficheiro não é de uma carreira válida.')}};i.click()},
+r('<button data-a="imp">Carregar código</button></div>','<button data-a="imp">Carregar código</button></div><div class="f" style="margin-top:8px"><button data-a="fsave">Salvar em arquivo</button><button data-a="fopen">Abrir arquivo</button></div>')
+# abrir uma carreira guardada também a partir da tela inicial
+r('style="margin-top:10px">Recuperar carreira</button>','style="margin-top:10px">Recuperar carreira</button><button class="q" data-a="fopen">Abrir carreira salva em arquivo</button>')
+r("exp(){const c=$('cd')","""fsave(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack()],{type:'application/json'}));a.download='carreira-shouldve-been-ours.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9e3);say('Carreira salva nos downloads.')},
+fopen(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json,text/plain';i.onchange=async()=>{if(!i.files[0])return;try{const o=JSON.parse(await i.files[0].text());if(!(o.v===1||o.v===2)||!o.nat||!o.C)throw 0;entra(o)}catch(e){say('Esse arquivo não é de uma carreira válida.')}};i.click()},
 exp(){const c=$('cd')""")
 r("document.addEventListener('click',e=>{dedo=0;wake();","""let guarda=true;try{localStorage.setItem(KEY+'t','1');guarda=localStorage.getItem(KEY+'t')==='1';localStorage.removeItem(KEY+'t')}catch(e){guarda=false}
-if(!guarda)setTimeout(()=>say('Este navegador não guarda sozinho. Antes de sair: toca na engrenagem e em Guardar em ficheiro.'),900);
+if(!guarda)setTimeout(()=>say('Este navegador não salva sozinho. Antes de sair, toque na engrenagem e em Salvar em arquivo.'),900);
 document.addEventListener('click',e=>{dedo=0;wake();""")
 i=s.index('@supports not (color:light-dark');s=s[:i]+s[s.index('\n',i):]
 # compatibilidade: cores claro/escuro, sintaxe e funções para navegadores mais antigos
@@ -47,9 +47,9 @@ i=s.index('<style>\n:root');j=s.index('</style>',i);s=s[:i]+'<style>'+esb(css(s[
 i=s.rindex('<script>');j=s.index('</script>',i);js=esb(s[i+8:j],'js');assert '</script' not in js
 PF="""[Array,String].forEach(function(T){if(!T.prototype.at)Object.defineProperty(T.prototype,'at',{value:function(i){i=Math.trunc(i)||0;return this[i<0?this.length+i:i]}})});
 if(!Object.fromEntries)Object.fromEntries=function(l){var o={};for(var e of l)o[e[0]]=e[1];return o};
-window.addEventListener('error',function(e){var a=document.getElementById('app');if(a&&!a.innerHTML)a.innerHTML='<p style="padding:24px;font:18px sans-serif">O jogo não arrancou neste navegador. Experimenta abri-lo no Chrome atualizado.<br><small>'+String(e.message).replace(/</g,'')+'</small></p>'});"""
+window.addEventListener('error',function(e){var a=document.getElementById('app');if(a&&!a.innerHTML)a.innerHTML='<p style="padding:24px;font:18px sans-serif">O jogo não abriu neste navegador. Tente no Chrome atualizado.<br><small>'+String(e.message).replace(/</g,'')+'</small></p>'});"""
 s=s[:i]+'<script>'+PF+'</script>\n<script>'+js+s[j:]
-s=s.replace('<div id="app"></div>','<noscript><div style="padding:28px 22px;font:18px/1.5 sans-serif;background:#ffcb1f;color:#17181d"><h1 style="margin:0 0 12px">Should\'ve Been Ours</h1><p>Estás a ver só a pré-visualização, e aqui o jogo não funciona.</p><p><b>Android:</b> guarda o ficheiro, abre a app Ficheiros, toca nele e escolhe abrir com o Chrome.</p><p><b>iPhone:</b> o iPhone não abre jogos em ficheiro. Pede o link a quem te enviou.</p></div></noscript><div id="app"></div>',1)
+s=s.replace('<div id="app"></div>','<noscript><div style="padding:28px 22px;font:18px/1.5 sans-serif;background:#ffcb1f;color:#17181d"><h1 style="margin:0 0 12px">Should\'ve Been Ours</h1><p>Esta é só a prévia, e aqui o jogo não funciona.</p><p><b>Android:</b> salve o arquivo, abra o app Arquivos, toque nele e escolha abrir com o Chrome.</p><p><b>iPhone:</b> o iPhone não abre jogos em arquivo. Peça o link a quem enviou para você.</p></div></noscript><div id="app"></div>',1)
 import base64 as _b
 _i=lambda n:'data:image/png;base64,'+_b.b64encode(open('/home/claude/t/logo/'+n,'rb').read()).decode()
 s=s.replace('</title>','</title><link rel="icon" href="'+_i('i64.png')+'"><link rel="apple-touch-icon" href="'+_i('i180.png')+'"><meta name="theme-color" content="#f3ead7">',1)

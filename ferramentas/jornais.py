@@ -73,7 +73,7 @@ for l in open(J+'nomes.txt').read().strip().split('\n'):
 LO={}
 for l in open(J+'locais.txt').read().strip().split('\n'):
     x=l.split('|');LO.setdefault(x[0],{})[x[1]]=x[2:]
-# cada seleção tem de ter a notícia de cada Copa que jogou, na língua dela
+# cada seleção tem que ter a notícia de cada Copa que jogou, na língua dela
 import glob
 part={}
 for f in glob.glob(D+'copas/*.json'):

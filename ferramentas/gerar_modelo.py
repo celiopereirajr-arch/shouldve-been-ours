@@ -1,4 +1,4 @@
-# pasta pronta para o Vercel, a partir do ficheiro solto
+# pasta pronta para o Vercel, a partir do arquivo solto
 # gera fonte/modelo.html e fonte/estatico/ do repositório; quem monta o site é ferramentas/montar.mjs
 import re,hashlib,os,shutil,json,sys
 URL=sys.argv[1] if len(sys.argv)>1 else 'https://shouldvebeenours.vercel.app'

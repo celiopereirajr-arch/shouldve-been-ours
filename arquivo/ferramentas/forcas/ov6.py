@@ -90,7 +90,7 @@ a_=np.array([q[:2] for q in Q],float)
 # régua: 7a0 → jogo, por posição no ranking das Copas com notas
 qa=np.sort(a_[:,0])+np.arange(len(a_))*1e-7;qb=np.sort(a_[:,1])
 def rz(v):return float(np.interp(v,qa,qb))
-# por seleção-ano, a diferença média diz se o 7a0 sabe quem é melhor dentro da equipa
+# por seleção-ano, a diferença média diz se o 7a0 sabe quem é melhor dentro da equipe
 if __name__=='__main__':
     print('sem seleção',dict(fal),'7a0 ligados',len(Z7),'de',sum(len(l) for a in SZ.values() for l in a.values()))
     print('7a0 vs notas reais 2006+: n',len(Q),'corr',np.corrcoef(a_.T)[0,1].round(3),'erro',np.std([rz(q[0])-q[1] for q in Q]).round(2),{y:(np.corrcoef(np.array([q[:2] for q in Q if q[2][1]==y],float).T)[0,1].round(2)) for y in(2006,2010,2014,2018,2022,2026)})

@@ -12,7 +12,7 @@ def variante(v):
     lab=np.where(d>=0,1,2).astype(np.uint8)
     f1=g*(1+.45*np.sin(F*u*.8));f2=g*(1-.45*np.sin(F*u*.8))
     top=d>=m+f1;bot=d<=-m-f2
-    # o branco divide-se em gomos curvos, nao em hexagonos
+    # o branco se divide em gomos curvos, nao em hexagonos
     s1=u+.30*np.sin(3.2*(w-.35))+.55*w;s2=u-.30*np.sin(3.2*(-w-.35))+.55*w
     lab[top&(s1>.20)]=10;lab[top&(s1<-.62)]=6
     lab[bot&(s2<-.20)]=11;lab[bot&(s2>.62)]=7
@@ -47,7 +47,7 @@ def render(v,p):
     im+=(255-im)*(.30*sp**22+.16*sp**70)[:,:,None]
     ao=1-.42*np.exp(-(D/15)**1.2);im*=ao[:,:,None]
     ln=np.clip((D-4.2)/2,0,1)[:,:,None];im=im*ln+np.array([26,22,21])*(1-ln)
-    # pespontos ao lado das costuras
+    # pontinhos ao lado das costuras
     rr=np.sqrt(r2);ed=np.clip((rr-.952)*R/2,0,1)[:,:,None];im=im*(1-ed)+np.array([26,22,21])*ed
     al=np.clip((1-rr)*R,0,1)*255
     o=cv2.resize(np.dstack([np.clip(im,0,255),al]).astype(np.uint8),(1040,1040),interpolation=cv2.INTER_AREA);cv2.imwrite(p,o)

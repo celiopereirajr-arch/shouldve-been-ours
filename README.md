@@ -2,8 +2,8 @@
 
 Todas as Copas, de 1930 a 2026. Do jeito que devia ter sido.
 
-Escolhes uma seleção, convocas os jogadores e passas por todas as Copas do Mundo.
-Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
+Você escolhe uma seleção, convoca os jogadores e passa por todas as Copas do Mundo.
+Os outros jogos mantêm os resultados reais. Os seus, quem decide é você.
 
 **Jogar:** https://shouldvebeenours.vercel.app
 
@@ -11,9 +11,9 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 
 | Pasta | O que tem |
 |---|---|
-| `dados/jogadores/` | Um ficheiro por país, com todos os jogadores. |
-| `dados/copas/` | Um ficheiro por Copa: seleções, convocados, grupos, jogos e gols reais. |
-| `dados/escalacoes/` | Um ficheiro por Copa: quem começou cada jogo real, em que esquema e em que lugar. Os adversários entram assim. |
+| `dados/jogadores/` | Um arquivo por país, com todos os jogadores. |
+| `dados/copas/` | Um arquivo por Copa: seleções, convocados, grupos, jogos e gols reais. |
+| `dados/escalacoes/` | Um arquivo por Copa: quem começou cada jogo real, em que esquema e em que lugar. Os adversários entram assim. |
 | `dados/anos.json` | O que muda em cada Copa: cor, trocas, esquema, nota, curiosidade e evolução tática. |
 | `dados/esquemas.json` | Os esquemas e quanto cada posição rende em cada função. |
 | `dados/paises.json` | Nome em português e cores de cada seleção. |
@@ -23,8 +23,8 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 
 ## Corrigir um jogador
 
-1. Abre o ficheiro do país, por exemplo `dados/jogadores/Portugal.json`.
-2. Muda o que está errado e grava (Commit) no ramo `main`.
+1. Abra o arquivo do país, por exemplo `dados/jogadores/Portugal.json`.
+2. Mude o que está errado e salve (Commit) na branch `main`.
 3. O site atualiza sozinho. Se houver um erro de escrita, a montagem para, explica onde
    está, e o site fica na versão anterior.
 
@@ -35,31 +35,31 @@ Os outros jogos mantêm os resultados reais. Os teus, és tu que decides.
 | Campo | O que é |
 |---|---|
 | `linha` | `G` goleiro, `D` defesa, `M` meio, `A` ataque |
-| `posicao` | A de origem: `ZAG` `LE` `LD` · `VOL` `MC` `MO` `ME` `MD` · `PE` `PD` `SA` `CA`. Pode faltar. |
-| `tambem` | Outras funções em que jogou a sério, como `["LD"]`. Rende quase como na de origem |
+| `posicao` | A de origem: `ZAG` `LE` `LD` · `VOL` `MC` `MO` `ME` `MD` · `PE` `PD` `SA` `CA`. Pode ficar de fora. |
+| `tambem` | Outras funções em que jogou de verdade, como `["LD"]`. Rende quase como na de origem |
 | `ala` | `true` se foi ala de verdade na carreira |
 | `pe` | `direito`, `esquerdo` ou `os dois`. Se não se sabe, o campo não aparece |
 | `auge` | Força no auge, de 50 a 99, para as Copas que não jogou |
 | `forca`, `de`, `ate` | Nos extras: força no auge e anos em que pode ser convocado |
-| `indisponivel` | Ano a partir do qual já não pode ser chamado |
+| `indisponivel` | Ano a partir do qual não pode mais ser chamado |
 | `notas` | Força em Copas para as quais não foi convocado na vida real |
 | `margem` | Quanto se esperava que ainda crescesse nessa Copa (até 24 anos), do potencial do FIFA da época. Sem ela, o jogo usa o típico da idade |
 | `irmao` | O mesmo jogador com outro número, para não aparecer duas vezes |
 | `boneco` | Só nos goleiros: qual desenho aparece nos pênaltis (`b` ou `c`; sem o campo, o primeiro). É só o desenho, não um dado sobre a pessoa |
 
-A força em cada Copa que jogou está no ficheiro dessa Copa, em `convocados`.
+A força em cada Copa que jogou está no arquivo dessa Copa, em `convocados`.
 
-## Acrescentar um jogador
+## Adicionar um jogador
 
-Entra no fim da lista do país dele, com o `id` a seguir ao maior de todos os extras.
-**Nunca apagues um jogador nem mudes um `id`:** as carreiras guardadas dependem deles.
+Ele entra no fim da lista do país, com o `id` logo depois do maior de todos os extras.
+**Nunca apague um jogador nem mude um `id`:** as carreiras salvas dependem deles.
 
 ## Montar no computador
 
-`node ferramentas/montar.mjs` cria a pasta `publico/`. Não é preciso instalar mais nada além do Node.
+`node ferramentas/montar.mjs` cria a pasta `publico/`. Só precisa do Node.
 
-Quem mexe em `fonte/index.html` tem de gerar depois `fonte/modelo.html`, a versão para navegadores
-antigos, com `ferramentas/gerar_ficheiro.py` e `ferramentas/gerar_modelo.py` (têm caminhos fixos
+Quem mexe em `fonte/index.html` tem que gerar depois `fonte/modelo.html`, a versão para navegadores
+antigos, com `ferramentas/gerar_arquivo.py` e `ferramentas/gerar_modelo.py` (têm caminhos fixos
 do computador onde foram escritos).
 
 ## Fontes
@@ -69,47 +69,47 @@ do computador onde foram escritos).
 - Posições e jogadores extra: Wikidata (reep), Transfermarkt (compilado por salimt e ewenme),
   marcadores de jogos de seleções (martj42) e convocações da época na Wikipédia.
 
-Jogo original de fãs, sem ligação à FIFA nem às federações.
+Jogo original de fãs, sem ligação com a FIFA nem com as federações.
 
 
 
 ## De onde vêm as forças
 
 - **2006 em diante:** nota do jogo FIFA/EA FC da época (70%) e valor de mercado no Transfermarkt antes da
-  Copa (30%), postas na mesma régua. Quando não há nenhuma, a última nota conhecida, com a idade descontada.
+  Copa (30%), colocadas na mesma régua. Quando não há nenhuma, a última nota conhecida, com a idade descontada.
 - **1998 e 2002:** o anterior, mais as notas dos jogos da época: Championship Manager 97/98 (`baskeyx/cm9798`) e, para
   2002, a lista publicada dos melhores do Championship Manager 01/02 (boss0102.com). Quem não está nessa lista fica entre
   o CM 97/98 e a primeira nota FIFA, com a idade descontada. Só as forças calculadas estão aqui, não as bases dos jogos.
-- **1930 a 1994:** nível da seleção até à véspera (Elo com todos os jogos, amistosos e eliminatórias incluídos),
-  titularidade, jogos e gols pela seleção, força do clube, Copas anteriores e idade. As estrelas têm um auge posto à mão.
-- **Prémios até 2002:** votos da Bola de Ouro desde 1956 (`matiasandina/ballon-d-ata`), Rei da América desde 1971,
+- **1930 a 1994:** nível da seleção até a véspera (Elo com todos os jogos, amistosos e eliminatórias incluídos),
+  titularidade, jogos e gols pela seleção, força do clube, Copas anteriores e idade. As estrelas têm um auge colocado à mão.
+- **Prêmios até 2002:** votos da Bola de Ouro desde 1956 (`matiasandina/ballon-d-ata`), Rei da América desde 1971,
   eleição do século da IFFHS (RSSSF) e as seleções da Copa feitas pela imprensa e pela FIFA (Wikipédia).
-- Quem não tem prémio, nota da época nem auge posto à mão não passa à frente dos craques.
-- O resultado da Copa **não** entra na conta, mas os prémios individuais dessa Copa entram.
-- **Clubes:** Elo com as ligas europeias e a Taça dos Campeões (`jalapic/engsoccerdata`) e, com ele, os títulos e vices
+- Quem não tem prêmio, nota da época nem auge colocado à mão não passa à frente dos craques.
+- O resultado da Copa **não** entra na conta, mas os prêmios individuais dessa Copa entram.
+- **Clubes:** Elo com as ligas europeias e a Copa dos Campeões (`jalapic/engsoccerdata`) e, com ele, os títulos e vices
   dos anos anteriores à Copa: Paulista, Carioca, Mineiro, Gaúcho, Argentina, Uruguai, Libertadores, URSS, Hungria,
-  Checoslováquia, Jugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia; o Uruguai, da RSSSF e campeoesdofutebol.com.br). Listas em
-  `arquivo/ferramentas/forcas/ligas.py`. Fora destes países o clube só conta se tiver resultados europeus.
+  Tchecoslováquia, Iugoslávia, Áustria, Portugal, Alemanha até 1963 e RDA (Wikipédia; o Uruguai, da RSSSF e campeoesdofutebol.com.br). Listas em
+  `arquivo/ferramentas/forcas/ligas.py`. Fora desses países o clube só conta se tiver resultados europeus.
 - **Bola de Prata da Placar**, de 1970 a 2002.
 - **1930 a 1950:** quem a imprensa e os historiadores destacaram. Em 1930, o levantamento de seleções publicadas feito por
-  wim04 no BigSoccer; em 1934, 1938 e 1950, as equipas de L'Auto, Marca/Il Tifone e Nick Holt e as notas reunidas por Rob
+  wim04 no BigSoccer; em 1934, 1938 e 1950, as equipes de L'Auto, Marca/Il Tifone e Nick Holt e as notas reunidas por Rob
   Fielder. Os níveis de 1934 a 1950 são interpretação nossa dessas listas (`antigas.py`).
-- **Campeões conferidos** em duas fontes: Wikipédia e RSSSF (URSS, Hungria, Jugoslávia, Áustria, Alemanha, Argentina,
+- **Campeões conferidos** em duas fontes: Wikipédia e RSSSF (URSS, Hungria, Iugoslávia, Áustria, Alemanha, Argentina,
   Uruguai e Libertadores), campeonato.net, campeoesdofutebol.com.br, itatiaia e esportelandia (estaduais).
 - **Segunda opinião (1950 a 2002):** os overalls do jogo 7 a 0, catalogados em `msthephano-png/7a0_overall`, puxam a força
-  de cada um até um terço da diferença. As notas desse jogo não são copiadas para aqui.
+  de cada um até um terço da diferença. As notas desse jogo não são copiadas para cá.
 
 Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
 Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.
 
 ## Línguas
 
-O jogo é escrito em português e traduzido na hora de aparecer no ecrã, para 15 línguas. As carreiras guardam-se sempre em português, por isso dá para trocar de língua a meio.
+O jogo é escrito em português e traduzido na hora de aparecer na tela, para 15 línguas. As carreiras são guardadas sempre em português, por isso dá para trocar de língua no meio.
 
 - `dados/idiomas/pt.json`: a lista das frases do jogo.
 - `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.
 
-Para corrigir uma tradução, muda só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm de ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
+Para corrigir uma tradução, mude só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm que ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
 
 ## Escalações reais
 
@@ -121,6 +121,6 @@ Para corrigir uma tradução, muda só o texto da direita. As marcas `{1}`, `{2}
 
 ## Sugestões de jogadores
 
-Quem acrescenta um jogador à mão no site manda também o nome para uma lista privada (Vercel Blob `sbo-sugestoes`), sem dizer quem o mandou: `api/sugestao.mjs`.
-A cada montagem, `ferramentas/sugestoes.mjs` escreve no registo do Vercel as que faltam decidir (linhas `SUGESTAO {…}`) e apaga as que já estão em `dados/sugestoes.json`, com `{"chave":"…","decisao":"adicionado" ou "recusado"}`.
-Rotina: ler o registo de cada atualização, decidir com o Celito e registar a decisão.
+Quem adiciona um jogador à mão no site manda também o nome para uma lista privada (Vercel Blob `sbo-sugestoes`), sem dizer quem mandou: `api/sugestao.mjs`.
+A cada montagem, `ferramentas/sugestoes.mjs` escreve no log do Vercel as que faltam decidir (linhas `SUGESTAO {…}`) e apaga as que já estão em `dados/sugestoes.json`, com `{"chave":"…","decisao":"adicionado" ou "recusado"}`.
+Rotina: ler o log de cada atualização, decidir com o Celito e registrar a decisão.
