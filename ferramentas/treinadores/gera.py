@@ -8,7 +8,7 @@ P={};done=0;pend=[]
 for t in L:
     for y in G:
         if t not in G[y] or y=='1970':continue
-        c=[[n,k,per(t,n,int(y)),texto(n,int(y))] for n,k in cand(t,int(y))]
+        c=[[n,k,per(t,n,int(y)),texto(n,int(y),t)] for n,k in cand(t,int(y))]
         P.setdefault(y,{})[t]=c
         if len(c)>=3 and all(x[3] for x in c):done+=1
         else:pend.append((y,t,[x[0] for x in c if not x[3]],len(c)))
@@ -16,3 +16,9 @@ json.dump(dict(sorted(P.items())),open(D+'rascunho.json','w'),ensure_ascii=False
 print(sum(len(v) for v in R.values()),all(all(v.values()) for v in R.values()),'prontas',done,'pendentes',len(pend));print(pend)
 from collections import Counter
 print(json.dumps(P['1998']['Brazil'],ensure_ascii=False),json.dumps(P['2006']['Italy'],ensure_ascii=False))
+
+s=lambda x:x.split()[-1].lower()
+for y in P:
+    for t in P[y]:
+        for n in R[y][t]:
+            if s(n) not in [s(q[0]) for q in P[y][t]]:print('REAL FORA',y,t,n)

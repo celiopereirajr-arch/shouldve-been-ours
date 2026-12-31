@@ -53,6 +53,68 @@
     "1920 a 1922",
     null
    ]
+  ],
+  "Argentina": [
+   [
+    "José Lago Millán",
+    "c",
+    "1927 a 1928",
+    "Prata olímpica com a Argentina em 1928."
+   ],
+   [
+    "Francisco Olazar",
+    "c",
+    "1929 a 1930",
+    "Campeão da Copa América de 1929."
+   ],
+   [
+    "Juan José Tramutola",
+    "c",
+    "1929 a 1930",
+    "Tem 27 anos. Nunca houve técnico tão novo numa Copa."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Alfonso Rojo de la Vega",
+    "c",
+    "1928",
+    "Levou o México aos Jogos Olímpicos de 1928. Também treina basquete."
+   ],
+   [
+    "Juan Luque de Serrallonga",
+    "c",
+    "1930",
+    "Espanhol, ex-goleiro. Vive no México desde 1928."
+   ],
+   [
+    "Adolfo Frías Beltrán",
+    "a",
+    "1923",
+    "O primeiro técnico da história da seleção mexicana."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Alberto Suppici",
+    "c",
+    "1928 a 1930",
+    "Uruguaio de Colônia, ex-jogador do Nacional."
+   ]
+  ],
+  "France": [
+   [
+    "Peter Farmer",
+    "c",
+    "1928",
+    null
+   ],
+   [
+    "Raoul Caudron",
+    "c",
+    "1930",
+    null
+   ]
   ]
  },
  "1934": {
@@ -64,16 +126,16 @@
     "Ganhou a Copa Rio Branco de 1932 em Montevidéu, contra o campeão do mundo."
    ],
    [
-    "Armindo Nobs Ferreira",
-    "c",
-    "1934",
-    null
-   ],
-   [
     "Píndaro de Carvalho",
     "a",
     "1930",
     "Zagueiro campeão sul-americano pelo Brasil em 1919."
+   ],
+   [
+    "Laís",
+    "a",
+    "1928 a 1929",
+    "Campeão sul-americano em 1919 pelo Brasil, ainda como jogador."
    ]
   ],
   "Italy": [
@@ -122,6 +184,18 @@
     "c",
     "1923 a 1934",
     "Inglês, campeão da Copa da Inglaterra de 1912 como jogador do Barnsley."
+   ],
+   [
+    "Jack Reynolds",
+    "m",
+    "",
+    "Inglês que transformou o Ajax no melhor time da Holanda."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "O professor inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Belgium": [
@@ -163,6 +237,68 @@
     "1930",
     "Um dos grandes atacantes húngaros do começo do século, pelo Ferencváros."
    ]
+  ],
+  "Argentina": [
+   [
+    "Felipe Pascucci",
+    "c",
+    "1934",
+    "Italiano que trabalhou no River Plate."
+   ],
+   [
+    "Francisco Olazar",
+    "a",
+    "1929 a 1930",
+    "Campeão da Copa América de 1929."
+   ],
+   [
+    "Juan José Tramutola",
+    "a",
+    "1929 a 1930",
+    "Tem 27 anos. Nunca houve técnico tão novo numa Copa."
+   ]
+  ],
+  "Germany": [
+   [
+    "Otto Nerz",
+    "c",
+    "1926 a 1934",
+    "Primeiro técnico da seleção. Médico e professor."
+   ],
+   [
+    "Hans Schmidt",
+    "m",
+    "",
+    "Bumbes. Campeão alemão com o Fürth e com o Schalke."
+   ]
+  ],
+  "France": [
+   [
+    "Sid Kimpton",
+    "c",
+    "1934",
+    "Inglês, trazido para ensinar o WM aos franceses."
+   ],
+   [
+    "Raoul Caudron",
+    "a",
+    "1930",
+    null
+   ],
+   [
+    "Peter Farmer",
+    "a",
+    "1928",
+    null
+   ]
+  ],
+  "Sweden": [
+   [
+    "John Pettersson",
+    "c",
+    "1921 a 1934",
+    "Bronze olímpico em 1924."
+   ]
   ]
  },
  "1938": {
@@ -170,8 +306,8 @@
    [
     "Armindo Nobs Ferreira",
     "c",
-    "1934 a 1935",
-    null
+    "1935",
+    "Ganhou 12 dos 13 amistosos que dirigiu pela seleção."
    ],
    [
     "Adhemar Pimenta",
@@ -212,6 +348,18 @@
     "c",
     "1923 a 1938",
     "Inglês, campeão da Copa da Inglaterra de 1912 como jogador do Barnsley."
+   ],
+   [
+    "Jack Reynolds",
+    "m",
+    "",
+    "Inglês que transformou o Ajax no melhor time da Holanda."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês. Levou a Áustria à final olímpica de 1936."
    ]
   ],
   "Belgium": [
@@ -253,6 +401,66 @@
     "1932 a 1934",
     null
    ]
+  ],
+  "Germany": [
+   [
+    "Otto Nerz",
+    "c",
+    "1926 a 1936",
+    "Terceiro lugar na Copa de 1934."
+   ],
+   [
+    "Sepp Herberger",
+    "c",
+    "1936 a 1938",
+    "Goleou a Dinamarca por 8 a 0 em Breslau, em 1937."
+   ],
+   [
+    "Hans Schmidt",
+    "m",
+    "",
+    "Bumbes. Montou o Schalke que manda na Alemanha."
+   ]
+  ],
+  "France": [
+   [
+    "Sid Kimpton",
+    "c",
+    "1934 a 1936",
+    "Inglês, trazido para ensinar o WM aos franceses."
+   ],
+   [
+    "Gaston Barreau",
+    "c",
+    "1936 a 1938",
+    "Escolhe a seleção francesa desde os anos 20. Também é músico."
+   ],
+   [
+    "Raoul Caudron",
+    "a",
+    "1930",
+    null
+   ]
+  ],
+  "Sweden": [
+   [
+    "John Pettersson",
+    "c",
+    "1921 a 1936",
+    "Bronze olímpico em 1924."
+   ],
+   [
+    "Carl Linde",
+    "c",
+    "1937",
+    "Jornalista e pioneiro do futebol sueco."
+   ],
+   [
+    "József Nagy",
+    "c",
+    "1938",
+    "Húngaro que ajudou a Suécia no bronze olímpico de 1924."
+   ]
   ]
  },
  "1950": {
@@ -267,13 +475,13 @@
     "Carlos Nascimento",
     "c",
     "1939",
-    null
+    "Venceu a Argentina por 3 a 2 na Copa Roca de 1939."
    ],
    [
     "Sylvio Lagreca",
     "c",
     "1940",
-    null
+    "Jogador da primeira seleção brasileira, em 1914."
    ],
    [
     "Jayme Barcelos",
@@ -346,6 +554,98 @@
     "c",
     "1950",
     null
+   ]
+  ],
+  "Mexico": [
+   [
+    "Rafael Garza Gutiérrez",
+    "c",
+    "1934 a 1938, 1949",
+    "Récord. Fundador e zagueiro do América."
+   ],
+   [
+    "György Orth",
+    "c",
+    "1947",
+    "Húngaro. Foi um dos grandes craques da Europa nos anos 20, pelo MTK."
+   ],
+   [
+    "Abel Ramírez",
+    "c",
+    "1948",
+    null
+   ],
+   [
+    "Octavio Vial",
+    "c",
+    "1950",
+    null
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Alberto Suppici",
+    "c",
+    "1928 a 1932, 1935 a 1941",
+    "Campeão do mundo em 1930, com 31 anos."
+   ],
+   [
+    "Pedro Cea",
+    "c",
+    "1942",
+    "Campeão do mundo em 1930. Ganhou a Copa América de 1942 como técnico."
+   ],
+   [
+    "José Nasazzi",
+    "c",
+    "1942 a 1945",
+    "El Mariscal. Capitão do título mundial de 1930."
+   ],
+   [
+    "Juan López",
+    "c",
+    "1946 a 1950",
+    "Aprendeu com Suppici, de quem foi ajudante."
+   ]
+  ],
+  "England": [
+   [
+    "Walter Winterbottom",
+    "c",
+    "1946 a 1950",
+    "Primeiro técnico da seleção. Dá aula para os outros treinadores."
+   ],
+   [
+    "Tom Whittaker",
+    "m",
+    "",
+    "Campeão inglês com o Arsenal em 1948 e da Copa da Inglaterra em 1950."
+   ],
+   [
+    "Bob Jackson",
+    "m",
+    "",
+    "Bicampeão inglês com o Portsmouth em 1949 e 1950."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Gustaf Carlson",
+    "c",
+    "1938 a 1942",
+    null
+   ],
+   [
+    "Rudolf Kock",
+    "c",
+    "1943 a 1950",
+    "Comandou a comissão do ouro olímpico de 1948."
+   ],
+   [
+    "George Raynor",
+    "c",
+    "1946 a 1950",
+    "Inglês, ouro olímpico em 1948."
    ]
   ]
  },
@@ -421,7 +721,107 @@
     "Tibor Gallowich",
     "a",
     "1945 a 1948",
+    "Descobridor de talentos: foi ele quem lançou Puskás na seleção."
+   ],
+   [
+    "Márton Bukovi",
+    "m",
+    "",
+    "Campeão húngaro com o MTK. Inventou o centroavante recuado."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Antonio López Herranz",
+    "c",
+    "1952 a 1954",
+    "Espanhol, campeão mexicano com o León."
+   ],
+   [
+    "Horacio Casarín",
+    "c",
+    "1953",
+    "O maior ídolo do futebol mexicano nos anos 40."
+   ],
+   [
+    "Octavio Vial",
+    "a",
+    "1950",
     null
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Juan López",
+    "c",
+    "1946 a 1954",
+    "Campeão do mundo em 1950, no Maracanã."
+   ],
+   [
+    "José Nasazzi",
+    "a",
+    "1942 a 1945",
+    "El Mariscal. Capitão do título mundial de 1930."
+   ],
+   [
+    "Pedro Cea",
+    "a",
+    "1942",
+    "Campeão do mundo em 1930. Ganhou a Copa América de 1942 como técnico."
+   ]
+  ],
+  "England": [
+   [
+    "Walter Winterbottom",
+    "c",
+    "1946 a 1954",
+    "Primeiro técnico da seleção. Dá aula para os outros treinadores."
+   ],
+   [
+    "Stan Cullis",
+    "m",
+    "",
+    "Campeão inglês com o Wolverhampton em 1954."
+   ],
+   [
+    "Arthur Rowe",
+    "m",
+    "",
+    "Campeão inglês com o Tottenham do toca e passa em 1951."
+   ]
+  ],
+  "France": [
+   [
+    "Pierre Pibarot",
+    "c",
+    "1951 a 1954",
+    "Fez do Nîmes um time que joga bonito."
+   ],
+   [
+    "Gaston Barreau",
+    "a",
+    "1936 a 1950",
+    "Escolhe a seleção francesa desde os anos 20. Também é músico."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Sepp Herberger",
+    "c",
+    "1936 a 1954",
+    "Goleou a Dinamarca por 8 a 0 em Breslau, em 1937."
+   ],
+   [
+    "Richard Schneider",
+    "m",
+    "",
+    "Campeão alemão com o Kaiserslautern em 1951 e 1953."
+   ],
+   [
+    "Helmut Kronsbein",
+    "m",
+    "",
+    "Acaba de ser campeão alemão com o Hannover, contra todas as apostas."
    ]
   ]
  },
@@ -481,7 +881,109 @@
     "Lajos Baróti",
     "c",
     "1957 a 1958",
-    "Campeão húngaro com o Vasas."
+    "Campeão húngaro com o Vasas em 1957."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Guillermo Stábile",
+    "c",
+    "1939 a 1958",
+    "Seis vezes campeão da Copa América. Artilheiro da Copa de 1930."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Antonio López Herranz",
+    "c",
+    "1952 a 1954, 1956 a 1958",
+    "Espanhol, tricampeão mexicano com o León."
+   ],
+   [
+    "Ignacio Trelles",
+    "c",
+    "1957 a 1958",
+    "Campeão mexicano com o Marte e com o Zacatepec."
+   ],
+   [
+    "Horacio Casarín",
+    "a",
+    "1953",
+    "O maior ídolo do futebol mexicano nos anos 40."
+   ]
+  ],
+  "England": [
+   [
+    "Walter Winterbottom",
+    "c",
+    "1946 a 1958",
+    "Primeiro técnico da seleção. Dá aula para os outros treinadores."
+   ],
+   [
+    "Stan Cullis",
+    "m",
+    "",
+    "Campeão inglês com o Wolverhampton em 1954 e 1958."
+   ],
+   [
+    "Ted Drake",
+    "m",
+    "",
+    "Campeão inglês com o Chelsea em 1955."
+   ]
+  ],
+  "France": [
+   [
+    "Jules Bigot",
+    "c",
+    "1954 a 1956",
+    "Campeão francês com o Lille em 1954."
+   ],
+   [
+    "Albert Batteux",
+    "c",
+    "1955 a 1958",
+    "Campeão francês com o Reims e vice da Europa em 1956."
+   ],
+   [
+    "Pierre Pibarot",
+    "a",
+    "1951 a 1954",
+    "Fez do Nîmes um time que joga bonito."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Rudolf Kock",
+    "c",
+    "1943 a 1956",
+    "Comandou a comissão do ouro olímpico de 1948."
+   ],
+   [
+    "George Raynor",
+    "c",
+    "1946 a 1958",
+    "Inglês. Ouro olímpico em 1948 e terceiro na Copa de 1950."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Sepp Herberger",
+    "c",
+    "1936 a 1958",
+    "Campeão do mundo em 1954, no Milagre de Berna."
+   ],
+   [
+    "Helmut Schneider",
+    "m",
+    "",
+    "Bicampeão alemão com o Borussia Dortmund em 1956 e 1957."
+   ],
+   [
+    "Edi Frühwirth",
+    "m",
+    "",
+    "Austríaco, campeão alemão com o Schalke em 1958."
    ]
   ]
  },
@@ -557,7 +1059,7 @@
     "Fernando Riera",
     "c",
     "1957 a 1962",
-    null
+    "Primeiro chileno a jogar na Europa. Voltou do Belenenses para comandar a seleção."
    ],
    [
     "Luis Álamos",
@@ -577,7 +1079,7 @@
     "Lajos Baróti",
     "c",
     "1957 a 1962",
-    "Campeão húngaro com o Vasas."
+    "Campeão húngaro com o Vasas em 1957."
    ],
    [
     "Márton Bukovi",
@@ -590,6 +1092,118 @@
     "a",
     "1949 a 1956",
     "Vice do mundo em 1954, com o time que ficou quatro anos sem perder."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Guillermo Stábile",
+    "c",
+    "1939 a 1960",
+    "Seis vezes campeão da Copa América. Artilheiro da Copa de 1930."
+   ],
+   [
+    "Victorio Spinetto",
+    "c",
+    "1959 a 1961",
+    "Campeão da Copa América de 1959. Símbolo do Vélez."
+   ],
+   [
+    "José Manuel Moreno",
+    "c",
+    "1959",
+    "El Charro, craque da Máquina do River."
+   ],
+   [
+    "José D'Amico",
+    "c",
+    "1961",
+    null
+   ],
+   [
+    "Juan Carlos Lorenzo",
+    "c",
+    "1962",
+    null
+   ]
+  ],
+  "Mexico": [
+   [
+    "Fernando Marcos",
+    "c",
+    "1959",
+    "Ex-jogador, ex-árbitro e jornalista. Venceu a Inglaterra em 1959."
+   ],
+   [
+    "Ignacio Trelles",
+    "c",
+    "1957 a 1962",
+    "Campeão mexicano com o Marte e com o Zacatepec."
+   ],
+   [
+    "Antonio López Herranz",
+    "a",
+    "1952 a 1954, 1956 a 1958",
+    "Espanhol, tricampeão mexicano com o León."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Juan López",
+    "c",
+    "1946 a 1955, 1957 a 1959",
+    "Campeão do mundo em 1950, no Maracanã."
+   ],
+   [
+    "Juan Carlos Corazzo",
+    "c",
+    "1955, 1959 a 1961, 1962",
+    "Campeão da Copa América de 1959."
+   ],
+   [
+    "Enrique Fernández",
+    "c",
+    "1961 a 1962",
+    "Campeão espanhol com o Barcelona e com o Real Madrid."
+   ]
+  ],
+  "England": [
+   [
+    "Walter Winterbottom",
+    "c",
+    "1946 a 1962",
+    "Primeiro técnico da seleção. Dá aula para os outros treinadores."
+   ],
+   [
+    "Alf Ramsey",
+    "m",
+    "",
+    "Campeão inglês com o pequeno Ipswich em 1962."
+   ],
+   [
+    "Bill Nicholson",
+    "m",
+    "",
+    "Campeonato e copa no mesmo ano com o Tottenham, em 1961."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Sepp Herberger",
+    "c",
+    "1936 a 1962",
+    "Campeão do mundo em 1954, no Milagre de Berna."
+   ],
+   [
+    "Zlatko Čajkovski",
+    "m",
+    "",
+    "Iugoslavo, campeão alemão com o Colônia em 1962."
+   ],
+   [
+    "Herbert Widmayer",
+    "m",
+    "",
+    "Campeão alemão com o Nuremberg em 1961."
    ]
   ]
  },
@@ -685,13 +1299,133 @@
     "Rudolf Illovszky",
     "c",
     "",
-    null
+    "Três vezes campeão húngaro com o Vasas."
    ],
    [
     "Márton Bukovi",
     "a",
     "1956 a 1957",
     "Campeão húngaro com o MTK. Inventou o centroavante recuado."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Juan Carlos Lorenzo",
+    "c",
+    "1962, 1966",
+    "El Toto. Já dirigiu a seleção na Copa de 1962."
+   ],
+   [
+    "José María Minella",
+    "c",
+    "1964 a 1965",
+    "Ganhou a Copa das Nações de 1964 em cima do Brasil. Multicampeão pelo River."
+   ],
+   [
+    "Osvaldo Zubeldía",
+    "c",
+    "1965",
+    "Estudioso, treina jogada de bola parada como ninguém."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Ignacio Trelles",
+    "c",
+    "1957 a 1966",
+    "Em 1962 conseguiu a primeira vitória do México em Copas."
+   ],
+   [
+    "Árpád Fekete",
+    "c",
+    "1963",
+    "Húngaro, três vezes campeão mexicano, com o Guadalajara e o Oro."
+   ],
+   [
+    "Fernando Marcos",
+    "a",
+    "1959",
+    "Ex-jogador, ex-árbitro e jornalista. Venceu a Inglaterra em 1959."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Juan Carlos Corazzo",
+    "c",
+    "1955, 1959 a 1961, 1962 a 1964",
+    "Campeão da Copa América de 1959."
+   ],
+   [
+    "Rafael Milans",
+    "c",
+    "1964 a 1965",
+    "Classificou o Uruguai para a Copa de 1966."
+   ],
+   [
+    "Ondino Viera",
+    "c",
+    "1965 a 1966",
+    "Tricampeão uruguaio com o Nacional. Fez história no Vasco."
+   ]
+  ],
+  "England": [
+   [
+    "Alf Ramsey",
+    "c",
+    "1963 a 1966",
+    "Campeão inglês com o pequeno Ipswich em 1962."
+   ],
+   [
+    "Walter Winterbottom",
+    "a",
+    "1946 a 1962",
+    "Dirigiu a Inglaterra em quatro Copas."
+   ],
+   [
+    "Bill Nicholson",
+    "m",
+    "",
+    "Campeonato e copa com o Tottenham em 1961, e a Recopa em 1963."
+   ]
+  ],
+  "France": [
+   [
+    "Henri Guérin",
+    "c",
+    "1962 a 1966",
+    "Classificou a França para a Copa de 1966."
+   ],
+   [
+    "Albert Batteux",
+    "a",
+    "1955 a 1962",
+    "Terceiro lugar na Copa de 1958. Multicampeão com o Reims."
+   ],
+   [
+    "Jules Bigot",
+    "a",
+    "1954 a 1956",
+    "Campeão francês com o Lille em 1954."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Sepp Herberger",
+    "c",
+    "1936 a 1964",
+    "Campeão do mundo em 1954, no Milagre de Berna."
+   ],
+   [
+    "Helmut Schön",
+    "c",
+    "1964 a 1966",
+    "Atacante bicampeão alemão nos anos 40. Foi auxiliar de Herberger."
+   ],
+   [
+    "Max Merkel",
+    "m",
+    "",
+    "Austríaco linha-dura, campeão alemão com o Munique 1860."
    ]
   ]
  },
@@ -775,6 +1509,86 @@
     "1972 a 1973",
     "Alemão que já dirigiu times em quase todos os continentes."
    ]
+  ],
+  "Argentina": [
+   [
+    "Juan José Pizzuti",
+    "c",
+    "1970 a 1972",
+    "Campeão da Libertadores e do mundo com o Racing em 1967."
+   ],
+   [
+    "Omar Sívori",
+    "c",
+    "1972 a 1973",
+    "Bola de Ouro em 1961. Classificou a Argentina para a Copa."
+   ],
+   [
+    "Vladislao Cap",
+    "c",
+    "1974",
+    "Jogou a Copa de 1962 pela Argentina."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Hugo Bagnulo",
+    "c",
+    "1955 a 1957, 1970 a 1973",
+    "Campeão da Copa América de 1956. Classificou o Uruguai para 1974."
+   ],
+   [
+    "Roberto Porta",
+    "c",
+    "1973 a 1974",
+    null
+   ],
+   [
+    "Juan Hohberg",
+    "a",
+    "1969 a 1970",
+    "Quarto lugar na Copa de 1970."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Georg Ericson",
+    "c",
+    "1971 a 1974",
+    "Åby. Treinou o Norrköping por oito anos."
+   ],
+   [
+    "Orvar Bergmark",
+    "a",
+    "1966 a 1970",
+    "Lateral vice do mundo em 1958. Levou a Suécia à Copa de 1970."
+   ],
+   [
+    "Lennart Nyman",
+    "a",
+    "1962 a 1965",
+    null
+   ]
+  ],
+  "West Germany": [
+   [
+    "Helmut Schön",
+    "c",
+    "1964 a 1974",
+    "Campeão da Europa em 1972. Vice do mundo em 1966."
+   ],
+   [
+    "Sepp Herberger",
+    "a",
+    "1936 a 1964",
+    "Campeão do mundo em 1954, no Milagre de Berna."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Tricampeão alemão e campeão da Europa com o Bayern."
+   ]
   ]
  },
  "1978": {
@@ -809,7 +1623,7 @@
     "Enzo Bearzot",
     "c",
     "1975 a 1978",
-    null
+    "Foi auxiliar de Valcareggi na Copa de 1974 e dirigiu a sub-23."
    ],
    [
     "Ferruccio Valcareggi",
@@ -875,7 +1689,107 @@
     "Rudolf Illovszky",
     "a",
     "1966 a 1967, 1971 a 1974",
-    "Quatro vezes campeão húngaro com o Vasas."
+    "Três vezes campeão húngaro com o Vasas."
+   ]
+  ],
+  "Argentina": [
+   [
+    "César Luis Menotti",
+    "c",
+    "1974 a 1978",
+    "Campeão argentino com o Huracán de 1973, que jogava por música."
+   ],
+   [
+    "Vladislao Cap",
+    "a",
+    "1974",
+    "Jogou a Copa de 1962 pela Argentina."
+   ],
+   [
+    "Omar Sívori",
+    "a",
+    "1972 a 1973",
+    "Bola de Ouro em 1961. Classificou a Argentina para a Copa."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Ignacio Trelles",
+    "c",
+    "1957 a 1969, 1975 a 1976",
+    "Dono do maior número de títulos mexicanos, com quatro clubes."
+   ],
+   [
+    "José Antonio Roca",
+    "c",
+    "1977 a 1978",
+    "Campeão mexicano com o América em 1976."
+   ],
+   [
+    "Javier de la Torre",
+    "a",
+    "1970 a 1973",
+    "Pentacampeão com o Guadalajara, o Campeonísimo."
+   ]
+  ],
+  "France": [
+   [
+    "Ștefan Kovács",
+    "c",
+    "1973 a 1975",
+    "Romeno, bicampeão da Europa com o Ajax."
+   ],
+   [
+    "Michel Hidalgo",
+    "c",
+    "1976 a 1978",
+    "Finalista da Copa dos Campeões de 1956 pelo Reims."
+   ],
+   [
+    "Georges Boulogne",
+    "a",
+    "1969 a 1973",
+    "Pai da escola de formação do futebol francês."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Georg Ericson",
+    "c",
+    "1971 a 1978",
+    "Åby. Quinto lugar na Copa de 1974."
+   ],
+   [
+    "Orvar Bergmark",
+    "a",
+    "1966 a 1970",
+    "Lateral vice do mundo em 1958. Levou a Suécia à Copa de 1970."
+   ],
+   [
+    "Lennart Nyman",
+    "a",
+    "1962 a 1965",
+    null
+   ]
+  ],
+  "West Germany": [
+   [
+    "Helmut Schön",
+    "c",
+    "1964 a 1978",
+    "Campeão do mundo em 1974 e da Europa em 1972."
+   ],
+   [
+    "Sepp Herberger",
+    "a",
+    "1936 a 1964",
+    "Campeão do mundo em 1954, no Milagre de Berna."
+   ],
+   [
+    "Hennes Weisweiler",
+    "m",
+    "",
+    "Campeão alemão e da copa com o Colônia em 1978."
    ]
   ]
  },
@@ -931,7 +1845,7 @@
     "José Santamaría",
     "c",
     "1980 a 1982",
-    "Zagueiro do Real Madrid pentacampeão da Europa."
+    "Zagueiro do Real Madrid multicampeão da Europa."
    ],
    [
     "Domènec Balmanya",
@@ -957,7 +1871,7 @@
     "Constant Vanden Stock",
     "a",
     "1958 a 1968",
-    null
+    "Presidente do Anderlecht. Montou a base da Bélgica de 1970."
    ]
   ],
   "Chile": [
@@ -971,13 +1885,13 @@
     "Caupolicán Peña",
     "a",
     "1976 a 1977",
-    null
+    "Campeão chileno com o Palestino, que ficou 44 jogos sem perder."
    ],
    [
     "Pedro Morales",
     "a",
     "1974 a 1975",
-    null
+    "Campeão chileno com o Huachipato, o Everton e o Colo-Colo."
    ]
   ],
   "Hungary": [
@@ -985,7 +1899,7 @@
     "Ferenc Kovács",
     "c",
     "1978 a 1979",
-    null
+    "Bronze olímpico em 1960 como jogador."
    ],
    [
     "Károly Lakat",
@@ -998,6 +1912,86 @@
     "c",
     "1980 a 1982",
     "O Bisão Loiro, zagueiro das Copas de 1962 e 1966."
+   ]
+  ],
+  "Argentina": [
+   [
+    "César Luis Menotti",
+    "c",
+    "1974 a 1982",
+    "Campeão do mundo em 1978."
+   ],
+   [
+    "Omar Sívori",
+    "a",
+    "1972 a 1973",
+    "Bola de Ouro em 1961. Classificou a Argentina para a Copa."
+   ],
+   [
+    "Juan José Pizzuti",
+    "a",
+    "1970 a 1972",
+    "Campeão da Libertadores e do mundo com o Racing em 1967."
+   ]
+  ],
+  "England": [
+   [
+    "Ron Greenwood",
+    "c",
+    "1977 a 1982",
+    "Campeão da Recopa com o West Ham de Bobby Moore."
+   ],
+   [
+    "Don Revie",
+    "a",
+    "1974 a 1977",
+    "Bicampeão inglês com o Leeds."
+   ],
+   [
+    "Alf Ramsey",
+    "a",
+    "1963 a 1974",
+    "Campeão do mundo em 1966."
+   ]
+  ],
+  "France": [
+   [
+    "Michel Hidalgo",
+    "c",
+    "1976 a 1982",
+    "Devolveu a França à Copa depois de 12 anos."
+   ],
+   [
+    "Ștefan Kovács",
+    "a",
+    "1973 a 1975",
+    "Romeno, bicampeão da Europa com o Ajax."
+   ],
+   [
+    "Georges Boulogne",
+    "a",
+    "1969 a 1973",
+    "Pai da escola de formação do futebol francês."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Jupp Derwall",
+    "c",
+    "1978 a 1982",
+    "Campeão da Europa em 1980."
+   ],
+   [
+    "Helmut Schön",
+    "a",
+    "1964 a 1978",
+    "Campeão do mundo em 1974 e da Europa em 1972."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Campeão da Recopa com o Barcelona em 1982."
    ]
   ]
  },
@@ -1040,6 +2034,12 @@
     "a",
     "1966 a 1974",
     "Campeão da Europa em 1968 e vice do mundo em 1970."
+   ],
+   [
+    "Giovanni Trapattoni",
+    "m",
+    "",
+    "Seis títulos italianos e uma Copa dos Campeões com a Juventus."
    ]
   ],
   "Spain": [
@@ -1053,7 +2053,7 @@
     "José Santamaría",
     "a",
     "1980 a 1982",
-    "Zagueiro do Real Madrid pentacampeão da Europa."
+    "Zagueiro do Real Madrid multicampeão da Europa."
    ],
    [
     "Ladislao Kubala",
@@ -1074,6 +2074,12 @@
     "a",
     "1968 a 1976",
     "Campeão da Recopa com o Anderlecht."
+   ],
+   [
+    "Tomislav Ivić",
+    "m",
+    "",
+    "Croata, campeão belga com o Anderlecht."
    ]
   ],
   "Hungary": [
@@ -1094,6 +2100,126 @@
     "a",
     "1979 a 1980",
     "Ouro olímpico em 1964 e em 1968."
+   ]
+  ],
+  "Argentina": [
+   [
+    "César Luis Menotti",
+    "c",
+    "1974 a 1983",
+    "Campeão do mundo em 1978."
+   ],
+   [
+    "Carlos Bilardo",
+    "c",
+    "1983 a 1986",
+    "Médico. Campeão argentino com o Estudiantes em 1982."
+   ],
+   [
+    "Omar Sívori",
+    "a",
+    "1972 a 1973",
+    "Bola de Ouro em 1961. Classificou a Argentina para a Copa."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Bora Milutinović",
+    "c",
+    "1983 a 1986",
+    "Iugoslavo, campeão mexicano com o Pumas."
+   ],
+   [
+    "Raúl Cárdenas",
+    "a",
+    "1968 a 1970, 1979 a 1981",
+    "Levou o México às quartas em 1970. Tricampeão com o Cruz Azul."
+   ],
+   [
+    "José Antonio Roca",
+    "a",
+    "1977 a 1978",
+    "Campeão mexicano com o América em 1976."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Omar Borrás",
+    "c",
+    "1982 a 1986",
+    "Campeão da Copa América de 1983."
+   ],
+   [
+    "Roque Máspoli",
+    "a",
+    "1979 a 1982",
+    "Goleiro de 1950. Campeão do Mundialito e do mundo com o Peñarol."
+   ],
+   [
+    "Roberto Porta",
+    "a",
+    "1973 a 1974",
+    null
+   ]
+  ],
+  "England": [
+   [
+    "Bobby Robson",
+    "c",
+    "1982 a 1986",
+    "Campeão da Copa da UEFA com o Ipswich em 1981."
+   ],
+   [
+    "Ron Greenwood",
+    "a",
+    "1977 a 1982",
+    "Campeão da Recopa com o West Ham de Bobby Moore."
+   ],
+   [
+    "Don Revie",
+    "a",
+    "1974 a 1977",
+    "Bicampeão inglês com o Leeds."
+   ]
+  ],
+  "France": [
+   [
+    "Michel Hidalgo",
+    "c",
+    "1976 a 1984",
+    "Campeão da Europa em 1984."
+   ],
+   [
+    "Henri Michel",
+    "c",
+    "1984 a 1986",
+    "Ouro olímpico em 1984."
+   ],
+   [
+    "Ștefan Kovács",
+    "a",
+    "1973 a 1975",
+    "Romeno, bicampeão da Europa com o Ajax."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Jupp Derwall",
+    "c",
+    "1978 a 1984",
+    "Campeão da Europa em 1980."
+   ],
+   [
+    "Franz Beckenbauer",
+    "c",
+    "1984 a 1986",
+    "O Kaiser. Capitão do título mundial de 1974."
+   ],
+   [
+    "Helmut Schön",
+    "a",
+    "1964 a 1978",
+    "Campeão do mundo em 1974 e da Europa em 1972."
    ]
   ]
  },
@@ -1130,6 +2256,12 @@
     "a",
     "1975 a 1986",
     "Campeão do mundo em 1982, vencendo Argentina, Brasil, Polônia e Alemanha."
+   ],
+   [
+    "Arrigo Sacchi",
+    "m",
+    "",
+    "Bicampeão da Europa com o Milan."
    ]
   ],
   "Spain": [
@@ -1149,7 +2281,7 @@
     "José Santamaría",
     "a",
     "1980 a 1982",
-    "Zagueiro do Real Madrid pentacampeão da Europa."
+    "Zagueiro do Real Madrid multicampeão da Europa."
    ]
   ],
   "Netherlands": [
@@ -1190,6 +2322,106 @@
     "a",
     "1968 a 1976",
     "Campeão da Recopa com o Anderlecht e belga com o Standard."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Carlos Bilardo",
+    "c",
+    "1983 a 1990",
+    "Campeão do mundo em 1986, com Maradona."
+   ],
+   [
+    "Alfio Basile",
+    "c",
+    "",
+    "Campeão da Supercopa com o Racing em 1988."
+   ],
+   [
+    "César Luis Menotti",
+    "a",
+    "1974 a 1983",
+    "Campeão do mundo em 1978."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Omar Borrás",
+    "c",
+    "1982 a 1987",
+    "Campeão da Copa América de 1983."
+   ],
+   [
+    "Roberto Fleitas",
+    "c",
+    "1987 a 1988",
+    "Campeão da Copa América de 1987 e da Libertadores com o Nacional."
+   ],
+   [
+    "Óscar Tabárez",
+    "c",
+    "1988 a 1990",
+    "O Maestro. Campeão da Libertadores com o Peñarol em 1987."
+   ]
+  ],
+  "England": [
+   [
+    "Bobby Robson",
+    "c",
+    "1982 a 1990",
+    "Campeão da Copa da UEFA com o Ipswich em 1981."
+   ],
+   [
+    "Ron Greenwood",
+    "a",
+    "1977 a 1982",
+    "Campeão da Recopa com o West Ham de Bobby Moore."
+   ],
+   [
+    "Don Revie",
+    "a",
+    "1974 a 1977",
+    "Bicampeão inglês com o Leeds."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Olle Nordin",
+    "c",
+    "1986 a 1990",
+    "Marca bem e sofre poucos gols. Tirou a Suécia de 12 anos sem Copa."
+   ],
+   [
+    "Lars Arnesson",
+    "a",
+    "1980 a 1985",
+    "Laban. Fez sucesso com o Öster antes de chegar à seleção."
+   ],
+   [
+    "Georg Ericson",
+    "a",
+    "1971 a 1979",
+    "Åby. Quinto lugar na Copa de 1974."
+   ]
+  ],
+  "West Germany": [
+   [
+    "Franz Beckenbauer",
+    "c",
+    "1984 a 1990",
+    "O Kaiser. Vice do mundo em 1986."
+   ],
+   [
+    "Jupp Derwall",
+    "a",
+    "1978 a 1984",
+    "Campeão da Europa em 1980."
+   ],
+   [
+    "Helmut Schön",
+    "a",
+    "1964 a 1978",
+    "Campeão do mundo em 1974 e da Europa em 1972."
    ]
   ]
  },
@@ -1292,6 +2524,86 @@
     "a",
     "1989 a 1990",
     "Zagueiro do Standard campeão belga e da seleção."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Alfio Basile",
+    "c",
+    "1990 a 1994",
+    "Bicampeão da Copa América, em 1991 e 1993."
+   ],
+   [
+    "Carlos Bilardo",
+    "a",
+    "1983 a 1990",
+    "Campeão do mundo em 1986 e vice em 1990."
+   ],
+   [
+    "César Luis Menotti",
+    "a",
+    "1974 a 1983",
+    "Campeão do mundo em 1978."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Manuel Lapuente",
+    "c",
+    "1990 a 1991",
+    "Bicampeão mexicano com o Puebla."
+   ],
+   [
+    "César Luis Menotti",
+    "c",
+    "1991 a 1992",
+    "Campeão do mundo em 1978."
+   ],
+   [
+    "Miguel Mejía Barón",
+    "c",
+    "1993 a 1994",
+    "Dentista. Vice da Copa América de 1993, na estreia do México."
+   ]
+  ],
+  "Germany": [
+   [
+    "Berti Vogts",
+    "c",
+    "1990 a 1994",
+    "Vice da Eurocopa de 1992. Campeão do mundo como jogador."
+   ],
+   [
+    "Franz Beckenbauer",
+    "a",
+    "1984 a 1990",
+    "Campeão do mundo em 1990. Ganhou como jogador e como técnico."
+   ],
+   [
+    "Jupp Derwall",
+    "a",
+    "1978 a 1984",
+    "Campeão da Europa em 1980."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Tommy Svensson",
+    "c",
+    "1991 a 1994",
+    "Semifinalista da Eurocopa de 1992, em casa."
+   ],
+   [
+    "Olle Nordin",
+    "a",
+    "1986 a 1990",
+    "Marca bem e sofre poucos gols. Tirou a Suécia de 12 anos sem Copa."
+   ],
+   [
+    "Lars Arnesson",
+    "a",
+    "1980 a 1985",
+    "Laban. Fez sucesso com o Öster antes de chegar à seleção."
    ]
   ]
  },
@@ -1415,6 +2727,106 @@
     "1994",
     "Croata, campeão da Libertadores com o Colo-Colo em 1991."
    ]
+  ],
+  "Argentina": [
+   [
+    "Daniel Passarella",
+    "c",
+    "1994 a 1998",
+    "Capitão do título mundial de 1978. Três vezes campeão com o River."
+   ],
+   [
+    "Alfio Basile",
+    "a",
+    "1990 a 1994",
+    "Bicampeão da Copa América, em 1991 e 1993."
+   ],
+   [
+    "Carlos Bilardo",
+    "a",
+    "1983 a 1990",
+    "Campeão do mundo em 1986 e vice em 1990."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Bora Milutinović",
+    "c",
+    "1983 a 1986, 1995 a 1997",
+    "Levou três seleções diferentes às oitavas em três Copas seguidas."
+   ],
+   [
+    "Manuel Lapuente",
+    "c",
+    "1990 a 1991, 1997 a 1998",
+    "Bicampeão mexicano com o Puebla."
+   ],
+   [
+    "Miguel Mejía Barón",
+    "c",
+    "1993 a 1995",
+    "Dentista. Vice da Copa América de 1993, na estreia do México."
+   ]
+  ],
+  "England": [
+   [
+    "Terry Venables",
+    "c",
+    "1994 a 1996",
+    "Semifinalista da Eurocopa de 1996, em casa."
+   ],
+   [
+    "Glenn Hoddle",
+    "c",
+    "1996 a 1998",
+    "Craque dos anos 80. Classificou a Inglaterra em Roma."
+   ],
+   [
+    "Graham Taylor",
+    "a",
+    "1990 a 1993",
+    "Levou o Watford da quarta divisão ao vice inglês."
+   ]
+  ],
+  "Germany": [
+   [
+    "Berti Vogts",
+    "c",
+    "1990 a 1998",
+    "Campeão da Europa em 1996."
+   ],
+   [
+    "Franz Beckenbauer",
+    "a",
+    "1984 a 1990",
+    "Campeão do mundo em 1990. Ganhou como jogador e como técnico."
+   ],
+   [
+    "Jupp Derwall",
+    "a",
+    "1978 a 1984",
+    "Campeão da Europa em 1980."
+   ]
+  ],
+  "France": [
+   [
+    "Aimé Jacquet",
+    "c",
+    "1994 a 1998",
+    "Três vezes campeão francês com o Bordeaux."
+   ],
+   [
+    "Gérard Houllier",
+    "a",
+    "1992 a 1993",
+    "Campeão francês com o Paris Saint-Germain em 1986."
+   ],
+   [
+    "Michel Platini",
+    "a",
+    "1988 a 1992",
+    "Três vezes Bola de Ouro. Oito vitórias em oito jogos nas Eliminatórias da Euro."
+   ]
   ]
  },
  "2002": {
@@ -1497,6 +2909,146 @@
     "1991 a 1996",
     "O maior jogador belga do século, quatro vezes Chuteira de Ouro."
    ]
+  ],
+  "Argentina": [
+   [
+    "Marcelo Bielsa",
+    "c",
+    "1998 a 2002",
+    "Campeão argentino com o Newell's e com o Vélez."
+   ],
+   [
+    "Daniel Passarella",
+    "a",
+    "1994 a 1998",
+    "Capitão do título mundial de 1978. Três vezes campeão com o River."
+   ],
+   [
+    "Alfio Basile",
+    "a",
+    "1990 a 1994",
+    "Bicampeão da Copa América, em 1991 e 1993."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Manuel Lapuente",
+    "c",
+    "1990 a 1991, 1997 a 2000",
+    "Campeão da Copa das Confederações de 1999, contra o Brasil."
+   ],
+   [
+    "Enrique Meza",
+    "c",
+    "2000 a 2001",
+    "Três vezes campeão mexicano com o Toluca."
+   ],
+   [
+    "Javier Aguirre",
+    "c",
+    "2001 a 2002",
+    "Vice da Copa América de 2001. Campeão com o Pachuca."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Daniel Passarella",
+    "c",
+    "1999 a 2001",
+    "Capitão do título mundial de 1978. Três vezes campeão com o River."
+   ],
+   [
+    "Víctor Púa",
+    "c",
+    "2001 a 2002",
+    "Vice-campeão mundial sub-20 em 1997."
+   ],
+   [
+    "Luis Cubilla",
+    "a",
+    "1991 a 1993",
+    "Bicampeão da Libertadores com o Olimpia."
+   ]
+  ],
+  "England": [
+   [
+    "Glenn Hoddle",
+    "c",
+    "1996 a 1999",
+    "Craque dos anos 80. Classificou a Inglaterra em Roma."
+   ],
+   [
+    "Kevin Keegan",
+    "c",
+    "1999 a 2000",
+    "Duas vezes Bola de Ouro. Fez o Newcastle atacar sem medo."
+   ],
+   [
+    "Sven-Göran Eriksson",
+    "c",
+    "2001 a 2002",
+    "Sueco, campeão italiano com a Lazio."
+   ]
+  ],
+  "Germany": [
+   [
+    "Erich Ribbeck",
+    "c",
+    "1998 a 2000",
+    "Campeão da Copa da UEFA com o Leverkusen em 1988."
+   ],
+   [
+    "Rudi Völler",
+    "c",
+    "2000 a 2002",
+    "Atacante campeão do mundo em 1990. Ídolo do país inteiro."
+   ],
+   [
+    "Berti Vogts",
+    "a",
+    "1990 a 1998",
+    "Campeão da Europa em 1996."
+   ]
+  ],
+  "France": [
+   [
+    "Roger Lemerre",
+    "c",
+    "1998 a 2002",
+    "Campeão da Europa em 2000 e da Copa das Confederações em 2001."
+   ],
+   [
+    "Aimé Jacquet",
+    "a",
+    "1994 a 1998",
+    "Campeão do mundo em 1998."
+   ],
+   [
+    "Gérard Houllier",
+    "a",
+    "1992 a 1993",
+    "Campeão francês com o Paris Saint-Germain em 1986."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Tommy Söderberg",
+    "c",
+    "1998 a 2002",
+    "Classificou a Suécia para 2002 sem perder."
+   ],
+   [
+    "Lars Lagerbäck",
+    "c",
+    "2000 a 2002",
+    "Divide o banco com Söderberg. Metódico até no treino de lateral."
+   ],
+   [
+    "Tommy Svensson",
+    "a",
+    "1991 a 1997",
+    "Terceiro lugar na Copa de 1994."
+   ]
   ]
  },
  "2006": {
@@ -1578,6 +3130,126 @@
     "a",
     "2000 a 2001",
     "Campeão da Europa com o Ajax em 1995."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Alfio Basile",
+    "c",
+    "1990 a 1994",
+    "Bicampeão da Copa América, em 1991 e 1993."
+   ],
+   [
+    "Marcelo Bielsa",
+    "c",
+    "1998 a 2004",
+    "Argentino, ouro olímpico em 2004. El Loco."
+   ],
+   [
+    "José Pekerman",
+    "c",
+    "2004 a 2006",
+    "Tricampeão mundial sub-20."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Ricardo La Volpe",
+    "c",
+    "2002 a 2006",
+    "Argentino. Ganhou do Brasil na Copa das Confederações de 2005."
+   ],
+   [
+    "Javier Aguirre",
+    "a",
+    "2001 a 2002",
+    "Vice da Copa América de 2001. Campeão com o Pachuca."
+   ],
+   [
+    "Enrique Meza",
+    "a",
+    "2000 a 2001",
+    "Três vezes campeão mexicano com o Toluca."
+   ]
+  ],
+  "England": [
+   [
+    "Sven-Göran Eriksson",
+    "c",
+    "2001 a 2006",
+    "Sueco, campeão italiano com a Lazio."
+   ],
+   [
+    "Kevin Keegan",
+    "a",
+    "1999 a 2000",
+    "Duas vezes Bola de Ouro. Fez o Newcastle atacar sem medo."
+   ],
+   [
+    "Glenn Hoddle",
+    "a",
+    "1996 a 1999",
+    "Craque dos anos 80. Classificou a Inglaterra em Roma."
+   ]
+  ],
+  "Germany": [
+   [
+    "Rudi Völler",
+    "c",
+    "2000 a 2004",
+    "Vice do mundo em 2002."
+   ],
+   [
+    "Jürgen Klinsmann",
+    "c",
+    "2004 a 2006",
+    "Campeão do mundo em 1990 e capitão da Eurocopa de 1996."
+   ],
+   [
+    "Erich Ribbeck",
+    "a",
+    "1998 a 2000",
+    "Campeão da Copa da UEFA com o Leverkusen em 1988."
+   ]
+  ],
+  "France": [
+   [
+    "Jacques Santini",
+    "c",
+    "2002 a 2004",
+    "Campeão francês com o Lyon em 2002."
+   ],
+   [
+    "Raymond Domenech",
+    "c",
+    "2004 a 2006",
+    "Onze anos no comando da sub-21."
+   ],
+   [
+    "Roger Lemerre",
+    "a",
+    "1998 a 2002",
+    "Campeão da Europa em 2000 e da Copa das Confederações em 2001."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Tommy Söderberg",
+    "c",
+    "1998 a 2004",
+    "Classificou a Suécia para 2002 sem perder."
+   ],
+   [
+    "Lars Lagerbäck",
+    "c",
+    "2000 a 2006",
+    "Passou pelo Grupo da Morte em 2002."
+   ],
+   [
+    "Tommy Svensson",
+    "a",
+    "1991 a 1997",
+    "Terceiro lugar na Copa de 1994."
    ]
   ]
  },
@@ -1680,6 +3352,126 @@
     "a",
     "2003 a 2005",
     "Campeão chileno com a Universidad Católica em 2002."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Alfio Basile",
+    "c",
+    "1990 a 1994, 2006 a 2008",
+    "Bicampeão da Copa América e dono de cinco títulos com o Boca."
+   ],
+   [
+    "Diego Maradona",
+    "c",
+    "2008 a 2010",
+    "Dispensa apresentação."
+   ],
+   [
+    "José Pekerman",
+    "a",
+    "2004 a 2006",
+    "Tricampeão mundial sub-20."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Javier Aguirre",
+    "c",
+    "2001 a 2002, 2009 a 2010",
+    "Levou o Osasuna à Champions e o México à Copa de 2002."
+   ],
+   [
+    "Hugo Sánchez",
+    "c",
+    "2006 a 2008",
+    "Bicampeão com o Pumas. O maior jogador mexicano da história."
+   ],
+   [
+    "Sven-Göran Eriksson",
+    "c",
+    "2008 a 2009",
+    "Sueco. Levou a Inglaterra às quartas em duas Copas."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Óscar Tabárez",
+    "c",
+    "1988 a 1990, 2006 a 2010",
+    "O Maestro. Campeão da Libertadores com o Peñarol em 1987."
+   ],
+   [
+    "Jorge Fossati",
+    "a",
+    "2004 a 2006",
+    "Campeão da Recopa e da Sul-Americana com a LDU em 2009."
+   ],
+   [
+    "Juan Ramón Carrasco",
+    "a",
+    "2003 a 2004",
+    "Só pensa em ataque."
+   ]
+  ],
+  "England": [
+   [
+    "Steve McClaren",
+    "c",
+    "2006 a 2007",
+    "Campeão da Copa da Liga com o Middlesbrough."
+   ],
+   [
+    "Fabio Capello",
+    "c",
+    "2008 a 2010",
+    "Italiano, campeão na Itália e na Espanha, com quatro gigantes."
+   ],
+   [
+    "Sven-Göran Eriksson",
+    "a",
+    "2001 a 2006",
+    "Sueco. Levou a Inglaterra às quartas em duas Copas."
+   ]
+  ],
+  "Germany": [
+   [
+    "Joachim Löw",
+    "c",
+    "2006 a 2010",
+    "Vice da Eurocopa de 2008. Foi auxiliar de Klinsmann."
+   ],
+   [
+    "Jürgen Klinsmann",
+    "a",
+    "2004 a 2006",
+    "Terceiro lugar na Copa de 2006, em casa."
+   ],
+   [
+    "Rudi Völler",
+    "a",
+    "2000 a 2004",
+    "Vice do mundo em 2002."
+   ]
+  ],
+  "France": [
+   [
+    "Raymond Domenech",
+    "c",
+    "2004 a 2010",
+    "Vice do mundo em 2006."
+   ],
+   [
+    "Laurent Blanc",
+    "c",
+    "2010",
+    "Zagueiro campeão do mundo em 1998. Campeão francês com o Bordeaux."
+   ],
+   [
+    "Jacques Santini",
+    "a",
+    "2002 a 2004",
+    "Campeão francês com o Lyon em 2002."
    ]
   ]
  },
@@ -1795,13 +3587,133 @@
     "Claudio Borghi",
     "c",
     "2011 a 2012",
-    null
+    "Tetracampeão chileno com o Colo-Colo e campeão argentino com o Argentinos Juniors."
    ],
    [
     "Jorge Sampaoli",
     "c",
     "2012 a 2014",
     "Argentino, campeão da Sul-Americana com a Universidad de Chile."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Sergio Batista",
+    "c",
+    "2010 a 2011",
+    "Ouro olímpico em 2008 e campeão do mundo como jogador."
+   ],
+   [
+    "Alejandro Sabella",
+    "c",
+    "2011 a 2014",
+    "Campeão da Libertadores com o Estudiantes em 2009."
+   ],
+   [
+    "Diego Maradona",
+    "a",
+    "2008 a 2010",
+    "Dispensa apresentação."
+   ]
+  ],
+  "Mexico": [
+   [
+    "José Manuel de la Torre",
+    "c",
+    "2011 a 2013",
+    "Campeão da Copa Ouro de 2011. Campeão com o Guadalajara e o Toluca."
+   ],
+   [
+    "Víctor Manuel Vucetich",
+    "c",
+    "2013",
+    "Tricampeão da Concacaf com o Monterrey. O Rei Midas."
+   ],
+   [
+    "Miguel Herrera",
+    "c",
+    "2013 a 2014",
+    "Piojo. Campeão com o América em 2013."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Óscar Tabárez",
+    "c",
+    "1988 a 1990, 2006 a 2014",
+    "O Maestro. Quarto lugar em 2010 e campeão da Copa América de 2011."
+   ],
+   [
+    "Jorge Fossati",
+    "a",
+    "2004 a 2006",
+    "Campeão da Recopa e da Sul-Americana com a LDU em 2009."
+   ],
+   [
+    "Juan Ramón Carrasco",
+    "a",
+    "2003 a 2004",
+    "Só pensa em ataque."
+   ]
+  ],
+  "England": [
+   [
+    "Fabio Capello",
+    "c",
+    "2008 a 2012",
+    "Italiano, campeão na Itália e na Espanha, com quatro gigantes."
+   ],
+   [
+    "Roy Hodgson",
+    "c",
+    "2012 a 2014",
+    "Rodou a Europa. Levou a Suíça à Copa e o Fulham a uma final europeia."
+   ],
+   [
+    "Steve McClaren",
+    "a",
+    "2006 a 2007",
+    "Campeão holandês com o Twente em 2010."
+   ]
+  ],
+  "Germany": [
+   [
+    "Joachim Löw",
+    "c",
+    "2006 a 2014",
+    "Terceiro lugar na Copa de 2010."
+   ],
+   [
+    "Jürgen Klinsmann",
+    "a",
+    "2004 a 2006",
+    "Terceiro lugar na Copa de 2006, em casa."
+   ],
+   [
+    "Rudi Völler",
+    "a",
+    "2000 a 2004",
+    "Vice do mundo em 2002."
+   ]
+  ],
+  "France": [
+   [
+    "Laurent Blanc",
+    "c",
+    "2010 a 2012",
+    "Zagueiro campeão do mundo em 1998. Campeão francês com o Bordeaux."
+   ],
+   [
+    "Didier Deschamps",
+    "c",
+    "2012 a 2014",
+    "Capitão do título mundial de 1998. Campeão francês com o Marseille."
+   ],
+   [
+    "Raymond Domenech",
+    "a",
+    "2004 a 2010",
+    "Vice do mundo em 2006."
    ]
   ]
  },
@@ -1864,6 +3776,146 @@
     "a",
     "1997 a 1999, 2010 a 2012",
     "Campeão belga com o Club Brugge em 1990."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Gerardo Martino",
+    "c",
+    "2014 a 2016",
+    "Vice da Copa América com o Paraguai e com a Argentina."
+   ],
+   [
+    "Edgardo Bauza",
+    "c",
+    "2016 a 2017",
+    "Campeão da Libertadores com a LDU e com o San Lorenzo."
+   ],
+   [
+    "Jorge Sampaoli",
+    "c",
+    "2017 a 2018",
+    "Campeão da Copa América com o Chile em 2015."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Miguel Herrera",
+    "c",
+    "2013 a 2015",
+    "Piojo. Levou o México às oitavas em 2014."
+   ],
+   [
+    "Juan Carlos Osorio",
+    "c",
+    "2015 a 2018",
+    "Colombiano, tricampeão colombiano com o Nacional."
+   ],
+   [
+    "José Manuel de la Torre",
+    "a",
+    "2011 a 2013",
+    "Campeão da Copa Ouro de 2011. Campeão com o Guadalajara e o Toluca."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Óscar Tabárez",
+    "c",
+    "1988 a 1990, 2006 a 2018",
+    "O Maestro. Quarto lugar em 2010 e campeão da Copa América de 2011."
+   ],
+   [
+    "Jorge Fossati",
+    "a",
+    "2004 a 2006",
+    "Campeão da Recopa e da Sul-Americana com a LDU em 2009."
+   ],
+   [
+    "Juan Ramón Carrasco",
+    "a",
+    "2003 a 2004",
+    "Só pensa em ataque."
+   ]
+  ],
+  "England": [
+   [
+    "Roy Hodgson",
+    "c",
+    "2012 a 2016",
+    "Rodou a Europa. Levou a Suíça à Copa e o Fulham a uma final europeia."
+   ],
+   [
+    "Sam Allardyce",
+    "c",
+    "2016",
+    "Big Sam. Transformou o Bolton em time de Copa da UEFA."
+   ],
+   [
+    "Gareth Southgate",
+    "c",
+    "2016 a 2018",
+    "Zagueiro da seleção nos anos 90 e técnico da sub-21."
+   ]
+  ],
+  "Germany": [
+   [
+    "Joachim Löw",
+    "c",
+    "2006 a 2018",
+    "Campeão do mundo em 2014, com os 7 a 1 no caminho."
+   ],
+   [
+    "Jürgen Klinsmann",
+    "a",
+    "2004 a 2006",
+    "Terceiro lugar na Copa de 2006, em casa."
+   ],
+   [
+    "Rudi Völler",
+    "a",
+    "2000 a 2004",
+    "Vice do mundo em 2002."
+   ]
+  ],
+  "France": [
+   [
+    "Didier Deschamps",
+    "c",
+    "2012 a 2018",
+    "Capitão de 1998 e vice da Eurocopa de 2016."
+   ],
+   [
+    "Laurent Blanc",
+    "a",
+    "2010 a 2012",
+    "Tricampeão francês com o Paris Saint-Germain."
+   ],
+   [
+    "Raymond Domenech",
+    "a",
+    "2004 a 2010",
+    "Vice do mundo em 2006."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Erik Hamrén",
+    "c",
+    "2009 a 2016",
+    "Campeão dinamarquês com o Aalborg e norueguês com o Rosenborg."
+   ],
+   [
+    "Janne Andersson",
+    "c",
+    "2016 a 2018",
+    "Campeão sueco com o Norrköping em 2015."
+   ],
+   [
+    "Lars Lagerbäck",
+    "a",
+    "2000 a 2009",
+    "Passou pelo Grupo da Morte em 2002."
    ]
   ]
  },
@@ -1947,6 +3999,126 @@
     "1997 a 1999, 2010 a 2012",
     "Campeão belga com o Club Brugge em 1990."
    ]
+  ],
+  "Argentina": [
+   [
+    "Lionel Scaloni",
+    "c",
+    "2018 a 2022",
+    "Campeão da Copa América de 2021, no Maracanã."
+   ],
+   [
+    "Jorge Sampaoli",
+    "a",
+    "2017 a 2018",
+    "Campeão da Copa América com o Chile em 2015."
+   ],
+   [
+    "Edgardo Bauza",
+    "a",
+    "2016 a 2017",
+    "Campeão da Libertadores com a LDU e com o San Lorenzo."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Gerardo Martino",
+    "c",
+    "2019 a 2022",
+    "Vice da Copa América com o Paraguai e com a Argentina."
+   ],
+   [
+    "Juan Carlos Osorio",
+    "a",
+    "2015 a 2018",
+    "Colombiano, tricampeão colombiano com o Nacional."
+   ],
+   [
+    "Miguel Herrera",
+    "a",
+    "2013 a 2015",
+    "Piojo. Levou o México às oitavas em 2014."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Óscar Tabárez",
+    "c",
+    "1988 a 1990, 2006 a 2021",
+    "O Maestro. Quarto lugar em 2010 e campeão da Copa América de 2011."
+   ],
+   [
+    "Diego Alonso",
+    "c",
+    "2021 a 2022",
+    "Campeão da Concacaf com o Pachuca e com o Monterrey."
+   ],
+   [
+    "Diego Aguirre",
+    "m",
+    "",
+    "Vice da Libertadores com o Peñarol em 2011."
+   ]
+  ],
+  "England": [
+   [
+    "Gareth Southgate",
+    "c",
+    "2016 a 2022",
+    "Semifinalista da Copa de 2018 e vice da Eurocopa de 2020."
+   ],
+   [
+    "Roy Hodgson",
+    "a",
+    "2012 a 2016",
+    "Rodou a Europa. Levou a Suíça à Copa e o Fulham a uma final europeia."
+   ],
+   [
+    "Sam Allardyce",
+    "a",
+    "2016",
+    "Big Sam. Transformou o Bolton em time de Copa da UEFA."
+   ]
+  ],
+  "Germany": [
+   [
+    "Joachim Löw",
+    "c",
+    "2006 a 2021",
+    "Campeão do mundo em 2014, com os 7 a 1 no caminho."
+   ],
+   [
+    "Hansi Flick",
+    "c",
+    "2021 a 2022",
+    "Ganhou tudo com o Bayern em 2020."
+   ],
+   [
+    "Jürgen Klopp",
+    "m",
+    "",
+    "Campeão da Champions e inglês com o Liverpool."
+   ]
+  ],
+  "France": [
+   [
+    "Didier Deschamps",
+    "c",
+    "2012 a 2022",
+    "Campeão do mundo como capitão e como técnico."
+   ],
+   [
+    "Laurent Blanc",
+    "a",
+    "2010 a 2012",
+    "Tricampeão francês com o Paris Saint-Germain."
+   ],
+   [
+    "Raymond Domenech",
+    "a",
+    "2004 a 2010",
+    "Vice do mundo em 2006."
+   ]
   ]
  },
  "2026": {
@@ -2028,6 +4200,146 @@
     "a",
     "2016 a 2022",
     "Terceiro lugar na Copa de 2018, a melhor da história da Bélgica."
+   ]
+  ],
+  "Argentina": [
+   [
+    "Lionel Scaloni",
+    "c",
+    "2018 a 2026",
+    "Campeão do mundo em 2022 e bicampeão da Copa América."
+   ],
+   [
+    "Jorge Sampaoli",
+    "a",
+    "2017 a 2018",
+    "Campeão da Copa América com o Chile em 2015."
+   ],
+   [
+    "Edgardo Bauza",
+    "a",
+    "2016 a 2017",
+    "Campeão da Libertadores com a LDU e com o San Lorenzo."
+   ]
+  ],
+  "Mexico": [
+   [
+    "Javier Aguirre",
+    "c",
+    "2001 a 2002, 2009 a 2010, 2024 a 2026",
+    "Vai e volta: já levou o México a duas Copas. Ganhou a Copa Ouro de 2025."
+   ],
+   [
+    "Diego Cocca",
+    "c",
+    "2023",
+    "Argentino, bicampeão com o Atlas, que não ganhava desde 1951."
+   ],
+   [
+    "Jaime Lozano",
+    "c",
+    "2023 a 2024",
+    "Bronze olímpico em Tóquio e campeão da Copa Ouro de 2023."
+   ]
+  ],
+  "Uruguay": [
+   [
+    "Marcelo Bielsa",
+    "c",
+    "2023 a 2026",
+    "Levou o Chile às oitavas da Copa de 2010, atacando sempre."
+   ],
+   [
+    "Diego Alonso",
+    "a",
+    "2021 a 2022",
+    "Campeão da Concacaf com o Pachuca e com o Monterrey."
+   ],
+   [
+    "Óscar Tabárez",
+    "a",
+    "1988 a 1990, 2006 a 2021",
+    "O Maestro. Quarto lugar em 2010 e campeão da Copa América de 2011."
+   ]
+  ],
+  "England": [
+   [
+    "Gareth Southgate",
+    "c",
+    "2016 a 2024",
+    "Vice em duas Eurocopas seguidas."
+   ],
+   [
+    "Thomas Tuchel",
+    "c",
+    "2025 a 2026",
+    "Alemão, campeão da Champions com o Chelsea em 2021."
+   ],
+   [
+    "Roy Hodgson",
+    "a",
+    "2012 a 2016",
+    "Rodou a Europa. Levou a Suíça à Copa e o Fulham a uma final europeia."
+   ]
+  ],
+  "Germany": [
+   [
+    "Hansi Flick",
+    "c",
+    "2021 a 2023",
+    "Campeão espanhol com o Barcelona. Ganhou tudo com o Bayern em 2020."
+   ],
+   [
+    "Julian Nagelsmann",
+    "c",
+    "2023 a 2026",
+    "Campeão alemão com o Bayern em 2022."
+   ],
+   [
+    "Joachim Löw",
+    "a",
+    "2006 a 2021",
+    "Campeão do mundo em 2014, com os 7 a 1 no caminho."
+   ]
+  ],
+  "France": [
+   [
+    "Didier Deschamps",
+    "c",
+    "2012 a 2026",
+    "Campeão do mundo como capitão e como técnico."
+   ],
+   [
+    "Laurent Blanc",
+    "a",
+    "2010 a 2012",
+    "Tricampeão francês com o Paris Saint-Germain."
+   ],
+   [
+    "Zinedine Zidane",
+    "m",
+    "",
+    "Tricampeão da Champions com o Real Madrid."
+   ]
+  ],
+  "Sweden": [
+   [
+    "Janne Andersson",
+    "c",
+    "2016 a 2023",
+    "Levou a Suécia às quartas da Copa de 2018."
+   ],
+   [
+    "Jon Dahl Tomasson",
+    "c",
+    "2024 a 2025",
+    "Dinamarquês, bicampeão sueco com o Malmö."
+   ],
+   [
+    "Graham Potter",
+    "c",
+    "2025 a 2026",
+    "Inglês. Levou o Östersund da quarta divisão à Liga Europa."
    ]
   ]
  }

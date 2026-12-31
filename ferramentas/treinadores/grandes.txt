@@ -1,0 +1,59 @@
+Germany|1934|Hans Schmidt|Bumbes. Campeão alemão com o Fürth e com o Schalke.
+Germany|1938|Hans Schmidt|Bumbes. Montou o Schalke que manda na Alemanha.
+West Germany|1954|Richard Schneider|Campeão alemão com o Kaiserslautern em 1951 e 1953.
+West Germany|1954|Helmut Kronsbein|Acaba de ser campeão alemão com o Hannover, contra todas as apostas.
+West Germany|1958|Helmut Schneider|Bicampeão alemão com o Borussia Dortmund em 1956 e 1957.
+West Germany|1958|Edi Frühwirth|Austríaco, campeão alemão com o Schalke em 1958.
+West Germany|1962|Zlatko Čajkovski|Iugoslavo, campeão alemão com o Colônia em 1962.
+West Germany|1962|Herbert Widmayer|Campeão alemão com o Nuremberg em 1961.
+West Germany|1966|Max Merkel|Austríaco linha-dura, campeão alemão com o Munique 1860.
+West Germany|1974|Udo Lattek|Tricampeão alemão e campeão da Europa com o Bayern.
+West Germany|1974|Hennes Weisweiler|Bicampeão alemão com o Borussia Mönchengladbach.
+West Germany|1978|Hennes Weisweiler|Campeão alemão e da copa com o Colônia em 1978.
+West Germany|1978|Udo Lattek|Campeão com o Bayern e com o Borussia Mönchengladbach.
+West Germany|1982|Udo Lattek|Campeão da Recopa com o Barcelona em 1982.
+West Germany|1986|Udo Lattek|Bicampeão alemão com o Bayern em 1985 e 1986.
+West Germany|1990|Jupp Heynckes|Bicampeão alemão com o Bayern em 1989 e 1990.
+Germany|1994|Otto Rehhagel|Campeão alemão duas vezes e da Recopa com o Werder Bremen.
+Germany|1998|Ottmar Hitzfeld|Campeão da Europa com o Borussia Dortmund em 1997.
+Germany|1998|Otto Rehhagel|Campeão alemão com o Kaiserslautern, que acabava de subir da segunda divisão.
+Germany|2002|Ottmar Hitzfeld|Campeão da Europa com o Dortmund e com o Bayern.
+Germany|2006|Ottmar Hitzfeld|Campeão da Europa com o Dortmund e com o Bayern.
+Germany|2010|Felix Magath|Campeão alemão com o Bayern e com o Wolfsburg.
+Germany|2014|Jupp Heynckes|Ganhou tudo com o Bayern em 2013.
+Germany|2014|Jürgen Klopp|Bicampeão alemão com o Borussia Dortmund.
+Germany|2018|Jürgen Klopp|Bicampeão alemão com o Dortmund e finalista da Champions com o Liverpool.
+Germany|2018|Jupp Heynckes|Ganhou tudo com o Bayern em 2013.
+Germany|2022|Jürgen Klopp|Campeão da Champions e inglês com o Liverpool.
+Germany|2026|Jürgen Klopp|Campeão da Champions e inglês com o Liverpool.
+England|1950|Tom Whittaker|Campeão inglês com o Arsenal em 1948 e da Copa da Inglaterra em 1950.
+England|1950|Bob Jackson|Bicampeão inglês com o Portsmouth em 1949 e 1950.
+England|1954|Stan Cullis|Campeão inglês com o Wolverhampton em 1954.
+England|1954|Arthur Rowe|Campeão inglês com o Tottenham do toca e passa em 1951.
+England|1958|Stan Cullis|Campeão inglês com o Wolverhampton em 1954 e 1958.
+England|1958|Ted Drake|Campeão inglês com o Chelsea em 1955.
+England|1962|Alf Ramsey|Campeão inglês com o pequeno Ipswich em 1962.
+England|1962|Bill Nicholson|Campeonato e copa no mesmo ano com o Tottenham, em 1961.
+England|1966|Bill Nicholson|Campeonato e copa com o Tottenham em 1961, e a Recopa em 1963.
+England|1982|Brian Clough|Bicampeão da Europa com o Nottingham Forest.
+England|1986|Brian Clough|Bicampeão da Europa com o Nottingham Forest.
+England|1990|Brian Clough|Bicampeão da Europa com o Nottingham Forest.
+France|2014|Arsène Wenger|Campeão inglês invicto com o Arsenal em 2004.
+France|2018|Zinedine Zidane|Tricampeão da Champions com o Real Madrid.
+France|2022|Zinedine Zidane|Tricampeão da Champions com o Real Madrid.
+France|2026|Zinedine Zidane|Tricampeão da Champions com o Real Madrid.
+Argentina|1986|Juan Carlos Lorenzo|Bicampeão da Libertadores e do mundo com o Boca.
+Argentina|1982|Juan Carlos Lorenzo|Bicampeão da Libertadores com o Boca.
+Argentina|2026|Marcelo Gallardo|Bicampeão da Libertadores com o River.
+Argentina|2026|Diego Simeone|Bicampeão espanhol com o Atlético de Madrid.
+Uruguay|1986|Hugo Bagnulo|Campeão da Libertadores e do mundo com o Peñarol em 1982.
+Uruguay|2022|Diego Aguirre|Vice da Libertadores com o Peñarol em 2011.
+Netherlands|1934|Jack Reynolds|Inglês que transformou o Ajax no melhor time da Holanda.
+Netherlands|1934|Jimmy Hogan|O professor inglês que ajudou a criar o Wunderteam da Áustria.
+Netherlands|1938|Jack Reynolds|Inglês que transformou o Ajax no melhor time da Holanda.
+Netherlands|1938|Jimmy Hogan|Inglês. Levou a Áustria à final olímpica de 1936.
+Belgium|1986|Tomislav Ivić|Croata, campeão belga com o Anderlecht.
+Italy|1954|Alfredo Foni|Campeão do mundo como jogador em 1938. Bicampeão italiano com a Inter.
+Italy|1986|Giovanni Trapattoni|Seis títulos italianos e uma Copa dos Campeões com a Juventus.
+Italy|1990|Arrigo Sacchi|Bicampeão da Europa com o Milan.
+Hungary|1954|Márton Bukovi|Campeão húngaro com o MTK. Inventou o centroavante recuado.

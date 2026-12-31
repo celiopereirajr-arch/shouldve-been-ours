@@ -92,7 +92,7 @@ Pedro Escartín|1950|Foi árbitro internacional e escreve sobre futebol.
 José Villalonga|1964|Campeão da Europa com o Real Madrid e com a Espanha.
 Domènec Balmanya|1966|Campeão espanhol com o Atlético de Madrid em 1966.
 Ladislao Kubala|1961|Ídolo do Barcelona. Jogou por três seleções.
-José Santamaría|1960|Zagueiro do Real Madrid pentacampeão da Europa.
+José Santamaría|1960|Zagueiro do Real Madrid multicampeão da Europa.
 Miguel Muñoz|1974|Nove vezes campeão espanhol e duas da Europa com o Real Madrid.
 Miguel Muñoz|1984|Vice da Eurocopa de 1984. Nove vezes campeão espanhol com o Real Madrid.
 Luis Suárez|1986|Bola de Ouro em 1960 e campeão europeu sub-21 como técnico em 1986.
@@ -186,11 +186,213 @@ Alfréd Schaffer|1925|O Rei do Futebol. Goleador que rodou a Europa inteira.
 Gusztáv Sebes|1953|Ouro olímpico em 1952 e autor dos 6 a 3 na Inglaterra em Wembley.
 Gusztáv Sebes|1954|Vice do mundo em 1954, com o time que ficou quatro anos sem perder.
 Márton Bukovi|1953|Campeão húngaro com o MTK. Inventou o centroavante recuado.
-Lajos Baróti|1955|Campeão húngaro com o Vasas.
 Lajos Baróti|1964|Terceiro lugar na Eurocopa de 1964.
 Lajos Baróti|1966|Levou a Hungria às quartas em 1962 e em 1966.
-Rudolf Illovszky|1966|Quatro vezes campeão húngaro com o Vasas.
 Károly Lakat|1968|Ouro olímpico em 1964 e em 1968.
 Kálmán Mészöly|1966|O Bisão Loiro, zagueiro das Copas de 1962 e 1966.
 György Mezey|1985|Classificou a Hungria com sobra e ganhou do Brasil por 3 a 0.
 Vicente Feola|1949|Bicampeão paulista com o São Paulo em 1948 e 1949.
+Fernando Riera|1957|Primeiro chileno a jogar na Europa. Voltou do Belenenses para comandar a seleção.
+Lajos Baróti|1957|Campeão húngaro com o Vasas em 1957.
+Rudolf Illovszky|1965|Três vezes campeão húngaro com o Vasas.
+Claudio Borghi|2010|Tetracampeão chileno com o Colo-Colo e campeão argentino com o Argentinos Juniors.
+Pedro Morales|1979|Campeão chileno com o Huachipato, o Everton e o Colo-Colo.
+Caupolicán Peña|1978|Campeão chileno com o Palestino, que ficou 44 jogos sem perder.
+Enzo Bearzot|1975|Foi auxiliar de Valcareggi na Copa de 1974 e dirigiu a sub-23.
+Ferenc Kovács|1960|Bronze olímpico em 1960 como jogador.
+Tibor Gallowich|1947|Descobridor de talentos: foi ele quem lançou Puskás na seleção.
+José Lago Millán|1928|Prata olímpica com a Argentina em 1928.
+Francisco Olazar|1929|Campeão da Copa América de 1929.
+Juan José Tramutola|1929|Tem 27 anos. Nunca houve técnico tão novo numa Copa.
+Felipe Pascucci|1933|Italiano que trabalhou no River Plate.
+Guillermo Stábile|1957|Seis vezes campeão da Copa América. Artilheiro da Copa de 1930.
+Victorio Spinetto|1959|Campeão da Copa América de 1959. Símbolo do Vélez.
+José Manuel Moreno|1947|El Charro, craque da Máquina do River.
+Juan Carlos Lorenzo|1965|El Toto. Já dirigiu a seleção na Copa de 1962.
+José María Minella|1964|Ganhou a Copa das Nações de 1964 em cima do Brasil. Multicampeão pelo River.
+Osvaldo Zubeldía|1965|Estudioso, treina jogada de bola parada como ninguém.
+Juan José Pizzuti|1967|Campeão da Libertadores e do mundo com o Racing em 1967.
+Omar Sívori|1961|Bola de Ouro em 1961. Classificou a Argentina para a Copa.
+Vladislao Cap|1962|Jogou a Copa de 1962 pela Argentina.
+César Luis Menotti|1973|Campeão argentino com o Huracán de 1973, que jogava por música.
+César Luis Menotti|1978|Campeão do mundo em 1978.
+Carlos Bilardo|1982|Médico. Campeão argentino com o Estudiantes em 1982.
+Carlos Bilardo|1986|Campeão do mundo em 1986, com Maradona.
+Carlos Bilardo|1990|Campeão do mundo em 1986 e vice em 1990.
+Alfio Basile|1988|Campeão da Supercopa com o Racing em 1988.
+Alfio Basile|1993|Bicampeão da Copa América, em 1991 e 1993.
+Alfio Basile|2006|Bicampeão da Copa América e dono de cinco títulos com o Boca.
+Daniel Passarella|1993|Capitão do título mundial de 1978. Três vezes campeão com o River.
+Daniel Passarella|1978|Capitão do título mundial de 1978.
+Marcelo Bielsa|1998|Campeão argentino com o Newell's e com o Vélez.
+José Pekerman|2001|Tricampeão mundial sub-20.
+Diego Maradona|1986|Dispensa apresentação.
+Sergio Batista|2008|Ouro olímpico em 2008 e campeão do mundo como jogador.
+Alejandro Sabella|2009|Campeão da Libertadores com o Estudiantes em 2009.
+Gerardo Martino|2010|Levou o Paraguai às quartas da Copa de 2010.
+Gerardo Martino|2015|Vice da Copa América com o Paraguai e com a Argentina.
+Edgardo Bauza|2014|Campeão da Libertadores com a LDU e com o San Lorenzo.
+Jorge Sampaoli|2015|Campeão da Copa América com o Chile em 2015.
+Lionel Scaloni|2021|Campeão da Copa América de 2021, no Maracanã.
+Lionel Scaloni|2024|Campeão do mundo em 2022 e bicampeão da Copa América.
+Rafael Garza Gutiérrez|1938|Récord. Fundador e zagueiro do América.
+Antonio López Herranz|1952|Espanhol, campeão mexicano com o León.
+Antonio López Herranz|1956|Espanhol, tricampeão mexicano com o León.
+Horacio Casarín|1948|O maior ídolo do futebol mexicano nos anos 40.
+Ignacio Trelles|1957|Campeão mexicano com o Marte e com o Zacatepec.
+Ignacio Trelles|1962|Em 1962 conseguiu a primeira vitória do México em Copas.
+Ignacio Trelles|1974|Dono do maior número de títulos mexicanos, com quatro clubes.
+Raúl Cárdenas|1974|Levou o México às quartas em 1970. Tricampeão com o Cruz Azul.
+Javier de la Torre|1970|Pentacampeão com o Guadalajara, o Campeonísimo.
+José Antonio Roca|1976|Campeão mexicano com o América em 1976.
+Bora Milutinović|1981|Iugoslavo, campeão mexicano com o Pumas.
+Bora Milutinović|1994|Levou três seleções diferentes às oitavas em três Copas seguidas.
+Mario Velarde|1977|Ídolo do Pumas.
+Manuel Lapuente|1990|Bicampeão mexicano com o Puebla.
+Manuel Lapuente|1999|Campeão da Copa das Confederações de 1999, contra o Brasil.
+Miguel Mejía Barón|1991|Dentista. Campeão mexicano com o Pumas em 1991.
+Miguel Mejía Barón|1993|Dentista. Vice da Copa América de 1993, na estreia do México.
+Enrique Meza|2000|Três vezes campeão mexicano com o Toluca.
+Javier Aguirre|2001|Vice da Copa América de 2001. Campeão com o Pachuca.
+Javier Aguirre|2009|Levou o Osasuna à Champions e o México à Copa de 2002.
+Javier Aguirre|2025|Vai e volta: já levou o México a duas Copas. Ganhou a Copa Ouro de 2025.
+Ricardo La Volpe|1992|Argentino, campeão mexicano com o Atlante.
+Ricardo La Volpe|2005|Argentino. Ganhou do Brasil na Copa das Confederações de 2005.
+Hugo Sánchez|2004|Bicampeão com o Pumas. O maior jogador mexicano da história.
+Sven-Göran Eriksson|2000|Sueco, campeão italiano com a Lazio.
+Sven-Göran Eriksson|2006|Sueco. Levou a Inglaterra às quartas em duas Copas.
+José Manuel de la Torre|2011|Campeão da Copa Ouro de 2011. Campeão com o Guadalajara e o Toluca.
+Víctor Manuel Vucetich|2013|Tricampeão da Concacaf com o Monterrey. O Rei Midas.
+Miguel Herrera|2013|Piojo. Campeão com o América em 2013.
+Miguel Herrera|2014|Piojo. Levou o México às oitavas em 2014.
+Juan Carlos Osorio|2015|Colombiano, tricampeão colombiano com o Nacional.
+Diego Cocca|2022|Argentino, bicampeão com o Atlas, que não ganhava desde 1951.
+Jaime Lozano|2023|Bronze olímpico em Tóquio e campeão da Copa Ouro de 2023.
+Alberto Suppici|1929|Uruguaio de Colônia, ex-jogador do Nacional.
+Alberto Suppici|1930|Campeão do mundo em 1930, com 31 anos.
+Pedro Cea|1942|Campeão do mundo em 1930. Ganhou a Copa América de 1942 como técnico.
+José Nasazzi|1930|El Mariscal. Capitão do título mundial de 1930.
+Juan López|1950|Campeão do mundo em 1950, no Maracanã.
+Juan López|1949|Aprendeu com Suppici, de quem foi ajudante.
+Juan Carlos Corazzo|1959|Campeão da Copa América de 1959.
+Hugo Bagnulo|1956|Campeão da Copa América de 1956.
+Hugo Bagnulo|1973|Campeão da Copa América de 1956. Classificou o Uruguai para 1974.
+Enrique Fernández|1950|Campeão espanhol com o Barcelona e com o Real Madrid.
+Rafael Milans|1965|Classificou o Uruguai para a Copa de 1966.
+Ondino Viera|1957|Tricampeão uruguaio com o Nacional. Fez história no Vasco.
+Juan Hohberg|1970|Quarto lugar na Copa de 1970.
+Roque Máspoli|1981|Goleiro de 1950. Campeão do Mundialito e do mundo com o Peñarol.
+Omar Borrás|1983|Campeão da Copa América de 1983.
+Roberto Fleitas|1988|Campeão da Copa América de 1987 e da Libertadores com o Nacional.
+Óscar Tabárez|1987|O Maestro. Campeão da Libertadores com o Peñarol em 1987.
+Óscar Tabárez|2010|O Maestro. Quarto lugar na Copa de 2010.
+Óscar Tabárez|2011|O Maestro. Quarto lugar em 2010 e campeão da Copa América de 2011.
+Luis Cubilla|1990|Bicampeão da Libertadores com o Olimpia.
+Víctor Púa|1997|Vice-campeão mundial sub-20 em 1997.
+Víctor Púa|2002|Levou o Uruguai à Copa de 2002.
+Juan Ramón Carrasco|2003|Só pensa em ataque.
+Walter Winterbottom|1949|Primeiro técnico da seleção. Dá aula para os outros treinadores.
+Walter Winterbottom|1962|Dirigiu a Inglaterra em quatro Copas.
+Alf Ramsey|1962|Campeão inglês com o pequeno Ipswich em 1962.
+Alf Ramsey|1966|Campeão do mundo em 1966.
+Don Revie|1974|Bicampeão inglês com o Leeds.
+Ron Greenwood|1965|Campeão da Recopa com o West Ham de Bobby Moore.
+Bobby Robson|1981|Campeão da Copa da UEFA com o Ipswich em 1981.
+Graham Taylor|1990|Levou o Watford da quarta divisão ao vice inglês.
+Terry Venables|1985|Campeão espanhol com o Barcelona em 1985.
+Terry Venables|1996|Semifinalista da Eurocopa de 1996, em casa.
+Glenn Hoddle|1997|Craque dos anos 80. Classificou a Inglaterra em Roma.
+Kevin Keegan|1996|Duas vezes Bola de Ouro. Fez o Newcastle atacar sem medo.
+Steve McClaren|2004|Campeão da Copa da Liga com o Middlesbrough.
+Steve McClaren|2010|Campeão holandês com o Twente em 2010.
+Fabio Capello|2006|Italiano, campeão na Itália e na Espanha, com quatro gigantes.
+Roy Hodgson|2010|Rodou a Europa. Levou a Suíça à Copa e o Fulham a uma final europeia.
+Sam Allardyce|2010|Big Sam. Transformou o Bolton em time de Copa da UEFA.
+Gareth Southgate|2016|Zagueiro da seleção nos anos 90 e técnico da sub-21.
+Gareth Southgate|2021|Semifinalista da Copa de 2018 e vice da Eurocopa de 2020.
+Gareth Southgate|2024|Vice em duas Eurocopas seguidas.
+Thomas Tuchel|2021|Alemão, campeão da Champions com o Chelsea em 2021.
+Otto Nerz|1933|Primeiro técnico da seleção. Médico e professor.
+Otto Nerz|1934|Terceiro lugar na Copa de 1934.
+Sepp Herberger|1937|Goleou a Dinamarca por 8 a 0 em Breslau, em 1937.
+Sepp Herberger|1954|Campeão do mundo em 1954, no Milagre de Berna.
+Helmut Schön|1965|Atacante bicampeão alemão nos anos 40. Foi auxiliar de Herberger.
+Helmut Schön|1972|Campeão da Europa em 1972. Vice do mundo em 1966.
+Helmut Schön|1974|Campeão do mundo em 1974 e da Europa em 1972.
+Jupp Derwall|1980|Campeão da Europa em 1980.
+Franz Beckenbauer|1974|O Kaiser. Capitão do título mundial de 1974.
+Franz Beckenbauer|1986|O Kaiser. Vice do mundo em 1986.
+Franz Beckenbauer|1990|Campeão do mundo em 1990. Ganhou como jogador e como técnico.
+Berti Vogts|1992|Vice da Eurocopa de 1992. Campeão do mundo como jogador.
+Berti Vogts|1996|Campeão da Europa em 1996.
+Erich Ribbeck|1988|Campeão da Copa da UEFA com o Leverkusen em 1988.
+Rudi Völler|1990|Atacante campeão do mundo em 1990. Ídolo do país inteiro.
+Rudi Völler|2002|Vice do mundo em 2002.
+Jürgen Klinsmann|1996|Campeão do mundo em 1990 e capitão da Eurocopa de 1996.
+Jürgen Klinsmann|2006|Terceiro lugar na Copa de 2006, em casa.
+Joachim Löw|2008|Vice da Eurocopa de 2008. Foi auxiliar de Klinsmann.
+Joachim Löw|2010|Terceiro lugar na Copa de 2010.
+Joachim Löw|2014|Campeão do mundo em 2014, com os 7 a 1 no caminho.
+Hansi Flick|2020|Ganhou tudo com o Bayern em 2020.
+Hansi Flick|2025|Campeão espanhol com o Barcelona. Ganhou tudo com o Bayern em 2020.
+Julian Nagelsmann|2022|Campeão alemão com o Bayern em 2022.
+Sid Kimpton|1933|Inglês, trazido para ensinar o WM aos franceses.
+Gaston Barreau|1937|Escolhe a seleção francesa desde os anos 20. Também é músico.
+Pierre Pibarot|1951|Fez do Nîmes um time que joga bonito.
+Jules Bigot|1954|Campeão francês com o Lille em 1954.
+Albert Batteux|1956|Campeão francês com o Reims e vice da Europa em 1956.
+Albert Batteux|1958|Terceiro lugar na Copa de 1958. Multicampeão com o Reims.
+Henri Guérin|1965|Classificou a França para a Copa de 1966.
+Just Fontaine|1958|Treze gols numa Copa só, em 1958.
+Ștefan Kovács|1973|Romeno, bicampeão da Europa com o Ajax.
+Georges Boulogne|1973|Pai da escola de formação do futebol francês.
+Michel Hidalgo|1977|Finalista da Copa dos Campeões de 1956 pelo Reims.
+Michel Hidalgo|1978|Devolveu a França à Copa depois de 12 anos.
+Michel Hidalgo|1984|Campeão da Europa em 1984.
+Henri Michel|1984|Ouro olímpico em 1984.
+Michel Platini|1985|Três vezes Bola de Ouro. Oito vitórias em oito jogos nas Eliminatórias da Euro.
+Gérard Houllier|1986|Campeão francês com o Paris Saint-Germain em 1986.
+Aimé Jacquet|1987|Três vezes campeão francês com o Bordeaux.
+Aimé Jacquet|1998|Campeão do mundo em 1998.
+Roger Lemerre|2001|Campeão da Europa em 2000 e da Copa das Confederações em 2001.
+Jacques Santini|2002|Campeão francês com o Lyon em 2002.
+Raymond Domenech|2003|Onze anos no comando da sub-21.
+Raymond Domenech|2006|Vice do mundo em 2006.
+Laurent Blanc|2009|Zagueiro campeão do mundo em 1998. Campeão francês com o Bordeaux.
+Laurent Blanc|2016|Tricampeão francês com o Paris Saint-Germain.
+Didier Deschamps|2010|Capitão do título mundial de 1998. Campeão francês com o Marseille.
+Didier Deschamps|2016|Capitão de 1998 e vice da Eurocopa de 2016.
+Didier Deschamps|2018|Campeão do mundo como capitão e como técnico.
+John Pettersson|1924|Bronze olímpico em 1924.
+Carl Linde|1937|Jornalista e pioneiro do futebol sueco.
+József Nagy|1924|Húngaro que ajudou a Suécia no bronze olímpico de 1924.
+George Raynor|1948|Inglês, ouro olímpico em 1948.
+George Raynor|1953|Inglês. Ouro olímpico em 1948 e terceiro na Copa de 1950.
+Rudolf Kock|1948|Comandou a comissão do ouro olímpico de 1948.
+Georg Ericson|1974|Åby. Quinto lugar na Copa de 1974.
+Orvar Bergmark|1969|Lateral vice do mundo em 1958. Levou a Suécia à Copa de 1970.
+Olle Nordin|1989|Marca bem e sofre poucos gols. Tirou a Suécia de 12 anos sem Copa.
+Tommy Svensson|1992|Semifinalista da Eurocopa de 1992, em casa.
+Tommy Svensson|1994|Terceiro lugar na Copa de 1994.
+Tommy Söderberg|2001|Classificou a Suécia para 2002 sem perder.
+Lars Lagerbäck|2001|Divide o banco com Söderberg. Metódico até no treino de lateral.
+Lars Lagerbäck|2002|Passou pelo Grupo da Morte em 2002.
+Erik Hamrén|2009|Campeão dinamarquês com o Aalborg e norueguês com o Rosenborg.
+Janne Andersson|2015|Campeão sueco com o Norrköping em 2015.
+Janne Andersson|2018|Levou a Suécia às quartas da Copa de 2018.
+Jon Dahl Tomasson|2021|Dinamarquês, bicampeão sueco com o Malmö.
+Graham Potter|2017|Inglês. Levou o Östersund da quarta divisão à Liga Europa.
+Armindo Nobs Ferreira|1935|Ganhou 12 dos 13 amistosos que dirigiu pela seleção.
+Carlos Nascimento|1939|Venceu a Argentina por 3 a 2 na Copa Roca de 1939.
+Sylvio Lagreca|1914|Jogador da primeira seleção brasileira, em 1914.
+Juan Luque de Serrallonga|1929|Espanhol, ex-goleiro. Vive no México desde 1928.
+Alfonso Rojo de la Vega|1928|Levou o México aos Jogos Olímpicos de 1928. Também treina basquete.
+Adolfo Frías Beltrán|1923|O primeiro técnico da história da seleção mexicana.
+Árpád Fekete|1962|Húngaro, três vezes campeão mexicano, com o Guadalajara e o Oro.
+Georg Ericson|1966|Åby. Treinou o Norrköping por oito anos.
+Lars Arnesson|1979|Laban. Fez sucesso com o Öster antes de chegar à seleção.
+Jorge Fossati|2009|Campeão da Recopa e da Sul-Americana com a LDU em 2009.
+Diego Alonso|2019|Campeão da Concacaf com o Pachuca e com o Monterrey.
+Fernando Marcos|1959|Ex-jogador, ex-árbitro e jornalista. Venceu a Inglaterra em 1959.
+Rafael Garza Gutiérrez|1933|Récord. Fundador e zagueiro do América.
+Constant Vanden Stock|1970|Presidente do Anderlecht. Montou a base da Bélgica de 1970.
