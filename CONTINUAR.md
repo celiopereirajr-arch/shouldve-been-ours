@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.4** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.5** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -32,7 +32,7 @@ Resumo do que foi decidido até a versão **11.4** (31/12/2026). O jogo está no
 - Jovens têm potencial escondido, e a carreira muda conforme são usados. A força mostra como o jogador era visto na época.
 - Ordem das posições: G LD ZAG LE ALD VOL ALE MD MC ME MO PD PE SA CA.
 - O botão de líbero fica.
-- "Lateral por dentro" (11.4): vale para o lateral escalado no meio e, a partir de 2010, para o **lateral invertido**, que começa na lateral: pé trocado (destro na esquerda, canhoto na direita) com o ponta do mesmo lado de pé natural. O invertido completo rende 20% a mais. Só o ponta de pé natural não dá vantagem nenhuma. Só conta pé conhecido (`invertido`).
+- "Lateral por dentro" (11.5): é só o **lateral invertido**. Lateral de origem escalado na LE ou LD, de pé trocado (destro na esquerda, canhoto na direita), com o ponta do mesmo lado de pé natural. Não pede posição alternativa no meio. Lateral escalado de volante ou meia é meia: não conta. Rende 20% a mais que o normal da época. Só conta pé conhecido (`invertido`).
 
 **Técnicos (Diretor de Seleções)**
 - O técnico escolhido não muda nada em campo: só história, jornal e ranking.
