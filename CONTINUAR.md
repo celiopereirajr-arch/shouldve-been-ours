@@ -58,7 +58,6 @@ Em `ferramentas/treinadores/`:
 
 ## O que falta
 
-- Buscar fonte para os 16 nomes de títulos relidos sem fonte nova (lista na quarta conferência de `conferidos.txt`). Os outros já foram vistos.
 - As 13 línguas de 11.2 foram conferidas por amostra, não por quem fala a língua.
 
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
