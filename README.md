@@ -60,8 +60,8 @@ Ele entra no fim da lista do país, com o `id` logo depois do maior de todos os 
 `node ferramentas/montar.mjs` cria a pasta `publico/`. Só precisa do Node.
 
 Quem mexe em `fonte/index.html` tem que gerar depois `fonte/modelo.html`, a versão para navegadores
-antigos, com `ferramentas/gerar_arquivo.py` e `ferramentas/gerar_modelo.py` (têm caminhos fixos
-do computador onde foram escritos).
+antigos: `ferramentas/preparar.sh` (uma vez) e `ferramentas/montar-tudo.sh`. Os testes estão em
+`ferramentas/testar.sh`. Para continuar o projeto, ver `CONTINUAR.md`.
 
 ## Fontes
 

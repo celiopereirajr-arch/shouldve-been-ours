@@ -1,0 +1,1162 @@
+#menu
+Jazyk
+Všechna mistrovství světa, od 1930 do 2026.
+Tak, jak to mělo být.
+Všechno je uložené. Pokračuješ na stejném místě.
+Pokračovat
+Nová hra
+Načíst hru
+uloženo: {1}
+Smazat uloženou hru
+Jak se hraje
+Mám kód kariéry
+Hledám uložené hry na tvém účtu…
+O hře
+Původní fanouškovská hra bez spojení s FIFA či federacemi.
+Vzhled
+Světlý
+Tmavý
+Verze {1}
+Autor: {n1}
+Odkazy autora
+GitHub – {n1}
+LinkedIn – {n1}
+Zpět
+Obnovit kariéru
+Jméno ředitele
+Reprezentace
+Začít v roce
+Režim
+Normální
+Těžký
+Vidíš sílu každého hráče a můžeš si říct o návrhy.
+Nevidíš sílu nikoho a nejsou žádné návrhy. Počítá se jen to, co víš o fotbale.
+Začít kariéru
+Kód kariéry
+Vlož sem kód
+Otevřít kariéru uloženou v souboru
+{1} (1 šampionát)
+{1} ({2} šampionát)¦{1} ({2} šampionáty)¦{1} ({2} šampionátů)
+Uložená kopie
+Naposledy: {1}
+Pro smazání klepni znovu
+Smazat
+Historie
+Trenér
+1 titul ({n1})
+{1} titul ({n2})¦{1} tituly ({n2})¦{1} titulů ({n2})
+1 odehraný šampionát
+{1} odehraný šampionát¦{1} odehrané šampionáty¦{1} odehraných šampionátů
+První šampionát
+#ajuda
+Vítej, trenére!
+Vyber zemi a veď ji všemi mistrovstvími světa. Jde to takhle:
+Vyber reprezentaci a rok
+Otevři <b>Nová hra</b>, vyber si a klepni na <b>Začít kariéru</b>.
+Nominuj hráče
+Klepni na každé jméno, které chceš vzít. Jestli chceš, <b>Návrh asistenta</b> sestaví seznam za tebe. Nakonec <b>Uzavřít nominaci</b>.
+Připrav tým
+Máš tři týdny na trénink nebo přátelské zápasy. V záložce <b>Tým</b> vybíráš, kdo začne.
+Zahraj si šampionát
+V záložce <b>Zápas</b> klepni na <b>Hrát teď</b>. Kdykoli můžeš hru zastavit a tým upravit.
+Jasně, jdeme hrát
+#config
+Nastavení
+Zpět do hry
+Zvuk
+Zapnutý
+Vypnutý
+Zvuk: zapnutý
+Zvuk: vypnutý
+Těžký režim
+Když ho opustíš, můžeš se vrátit až při další nominaci.
+Pro potvrzení klepni znovu
+Přejít na normální režim
+Dobový obraz
+Jako tehdy: černobíle do roku 1966, barevně od roku 1970.
+Jako tehdy
+Vždy barevně
+Přenést kariéru jinam
+Hra se ukládá sama při každém klepnutí.
+Poslední uložení: {1}.
+zatím žádné
+v tomto zařízení
+na tvém účtu, v {1}
+jen v tomto zařízení (účet neodpověděl)
+Vytvořit a kopírovat
+Načíst kód
+Uložit do souboru
+Otevřít soubor
+Více kariér
+Všechny jsou v hlavní nabídce: klepni na Pokračovat a vrátíš se k některé z nich, bez kódu.
+Můžeš jich mít nejvýš {1}.
+Kopie uchová tento okamžik, aby ses k němu mohl kdykoli vrátit.
+Uložit kopii tohoto okamžiku
+Zpět do hlavní nabídky
+Zpět do nabídky
+#convocacao
+MS {1}
+MS {1}, {2}
+Nominace
+těžký
+Počet týmů: {1}.
+Nominuješ hráčů: {1}, na zápas: {2}.
+Nominuješ hráčů: {1}, střídání nejsou.
+Nominováno {1} z {2}
+brankáři: {1}, obránci: {2}, záložníci: {3}, útočníci: {4}
+Všichni
+Brána
+Obrana
+Záloha
+Útok
+Celá obrana
+Celá záloha
+Celý útok
+Brankáři
+Obránci
+Záložníci
+Útočníci
+Brankář
+Záložník
+Útočník
+Předchozí pozice
+Další pozice
+Přejít na těžký režim
+Těžký režim: bez síly a bez návrhů. Vybírej podle toho, co o nich víš.
+Návrh asistenta
+Vymazat
+věk: {1}
+věk neznámý
+krajní bek
+u tebe: {1}, {2}
+Chybí někdo? Přidej hráče
+Jméno
+Pozice
+Rok narození
+Síla na vrcholu
+Přidat
+Uzavřít nominaci
+Chybí: {1}
+Přebývá: {1}
+Střední obránce
+Střední obránci
+Levý obránce
+Leví obránci
+Pravý obránce
+Praví obránci
+Defenzivní záložník
+Defenzivní záložníci
+Střední záložník
+Střední záložníci
+Ofenzivní záložník
+Ofenzivní záložníci
+Levý záložník
+Leví záložníci
+Pravý záložník
+Praví záložníci
+Levé křídlo
+Levá křídla
+Pravé křídlo
+Pravá křídla
+Podhrotový útočník
+Podhrotoví útočníci
+Spojka
+Spojky
+Střední útočník
+Střední útočníci
+Vyplněné pozice už máš v seznamu obsazené.
+#siglas
+BR
+OB
+ZÁ
+ÚT
+SO
+LO
+PO
+DZ
+SZ
+OZ
+LZ
+PZ
+LK
+PK
+PH
+SP
+SÚ
+LB
+PB
+#contagens
+1 zápas
+{1} zápas¦{1} zápasy¦{1} zápasů
+1 gól
+{1} gól¦{1} góly¦{1} gólů
+1 střídání
+{1} střídání
+povolená střídání: 1
+povolená střídání: {1}
+1 týden
+{1} týden¦{1} týdny¦{1} týdnů
+1 titul
+{1} titul¦{1} tituly¦{1} titulů
+1 výhra
+{1} výhra¦{1} výhry¦{1} výher
+1 remíza
+{1} remíza¦{1} remízy¦{1} remíz
+1 prohra
+{1} prohra¦{1} prohry¦{1} proher
+vstřelené góly: 1
+vstřelené góly: {1}
+#time
+Tým
+Zápas
+Souhrn
+MS
+Kádr
+Sestava
+Rozestavení
+Přístup
+Defenzivní
+Vyvážený
+Ofenzivní
+{1} do čtverce
+{1} do diamantu
+{1} s OZ
+{1} se záložníky
+Postavit nejlepší s ohledem na únavu
+Těžký režim: asistent postaví jen ty, které jsi na každou pozici nominoval jako první. Zbytek je na tobě.
+Klepni na hráče a pak na dalšího, na hřišti nebo na lavičce, a vyměníš je. Rozestavení se přizpůsobí pozici toho, kdo jde do hry.
+vybrán.
+Hraje i jako: {1}.
+{1} a {2}
+Klepni na toho, s kým se vymění.
+Lavička
+je {1}
+síla {1}
+energie {1}%
+V ohrožení: ještě jedna žlutá a nehraje
+Má zákaz
+Zraněný
+chybí v příštím zápase
+chybí, počet zápasů: {1}
+přijde o mistrovství
+Lehké zranění: může hrát se sebezapřením, nebo odpočívat: {1}
+#copa
+Skupiny
+Vyřazovací část
+Střelci
+Na tomto šampionátu zatím nikdo neskóroval.
+Skupina {n1}
+Finálová skupina
+2. fáze, {1}
+Rozhodující zápas
+Rozhodující zápas, {1}
+{1}, opakovaný zápas
+Šestnáctifinále
+Osmifinále
+Čtvrtfinále
+Semifinále
+Zápas o 3. místo
+Finále
+Z
+V
+R
+Góly
+Body
+Rozhodující zápas: {1} {2} – {3} {4}
+Penalty: {1} – {2}
+Los: {1}
+postupuješ ty
+postup: {1}
+Po prodloužení
+Opakovaný zápas po {1} – {2}
+Zápasy
+#historia
+Ředitel reprezentací: {n1}
+Tvoje turnaje se tu objeví, až dokončíš první šampionát.
+Turnaje
+Země
+Na jednom šampionátu
+Nejvíc zápasů
+Vyloučení na tomto mistrovství: {1} v {2} zápasech
+Nejvíc titulů
+Kdo vyhrál nejvíc mistrovství světa
+Zatím bez titulu
+Mistr: {1}.
+{1}V {2}R {3}P, góly {4}:{5}
+Vrátit se do {1}
+Nejvíc zápasů za tvou reprezentaci
+MS: {1}
+Zatím žádné zápasy.
+Zatím nikdo neskóroval.
+Země s nejvíce tituly
+Zatím neskončil žádný šampionát.
+Nejvíc gólů na jednom šampionátu
+Zobrazit další
+Zobrazit další (zbývá {1})
+Střelci všech mistrovství světa
+U odhadovaných šampionátů se z tvých hráčů počítá jen nejlepší střelec každého z nich a ti, které lze odvodit ze součtu.
+Odhad: {1}. Tyto šampionáty se hrály dřív, než tento žebříček vznikl, a proto chybí góly soupeřů proti tobě a góly ze zápasů, které tvůj turnaj změnil.
+Tvoji: {n1}
+Jejich: {n1}
+Zápasy tohoto šampionátu se nezachovaly, protože se hrál dřív, než tento záznam vznikl.
+Nominovaní
+Kdo tam byl
+Rusko a Sovětský svaz
+Česko a Československo
+Srbsko a Jugoslávie
+DR Kongo a Zair
+talent, až {1}
+talent
+Talenty
+{n1} hraje nad očekávání.
+{n1} cítí tíhu mistrovství.
+Kariéry
+Co toto mistrovství změnilo
+{n1} hrál dobře a z mistrovství odchází větší.
+{n1} hrál dobře v týmu, který zaostal.
+{n1} se trápil, ale od týmu se učil.
+{n1} neunesl tlak a odchází v útlumu.
+{n1} sledoval turnaj z lavičky a sbíral zkušenosti.
+{n1} zůstal doma a ztratil tempo.
+{n1} zůstal doma a odpověděl v klubu.
+Kariéry, které jsi změnil: mladí, které jsi vzal, nasadil nebo vynechal.
+Zatím se kvůli tobě žádná kariéra nezměnila.
+#preparacao
+Příprava
+Příprava, {1}
+Do prvního zápasu zbývá 1 týden.
+Do prvního zápasu zbývá: {1}.
+Vyber, jak ho využít.
+Přátelský zápas: {1} {2} – {3} {4}
+Přátelský zápas, soupeř: {1}
+Sehraje tým víc než jakýkoli trénink, ale unaví a někdo se může zranit.
+Týmový trénink
+Zlepšuje souhru
+Kondiční příprava
+Tým se během šampionátu méně unaví
+Trénovat penalty
+Lepší penalty až do konce šampionátu
+Dát volno
+Zvedne morálku a všichni si odpočinou
+Jak na tom tým je
+Souhra
+Morálka
+Energie základní sestavy
+výborná
+dobrá
+průměrná
+nízká
+Unavení:
+Suspendovaní:
+{1} chybí: zraněný od zápasu {2}–{3}.
+{1} chybí: na mistrovství přijel už zraněný.
+{1} chybí: suspendovaný po zápase {2}–{3}.
+{1} chybí: vyřazený z týmu po zápase {2}–{3}.
+{n1}. Hrají hůř a častěji se zraní. Trénuj regeneraci, nebo je šetři.
+Než začneš:
+Ulož si svůj postup.
+Tvoje kariéra je uložená jen v tomto prohlížeči. Vracej se vždy stejnou cestou a kód si ulož do Poznámek nebo do WhatsAppu: s ním obnovíš všechno.
+Kopírovat kód kariéry
+Vyřazen kvůli zranění
+{n1} se na mistrovství nestihne uzdravit. Do prvního zápasu můžeš povolat někoho jiného.
+{n1} může přijít o velkou část mistrovství. Počkej na něj, nebo do prvního zápasu povolej někoho jiného.
+Povolat jiného
+Kdo nahradí hráče {n1}?
+Povolat: {n1}
+{n1} vypadl z nominace. Přichází {n2}.
+Změny kvůli zranění
+{n1}, nahradil ho {n2}
+Nejistý start
+Hrát se zraněním?
+Lehké zranění
+Hraje hůř, rychleji se unaví a zhruba v 1 zápase z 5 se zranění zhorší.
+Ve vzácných případech pro něj mistrovství končí.
+Přesto hrát
+Změnit sestavu
+Tvůj kádr
+Klepni na pozici a uvidíš, koho na ni můžeš povolat.
+Nikdo na své pozici
+Mohou tam hrát i:
+Koho můžeš povolat
+#proximo
+{1}, o dva dny později
+soupeř: {1}
+První zápas skončil {1} – {2}.
+Hrát teď
+Absence
+Trénink před zápasem
+Hotovo: {1}.
+Regenerace
+O 10 % víc energie pro všechny
+Sehrát tým
+Lépe sehraný tým
+Trénovat útok
+Víc nebezpečí v příštím zápase
+Trénovat obranu
+Méně strachu v příštím zápase
+Platí do konce šampionátu
+{1}, defenzivní přístup.
+{1}, vyvážený přístup.
+{1}, ofenzivní přístup.
+Bez střídání: kdo začne, hraje až do konce.
+Soupeř
+Pozor na: {n1}.
+Skaut
+{n1} má na kraji potíže a nechává prostor.
+Krajní obránci jsou jejich slabina.
+Záloha je jejich nejslabší řada.
+Jejich obrana je těžkopádná a pod tlakem chybuje.
+Útočí ve velkém počtu a nechávají za sebou prostor.
+Skoro všechno jde přes hráče {n1}.
+Jejich nebezpečí přichází po křídlech.
+Jejich nebezpečí jde středem, s narážečkami a střelami z dálky.
+Vypadají silnější než my: otevřená hra je riziko.
+Co v zápase rozhodlo
+{n1} nenechal hrát soupeře {n2}.
+{n1} na konci neměl síly.
+{n1} hrál mimo svou pozici.
+#resumo
+Mistr světa
+Vicemistr
+3. místo
+4. místo
+Konec ve 2. fázi
+Konec ve skupině
+Konec: {1}
+{1} vyhrává MS {2}!
+Mistr světa {1}: {2}.
+Bilance: {1}, {2}, {3}; {4}, inkasované: {5}.
+Tvůj nejlepší střelec: {n1}, {2}.
+Nejlepší střelec šampionátu: {n1} ({2}), {3}.
+Ve skutečnosti titul získal tým: {1}.
+Ve skutečnosti {1} prohrává finále a titul získal tým: {2}.
+Ve skutečnosti {1} končí zde: {2}. Titul získal tým: {3}.
+Ve skutečnosti {1} dochází až sem: {2}. Titul získal tým: {3}.
+skupinová fáze
+2. fáze
+Konec kariéry
+Došel jsi od prvního až k poslednímu šampionátu. Tvou cestu najdeš v Historii.
+Zobrazit historii
+{1} – bez účasti: {2}.
+Přejít na MS {1}
+Zobrazit celý šampionát
+#partida
+Filmový týdeník, {1}
+V rozhlase, {1}
+Černobílá televize, {1}
+Barevná televize, {1}
+Přímý přenos, {1}
+Živě, {1}
+Živě v HD, {1}
+Penalty
+Konec
+Poločas
+Zastavit a upravit
+Začít 2. poločas
+Začít prodloužení
+Pokračovat v zápase
+Pomalu
+Rychle
+Chybí v příštím zápase
+Zobrazit průběh a další zápasy
+Průběh
+Další zápasy dne
+{n1} (vl.)
+{n1} (pen.)
+Už nemáš žádná střídání.
+V této době střídání nejsou.
+Můžeš měnit rozestavení, pozice na hřišti i přístup.
+jde ven. Vyber, kdo přijde, nebo klepni na jiného na hřišti a vyměníte si pozice.
+Klepni na toho, kdo jde ven, a pak na toho, kdo přijde.
+Krátký proužek znamená unaveného hráče.
+Ven
+Dovnitř
+klepni na hřiště
+klepni na lavičku
+Potvrdit střídání
+Zrušit
+Vzít zpět: {1}
+výměna pozic
+rozestavení {1}
+{n1} za {n2}
+kdo přijde?
+prázdné
+Rozestavení na hřišti
+Lavička, zbývá: {1}
+přechází na {1}
+mimo svou pozici
+Penalta pro tebe!
+Tvoje penalta
+Kdo kope?
+Střílet
+Penalta: {1}.
+Srovná si míč, ustoupí a rozbíhá se
+Brankář chytá!
+{n1} chytá!
+Kopal {n1}, {2}
+Vedle!
+Gól!
+Rozstřel
+● proměněná, ○ neproměněná
+Panna, nebo orel?
+Stále nerozhodně a penaltový rozstřel ještě neexistuje: rozhodne mince.
+Panna
+Orel
+Losování
+Zvolena panna. Mince je ve vzduchu
+Zvolen orel. Mince je ve vzduchu
+Padla panna!
+Padl orel!
+Vítěz: {1}.
+Pokud to zůstane nerozhodně, rozhodne mince. Penaltový rozstřel ještě neexistuje.
+Pokud to zůstane nerozhodně, zápas se opakuje.
+Rychlost
+#lances
+{1}' Gól, {2}: {n3}
+{1}' Gól z penalty, {2}: {n3}
+{1}' Penalta: {2}!
+{1}' Vyloučen: {n2} ({3})
+{1}' Druhé napomenutí, vyloučen: {n2} ({3})
+{1}' Druhá žlutá, vyloučen: {n2} ({3})
+{1}' Napomenutí: {n2} ({3})
+{1}' Žlutá karta: {n2} ({3})
+{n1} vyloučen
+{1} v oslabení, počet hráčů: {2}. Uprav tým, než budeš pokračovat.
+{1} v oslabení, počet hráčů: {2}. Je čas útočit?
+Komise rozhodne, zda bude hrát příště.
+Chybí v příštím zápase.
+{1}' Zranění: ven {n2}, dovnitř {n3} ({4})
+{1}' Zranění: ven {n2} ({3})
+{1}' Zranění: {n2} jde ven, o hráče méně: {3}
+{n1} zraněn
+Mimo hru: {1}.
+Vyber, kdo ho nahradí.
+Nemáš střídání: zbývá hráčů: {1}.
+{1}' Střídání, {2}: dovnitř {n3}, ven {n4}
+{1}' Střídání: dovnitř {n2}, ven {n3}
+Konec základní hrací doby. Jde se do prodloužení.
+Zlatý gól! Konec.
+Pořád nerozhodně: postupuje {1} díky lepším výsledkům ve skupině.
+Pořád nerozhodně. Za dva dny se hraje znovu.
+Pořád nerozhodně, rozhodne los. Mince ukázala: {1}.
+Rozhodnou penalty
+{1}' {n2} neproměnil penaltu ({3})
+{1} vyhrává na penalty, {2} : {3}
+Gól se kontroluje.
+Rozhodčí čeká na odpověď.
+Gól platí!
+Gól neplatí!
+Ofsajd!
+Ruka v akci.
+Možná penalta: {1}.
+Rozhodčí jde k monitoru.
+Penalta!
+Žádná penalta. Hraje se dál.
+Možná červená karta: {n1}.
+Červená karta!
+Druhá žlutá!
+Zůstává žlutá.
+{1}' Neuznaný gól, {2}: {n3}
+{1}' VAR: bez penalty, {2}
+Gól se nepočítá: {n1}.
+Přijde o mistrovství.
+Po zápase můžeš povolat někoho jiného.
+Když zůstane na hřišti, hraje hůř a může se to zhoršit.
+Když odejde, zůstane vás na hřišti {1}.
+Nechat na hřišti
+Stáhnout
+{1}' Zranění: {n2} ({3})
+{1}' Zranění se zhoršilo: odchází {n2} ({3})
+{1}' Odchází zraněný: {n2} ({3})
+{1}' {n2} hraje dál se zraněním
+Zhoršilo se zranění, hráč: {n1}
+#avisos
+Už máš uložené kariéry: {1}. Smaž jednu, ať je místo.
+Kariéra načtena, vedle ostatních.
+Tomuto prohlížeči došlo místo pro ukládání. Zkopíruj si kód této kariéry.
+Není dost hráčů schopných hrát.
+Vyměnil jsem jen nedostupné. Zbytek zůstal, jak jsi ho nechal.
+Kariéra smazána.
+V tomto prohlížeči není místo na další kariéru.
+Kopie uložena. Je v hlavní nabídce pod Načíst hru.
+Seznam je plný. Nejdřív někoho odeber.
+Seznam asistenta je hotový. Změň, koho chceš.
+Napiš jméno hráče.
+S tímto rokem narození byl na tento šampionát moc mladý.
+{n1} už na seznamu je.
+Vezmi aspoň 2 brankáře.
+Chybí brankář.
+Týden splněn.
+Příprava skončila. Je čas na první zápas.
+Sestava znovu složená z hráčů v nejlepší kondici.
+Tento hráč nemůže hrát.
+Přišel {n1}: tým přechází na {2}.
+{n1} hraje mimo svou pozici: na té jeho nebylo místo.
+Nejdřív vyber hráče na hřišti, který toto místo zaplní.
+Pozice vyměněny, bez použití střídání.
+Teď {1}, bez použití střídání.
+Vráceno zpět: {1}.
+Dovnitř {n1}, ven {n2}.
+Teď {1}.
+Komise trest prominula: {n1} může příště hrát.
+Těžký režim zapnutý. Nominace začíná od nuly.
+Jsi zpět v normálním režimu.
+Kód zkopírován. Vlož ho hned do Poznámek nebo do zprávy sobě.
+Kód zkopírován.
+Zkopíruj text z pole.
+Tento kód nepatří k platné kariéře.
+Kariéra uložena ve stažených souborech.
+Tento soubor nepatří k platné kariéře.
+Tento prohlížeč neukládá sám. Než odejdeš: klepni na ozubené kolo a na Uložit do souboru.
+#paises
+Anglie
+Skotsko
+Wales
+Severní Irsko
+Západní Německo
+Východní Německo
+Sovětský svaz
+Československo
+Jugoslávie
+Srbsko a Černá Hora
+Zair
+Nizozemská východní Indie
+Jižní Korea a Japonsko
+Spojené státy, Mexiko a Kanada
+#anos
+Úplně první. Evropské týmy připluly lodí.
+Karty ještě nejsou. Rozhodčí napomíná slovně, zapíše si jméno do notýsku a v případě potřeby ukáže na odchod.
+Dva obránci, tři záložníci a pět útočníků: pyramidu hraje skoro každý.
+Vyřazovací zápasy od prvního dne. Mistr z roku 1930 raději nepřijel.
+Někdo stahuje dva útočníky, aby pomohli záloze. V Itálii tomu říkají Metodo.
+Evropa je na prahu války. Rakousko už nemá reprezentaci a Švédsko postupuje bez boje.
+Masérem Brazílie je Argentinec Carlos Volante. Později hrál za Flamengo a jeho příjmení se v Brazílii stalo názvem pozice.
+Švýcarsko nechává volného muže za obranou. Je to závora.
+První po válce. Finále není v plánu: o titulu rozhodne čtyřčlenná skupina.
+Ademir hraje výš než ostatní spojky. V Brazílii to dostává jméno: ponta-de-lança.
+V Brazílii jeden záložník couvne a jedna spojka se vysune. Systém WM se zkřiví a říká se mu diagonála.
+První se zápasy v televizi. Ve skupinách znamená remíza prodloužení.
+Každý hráč má teď na zádech pevné číslo, od prvního do posledního zápasu.
+Jeden záložník se stáhl do obrany, která má teď tři hráče. A někteří střední útočníci se stahují a nikdo neví, kdo je má bránit.
+Švédské léto, nekonečné dny a 16 týmů.
+Čtyřčlenná obrana odděluje střední obránce od krajních. Od teď i tvůj seznam.
+Chile hostí šampionát dva roky po velkém zemětřesení.
+Levé křídlo Brazílie se vrací pomáhat do zálohy. Ze 4-2-4 je 4-3-3 bez jediné výměny.
+Pohár byl v březnu ukraden. Našel ho pes jménem Pickles.
+Někdo se začíná vzdávat křídel, aby měl víc lidí v záloze. Rozestavení 4-1-3-2 přibývá na seznam.
+Televize dostává barvu. Premiéru mají karty a střídání.
+Míč má teď černá pole, aby byl dobře vidět na černobílých televizích.
+Záloha se dělí na ty, kdo brání, a ty, kdo tvoří: na seznamu jsou teď defenzivní a ofenzivní záložníci a 4-4-2 získává varianty.
+Nový pohár a druhá fáze se teď hraje ve skupinách.
+V Nizozemsku nikdo nedrží své místo: když krajní obránce vyrazí, jiný ho zajistí. A presink začíná na polovině soupeře.
+Z tribun padají papírky.
+V Brazílii se mluví o overlappingu a o budoucím bodu: krajní obránce obíhá zvenku a míč letí tam, kde za chvíli bude.
+Teď je týmů 24.
+Brazílie hraje bez pravého křídla. Strana zůstává prázdná a objeví se tam, kdo chce.
+Mexiko pořádá znovu, místo Kolumbie. Nadmořská výška a polední slunce.
+Se třemi stopery za zády se z některých obránců stávají krajní bekové: brání a hrají i v záloze, u lajny. 3-5-2 může být s krajními beky nebo se záložníky.
+Berlínská zeď padla teprve před pár měsíci.
+Některé týmy hrají se třemi stopery a liberem: dva brání, jeden zajišťuje.
+Výhra je teď za 3 body. Připrav tým na horko.
+Na zádech dresů se objevují jména a rozhodčí už nenosí jen černou.
+Stejné 4-4-2 dvěma způsoby. V Evropě v řadě; v Brazílii se dvěma defenzivními a dvěma tvořivými záložníky uvnitř.
+Týmů je 32 a prodloužení rozhoduje zlatý gól.
+Dva defenzivní záložníci, tři ofenzivní a jediný útočník: 4-2-3-1 se začíná šířit.
+První v Asii a první se dvěma pořadateli.
+Brazílie přidává třetího stopera, aby uvolnila krajní obránce, ze kterých jsou krajní bekové.
+Zlatý gól skončil: prodloužení se hraje až do konce.
+Mnoho týmů už nechává vpředu jediného útočníka a zaplňuje zálohu.
+První v Africe. Budou tu vuvuzely.
+4-2-3-1 už není novinka, ale módní rozestavení.
+Jestli míč přešel čáru, už potvrzuje technologie.
+Tři stopeři, kteří se zdáli být minulostí, jsou zpátky.
+Premiéru má videorozhodčí. V prodloužení je jedno střídání navíc.
+Rohy a přímé kopy se nacvičují jako signály. Standardka se stala zbraní.
+Šampionát v listopadu, s pěti střídáními na zápas.
+Týmy brání blíž u sebe, s pár metry mezi prvním a posledním mužem.
+Týmů je 48 a země tři. Nové je šestnáctifinále.
+Uprostřed každého poločasu je pauza na pití. Pro trenéry je to další porada.
+#derrotas
+P
+#desfalques
+{1} chybí: Liebrich ho kopl do kotníku v zápase s Německem.
+{1} chybí: zlomil si nohu při srážce s Vavou v zápase s Brazílií.
+{1} chybí: natáhl si stehno v zápase s Československem.
+{1} chybí: 14 stehů na noze po zákroku Bonnela v zápase s Francií.
+{1} chybí: vykloubil si rameno v zápase s Itálií a dohrál s rukou na pásce.
+{1} chybí: neprošel dopingovou kontrolou.
+{1} chybí: zranil si loket v zápase s Francií.
+{1} chybí: srazil ho brankář Schumacher, přišel o tři zuby.
+{1} chybí: zranil si nohu v zápase s Polskem.
+{1} chybí: střevní infekce.
+{1} chybí: vykloubil si rameno v zápase s Marokem.
+{1} chybí: zlomil si nohu v zápase se Sovětským svazem.
+{1} chybí: druhá žlutá karta za hru rukou.
+{1} chybí: operace kolena.
+{1} chybí: úder loktem, schytal to {2}.
+{1} chybí: dostal loktem od Leonarda a má zlomeniny v obličeji.
+{1} chybí: zlomil loktem nos Luisi Enriquemu, rozhodčí to neviděl.
+{1} chybí: ukázal vlastním fanouškům obscénní gesto a poslali ho domů.
+{1} chybí: šlápl na Fuada Amina ze Saúdské Arábie.
+{1} chybí: červená karta za dotyk s Bilićem, který padl a držel se za obličej.
+{1} chybí: zranil si stehno těsně před mistrovstvím.
+{1} chybí: podílel se na obou gólech obratu proti Anglii a pak dostal červenou kartu za zákrok na Dannyho Millse.
+{1} chybí: druhá žlutá karta za faul, který zastavil protiútok Jižní Koreje.
+{1} chybí: zranil si koleno v první minutě zápasu se Švédskem.
+{1} chybí: druhá žlutá karta, když Keita předstíral ránu do obličeje.
+{1} chybí: urazil trenéra a poslali ho domů.
+{1} chybí: v poslední akci zastavil rukou jistý gól Ghany. Ghana penaltu neproměnila a Uruguay postoupila.
+{1} chybí: druhá žlutá karta za bránění výkopu brankáře Ospiny.
+{1} chybí: Zúñiga ho kopl kolenem do zad a zlomil mu obratel.
+{1} chybí: kousl Chielliniho do ramene ve vápně v zápase s Itálií.
+{1} chybí: napadl funkcionáře a poslali ho domů.
+{1} chybí: odmítl nastoupit proti Nigérii a poslali ho domů.
+{1} chybí: zranil si rameno ve finále Ligy mistrů.
+{1} chybí: podvrtl si kotník.
+{1} chybí: pohádal se s trenérem a byl vyřazen z týmu.
+{1} chybí: zlomil si nohu po zákroku Madiba v zápase s Katarem.
+{1} chybí: zlomil si ruku při oslavě výhry nad Mexikem.
+{1} chybí: udeřil Cruze v bitce po zápase s Argentinou a televize všechno natočila.
+{1} chybí: dal hlavičku Müllerovi, který seděl na zemi, a dostal červenou kartu.
+{1} chybí: bez zjevného důvodu udeřil Mandžukiće loktem do zad a dostal červenou kartu.
+{1} chybí: nastoupil proti Německu a o čtyři minuty později dostal červenou kartu.
+{1} chybí: červená karta po 56 sekundách proti Skotsku, nejrychlejší v historii mistrovství.
+{1} chybí: dostal druhou žlutou kartu a rozplakal se na hřišti, protože by už nemohl hrát finále.
+{1} chybí: dostal červenou kartu proti Nigérii v den svých 28. narozenin.
+{1} chybí: druhá žlutá karta proti Bulharsku. Ve stejném roce už kvůli trestu přišel o finále Ligy mistrů.
+{1} chybí: dal tři góly Belgii, ale proti Sovětskému svazu dostal druhou žlutou kartu.
+{1} chybí: druhá žlutá karta při bránění Zica v zápase s Brazílií.
+{1} chybí: srazil Neeskense zezadu a jako první Brazilec dostal červenou kartu na mistrovství.
+{1} chybí: dostal první červenou kartu v historii mistrovství, proti Západnímu Německu.
+{1} chybí: červená karta za tvrdý zákrok na Bresciana v zápase s Austrálií.
+{1} chybí: zranil se proti Česku. Nahradil ho Materazzi a dal gól.
+{1} chybí: dal oba góly Portugalsku a odešel zraněný, podpíral ho Cristiano Ronaldo.
+{1} chybí: zranil se při oslavě gólu proti Anglii.
+{1} chybí: červená karta ve třetí minutě, střelu Japonska zastavil paží.
+{1} chybí: hodil míč směrem k rozhodčímu a dostal červenou kartu proti Maroku.
+{1} chybí: zranil se při rozcvičení, zkusil hrát proti Rusku a vydržel půl hodiny.
+{1} chybí: zlomil si kotník proti Jižní Koreji.
+{1} chybí: Rijkaard na něj plivl a oba dostali červenou kartu.
+{1} chybí: hrál rukou mimo vápno proti Norsku, první vyloučený brankář na mistrovství.
+{1} chybí: červená karta za kopnutí do rozhodčího, i když kopl někdo jiný.
+{1} chybí: dostal červenou kartu proti Argentině. O šest minut později dal jeho bratr vítězný gól.
+{1} chybí: srazil Caniggiu tak tvrdě, že ztratil kopačku, a byl vyloučen.
+{1} chybí: dal gól Mexiku a hned nato dostal červenou kartu.
+{1} chybí: zavinil penaltu, vyrovnal a byl vyloučen, všechno proti Dánsku.
+{1} chybí: nakopl míč do nohou Rivalda, který se chytil za obličej, a byl vyloučen. Rivaldo dostal jen pokutu.
+{1} chybí: dostal červenou kartu proti Řecku a přes tisíc výhrůžek smrtí.
+{1} chybí: zastavil míč paží na brankové čáře proti Ghaně a dostal červenou kartu.
+{1} chybí: hrál rukou proti Nizozemsku, první ze čtyř vyloučených v tom zápase.
+{1} chybí: jeden ze čtyř vyloučených proti Nizozemsku, rekord v zápase mistrovství.
+{1} chybí: nastoupil v závěru proti Portugalsku a během pár minut dostal dvě žluté karty.
+{1} chybí: vyběhl z vápna a srazil Taremiho v zápase s Íránem.
+{1} chybí: jako první na mistrovství dostal červenou kartu za zakrytí úst při hádce se soupeřem.
+{1} chybí: dva zápasy trestu za vysoký skluz na Gallarda v zápase s Mexikem.
+{1} chybí: zablokovala se mu záda proti Srbsku. Lékař podezíral hotelovou matraci.
+{1} chybí: zranil si stehno proti Belgii.
+{1} chybí: Real Madrid ho dopisem požádal, ať kvůli stehnu nehraje finále. Dopis roztrhal.
+{1} chybí: v dubnu si zlomil kost v noze v zápase s Chelsea.
+{1} chybí: dal první gól Spojeným státům a odnesli ho na nosítkách se zraněným stehnem.
+#ideias
+Podle dobové módy
+Stažené spojky
+Volný muž
+Střední útočník, který se stahuje
+Čtyři vzadu
+Křídlo, které se vrací
+Tým bez křídel
+Stín hvězdy
+Šetření opor
+Útočící krajní obránce
+Stoper, který rozehrává
+Všichni si mění místa
+Dobové rozestavení, každý na svém místě a skoro vždy stejná jedenáctka.
+Tři útočníci místo pěti a o dva muže víc v záloze.
+Záložník uprostřed obrany a zavřený tým.
+Záložník na místě středního útočníka.
+Čtyři obránci, dva záložníci a čtyři útočníci.
+Útočník hrající v záloze, se třemi nebo více před sebou.
+Čtyři nebo více v záloze, samí rození záložníci, a žádné křídlo.
+Dobrý strážce v cestě jejich hvězdě.
+Půlka týmu vyměněná ve skupině, s myšlenkou na to, co přijde.
+Obránce hrající v záloze, se zajištěnou obranou za zády.
+Záložník na stoperu, bez zavírání týmu.
+Čtyři muži, kteří během zápasu mění pozici.
+Když o zápase rozhoduje jediný muž, někdo může strávit odpoledne vedle něj.
+Šampionát se vyhrává na konci. Ne každý zápas chce stejnou jedenáctku.
+I obránci mají nohy na to, aby běželi dopředu.
+Co kdyby první přihrávka šla od někoho, kdo umí přihrát?
+Když nikdo nedrží místo, koho budou bránit?
+Jejich slabší strana zůstala nevyužitá.
+V záloze vládli oni.
+Za jejich zády byl prostor a nikdo na něj nezaútočil.
+Jejich obrana měla vždy čas na rozehrávku.
+Nikdo se mu nepostavil do cesty.
+Naše strany zůstaly odkryté.
+U našeho vápna byl vždy někdo z nich volný.
+Nová karta
+Bronz
+Stříbro
+Zlato
+Platina
+V módě
+Co tehdy dělalo rozdíl
+Napřed před svou dobou
+Napřed před svou dobou, a s výsledkem
+Úroveň {1} z 10
+Tým roste s tebou. Každá karta, splněný cíl i titul tě posouvá výš.
+{1} z {2} karet
+Nikdo ti neřekne, jak na to: zkoušej na hřišti, opakuj a sleduj, co se tým učí. Co objevíš, zůstane tady pro další kariéry.
+Zápisník
+Co se tým učí
+umí zpaměti
+už skoro
+začíná chápat
+připadá mu to divné
+Týmu to ještě připadá divné:
+Tým to začíná chápat:
+Už to jde dobře, ale chybí zápas šampionátu bez porážky:
+Útočili jsme tam, kde trpí.
+Zavřeli jsme jim cestu.
+Cíl:
+Vyhrát zápas
+Projít první fází
+Skončit mezi osmi nejlepšími
+Skončit mezi čtyřmi nejlepšími
+Dostat se do finále
+Skončit mezi dvěma nejlepšími
+Podle síly je to tým číslo {1} na tomto šampionátu.
+Cíl překonán!
+Cíl splněn.
+Cíl nesplněn.
+#sugestoes
+Jméno se pošle i na seznam návrhů hry, bez uvedení, kdo ho poslal.
+#moral
+Hrozná
+Špatná
+Otřesená
+Neutrální
+Dobrá
+Výborná
+Dokonalá
+výhra týmu
+výhra nad favoritem
+prohra týmu
+prohra se slabším týmem
+dal gól
+zápasy bez nasazení: {1}
+neproměnil penaltu
+byl vyloučen
+hraje mimo svůj post
+zaskočil za zraněného a vyhrál
+volno v přípravě
+Se svěšenou hlavou:
+#hidratacao
+Přestávka na pití
+{1}' Přestávka na pití
+Soupeř se vrací útočnější.
+Soupeř se vrací zavřenější.
+Soupeř pojetí nezměnil.
+Nejunavenější
+V roce 2026 rozhodčí přeruší každý zápas uprostřed každého poločasu.
+Zastavit zápas
+Hrát dál
+#jovens
+{n1} vybuchl: je na svém maximu.
+{n1} se uvolňuje.
+{n1} ztrácí sebevědomí.
+tak přijel na soustředění
+#treinador70
+Známky
+Známky soupeře
+nejlepší hráč zápasu
+průměr
+skvělý zápas
+slabý zápas
+přináší sebevědomí z titulu
+přijíždí po dobrém šampionátu
+stále nese minulý šampionát
+tým přijíždí silnější
+tým přijíždí slabší
+Nálada v kádru
+Obhájci titulu, z tehdejšího kádru zbývá {1}: přijíždějí sebevědomí.
+Minulý šampionát vyšel a z tehdejšího kádru zbývá {1}.
+Minulý šampionát stále tíží: z tehdejšího kádru zbývá {1}.
+Téměř úplně nový kádr: bez tíhy i bez rozjezdu.
+Podle síly lepší než na minulém šampionátu.
+Podle síly horší než na minulém šampionátu.
+Archiv
+Mladíci
+Reprezentace
+Odehrané šampionáty
+Tituly
+Předchozí kariéry
+neúplná
+Prohlédnout
+Když začneš kariéru znovu, ta skončená tu zůstane celá. Zápisník, karty a úroveň jdou s tebou.
+Začít kariéru znovu
+Zápisník, karty i tvoje úroveň zůstávají s tebou. Tým začíná od nuly a historie mistrovství také.
+Tato kariéra ještě neskončila.
+Půjde do Archivu jako neúplná a už v ní nelze pokračovat.
+Dokončená kariéra jde celá do Archivu.
+Tato kariéra ještě nemá žádný dokončený šampionát.
+Proto se do Archivu neuloží.
+Začít novou kariéru
+Stejný ředitel, jiná reprezentace nebo jiný rok. Současná kariéra jde do Archivu, v Historii.
+Archivovaná kariéra
+Jen k nahlédnutí.
+Zpět do Archivu
+Tuto kariéru se nepodařilo otevřít.
+Nová kariéra, stejný ředitel.
+{1}. kariéra
+#zebras
+remíza s příchutí výhry
+remíza s příchutí prohry
+postoupil navzdory očekávání
+Jejich morálka
+#formacao
+Jejich pravděpodobná sestava:
+Podle novin a těch, kdo je viděli hrát.
+Podle toho, co skaut viděl z tribuny.
+Z filmů a zpráv z posledních zápasů.
+Z videí posledních zápasů.
+Z videa a dat o každém hráči.
+Jistota: {1} %
+Skaut trefil {1} z 11.
+#olheiro2
+Kdo hraje
+Kde hraje
+s liberem
+Z 11 skaut trefil {1} jmen a z nich {2} na správném místě.
+Co o nás vědí
+Nic
+Málo
+Něco
+Hodně
+Nazpaměť
+Už věděli, jak hrajeme.
+Změnili jsme to a oni s tím nepočítali.
+Medaile: {1}
+Uložit do zápisníku
+#lesionados
+Zranění:
+#versao
+Je tu nová verze hry.
+Aktualizovat
+#abas
+1 hráč
+{1} hráč¦{1} hráči¦{1} hráčů
+1 ještě hraje
+{1} ještě hraje¦{1} ještě hrají¦{1} ještě hraje
+všichni ukončili kariéru
+ukončil kariéru
+Ukončil kariéru
+Generace {1}
+Sestava, rozestavení a pojetí hry.
+Příští soupeř, skaut a trénink.
+Bilance tohoto mistrovství.
+Skupiny, zápasy a vyřazovací část tohoto mistrovství.
+Tvůj kádr, jeden po druhém.
+Tvé turnaje, rekordy a zápisník.
+Jak dopadlo každé tvé mistrovství.
+Tituly každé země, i s tvou historií.
+Nejlepší střelci všech mistrovství.
+Hráči s nejvíce tituly.
+Nejvíc gólů na jednom mistrovství.
+Mladíci, které jsi změnil, podle generací.
+Taktické karty, které jsi už objevil.
+Tvé předchozí kariéry.
+Kdo za tebe hrál nejvíc.
+#noticia
+{1}: samí nováčci
+{1}: mistři se vracejí
+{1}: nová krev
+{1}: jádro zůstává
+{1}: mládí a zkušenost
+Mistrovství ještě nikdy nebylo: pro všechny je první.
+Nikdo z tohoto seznamu mistrovství nehrál.
+Tým, který vyhrál poslední mistrovství, jede obhajovat titul.
+Seznam přináší mnoho nových tváří.
+Trenér věří těm, které už zná.
+Trenér spojuje ty, kdo už tam byli, s nováčky.
+z mistrovství {1}
+z mistrovství {1}
+poprvé na mistrovství
+poprvé na mistrovství
+zpět po absenci v roce {1}
+zpět po absenci v roce {1}
+{n1} jede na mistrovství číslo {2}.
+Ranní vydání
+Foto našeho zvláštního zpravodaje
+Zprávy
+právě teď
+Zpráva o nominaci
+#outra
+už na mistrovství za jinou zemi
+už na mistrovství za jinou zemi
+#rever
+Znovu uvidíš zde:
+Co se psalo o každé nominaci.
+Zprávy se tu objeví, až uzavřeš nominaci.
+#mar30
+Brazilské mužstvo vyplouvá do Montevidea
+Naši hráči se naloďují na «Conte Verde». Týmž parníkem už plují Francouzi, Belgičané a Rumuni.
+Patnáct dní po moři do Montevidea
+Výprava pluje přes Atlantik na «Conte Verde» a hráči cvičí na palubě.
+Mužstvo se naloďuje v Marseille
+Pluje parníkem «Florida», daleko od ostatních výprav z Evropy.
+Montevideo čeká na výpravy
+Země slaví sto let ústavy a práce na velkém stadionu neustávají.
+Z New Yorku k Río de la Plata
+Američané a Mexičané podnikají dlouhou plavbu do Montevidea.
+Mužstvo míří do Montevidea
+Třináct zemí bojuje v Uruguayi o mistrovství světa ve fotbale.
+Telegramy
+Itálie, Španělsko, Německo a Anglie mužstva nevysílají.
+FIFA věnuje vítězi pohár.
+Hráči
+Nominovaní
+Trenér vyměnil celou skupinu.
+Tým nebyl na mistrovství od roku {1}.
+#est1
+{1}: první mistrovství
+#vesp
+Uruguay nepřijede
+Odmítl pozvání v odpověď Evropanům, kteří v roce 1930 nejeli do Montevidea. A kdo tentokrát prohraje první zápas, jede domů.
+Trénink na palubě «Conte Biancamano»
+Jedenáct dní po moři do Itálie, s cvičením na palubě. Kdo prohraje první zápas, jede domů.
+Chybí Rakousko a Španělsko
+Rakousko bylo připojeno k Německu a odstoupilo. Španělsko, kde je občanská válka, mužstvo také neposílá.
+Rozhlas bude vysílat zápasy
+Hlasatel Gagliano Netto pluje s výpravou na lodi «Arlanza» a bude mluvit přímo z Francie.
+Největší stadion světa
+Rio spěchá s dokončením Městského stadionu. Lešení ještě stojí.
+Mistrovství přichází do televize
+Poprvé uvidí některé země Evropy zápasy doma, ve chvíli, kdy se hrají.
+Nový dres
+Bílá končí, přichází žlutá: návrh vyhrál soutěž jedněch novin.
+Přijíždějí Sověti
+Sovětský svaz má premiéru. A poprvé budou pohromadě všechna čtyři britská mužstva.
+Chile se nepoddalo
+Dva roky po velkém zemětřesení má země stadiony hotové a čeká na šestnáct mužstev.
+Pohár je nalezen!
+Ukradli ho z výstavy v Londýně a našel ho pes Pickles u živého plotu.
+Živě, přes satelit
+Toto mistrovství přichází do televize, když se hraje. A rozhodčí má v kapse dvě karty: žlutou a červenou.
+Obě německé země v jedné skupině
+Los určil jejich zápas do Hamburku. Hraje se i o nový pohár.
+Dvě nové tváře v Argentině
+Írán a Tunisko budou hrát své první mistrovství. Šestnáct mužstev v pěti městech.
+Teď je jich 24
+Mistrovství ve Španělsku má o osm mužstev víc. Premiéru mají Alžírsko, Kamerun, Honduras, Kuvajt a Nový Zéland.
+Znovu Mexiko
+Kolumbie se pořadatelství vzdala a mistrovství se vrátilo k Mexičanům, osm měsíců po zemětřesení.
+Itálie má uklizeno
+Zápasy hostí dvanáct měst, s novými stadiony v Turíně a Bari. Premiéru mají Kostarika, Irsko a Emiráty.
+Za výhru tři body
+Pravidlo je na mistrovství nové. A dresy mají na zádech jméno hráče.
+Třicet dva mužstev
+Je to zatím největší mistrovství. V prodloužení vyhrává, kdo dá první gól: zlatý gól.
+Mistrovství na druhém konci světa
+Poprvé v Asii a se dvěma pořadateli, Jižní Koreou a Japonskem. V Americe se bude hrát uprostřed noci.
+Oslava na náměstích
+Německá města stavějí velké obrazovky pro ty bez vstupenek. Dvanáct dějišť, finále bude v Berlíně.
+První mistrovství v Africe
+Jihoafrická republika vítá svět za zvuku vuvuzel.
+Elektronické oko na brankové čáře
+Kamery oznámí rozhodčímu, zda míč prošel. A má sprej na vyznačení zdi.
+Přichází VAR
+Poprvé na mistrovství si rozhodčí bude moci pustit situaci na monitoru.
+Mistrovství v listopadu
+Horko v Kataru přesunulo zápasy z poloviny roku. Každý tým bere až 26 hráčů.
+Teď je jich 48
+O pořadatelství se dělí tři země: Spojené státy, Mexiko a Kanada. Bude se hrát 104 zápasů.
+#trad
+Přeložit
+Zobrazit originál
+#recorde
+{n1}: rekord v počtu mistrovství
+{n1} jede na mistrovství číslo {2}. Nikdo jich za zemi nemá tolik.
+#volta50
+Dvanáct let bez mistrovství
+Válka vzala turnaje v letech 1942 a 1946 a celá generace si nezahrála.
+Zpět po {1} letech
+#ideias97
+Libero, který rozehrává
+Volný muž s dobrou technikou a tým, který se nezavírá.
+Někteří se narodili, aby hráli a nikoho nebránili.
+Tým atletů
+Fyzická příprava alespoň ve dvou týdnech před prvním zápasem.
+Kdo běhá ve druhém poločase, začal běhat mnohem dřív.
+Presink na jejich polovině
+Útočné pojetí téměř celý zápas a tým plný sil.
+Nejlepší místo pro zisk míče je blízko jejich branky.
+Křídlo na opačné noze
+Pravák na levém křídle, nebo levák na pravém.
+Z jedné strany se centruje. Z druhé se táhne do středu.
+Stažený tvůrce hry
+Tvořivý záložník hrající jako defenzivní, před obranou.
+První přihrávka rozhoduje, jak útok začne.
+Sevření a rychlí
+Obranné pojetí a někdo široko vpředu, připravený běžet.
+Mít míč neznamená vždy mít zápas.
+Volní krajní běžci
+Tři stopeři vzadu a oba krajní obránci hrají v záloze.
+S jedním navíc vzadu se ti na kraji přestanou bát jít dopředu.
+Jen jeden vpředu
+Pět v záloze a osamělý útočník.
+Gól může dát i ten, kdo přibíhá zezadu.
+Přihrávka a pozice
+Pět nebo víc rodilých záložníků, dobře sehraných, bez zavírání se.
+Dokud je míč náš, oni jen běhají.
+Semknutý blok
+Dvě čtyřčlenné řady, bez libera, s obranou nacvičenou před zápasem.
+Deset mužů se může hýbat jako jeden. Ale to se musí nacvičit.
+Nacvičená hra
+Týmový trénink alespoň ve dvou týdnech a stejné rozestavení celé mistrovství.
+Co kdyby každý trénink už byl kouskem zápasu?
+Ztráta a hned zisk
+Útočné pojetí s mladýma nohama: záloha a útok s průměrem do 26 let.
+První vteřiny bez míče jsou nejlepší na jeho zisk.
+Krajní obránce uvnitř
+Krajní obránce hrající jako defenzivní nebo střední záložník.
+Krajní obránce nemusí bydlet u čáry.
+Lavička, která rozhoduje
+Využít všechna střídání v zápase.
+Dnes jedenáct hráčů na výhru nestačí.
+Obrana a zajištění
+Prostor a pohyb
+Metoda a míč
+Tělo a presink
+Jména spojená s nápadem:
+Libero:
+nikdo
+Zůstává volný za řadou. Ne každý stoper se hodí.
+nikdy tak nehrál
+má na to být liberem
+už hrál libera
+#pe
+pravák
+levák
+obounohý
+#tecnicos
+Ředitel reprezentací
+Kdo povede tým?
+Trenér
+Trenér
+Trenéři
+Změnit
+Vybrat trenéra
+Chybí někdo?
+Jméno trenéra
+Vybrat tohoto
+Napiš jméno trenéra.
+{n1} přebírá reprezentaci.
+Kdo vyhrál nejvíc mistrovství na lavičce a kdo vedl každou reprezentaci.
+Kdo vedl každou reprezentaci
+Trenéři se tu objeví po skončení prvního mistrovství.
+Mistr světa s tebou: {1}.
+Vicemistr světa s tebou: {1}.
+Třetí místo s tebou: {1}.
+Čtvrté místo s tebou: {1}.
+Vedl tvoji reprezentaci: {1}.

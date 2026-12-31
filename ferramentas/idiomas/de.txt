@@ -1,0 +1,1162 @@
+#menu
+Sprache
+Alle Weltmeisterschaften, von 1930 bis 2026.
+So, wie es hätte sein sollen.
+Alles ist gespeichert. Du machst genau dort weiter.
+Weiter
+Neues Spiel
+Spiel laden
+{1} gespeichert
+Gespeichertes Spiel löschen
+So wird gespielt
+Ich habe einen Karrierecode
+Suche gespeicherte Spiele in deinem Konto…
+Credits
+Eigenständiges Fanspiel, ohne Verbindung zur FIFA oder zu Verbänden.
+Design
+Hell
+Dunkel
+Version {1}
+Erstellt von {n1}
+Links des Entwicklers
+GitHub von {n1}
+LinkedIn von {n1}
+Zurück
+Karriere wiederherstellen
+Name des Direktors
+Nationalmannschaft
+Beginnen im Jahr
+Modus
+Normal
+Schwer
+Du siehst die Stärke jedes Spielers und kannst um Vorschläge bitten.
+Du siehst keine Stärken und bekommst keine Vorschläge. Es zählt nur dein Fußballwissen.
+Karriere beginnen
+Karrierecode
+Code hier einfügen
+Karriere aus Datei öffnen
+{1} (1 WM)
+{1} ({2} WMs)
+Gespeicherte Kopie
+Zuletzt gespielt: {1}
+Zum Löschen noch einmal tippen
+Löschen
+Chronik
+Trainer
+1 Titel ({n1})
+{1} Titel ({n2})
+1 WM gespielt
+{1} WMs gespielt
+Erste WM
+#ajuda
+Willkommen, Trainer!
+Wähle ein Land und führe es durch alle Weltmeisterschaften. So geht es:
+Wähle Mannschaft und Jahr
+Öffne <b>Neues Spiel</b>, triff deine Wahl und tippe auf <b>Karriere beginnen</b>.
+Nominiere die Spieler
+Tippe auf jeden Namen, den du mitnehmen willst. Wenn du magst, erstellt der <b>Vorschlag des Co-Trainers</b> die Liste für dich. Zum Schluss: <b>Kader abschließen</b>.
+Bereite das Team vor
+Du hast drei Wochen für Training oder Testspiele. Unter <b>Team</b> bestimmst du die Startelf.
+Spiel die WM
+Tippe unter <b>Spiel</b> auf <b>Jetzt spielen</b>. Du kannst jederzeit pausieren, um das Team umzustellen.
+Verstanden, los geht's
+#config
+Einstellungen
+Zurück zum Spiel
+Ton
+An
+Aus
+Ton: an
+Ton: aus
+Schwerer Modus
+Wenn du ihn verlässt, kannst du erst bei der nächsten Nominierung zurück.
+Zum Bestätigen noch einmal tippen
+Zum normalen Modus wechseln
+Bild im Stil der Zeit
+Wie damals: schwarz-weiß bis 1966, ab 1970 in Farbe.
+Wie damals
+Immer in Farbe
+Karriere mitnehmen
+Das Spiel speichert bei jedem Tippen von selbst.
+Letzte Sicherung: {1}.
+noch keine
+auf diesem Gerät
+in deinem Konto, um {1}
+nur auf diesem Gerät (das Konto hat nicht geantwortet)
+Erzeugen und kopieren
+Code laden
+In Datei speichern
+Datei öffnen
+Mehrere Karrieren
+Alle stehen im Hauptmenü: Tippe auf Weiter, um zu einer zurückzukehren, ganz ohne Code.
+Bis zu {1} sind möglich.
+Eine Kopie hält diesen Moment fest, damit du jederzeit zu ihm zurückkehren kannst.
+Kopie dieses Moments speichern
+Zurück zum Hauptmenü
+Zurück zum Menü
+#convocacao
+WM {1}
+WM {1}, {2}
+Nominierung
+schwer
+{1} Mannschaften.
+Du nominierst {1} Spieler, mit {2} pro Spiel.
+Du nominierst {1} Spieler, Wechsel gibt es nicht.
+{1} von {2} nominiert
+{1} Torhüter, {2} Abwehr, {3} Mittelfeld, {4} Angriff
+Alle
+Tor
+Abwehr
+Mitte
+Angriff
+Ganze Abwehr
+Ganzes Mittelfeld
+Ganzer Angriff
+Torhüter
+Abwehrspieler
+Mittelfeldspieler
+Stürmer
+Torhüter
+Mittelfeldspieler
+Stürmer
+Vorherige Positionen
+Weitere Positionen
+Zum schweren Modus wechseln
+Schwerer Modus: keine Stärken, keine Vorschläge. Wähle nach dem, was du über sie weißt.
+Vorschlag des Co-Trainers
+Leeren
+{1} Jahre
+Alter unbekannt
+Schienenspieler
+{1} und {2} mit dir
+Fehlt jemand? Spieler hinzufügen
+Name
+Position
+Geburtsjahr
+Stärke in Bestform
+Hinzufügen
+Kader abschließen
+Noch {1}
+{1} zu viel
+Innenverteidiger
+Innenverteidiger
+Linksverteidiger
+Linksverteidiger
+Rechtsverteidiger
+Rechtsverteidiger
+Defensives Mittelfeld
+Defensives Mittelfeld
+Zentrales Mittelfeld
+Zentrales Mittelfeld
+Offensives Mittelfeld
+Offensives Mittelfeld
+Linkes Mittelfeld
+Linkes Mittelfeld
+Rechtes Mittelfeld
+Rechtes Mittelfeld
+Linksaußen
+Linksaußen
+Rechtsaußen
+Rechtsaußen
+Hängende Spitze
+Hängende Spitzen
+Halbstürmer
+Halbstürmer
+Mittelstürmer
+Mittelstürmer
+Ausgefüllte Positionen sind in deiner Liste schon besetzt.
+#siglas
+TW
+ABW
+MF
+ST
+IV
+LV
+RV
+DM
+ZM
+OM
+LM
+RM
+LA
+RA
+HS
+HA
+MS
+LAV
+RAV
+#contagens
+1 Spiel
+{1} Spiele
+1 Tor
+{1} Tore
+1 Wechsel
+{1} Wechsel
+1 Wechsel erlaubt
+{1} Wechsel erlaubt
+1 Woche
+{1} Wochen
+1 Titel
+{1} Titel
+1 Sieg
+{1} Siege
+1 Remis
+{1} Remis
+1 Niederlage
+{1} Niederlagen
+1 Tor erzielt
+{1} Tore erzielt
+#time
+Team
+Spiel
+Fazit
+WM
+Kader
+Aufstellung
+System
+Ausrichtung
+Defensiv
+Ausgewogen
+Offensiv
+{1} Quadrat
+{1} Raute
+{1} mit OM
+{1} mit Mittelfeldspielern
+Die Besten aufstellen, Müdigkeit berücksichtigt
+Schwerer Modus: Der Co-Trainer stellt nur die auf, die du je Position zuerst nominiert hast. Der Rest ist deine Sache.
+Tippe auf einen Spieler und dann auf einen anderen, auf dem Feld oder der Bank, um sie zu tauschen. Das System passt sich der Position des Neuen an.
+ausgewählt.
+Spielt auch als: {1}.
+{1} und {2}
+Tippe auf den, der mit ihm tauscht.
+Bank
+ist {1}
+Stärke {1}
+Energie {1}%
+Vorbelastet: noch eine Gelbe und er ist gesperrt
+Gesperrt
+Verletzt
+fehlt im nächsten Spiel
+fehlt in den nächsten {1} Spielen
+fällt für die WM aus
+Leichte Verletzung: kann angeschlagen spielen oder pausieren, Dauer: {1}
+#copa
+Gruppen
+K.-o.-Runde
+Torjäger
+Bei dieser WM hat noch niemand getroffen.
+Gruppe {n1}
+Finalrunde
+2. Runde, {1}
+Entscheidungsspiel
+Entscheidungsspiel, {1}
+{1}, Wiederholungsspiel
+Runde der letzten 32
+Achtelfinale
+Viertelfinale
+Halbfinale
+Spiel um Platz 3
+Finale
+Sp
+S
+U
+Tore
+Pkt
+Entscheidungsspiel: {1} {2} – {3} {4}
+Elfmeterschießen: {1} – {2}
+Losentscheid: {1}
+du bist weiter
+weiter: {1}
+Nach Verlängerung
+Wiederholungsspiel nach {1} – {2}
+Spiele
+#historia
+Nationalteam-Direktor: {n1}
+Deine Turniere erscheinen hier, sobald du die erste WM beendet hast.
+Turniere
+Länder
+Bei einer einzigen WM
+Meiste Spiele
+Platzverweise bei dieser WM: {1} in {2} Spielen
+Meiste Titel
+Wer die meisten Weltmeisterschaften gewann
+Noch keine Titel
+Weltmeister: {1}.
+{1}S {2}U {3}N, Tore {4}:{5}
+{1} ansehen
+Meiste Spiele für deine Mannschaft
+WM: {1}
+Noch keine Spiele.
+Noch niemand hat getroffen.
+Länder mit den meisten WM-Titeln
+Noch ist keine WM beendet.
+Meiste Tore bei einer einzigen WM
+Mehr anzeigen
+Mehr anzeigen (noch {1})
+Torjäger aller Weltmeisterschaften
+Bei den geschätzten Turnieren zählen von deinen Spielern nur der jeweils beste Torjäger und jene, die sich aus der Gesamtzahl ableiten lassen.
+Geschätzt für {1}: Diese Turniere wurden gespielt, bevor es diese Rangliste gab. Es fehlen die Tore der Gegner gegen dich und die aus Spielen, die dein Turnierverlauf verändert hat.
+Deine: {n1}
+Ihre: {n1}
+Die Spiele dieser WM wurden nicht gespeichert, weil sie vor der Einführung dieser Aufzeichnung gespielt wurde.
+Kader
+Wer dabei war
+Russland und Sowjetunion
+Tschechien und Tschechoslowakei
+Serbien und Jugoslawien
+DR Kongo und Zaire
+Potenzial bis {1}
+Talent
+Talente
+{n1} spielt besser als erwartet.
+{n1} spürt die Last der WM.
+Karrieren
+Was diese WM verändert hat
+{n1} spielte stark und geht größer aus der WM.
+{n1} spielte stark in einem Team, das enttäuschte.
+{n1} tat sich schwer, lernte aber vom Team.
+{n1} spürte den Druck und geht im Tief.
+{n1} sah den Lauf von der Bank und sammelte Erfahrung.
+{n1} blieb draußen und verlor den Schwung.
+{n1} blieb draußen und antwortete im Verein.
+Die Karrieren, die du verändert hast: Talente, die du mitgenommen, eingesetzt oder weggelassen hast.
+Noch hat sich keine Karriere durch dich verändert.
+#preparacao
+Vorbereitung
+Vorbereitung, {1}
+Noch 1 Woche bis zum Auftakt.
+Noch {1} bis zum Auftakt.
+Entscheide, wie du diese nutzt.
+Testspiel: {1} {2} – {3} {4}
+Testspiel gegen {1}
+Bringt mehr Eingespieltheit als jedes Training, macht aber müde, und jemand könnte sich verletzen.
+Mannschaftstraining
+Verbessert die Eingespieltheit
+Konditionstraining
+Das Team ermüdet während der WM weniger
+Elfmeter üben
+Bessere Elfmeter bis zum Ende der WM
+Freigeben
+Hebt die Moral und lässt alle ausruhen
+So steht es um das Team
+Eingespieltheit
+Moral
+Energie der Startelf
+sehr gut
+gut
+mäßig
+niedrig
+Müde:
+Gesperrt:
+{1} fehlt: verletzt seit dem Spiel {2}–{3}.
+{1} fehlt: kam schon verletzt zur WM.
+{1} fehlt: gesperrt nach dem Spiel {2}–{3}.
+{1} fehlt: nach dem Spiel {2}–{3} aus dem Kader geworfen.
+{n1}. Sie spielen schlechter und verletzen sich öfter. Trainiere die Erholung oder schone sie.
+Bevor du anfängst:
+Sichere deinen Fortschritt.
+Deine Karriere ist nur in diesem Browser gespeichert. Komm immer auf demselben Weg zurück und bewahre den Code in den Notizen oder in WhatsApp auf: Damit stellst du alles wieder her.
+Karrierecode kopieren
+Ausfall durch Verletzung
+{n1} wird nicht rechtzeitig zur WM fit. Bis zum ersten Spiel kannst du einen anderen nachnominieren.
+{n1} könnte einen Großteil der WM verpassen. Warte auf ihn oder nominiere bis zum ersten Spiel einen anderen nach.
+Nachnominieren
+Wer ersetzt {n1}?
+{n1} nachnominieren
+{n1} ist aus dem Kader. {n2} rückt nach.
+Ausfälle durch Verletzung
+{n1} wurde durch {n2} ersetzt
+Fraglich
+Angeschlagen spielen?
+Leichte Verletzung
+Er bringt weniger Leistung, wird schneller müde und in etwa 1 von 5 Spielen wird die Verletzung schlimmer.
+In seltenen Fällen ist die WM für ihn vorbei.
+Trotzdem spielen
+Team ändern
+Dein Kader
+Tippe auf eine Position, um zu sehen, wen du dafür nachnominieren kannst.
+Keiner für diese Position
+Können dort auch spielen:
+Wen du nachnominieren kannst
+#proximo
+{1}, zwei Tage später
+gegen {1}
+Das erste Spiel endete {1} – {2}.
+Jetzt spielen
+Ausfälle
+Training vor dem Spiel
+Erledigt: {1}.
+Erholung
+10 % mehr Energie für alle
+Einspielen
+Besser abgestimmtes Team
+Angriff trainieren
+Mehr Gefahr im nächsten Spiel
+Abwehr trainieren
+Weniger Schrecksekunden im nächsten Spiel
+Gilt bis zum Ende der WM
+{1}, defensive Ausrichtung.
+{1}, ausgewogene Ausrichtung.
+{1}, offensive Ausrichtung.
+Keine Wechsel: Wer beginnt, spielt durch.
+Der Gegner
+Aufpassen auf: {n1}.
+Der Scout
+{n1} hat außen Probleme und lässt Raum.
+Die Außenverteidiger sind ihre Schwachstelle.
+Das Mittelfeld ist ihr schwächster Bereich.
+Ihre Abwehr ist behäbig und macht unter Druck Fehler.
+Sie greifen mit vielen an und lassen hinten Raum.
+Fast alles läuft über {n1}.
+Ihre Gefahr kommt über die Flügel.
+Ihre Gefahr kommt durch die Mitte, mit Doppelpässen und Fernschüssen.
+Sie wirken stärker als wir: offen zu spielen ist ein Risiko.
+Was im Spiel den Ausschlag gab
+{n1} ließ {n2} nicht ins Spiel kommen.
+{n1} war am Ende platt.
+{n1} spielte auf falscher Position.
+#resumo
+Weltmeister
+Vizeweltmeister
+3. Platz
+4. Platz
+Aus in der 2. Runde
+Aus in der Gruppenphase
+Aus: {1}
+{1} gewinnt die WM {2}!
+Weltmeister {1}: {2}.
+{1}, {2} und {3}, mit {4} und {5} Gegentoren.
+Dein bester Torjäger war {n1}, mit {2}.
+Torschützenkönig der WM war {n1} ({2}), mit {3}.
+In Wirklichkeit wurde Weltmeister: {1}.
+In Wirklichkeit verlor {1} das Finale, Weltmeister wurde: {2}.
+In Wirklichkeit war für {1} hier Schluss: {2}. Weltmeister wurde: {3}.
+In Wirklichkeit kam {1} bis hierher: {2}. Weltmeister wurde: {3}.
+Gruppenphase
+2. Runde
+Ende der Karriere
+Du hast es von der ersten bis zur letzten WM geschafft. Dein Weg steht in der Chronik.
+Chronik ansehen
+{1} war nicht dabei: {2}.
+Zur WM {1}
+Ganze WM ansehen
+#partida
+Wochenschau, {1}
+Im Radio, {1}
+Schwarz-Weiß-Fernsehen, {1}
+Farbfernsehen, {1}
+Direktübertragung, {1}
+Live, {1}
+Live in HD, {1}
+Elfmeterschießen
+Schluss
+Halbzeit
+Pausieren und umstellen
+2. Halbzeit beginnen
+Verlängerung beginnen
+Spiel fortsetzen
+Langsam
+Schnell
+Fehlt im nächsten Spiel
+Szenen und andere Spiele
+Szenen
+Andere Spiele des Tages
+{n1} (ET)
+{n1} (11m)
+Du hast keine Wechsel mehr.
+In dieser Zeit gibt es keine Wechsel.
+Du kannst System, Positionen auf dem Feld und Ausrichtung ändern.
+geht raus. Wähle, wer reinkommt, oder tippe auf einen anderen auf dem Feld, um die Positionen zu tauschen.
+Tippe auf den, der rausgeht, und dann auf den, der reinkommt.
+Kurzer Balken heißt müder Spieler.
+Raus
+Rein
+aufs Feld tippen
+auf die Bank tippen
+Wechsel bestätigen
+Abbrechen
+Rückgängig: {1}
+Positionstausch
+System {1}
+{n1} für {n2}
+wer kommt?
+leer
+System auf dem Feld
+Bank: noch {1}
+wechselt zu {1}
+fachfremd
+Elfmeter für dich!
+Dein Elfmeter
+Wer schießt?
+Schießen
+Elfmeter: {1}.
+Legt sich den Ball zurecht, nimmt Anlauf
+Der Torwart hält!
+{n1} hält!
+Schütze: {n1}, {2}
+Vorbei!
+Tor!
+Schützen
+● getroffen, ○ verschossen
+Kopf oder Zahl?
+Immer noch unentschieden, und Elfmeterschießen gibt es noch nicht: Die Münze entscheidet.
+Kopf
+Zahl
+Losentscheid
+Du hast Kopf gewählt. Die Münze fliegt
+Du hast Zahl gewählt. Die Münze fliegt
+Kopf!
+Zahl!
+Sieger: {1}.
+Bleibt es unentschieden, entscheidet die Münze. Elfmeterschießen gibt es noch nicht.
+Bleibt es unentschieden, wird das Spiel wiederholt.
+Tempo
+#lances
+{1}' Tor für {2}: {n3}
+{1}' Elfmetertor für {2}: {n3}
+{1}' Elfmeter für {2}!
+{1}' Platzverweis: {n2} ({3})
+{1}' Zweite Verwarnung, Platzverweis: {n2} ({3})
+{1}' Gelb-Rot: {n2} ({3})
+{1}' Verwarnung: {n2} ({3})
+{1}' Gelb: {n2} ({3})
+{n1} vom Platz gestellt
+{1} nur noch zu {2}. Stell das Team um, bevor es weitergeht.
+{1} nur noch zu {2}. Deine Zeit zum Angreifen?
+Die Kommission entscheidet, ob er das nächste Spiel bestreitet.
+Er fehlt im nächsten Spiel.
+{1}' Verletzung: {n2} raus, {n3} rein ({4})
+{1}' Verletzung: {n2} raus ({3})
+{1}' Verletzung: {n2} geht raus, ein Mann weniger: {3}
+{n1} verletzt
+Ausfall: {1}.
+Wähle, wer für ihn kommt.
+Du hast keine Wechsel: Ihr seid nur noch {1}.
+{1}' Wechsel, {2}: {n3} rein, {n4} raus
+{1}' Wechsel: {n2} rein, {n3} raus
+Ende der regulären Spielzeit. Es geht in die Verlängerung.
+Golden Goal! Schluss.
+Weiter unentschieden: {1} kommt dank der besseren Gruppenbilanz weiter.
+Weiter unentschieden. In zwei Tagen wird das Spiel wiederholt.
+Weiter unentschieden, das Los entscheidet. Die Münze fällt für {1}.
+Entscheidung im Elfmeterschießen
+{1}' {n2} verschießt den Elfmeter ({3})
+{1} gewinnt im Elfmeterschießen, {2} zu {3}
+Das Tor wird geprüft.
+Der Schiedsrichter wartet auf die Antwort.
+Tor bestätigt!
+Tor aberkannt!
+Abseits!
+Handspiel in der Entstehung.
+Möglicher Elfmeter: {1}.
+Der Schiedsrichter geht zum Monitor.
+Elfmeter!
+Kein Elfmeter. Weiter geht's.
+Mögliche Rote Karte: {n1}.
+Rote Karte!
+Zweite Gelbe!
+Es bleibt bei Gelb.
+{1}' Tor aberkannt, {2}: {n3}
+{1}' VAR: kein Elfmeter, {2}
+Das Tor von {n1} zählt nicht.
+Er fällt für die WM aus.
+Nach dem Spiel kannst du einen anderen nachnominieren.
+Bleibt er auf dem Platz, bringt er weniger und es kann schlimmer werden.
+Geht er raus, bist du nur noch zu {1}.
+Auf dem Platz lassen
+Rausnehmen
+{1}' Verletzung: {n2} ({3})
+{1}' Verletzung verschlimmert: {n2} raus ({3})
+{1}' Verletzt raus: {n2} ({3})
+{1}' {n2} spielt verletzt weiter
+Die Verletzung von {n1} ist schlimmer geworden
+#avisos
+Du hast schon {1} Karrieren gespeichert. Lösche eine, um Platz zu schaffen.
+Karriere geladen, neben den anderen.
+Dieser Browser hat keinen Speicherplatz mehr. Kopiere den Code dieser Karriere.
+Es sind nicht genug Spieler einsatzbereit.
+Ich habe nur die nicht verfügbaren ersetzt. Der Rest bleibt, wie du ihn gelassen hast.
+Karriere gelöscht.
+Dieser Browser hat keinen Platz für eine weitere Karriere.
+Kopie gespeichert. Sie steht im Hauptmenü unter Spiel laden.
+Liste voll. Nimm zuerst jemanden heraus.
+Liste des Co-Trainers fertig. Ändere, wen du willst.
+Gib den Namen des Spielers ein.
+Mit diesem Jahrgang war er für diese WM zu jung.
+{n1} steht schon auf der Liste.
+Nimm mindestens 2 Torhüter mit.
+Es fehlt ein Torhüter.
+Woche abgeschlossen.
+Die Vorbereitung ist vorbei. Der Auftakt ist da.
+Aufstellung neu gemacht, mit den fittesten Spielern.
+Dieser Spieler kann nicht spielen.
+{n1} ist drin: Das Team wechselt zu {2}.
+{n1} spielt fachfremd: Auf seiner Position war kein Platz.
+Wähle zuerst einen Spieler auf dem Feld, der diesen Platz füllt.
+Positionen getauscht, kein Wechsel verbraucht.
+Jetzt im {1}, kein Wechsel verbraucht.
+Rückgängig gemacht: {1}.
+{n1} rein, {n2} raus.
+Jetzt im {1}.
+Die Kommission hat {n1} begnadigt: Er darf das nächste Spiel bestreiten.
+Schwerer Modus an. Die Nominierung beginnt von vorn.
+Du bist wieder im normalen Modus.
+Code kopiert. Füge ihn gleich in die Notizen oder in eine Nachricht an dich ein.
+Code kopiert.
+Kopiere den Text aus dem Feld.
+Dieser Code gehört zu keiner gültigen Karriere.
+Karriere in den Downloads gespeichert.
+Diese Datei gehört zu keiner gültigen Karriere.
+Dieser Browser speichert nicht von selbst. Bevor du gehst: Tippe auf das Zahnrad und auf In Datei speichern.
+#paises
+England
+Schottland
+Wales
+Nordirland
+Westdeutschland
+DDR
+Sowjetunion
+Tschechoslowakei
+Jugoslawien
+Serbien und Montenegro
+Zaire
+Niederländisch-Indien
+Südkorea und Japan
+Vereinigte Staaten, Mexiko und Kanada
+#anos
+Die allererste. Die europäischen Mannschaften kamen mit dem Schiff.
+Karten gibt es noch nicht. Der Schiedsrichter ermahnt mündlich, notiert den Namen im Büchlein und zeigt, wenn nötig, zum Ausgang.
+Zwei Verteidiger, drei Läufer und fünf Stürmer: In der Pyramide spielt fast jeder.
+K.-o.-Spiele vom ersten Tag an. Der Weltmeister von 1930 kam lieber nicht.
+Manche ziehen zwei Stürmer zurück, um dem Mittelfeld zu helfen. In Italien heißt das Metodo.
+Europa steht am Rande des Krieges. Österreich hat keine Mannschaft mehr, und Schweden kommt kampflos weiter.
+Der Masseur Brasiliens ist ein Argentinier, Carlos Volante. Später spielte er bei Flamengo, und in Brasilien wurde sein Nachname zum Namen einer Position.
+Die Schweiz lässt einen freien Mann hinter der Abwehr. Das ist der Riegel.
+Die erste nach dem Krieg. Ein Finale ist nicht vorgesehen: Der Titel fällt in einer Vierergruppe.
+Ademir spielt weiter vorn als die anderen Halbstürmer. In Brasilien bekommt das einen Namen: ponta-de-lança.
+In Brasilien rückt ein Läufer zurück und ein Halbstürmer vor. Das WM-System gerät schief, und man nennt es Diagonale.
+Die erste mit Spielen im Fernsehen. In den Gruppen führt ein Remis in die Verlängerung.
+Jeder Spieler hat jetzt eine feste Rückennummer, vom ersten bis zum letzten Spiel.
+Ein Läufer ist in die Abwehr gerückt, die nun aus dreien besteht. Und manche Mittelstürmer lassen sich fallen, ohne dass jemand weiß, wer sie deckt.
+Schwedischer Sommer, endlose Tage und 16 Mannschaften.
+Die Viererkette trennt Innen- und Außenverteidiger. Ab hier auch deine Liste.
+Chile richtet die WM zwei Jahre nach dem großen Erdbeben aus.
+Brasiliens Linksaußen hilft im Mittelfeld mit. Aus dem 4-2-4 wird ein 4-3-3, ohne dass jemand wechselt.
+Der Pokal wurde im März gestohlen. Gefunden hat ihn ein Hund namens Pickles.
+Manche verzichten allmählich auf Außenstürmer, um mehr Leute ins Mittelfeld zu stellen. Das 4-1-3-2 kommt auf die Liste der Systeme.
+Das Fernsehen wird farbig. Karten und Auswechslungen feiern Premiere.
+Der Ball hat jetzt schwarze Felder, damit man ihn auf Schwarz-Weiß-Fernsehern gut sieht.
+Das Mittelfeld teilt sich in Abräumer und Gestalter: Die Liste hat jetzt defensives und offensives Mittelfeld, und das 4-4-2 bekommt Varianten.
+Neuer Pokal, und die zweite Runde wird jetzt in Gruppen gespielt.
+Bei den Niederlanden hält niemand seinen Platz: Rückt der Außenverteidiger auf, deckt ein anderer ab. Und das Pressing beginnt in der gegnerischen Hälfte.
+Papierschnipsel regnen von den Tribünen.
+In Brasilien spricht man von Overlapping und dem Punkt der Zukunft: Der Außenverteidiger hinterläuft, und der Ball geht dorthin, wo er gleich sein wird.
+Jetzt sind es 24 Mannschaften.
+Brasilien spielt ohne Rechtsaußen. Die Seite bleibt leer, und wer will, taucht dort auf.
+Mexiko ist erneut Gastgeber, anstelle von Kolumbien. Höhenluft und Mittagssonne.
+Mit drei Innenverteidigern im Rücken werden manche Außenverteidiger zu Schienenspielern: Sie verteidigen und spielen auch im Mittelfeld, an der Linie entlang. Das 3-5-2 geht mit Schienenspielern oder mit Mittelfeldspielern.
+Die Berliner Mauer ist erst vor wenigen Monaten gefallen.
+Manche Teams spielen mit drei Verteidigern und einem Libero: Zwei decken, einer bleibt frei.
+Ein Sieg zählt jetzt 3 Punkte. Bereite das Team auf die Hitze vor.
+Namen stehen auf den Trikots, und Schiedsrichter tragen nicht mehr nur Schwarz.
+Dasselbe 4-4-2, auf zwei Arten. In Europa in einer Linie; in Brasilien mit zwei Abräumern und zwei Spielmachern innen.
+Es sind 32 Mannschaften, und das Golden Goal entscheidet Verlängerungen.
+Zwei Sechser, drei Offensive und nur ein Stürmer: Das 4-2-3-1 breitet sich aus.
+Die erste in Asien und die erste mit zwei Gastgebern.
+Brasilien nimmt einen dritten Innenverteidiger dazu, um die Außenverteidiger zu befreien, die zu Schienenspielern werden.
+Das Golden Goal ist abgeschafft: Die Verlängerung wird zu Ende gespielt.
+Viele Teams lassen nur noch einen Stürmer vorn und füllen das Mittelfeld.
+Die erste in Afrika. Es wird Vuvuzelas geben.
+Das 4-2-3-1 ist keine Neuheit mehr, sondern das System der Stunde.
+Ob der Ball drin war, bestätigt jetzt die Technik.
+Die Dreierkette, die schon Vergangenheit schien, ist zurück.
+Der Videoschiedsrichter feiert Premiere. In der Verlängerung gibt es einen zusätzlichen Wechsel.
+Ecken und Freistöße werden wie Spielzüge einstudiert. Der ruhende Ball ist zur Waffe geworden.
+Eine WM im November, mit fünf Wechseln pro Spiel.
+Die Teams verteidigen kompakter, mit wenigen Metern zwischen dem ersten und dem letzten Mann.
+Es sind 48 Mannschaften und drei Länder. Neu ist die Runde der letzten 32.
+In der Mitte jeder Halbzeit gibt es eine Trinkpause. Für die Trainer ist das eine Ansprache mehr.
+#derrotas
+N
+#desfalques
+{1} fehlt: Liebrich trat ihm gegen Deutschland auf den Knöchel.
+{1} fehlt: Beinbruch nach einem Zusammenprall mit Vavá gegen Brasilien.
+{1} fehlt: Oberschenkelzerrung gegen die Tschechoslowakei.
+{1} fehlt: 14 Stiche am Bein nach einem Tackling von Bonnel gegen Frankreich.
+{1} fehlt: Schulter gegen Italien ausgekugelt, er spielte mit dem Arm in der Schlinge zu Ende.
+{1} fehlt: positiver Dopingtest.
+{1} fehlt: Ellbogenverletzung gegen Frankreich.
+{1} fehlt: Torwart Schumacher rannte ihn um, er verlor drei Zähne.
+{1} fehlt: Fußverletzung gegen Polen.
+{1} fehlt: Darminfektion.
+{1} fehlt: Schulter gegen Marokko ausgekugelt.
+{1} fehlt: Beinbruch gegen die Sowjetunion.
+{1} fehlt: zweite Gelbe Karte wegen Handspiels.
+{1} fehlt: Operation am Knie.
+{1} fehlt: Ellbogenschlag gegen {2}.
+{1} fehlt: Gesichtsbruch nach einem Ellbogenschlag von Leonardo.
+{1} fehlt: brach Luis Enrique mit dem Ellbogen die Nase, der Schiedsrichter sah es nicht.
+{1} fehlt: zeigte den eigenen Fans eine obszöne Geste und wurde nach Hause geschickt.
+{1} fehlt: trat auf Fuad Amin aus Saudi-Arabien.
+{1} fehlt: Rot für eine Berührung von Bilić, der sich das Gesicht hielt und fiel.
+{1} fehlt: Oberschenkelverletzung kurz vor der WM.
+{1} fehlt: war an beiden Toren beim Comeback gegen England beteiligt und sah dann Rot für ein Tackling gegen Danny Mills.
+{1} fehlt: zweite Gelbe Karte für ein Foul, das einen Konter Südkoreas stoppte.
+{1} fehlt: Knieverletzung in der ersten Minute gegen Schweden.
+{1} fehlt: zweite Gelbe Karte, weil Keita einen Schlag ins Gesicht vortäuschte.
+{1} fehlt: beleidigte den Trainer und wurde nach Hause geschickt.
+{1} fehlt: verhinderte ein sicheres Tor Ghanas in letzter Sekunde mit der Hand. Ghana verschoss den Elfmeter und Uruguay kam weiter.
+{1} fehlt: zweite Gelbe Karte, weil er den Abschlag von Torwart Ospina störte.
+{1} fehlt: Zúñiga rammte ihm das Knie in den Rücken, ein Wirbel brach.
+{1} fehlt: biss Chiellini im Strafraum in die Schulter, gegen Italien.
+{1} fehlt: griff einen Funktionär an und wurde nach Hause geschickt.
+{1} fehlt: weigerte sich, gegen Nigeria eingewechselt zu werden, und wurde nach Hause geschickt.
+{1} fehlt: Schulterverletzung im Champions-League-Finale.
+{1} fehlt: Knöchel verdreht.
+{1} fehlt: Streit mit dem Trainer, aus dem Kader gestrichen.
+{1} fehlt: Beinbruch nach einem Tackling von Madibo gegen Katar.
+{1} fehlt: Armbruch beim Jubel über den Sieg gegen Mexiko.
+{1} fehlt: schlug Cruz im Handgemenge nach dem Spiel gegen Argentinien, und das Fernsehen filmte alles.
+{1} fehlt: Kopfstoß gegen Müller, der am Boden saß, und Rot.
+{1} fehlt: Ellbogenschlag in den Rücken von Mandžukić ohne erkennbaren Grund, und Rot.
+{1} fehlt: kam gegen Deutschland ins Spiel und sah vier Minuten später Rot.
+{1} fehlt: Rot nach 56 Sekunden gegen Schottland, der schnellste Platzverweis der WM-Geschichte.
+{1} fehlt: sah die zweite Gelbe Karte und weinte auf dem Platz, weil er kein Finale mehr spielen durfte.
+{1} fehlt: sah gegen Nigeria an seinem 28. Geburtstag Rot.
+{1} fehlt: zweite Gelbe Karte gegen Bulgarien. Im selben Jahr hatte er schon das Champions-League-Finale gesperrt verpasst.
+{1} fehlt: traf dreimal gegen Belgien, sah aber gegen die Sowjetunion die zweite Gelbe Karte.
+{1} fehlt: zweite Gelbe Karte als Bewacher von Zico gegen Brasilien.
+{1} fehlt: holte Neeskens von hinten von den Beinen und sah als erster Brasilianer Rot bei einer WM.
+{1} fehlt: sah die erste Rote Karte der WM-Geschichte, gegen Westdeutschland.
+{1} fehlt: Rot für ein hartes Tackling gegen Bresciano im Spiel gegen Australien.
+{1} fehlt: verletzte sich gegen Tschechien. Materazzi kam für ihn und traf.
+{1} fehlt: schoss beide Tore gegen Portugal und ging verletzt vom Platz, gestützt von Cristiano Ronaldo.
+{1} fehlt: verletzte sich beim Torjubel gegen England.
+{1} fehlt: Rot in der dritten Minute, weil er gegen Japan einen Schuss mit dem Arm stoppte.
+{1} fehlt: warf den Ball in Richtung Schiedsrichter und sah gegen Marokko Rot.
+{1} fehlt: verletzte sich beim Aufwärmen, versuchte es gegen Russland und hielt eine halbe Stunde durch.
+{1} fehlt: Knöchelbruch gegen Südkorea.
+{1} fehlt: wurde von Rijkaard angespuckt, und beide sahen Rot.
+{1} fehlt: Handspiel außerhalb des Strafraums gegen Norwegen, als erster Torwart bei einer WM vom Platz gestellt.
+{1} fehlt: sah Rot für einen Tritt gegen den Schiedsrichter, den ein anderer ausgeführt hatte.
+{1} fehlt: sah gegen Argentinien Rot. Sechs Minuten später schoss sein Bruder das Siegtor.
+{1} fehlt: räumte Caniggia so hart ab, dass er seinen Schuh verlor, und flog vom Platz.
+{1} fehlt: traf gegen Mexiko und sah gleich danach Rot.
+{1} fehlt: verursachte einen Elfmeter, schoss den Ausgleich und flog vom Platz, alles gegen Dänemark.
+{1} fehlt: schoss Rivaldo den Ball an die Beine, der hielt sich das Gesicht, und es gab Platzverweis. Rivaldo bekam nur eine Geldstrafe.
+{1} fehlt: sah gegen Griechenland Rot und bekam über tausend Morddrohungen.
+{1} fehlt: stoppte den Ball gegen Ghana auf der Linie mit dem Arm und sah Rot.
+{1} fehlt: Handspiel gegen die Niederlande, der erste von vier Platzverweisen in diesem Spiel.
+{1} fehlt: einer von vier Platzverweisen gegen die Niederlande, Rekord in einem WM-Spiel.
+{1} fehlt: kam gegen Portugal spät ins Spiel und sah binnen weniger Minuten zweimal Gelb.
+{1} fehlt: stürmte aus dem Strafraum und räumte Taremi ab, gegen den Iran.
+{1} fehlt: sah als Erster bei einer WM Rot, weil er sich im Streit den Mund zuhielt.
+{1} fehlt: zwei Spiele Sperre für ein hohes Tackling gegen Gallardo im Spiel gegen Mexiko.
+{1} fehlt: der Rücken blockierte gegen Serbien. Der Arzt verdächtigte die Hotelmatratze.
+{1} fehlt: verletzte sich gegen Belgien am Oberschenkel.
+{1} fehlt: Real Madrid bat ihn per Brief, wegen des Oberschenkels nicht im Finale zu spielen. Er zerriss ihn.
+{1} fehlt: brach sich im April in einem Spiel gegen Chelsea einen Knochen im Fuß.
+{1} fehlt: schoss das erste Tor gegen die USA und wurde mit verletztem Oberschenkel vom Platz getragen.
+#ideias
+Nach der Mode der Zeit
+Zurückgezogene Halbstürmer
+Der freie Mann
+Der zurückfallende Mittelstürmer
+Viererkette
+Der Außenstürmer, der zurückläuft
+Mannschaft ohne Außenstürmer
+Der Schatten des Stars
+Stammspieler schonen
+Der stürmende Außenverteidiger
+Der aufbauende Innenverteidiger
+Alle tauschen die Plätze
+Das System der Zeit, jeder auf seinem Platz und fast immer dieselbe Elf.
+Drei Stürmer statt fünf und zwei Mann mehr im Mittelfeld.
+Ein Mittelfeldspieler im Zentrum der Abwehr und eine tief stehende Mannschaft.
+Ein Mittelfeldspieler auf dem Platz des Mittelstürmers.
+Vier Verteidiger, zwei Mittelfeldspieler und vier Stürmer.
+Ein Stürmer im Mittelfeld, mit drei oder mehr vor ihm.
+Vier oder mehr im Mittelfeld, alles gelernte Mittelfeldspieler, und kein Außenstürmer.
+Ein guter Bewacher auf dem Weg ihres Stars.
+In der Gruppenphase die halbe Mannschaft getauscht, mit Blick auf das, was kommt.
+Ein Verteidiger im Mittelfeld, mit abgesicherter Abwehr hinter ihm.
+Ein Mittelfeldspieler in der Innenverteidigung, ohne sich einzuigeln.
+Vier Mann, die während des Spiels die Position wechseln.
+Wenn ein Mann allein das Spiel entscheidet, kann jemand den Nachmittag neben ihm verbringen.
+Eine WM gewinnt man am Ende. Nicht jedes Spiel verlangt dieselbe Elf.
+Auch Verteidiger haben Beine, um nach vorn zu laufen.
+Und wenn der erste Pass von einem käme, der passen kann?
+Wenn keiner seinen Platz hält, wen decken sie dann?
+Ihre schwächere Seite blieb ungenutzt.
+Im Mittelfeld hatten sie das Sagen.
+Hinter ihnen war Platz, und keiner griff ihn an.
+Ihre Abwehr hatte immer Zeit zum Aufbau.
+Niemand stellte sich ihm in den Weg.
+Unsere Flügel blieben ungedeckt.
+Vor unserem Strafraum war immer einer von ihnen frei.
+Neue Karte
+Bronze
+Silber
+Gold
+Platin
+In Mode
+Was damals den Unterschied machte
+Seiner Zeit voraus
+Seiner Zeit voraus, und mit Erfolg
+Stufe {1} von 10
+Das Team wächst mit dir. Jede Karte, jedes erreichte Ziel und jeder Titel bringt dich weiter.
+{1} von {2} Karten
+Keiner sagt dir, wie es geht: Probier es auf dem Platz, wiederhole es und sieh, was die Mannschaft lernt. Was du entdeckst, bleibt hier für die nächsten Karrieren.
+Notizbuch
+Was die Mannschaft gerade lernt
+sitzt
+fast so weit
+versteht es langsam
+fremdelt noch
+Die Mannschaft fremdelt noch:
+Die Mannschaft versteht es langsam:
+Es klappt schon, aber es fehlt ein WM-Spiel ohne Niederlage:
+Wir griffen dort an, wo sie leiden.
+Wir haben ihren Weg versperrt.
+Ziel:
+Ein Spiel gewinnen
+Die erste Runde überstehen
+Unter die ersten acht kommen
+Unter die ersten vier kommen
+Das Finale erreichen
+Unter die ersten zwei kommen
+Nach Stärke die Nummer {1} dieser WM.
+Ziel übertroffen!
+Ziel erreicht.
+Ziel verfehlt.
+#sugestoes
+Der Name geht auch auf die Vorschlagsliste des Spiels, ohne zu sagen, wer ihn geschickt hat.
+#moral
+Furchtbar
+Schlecht
+Angeschlagen
+Neutral
+Gut
+Sehr gut
+Perfekt
+Sieg der Mannschaft
+Sieg gegen einen Favoriten
+Niederlage der Mannschaft
+Niederlage gegen ein schwächeres Team
+hat getroffen
+{1} Spiele ohne Einsatz
+hat einen Elfmeter verschossen
+wurde vom Platz gestellt
+spielt auf falscher Position
+sprang für einen Verletzten ein und gewann
+freie Tage in der Vorbereitung
+Mit hängendem Kopf:
+#hidratacao
+Trinkpause
+{1}' Trinkpause
+Der Gegner kommt offensiver zurück.
+Der Gegner kommt defensiver zurück.
+Der Gegner hat seine Haltung nicht geändert.
+Die Müdesten
+2026 unterbricht der Schiedsrichter jedes Spiel in der Mitte jeder Halbzeit.
+Spiel anhalten
+Weiterspielen
+#jovens
+{n1} ist explodiert: Er ist in Bestform.
+{n1} spielt sich frei.
+{n1} verliert das Selbstvertrauen.
+so kam er zur Nominierung
+#treinador70
+Noten
+Noten des Gegners
+Spieler des Spiels
+Schnitt
+starkes Spiel
+schwaches Spiel
+bringt das Selbstvertrauen des Titels mit
+kommt von einer guten WM
+trägt noch an der letzten WM
+die Mannschaft kommt stärker
+die Mannschaft kommt schwächer
+Die Stimmung im Kader
+Titelverteidiger, mit {1} aus jenem Kader: Sie kommen selbstbewusst.
+Die letzte WM lief gut, und {1} aus jenem Kader sind noch da.
+Die letzte WM lastet noch: {1} aus jenem Kader sind noch da.
+Fast ganz neuer Kader: ohne Last und ohne Schwung.
+Nach Stärke besser als bei der letzten WM.
+Nach Stärke schlechter als bei der letzten WM.
+Archiv
+Talente
+Mannschaften
+Gespielte Weltmeisterschaften
+Titelgewinne
+Frühere Karrieren
+unvollständig
+Ansehen
+Wenn du neu anfängst, bleibt die beendete Karriere hier vollständig erhalten. Notizbuch, Karten und Stufe kommen mit dir.
+Karriere neu beginnen
+Das Notizbuch, die Karten und dein Level bleiben bei dir. Das Team fängt bei null an, und die Geschichte der Weltmeisterschaften auch.
+Diese Karriere ist noch nicht vorbei.
+Sie kommt als unvollständig ins Archiv und kann nicht mehr fortgesetzt werden.
+Die beendete Karriere kommt vollständig ins Archiv.
+Diese Karriere hat noch keine beendete WM.
+Deshalb kommt sie nicht ins Archiv.
+Neue Karriere beginnen
+Derselbe Direktor, ein anderes Team oder ein anderes Jahr. Die jetzige Karriere kommt ins Archiv, unter Geschichte.
+Archivierte Karriere
+Nur zum Ansehen.
+Zurück zum Archiv
+Diese Karriere ließ sich nicht öffnen.
+Neue Karriere, derselbe Direktor.
+{1}. Karriere
+#zebras
+Remis, das sich wie ein Sieg anfühlt
+Remis, das sich wie eine Niederlage anfühlt
+kam gegen alle Erwartungen weiter
+Ihre Moral
+#formacao
+Ihre voraussichtliche Aufstellung:
+Nach Zeitungsberichten und Augenzeugen.
+Nach dem, was der Scout von der Tribüne sah.
+Mit Filmen und Berichten der letzten Spiele.
+Mit Videos der letzten Spiele.
+Mit Video und Daten zu jedem Spieler.
+Sicherheit: {1}%
+Der Scout lag bei {1} von 11 richtig.
+#olheiro2
+Wer spielt
+Wo er spielt
+mit Libero
+Von den 11 hatte der Scout {1} Namen richtig, davon {2} auf der richtigen Position.
+Was sie über uns wissen
+Nichts
+Wenig
+Einiges
+Viel
+Auswendig
+Sie wussten schon, wie wir spielen.
+Wir haben umgestellt, und damit rechneten sie nicht.
+Medaille: {1}
+Ins Notizbuch legen
+#lesionados
+Verletzt:
+#versao
+Es gibt eine neue Version des Spiels.
+Aktualisieren
+#abas
+1 Spieler
+{1} Spieler
+1 noch aktiv
+{1} noch aktiv
+alle zurückgetreten
+zurückgetreten
+Zurückgetreten
+Generation {1}
+Aufstellung, Formation und Ausrichtung.
+Der nächste Gegner, der Scout und das Training.
+Die Bilanz dieser WM.
+Gruppen, Spiele und K.-o.-Runde dieser WM.
+Dein Kader, Mann für Mann.
+Deine Turniere, die Rekorde und das Notizbuch.
+Wie jede deiner Weltmeisterschaften lief.
+Die Titel jedes Landes, mit deiner Geschichte.
+Die besten Torschützen aller Weltmeisterschaften.
+Die Spieler mit den meisten WM-Titeln.
+Die meisten Tore bei einer einzigen WM.
+Die jungen Spieler, die du verändert hast, nach Generation.
+Die Taktikkarten, die du schon entdeckt hast.
+Deine früheren Karrieren.
+Wer am meisten für dich gespielt hat.
+#noticia
+{1}: lauter Neulinge
+{1}: Die Weltmeister kehren zurück
+{1}: frisches Blut
+{1}: Der Stamm bleibt
+{1}: Jugend und Erfahrung
+Es gab noch nie eine WM: Für alle ist es die erste.
+Niemand auf dieser Liste hat eine WM gespielt.
+Die Mannschaft, die die letzte WM gewann, bricht zur Titelverteidigung auf.
+Die Liste bringt viele neue Gesichter.
+Der Trainer vertraut auf bekannte Kräfte.
+Der Trainer mischt Erfahrene mit Debütanten.
+von der WM {1} wieder dabei
+von der WM {1} wieder dabei
+zum ersten Mal bei einer WM
+zum ersten Mal bei einer WM
+zurück, nachdem sie {1} fehlten
+zurück, nachdem er {1} fehlte
+{n1} fährt zu WM Nummer {2}.
+Morgenausgabe
+Foto unseres Sonderkorrespondenten
+Nachrichten
+gerade eben
+Die Meldung zum Kader
+#outra
+schon bei einer WM für ein anderes Land
+schon bei einer WM für ein anderes Land
+#rever
+Wieder ansehen:
+Was über jeden Kader gesagt wurde.
+Nachrichten erscheinen hier, sobald du einen Kader festlegst.
+#mar30
+Brasiliens Elf reist nach Montevideo
+Unsere Spieler gehen an Bord der «Conte Verde». Franzosen, Belgier und Rumänen reisen schon auf demselben Dampfer.
+Fünfzehn Tage auf See bis Montevideo
+Die Mannschaft überquert den Atlantik auf der «Conte Verde», und die Spieler turnen an Deck.
+Die Elf schifft sich in Marseille ein
+Sie reist auf dem Dampfer «Florida», fern der übrigen Europäer.
+Montevideo erwartet die Mannschaften
+Das Land feiert hundert Jahre Verfassung, und am großen Stadion wird ohne Pause gebaut.
+Von New York an den Río de la Plata
+Nordamerikaner und Mexikaner nehmen die lange Seereise nach Montevideo auf sich.
+Die Elf bricht nach Montevideo auf
+Dreizehn Länder spielen in Uruguay um die Fußball-Weltmeisterschaft.
+Telegramme
+Italien, Spanien, Deutschland und England entsenden keine Mannschaften.
+Die FIFA stiftet dem Sieger einen Pokal.
+Die Spieler
+Der Kader
+Der Trainer hat die ganze Mannschaft ausgetauscht.
+Seit {1} war die Mannschaft bei keiner WM mehr.
+#est1
+{1}: die erste WM
+#vesp
+Uruguay kommt nicht
+Es lehnte die Einladung ab, als Antwort auf die Europäer, die 1930 nicht nach Montevideo kamen. Und wer diesmal das erste Spiel verliert, fährt heim.
+Training an Bord der «Conte Biancamano»
+Elf Tage auf See bis Italien, mit Turnen an Deck. Wer das erste Spiel verliert, fährt heim.
+Österreich und Spanien fehlen
+Österreich wurde von Deutschland annektiert und zog zurück. Spanien, im Bürgerkrieg, schickt ebenfalls keine Elf.
+Das Radio überträgt die Spiele
+Sprecher Gagliano Netto reist mit der Mannschaft auf der «Arlanza» und spricht direkt aus Frankreich.
+Das größte Stadion der Welt
+Rio beeilt sich, das Städtische Stadion fertigzustellen. Die Gerüste stehen noch.
+Die WM kommt ins Fernsehen
+Zum ersten Mal sehen einige Länder Europas die Spiele zu Hause, während sie laufen.
+Ein neues Trikot
+Weiß geht, Gelb kommt: Der Entwurf gewann den Wettbewerb einer Zeitung.
+Die Sowjets kommen
+Die Sowjetunion ist erstmals dabei. Und zum ersten Mal sind alle vier britischen Mannschaften da.
+Chile steht
+Zwei Jahre nach dem großen Erdbeben hat das Land die Stadien fertig und erwartet sechzehn Mannschaften.
+Der Pokal ist gefunden!
+Aus einer Ausstellung in London gestohlen, fand ihn ein Hund, Pickles, an einer Hecke.
+Live über Satellit
+Diese WM kommt ins Fernsehen, während gespielt wird. Und der Schiedsrichter hat zwei Karten in der Tasche: eine gelbe und eine rote.
+Beide deutschen Staaten in einer Gruppe
+Die Auslosung legte das Treffen nach Hamburg. Es geht auch um einen neuen Pokal.
+Zwei Neue in Argentinien
+Iran und Tunesien spielen ihre erste WM. Sechzehn Mannschaften in fünf Städten.
+Jetzt sind es 24
+Die WM in Spanien hat acht Mannschaften mehr. Algerien, Kamerun, Honduras, Kuwait und Neuseeland sind erstmals dabei.
+Wieder Mexiko
+Kolumbien gab die Ausrichtung ab, und die WM kehrte acht Monate nach dem Erdbeben zu den Mexikanern zurück.
+Italien ist bereit
+Zwölf Städte sind Gastgeber, mit neuen Stadien in Turin und Bari. Costa Rica, Irland und die Emirate sind erstmals dabei.
+Drei Punkte für den Sieg
+Die Regel ist neu bei einer WM. Und die Trikots tragen den Spielernamen auf dem Rücken.
+Zweiunddreißig Mannschaften
+Es ist die bisher größte WM. In der Verlängerung gewinnt, wer zuerst trifft: das Golden Goal.
+Eine WM am anderen Ende der Welt
+Erstmals in Asien und mit zwei Gastgebern, Südkorea und Japan. In Amerika laufen die Spiele mitten in der Nacht.
+Fest auf den Plätzen
+Deutsche Städte stellen Großleinwände für alle ohne Karte auf. Zwölf Spielorte, das Finale steigt in Berlin.
+Die erste WM in Afrika
+Südafrika empfängt die Welt zum Klang der Vuvuzelas.
+Elektronisches Auge auf der Torlinie
+Kameras melden dem Schiedsrichter, ob der Ball drin war. Und er trägt ein Spray, um die Mauer zu markieren.
+Der VAR kommt
+Zum ersten Mal bei einer WM kann der Schiedsrichter die Szene am Monitor prüfen.
+WM im November
+Die Hitze in Katar verschob die Spiele aus der Jahresmitte. Jede Mannschaft nimmt bis zu 26 Spieler mit.
+Jetzt sind es 48
+Drei Länder teilen sich die Rolle des Gastgebers: USA, Mexiko und Kanada. Es gibt 104 Spiele.
+#trad
+Übersetzen
+Original ansehen
+#recorde
+{n1}: WM-Rekord
+{n1} fährt zu WM Nummer {2}. Niemand war für das Land bei so vielen dabei.
+#volta50
+Zwölf Jahre ohne WM
+Der Krieg nahm die Turniere von 1942 und 1946, und eine ganze Generation ging leer aus.
+Zurück nach {1} Jahren
+#ideias97
+Der spielende Libero
+Ein freier Mann, der Fußball spielen kann, und eine Mannschaft, die sich nicht einigelt.
+Manche sind geboren, um ohne Gegenspieler zu spielen.
+Mannschaft aus Athleten
+Konditionstraining in mindestens zwei Wochen vor dem Auftakt.
+Wer in der zweiten Halbzeit läuft, hat viel früher damit angefangen.
+Pressing in ihrer Hälfte
+Offensive Ausrichtung fast das ganze Spiel, mit einer Mannschaft voller Kraft.
+Am besten erobert man den Ball nah an ihrem Tor.
+Der inverse Flügelspieler
+Ein Rechtsfuß auf dem linken Flügel oder ein Linksfuß auf dem rechten.
+Von der einen Seite flankt man. Von der anderen zieht man nach innen.
+Der tiefe Spielmacher
+Ein kreativer Mittelfeldspieler als Sechser vor der Abwehr.
+Der erste Pass entscheidet, wie der Angriff beginnt.
+Dicht und schnell
+Defensive Ausrichtung, mit jemandem außen vorn, der losläuft.
+Den Ball zu haben heißt nicht immer, das Spiel zu haben.
+Freie Außenläufer
+Drei Innenverteidiger hinten, und beide Außenverteidiger spielen im Mittelfeld.
+Mit einem mehr hinten verlieren die Außen die Angst, nach vorn zu gehen.
+Nur einer vorn
+Fünf im Mittelfeld und ein einziger Stürmer.
+Tore können auch von denen kommen, die nachrücken.
+Passen und Position
+Fünf oder mehr gelernte Mittelfeldspieler, gut eingespielt, ohne sich einzuigeln.
+Solange der Ball uns gehört, laufen sie nur.
+Kompakter Block
+Zwei Viererreihen, kein Libero, und vor dem Spiel wird die Abwehr trainiert.
+Zehn Mann können sich wie einer bewegen. Aber das muss man trainieren.
+Das trainierte Spiel
+Mannschaftstraining in mindestens zwei Wochen und die ganze WM dasselbe System.
+Und wenn jedes Training schon ein Stück Spiel wäre?
+Verloren, sofort zurückgeholt
+Offensive Ausrichtung mit jungen Beinen: Mittelfeld und Angriff im Schnitt höchstens 26 Jahre alt.
+Die ersten Sekunden ohne Ball sind die besten, um ihn zurückzuholen.
+Der einrückende Außenverteidiger
+Ein Außenverteidiger spielt als Sechser oder im zentralen Mittelfeld.
+Ein Außenverteidiger muss nicht außen wohnen.
+Die Bank entscheidet
+Alle Wechsel des Spiels nutzen.
+Heute reichen elf nicht mehr, um ein Spiel zu gewinnen.
+Abwehr und Absicherung
+Raum und Bewegung
+Methode und Ball
+Körper und Pressing
+Namen zu dieser Idee:
+Libero:
+keiner
+Bleibt frei hinter der Linie. Nicht jeder Innenverteidiger eignet sich.
+hat nie so gespielt
+hat das Zeug zum Libero
+hat schon Libero gespielt
+#pe
+Rechtsfuß
+Linksfuß
+beidfüßig
+#tecnicos
+Nationalteam-Direktor
+Wer soll das Team führen?
+Trainer
+Trainer
+Trainer
+Wechseln
+Trainer wählen
+Fehlt jemand?
+Name des Trainers
+Diesen wählen
+Gib den Namen des Trainers ein.
+{n1} übernimmt das Team.
+Wer auf der Bank die meisten Weltmeisterschaften gewann und wer welches Team trainierte.
+Wer welches Team trainierte
+Die Trainer erscheinen hier, sobald die erste WM vorbei ist.
+Weltmeister mit dir: {1}.
+Vizeweltmeister mit dir: {1}.
+Dritter Platz mit dir: {1}.
+Vierter Platz mit dir: {1}.
+Trainierte dein Team: {1}.

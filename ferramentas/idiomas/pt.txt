@@ -1,0 +1,1160 @@
+#menu
+Idioma
+Todas as Copas, de 1930 a 2026.
+Do jeito que devia ter sido.
+Está tudo salvo. Você continua do mesmo ponto.
+Continuar
+Novo jogo
+Carregar jogo
+{1} salvos
+Apagar jogo salvo
+Como se joga
+Tenho o código de uma carreira
+Procurando jogos salvos na sua conta…
+Créditos
+Jogo original de fãs, sem ligação com a FIFA nem com as federações.
+Tema
+Claro
+Escuro
+Versão {1}
+Criado por {n1}
+Redes do criador
+GitHub de {n1}
+LinkedIn de {n1}
+Voltar
+Recuperar carreira
+Nome do diretor
+Seleção
+Começar em
+Modo
+Normal
+Difícil
+Você vê a força de cada jogador e pode pedir sugestões.
+Você não vê a força de ninguém e não há sugestões. Só conta o que você sabe de futebol.
+Começar carreira
+Código da carreira
+Cole aqui o código
+Abrir carreira salva em arquivo
+{1} (1 Copa)
+{1} ({2} Copas)
+Cópia salva
+Última vez: {1}
+Toque de novo para apagar
+Apagar
+História
+Professor
+1 título ({n1})
+{1} títulos ({n2})
+1 Copa jogada
+{1} Copas jogadas
+Primeira Copa
+#ajuda
+Bem-vindo, professor!
+Escolha um país e leve-o por todas as Copas. É assim:
+Escolha a seleção e o ano
+Entre em <b>Novo jogo</b>, escolha e toque em <b>Começar carreira</b>.
+Convoque os jogadores
+Toque em cada nome que quer levar. Se preferir, a <b>Sugestão do auxiliar</b> faz a lista por você. No fim, <b>Fechar a convocação</b>.
+Prepare o time
+Você tem três semanas para treinar ou jogar amistosos. Em <b>Time</b>, escolha quem começa.
+Jogue a Copa
+Em <b>Jogo</b>, toque em <b>Jogar agora</b>. Você pode pausar a qualquer momento para mexer no time.
+Entendi, vamos jogar
+#config
+Configurações
+Voltar ao jogo
+Som
+Ligado
+Desligado
+Som: ligado
+Som: desligado
+Modo difícil
+Se sair, você só pode voltar a ele na próxima convocação.
+Toque de novo para confirmar
+Passar para o modo normal
+Imagem de época
+Como na época: preto e branco até 1966, cor a partir de 1970.
+Como na época
+Sempre em cores
+Levar a carreira para outro lugar
+O jogo salva sozinho a cada toque.
+Última cópia: {1}.
+ainda nenhuma
+neste aparelho
+na sua conta, às {1}
+só neste aparelho (a conta não respondeu)
+Gerar e copiar
+Carregar código
+Salvar em arquivo
+Abrir arquivo
+Várias carreiras
+Estão todas no menu inicial: toque em Continuar para voltar a uma, sem código nenhum.
+Você pode ter até {1}.
+Uma cópia salva este momento, para você voltar a ele quando quiser.
+Salvar uma cópia deste momento
+Voltar ao menu inicial
+Voltar ao menu
+#convocacao
+Copa de {1}
+Copa de {1}, {2}
+Convocação
+difícil
+{1} seleções.
+Você convoca {1} jogadores, com {2} por jogo.
+Você convoca {1} jogadores e não há substituições.
+{1} de {2} convocados
+{1} goleiros, {2} defensores, {3} meias, {4} atacantes
+Todos
+Gol
+Defesa
+Meio
+Ataque
+Toda a defesa
+Todo o meio
+Todo o ataque
+Goleiros
+Defensores
+Meias
+Atacantes
+Goleiro
+Meia
+Atacante
+Ver posições anteriores
+Ver mais posições
+Passar para o modo difícil
+Modo difícil: sem forças e sem sugestões. Escolha pelo que sabe deles.
+Sugestão do auxiliar
+Limpar
+{1} anos
+idade desconhecida
+ala
+{1} e {2} com você
+Falta alguém? Adicione um jogador
+Nome
+Posição
+Ano em que nasceu
+Força no auge
+Adicionar
+Fechar a convocação
+Faltam {1}
+Você tem {1} a mais
+Zagueiro
+Zagueiros
+Lateral-esquerdo
+Laterais-esquerdos
+Lateral-direito
+Laterais-direitos
+Volante
+Volantes
+Meia central
+Meias centrais
+Meia ofensivo
+Meias ofensivos
+Meia pela esquerda
+Meias pela esquerda
+Meia pela direita
+Meias pela direita
+Ponta-esquerda
+Pontas-esquerdas
+Ponta-direita
+Pontas-direitas
+Segundo atacante
+Segundos atacantes
+Ponta-de-lança
+Pontas-de-lança
+Centroavante
+Centroavantes
+As siglas cheias já têm dono na sua lista.
+#siglas
+G
+D
+M
+A
+ZAG
+LE
+LD
+VOL
+MC
+MO
+ME
+MD
+PE
+PD
+SA
+PL
+CA
+ALE
+ALD
+#contagens
+1 jogo
+{1} jogos
+1 gol
+{1} gols
+1 troca
+{1} trocas
+1 troca permitida
+{1} trocas permitidas
+1 semana
+{1} semanas
+1 título
+{1} títulos
+1 vitória
+{1} vitórias
+1 empate
+{1} empates
+1 derrota
+{1} derrotas
+1 gol marcado
+{1} gols marcados
+#time
+Time
+Jogo
+Resumo
+Copa
+Elenco
+Escalação
+Esquema
+Postura
+Defensiva
+Equilibrada
+Ofensiva
+{1} quadrado
+{1} losango
+{1} com MO
+{1} com meias
+Escalar os melhores, contando o cansaço
+Modo difícil: o auxiliar só põe em campo os primeiros que você chamou em cada posição. O resto é com você.
+Toque em um jogador e depois em outro, no campo ou no banco, para trocar. O esquema acompanha a posição de quem entra.
+escolhido.
+Também rende de {1}.
+{1} e {2}
+Toque em quem troca com ele.
+Banco
+é {1}
+força {1}
+energia {1}%
+Pendurado: mais um amarelo e fica fora
+Suspenso
+Lesionado
+fora do próximo jogo
+fora dos próximos {1} jogos
+fora da Copa
+Lesão leve: pode jogar no sacrifício ou descansar {1}
+#copa
+Grupos
+Mata-mata
+Artilheiros
+Ainda ninguém marcou nesta Copa.
+Grupo {n1}
+Grupo final
+2ª fase, {1}
+Jogo de desempate
+Jogo de desempate, {1}
+{1}, jogo extra
+16 avos de final
+Oitavas de final
+Quartas de final
+Semifinal
+Disputa do 3º lugar
+Final
+J
+V
+E
+Gols
+Pts
+Desempate: {1} {2} x {3} {4}
+Pênaltis: {1} x {2}
+Sorteio: {1}
+você passou
+passou {1}
+Na prorrogação
+Jogo extra, depois de {1} x {2}
+Jogos
+#historia
+Diretor de Seleções: {n1}
+As suas campanhas aparecem aqui quando você terminar a primeira Copa.
+Campanhas
+Países
+Numa só Copa
+Mais jogos
+Expulsões nesta Copa: {1} em {2} jogos
+Mais títulos
+Quem ganhou mais Copas
+Sem títulos ainda
+Campeão: {1}.
+{1}V {2}E {3}D, gols {4}:{5}
+Revisitar {1}
+Mais jogos pela sua seleção
+Copas: {1}
+Ainda não há jogos.
+Ainda ninguém marcou.
+Países com mais Copas
+Ainda nenhuma Copa terminou.
+Mais gols numa só Copa
+Ver mais
+Ver mais ({1} restantes)
+Artilheiros de todas as Copas
+Nas Copas aproximadas, dos seus só entram o artilheiro de cada uma e quem dá para deduzir pelo total.
+Aproximado em {1}: nessas Copas, jogadas antes de haver este ranking, faltam os gols dos adversários contra você e os dos jogos que a sua campanha mudou.
+Seus: {n1}
+Deles: {n1}
+Os jogos desta Copa não ficaram salvos, porque ela foi jogada antes de existir este registro.
+Convocados
+Quem esteve lá
+Rússia e União Soviética
+Tchéquia e Tchecoslováquia
+Sérvia e Iugoslávia
+RD Congo e Zaire
+promessa até {1}
+promessa
+Promessas
+{n1} rende acima do que se esperava.
+{n1} está sentindo o peso da Copa.
+Carreiras
+O que esta Copa mudou
+{n1} foi bem e sai maior da Copa.
+{n1} foi bem em um time que ficou devendo.
+{n1} sofreu, mas aprendeu com o time.
+{n1} sentiu o peso e sai em baixa.
+{n1} viu a campanha do banco e ganhou bagagem.
+{n1} ficou de fora e perdeu embalo.
+{n1} ficou de fora e respondeu no clube.
+As carreiras que você mudou: os jovens que levou, usou ou deixou de fora.
+Ainda nenhuma carreira mudou por sua causa.
+#preparacao
+Preparação
+Preparação, {1}
+Falta 1 semana para a estreia.
+Faltam {1} para a estreia.
+Escolha como usar esta.
+Amistoso: {1} {2} x {3} {4}
+Jogar amistoso contra {1}
+Entrosa mais do que qualquer treino, mas cansa e pode lesionar alguém.
+Treino coletivo
+Melhora o entrosamento
+Preparação física
+O time cansa menos durante a Copa
+Treinar pênaltis
+Melhora as cobranças até o fim da Copa
+Dar folga
+Sobe a moral e descansa todo mundo
+Como está o time
+Entrosamento
+Moral
+Energia dos titulares
+ótimo
+bom
+razoável
+baixo
+Cansados:
+Suspensos:
+{1} está fora: lesionado desde o jogo {2}–{3}.
+{1} está fora: já chegou lesionado à Copa.
+{1} está fora: suspenso depois do jogo {2}–{3}.
+{1} está fora: afastado do grupo depois do jogo {2}–{3}.
+{n1}. Rendem menos e se lesionam mais. Treine a recuperação ou poupe-os.
+Antes de começar:
+Guarde o seu caminho.
+A sua carreira está salva só neste navegador. Volte sempre pelo mesmo lugar e guarde o código nas Notas ou no WhatsApp: com ele, você recupera tudo.
+Copiar código da carreira
+Corte por lesão
+{n1} não recupera a tempo da Copa. Você pode chamar outro até a estreia.
+{n1} pode perder boa parte da Copa. Espere por ele ou chame outro até a estreia.
+Chamar outro
+Quem entra no lugar de {n1}?
+Chamar {n1}
+{n1} foi cortado. Entra {n2}.
+Cortes por lesão
+{n1} deu lugar a {n2}
+Em dúvida
+Jogar no sacrifício?
+Lesão leve
+Rende menos, cansa mais depressa e, em cerca de 1 a cada 5 jogos, a lesão agrava.
+Em casos raros, a Copa acaba para ele.
+Jogar assim mesmo
+Mexer no time
+O seu elenco
+Toque em uma posição para ver quem você pode chamar para ela.
+Ninguém de origem
+Também fazem:
+Quem você pode chamar
+#proximo
+{1}, dois dias depois
+x {1}
+O primeiro jogo acabou {1} x {2}.
+Jogar agora
+Desfalques
+Treino antes do jogo
+Feito: {1}.
+Recuperar
+Mais 10% de energia para todos
+Entrosar
+Time mais ajustado
+Treinar o ataque
+Mais perigo no próximo jogo
+Treinar a defesa
+Menos sustos no próximo jogo
+Vale até o fim da Copa
+{1}, postura defensiva.
+{1}, postura equilibrada.
+{1}, postura ofensiva.
+Sem substituições: quem começa vai até o fim.
+O adversário
+Para vigiar: {n1}.
+O olheiro
+{n1} sofre na lateral e deixa espaço.
+As laterais são o ponto fraco deles.
+O meio-campo é o setor mais fraco deles.
+A defesa deles é pesada e erra quando não tem tempo para pensar.
+Atacam com muita gente e deixam campo aberto nas costas.
+Quase tudo passa por {n1}.
+O perigo deles chega pelos lados do campo.
+O perigo deles entra pelo meio, com tabelas e chutes de fora.
+Parecem mais fortes do que nós: jogar aberto é um risco.
+O que pesou no jogo
+{n1} não deixou {n2} jogar.
+{n1} acabou o jogo sem pernas.
+{n1} jogou fora da posição.
+#resumo
+Campeão
+Vice-campeão
+3º lugar
+4º lugar
+Caiu na 2ª fase
+Caiu na fase de grupos
+Caiu: {1}
+{1} ganha a Copa de {2}!
+Campeão da Copa de {1}: {2}.
+{1}, {2} e {3}, com {4} e {5} sofridos.
+O seu artilheiro foi {n1}, com {2}.
+O artilheiro da Copa foi {n1} ({2}), com {3}.
+Na vida real, {1} foi campeão.
+Na vida real, {1} perdeu a final e o título ficou com {2}.
+Na vida real, {1} caiu na {2} e o título ficou com {3}.
+Na vida real, {1} chegou à fase: {2} e o título ficou com {3}.
+fase de grupos
+2ª fase
+Fim da carreira
+Você foi do começo ao fim da lista de Copas. O seu caminho está em História.
+Ver a história
+{1} não disputou {2}.
+Ir para a Copa de {1}
+Ver a Copa completa
+#partida
+Cinejornal, {1}
+Pela rádio, {1}
+Televisão, preto e branco, {1}
+Televisão em cores, {1}
+Via satélite, {1}
+Ao vivo, {1}
+Ao vivo, HD, {1}
+Pênaltis
+Fim
+Intervalo
+Pausar e mexer
+Começar o 2º tempo
+Começar a prorrogação
+Continuar o jogo
+Devagar
+Rápido
+Fora do próximo jogo
+Ver lances e outros jogos
+Lances
+Outros jogos do dia
+{n1} (contra)
+{n1} (pên.)
+Você não tem mais trocas.
+Nesta época não há substituições.
+Você pode mudar o esquema, as posições no campo e a postura.
+sai. Escolha quem entra, ou toque em outro do campo para trocarem de posição.
+Toque em quem sai e depois em quem entra.
+Barra curta é jogador cansado.
+Sai
+Entra
+toque no campo
+toque no banco
+Confirmar troca
+Cancelar
+Desfazer: {1}
+inversão de posições
+esquema {1}
+{n1} por {n2}
+entra quem?
+vazio
+Esquema em campo
+Banco: {1} por fazer
+muda para {1}
+fora de posição
+Pênalti para você!
+Sua cobrança
+Quem bate?
+Bater
+Pênalti para {1}.
+Ajeita a bola, toma distância e corre
+O goleiro defende!
+{n1} defende!
+Cobrança de {n1}, {2}
+Para fora!
+Gol!
+Cobranças
+● marcou, ○ perdeu
+Cara ou coroa?
+Continua empatado e ainda não há pênaltis: decide a moeda.
+Cara
+Coroa
+Sorteio
+Você escolheu cara. A moeda está no ar
+Você escolheu coroa. A moeda está no ar
+Deu cara!
+Deu coroa!
+Vence {1}.
+Se continuar empatado, a moeda decide. Ainda não há pênaltis.
+Se continuar empatado, tem outra partida.
+Velocidade
+#lances
+{1}' Gol de {2}: {n3}
+{1}' Gol de pênalti de {2}: {n3}
+{1}' Pênalti para {2}!
+{1}' Expulso: {n2} ({3})
+{1}' Segunda advertência, expulso: {n2} ({3})
+{1}' Segundo amarelo, expulso: {n2} ({3})
+{1}' Advertência: {n2} ({3})
+{1}' Amarelo: {n2} ({3})
+{n1} expulso
+{1} fica com {2}. Mexa no time antes de continuar.
+{1} fica com {2}. É a sua hora de atacar?
+A comissão vai decidir se joga a próxima.
+Fica fora do próximo jogo.
+{1}' Lesão: sai {n2}, entra {n3} ({4})
+{1}' Lesão: sai {n2} ({3})
+{1}' Lesão: {n2} sai e {3} fica com um a menos
+{n1} lesionado
+Fora por {1}.
+Escolha quem entra no lugar dele.
+Você não tem trocas: fica com {1}.
+{1}' Troca em {2}: entra {n3}, sai {n4}
+{1}' Troca: entra {n2}, sai {n3}
+Fim do tempo normal. Vai a prorrogação.
+Gol de ouro! Acabou.
+Continua empatado: passa {1}, com melhor campanha no grupo.
+Continua empatado. Tem outra partida em dois dias.
+Continua empatado e a decisão vai para o sorteio. A moeda cai para {1}.
+Decisão por pênaltis
+{1}' {n2} perde o pênalti ({3})
+{1} vence nos pênaltis, {2} a {3}
+Gol em revisão.
+O árbitro espera a resposta.
+Gol confirmado!
+Gol anulado!
+Impedimento!
+Toque de mão no lance.
+Possível pênalti para {1}.
+O árbitro vai ver o lance no monitor.
+Pênalti!
+Sem pênalti. Segue o jogo.
+Possível cartão vermelho para {n1}.
+Cartão vermelho!
+Segundo amarelo!
+Fica só no amarelo.
+{1}' Gol anulado de {2}: {n3}
+{1}' VAR: sem pênalti para {2}
+O gol de {n1} não vale.
+Está fora da Copa.
+Você pode chamar outro depois do jogo.
+Se ficar em campo, rende menos e pode agravar.
+Se sair, você fica com {1}.
+Deixar em campo
+Tirar
+{1}' Lesão: {n2} ({3})
+{1}' Lesão agravada: sai {n2} ({3})
+{1}' Sai lesionado: {n2} ({3})
+{1}' {n2} continua em campo, lesionado
+Piorou a lesão de {n1}
+#avisos
+Você já tem {1} carreiras salvas. Apague uma para abrir lugar.
+Carreira carregada, ao lado das outras.
+Este navegador ficou sem espaço para salvar. Copie o código desta carreira.
+Não há jogadores suficientes em condições.
+Troquei só quem estava indisponível. O resto ficou como você deixou.
+Carreira apagada.
+Este navegador não tem espaço para mais uma carreira.
+Cópia salva. Está no menu inicial, em Carregar jogo.
+Lista cheia. Tire alguém primeiro.
+Lista do auxiliar pronta. Mude quem quiser.
+Escreva o nome do jogador.
+Com esse ano, ele não tinha idade para esta Copa.
+{n1} já está na lista.
+Leve pelo menos 2 goleiros.
+Falta um goleiro.
+Semana cumprida.
+Acabou a preparação. Chegou a estreia.
+Escalação refeita com quem está em melhores condições.
+Este jogador não pode jogar.
+Entrou {n1}: o time passa para {2}.
+{n1} joga improvisado: não havia vaga na posição dele.
+Escolha primeiro um jogador do campo para cobrir este lugar.
+Posições trocadas, sem gastar substituição.
+Agora em {1}, sem gastar trocas.
+Desfeito: {1}.
+Entra {n1}, sai {n2}.
+Agora em {1}.
+A comissão perdoou {n1}: pode jogar a próxima.
+Modo difícil ligado. A convocação começa do zero.
+Você voltou ao modo normal.
+Código copiado. Cole agora nas Notas ou em uma mensagem para você mesmo.
+Código copiado.
+Copie o texto da caixa.
+Esse código não é de uma carreira válida.
+Carreira salva nos downloads.
+Esse arquivo não é de uma carreira válida.
+Este navegador não salva sozinho. Antes de sair: toque na engrenagem e em Salvar em arquivo.
+#paises
+Inglaterra
+Escócia
+País de Gales
+Irlanda do Norte
+Alemanha Ocidental
+Alemanha Oriental
+União Soviética
+Tchecoslováquia
+Iugoslávia
+Sérvia e Montenegro
+Zaire
+Índias Holandesas
+Coreia do Sul e Japão
+Estados Unidos, México e Canadá
+#anos
+A primeira de todas. As seleções europeias vieram de navio.
+Ainda não há cartões. O árbitro avisa de voz, anota o nome no caderninho e, se for preciso, aponta a saída.
+Dois zagueiros, três médios e cinco atacantes: a pirâmide é o jeito de quase todo mundo jogar.
+Mata-mata desde o primeiro dia. O campeão de 1930 preferiu não vir.
+Há quem recue dois atacantes para ajudar o meio. Na Itália, chamam de Método.
+A Europa está à beira da guerra. A Áustria já não tem seleção, e a Suécia passa direto.
+O massagista do Brasil é um argentino, Carlos Volante. Depois jogou no Flamengo, e o sobrenome dele virou nome de posição.
+A Suíça deixa um homem de sobra atrás da defesa. É o ferrolho.
+A primeira depois da guerra. Não há final marcada: o título sai de um grupo de quatro.
+Ademir joga mais à frente do que os outros meias. No Brasil, isso ganha nome: ponta-de-lança.
+No Brasil, um médio recua e um meia avança. O WM fica torto, e chamam de diagonal.
+A primeira com jogos na televisão. Nos grupos, empate dá prorrogação.
+Cada jogador passa a ter um número fixo nas costas, do primeiro ao último jogo.
+Um médio desceu para a defesa, que passa a ter três. E há centroavantes que recuam, sem ninguém saber quem os marca.
+Verão sueco, dias sem fim e 16 seleções.
+A linha de quatro separa zagueiros de laterais. A partir daqui, a sua lista também.
+O Chile recebe a Copa dois anos depois do grande terremoto.
+O ponta-esquerda do Brasil volta para ajudar no meio. O 4-2-4 vira 4-3-3 sem trocar ninguém.
+A taça foi roubada em março. Quem a achou foi um cachorro chamado Pickles.
+Há quem comece a abrir mão dos pontas para pôr mais gente no meio. O 4-1-3-2 entra na lista de esquemas.
+A televisão ganha cor. Estreiam os cartões e as substituições.
+A bola ganhou gomos pretos para se ver bem nas TVs em preto e branco.
+O meio se divide entre quem marca e quem cria: a lista passa a ter volantes e meias, e o 4-4-2 ganha variações.
+Taça nova, e a segunda fase passa a ser em grupos.
+Na Holanda ninguém guarda posição: se o lateral sobe, outro cobre. E a pressão começa no campo do adversário.
+Papel picado caindo das arquibancadas.
+No Brasil se fala em overlapping e ponto futuro: o lateral passa por fora, e a bola vai para onde ele vai estar.
+Agora são 24 seleções.
+O Brasil joga sem ponta-direita. O lado fica vazio, e quem quiser aparece.
+O México recebe outra vez, no lugar da Colômbia. Altitude e sol do meio-dia.
+Com três zagueiros atrás, alguns laterais viram alas: tanto defendem quanto jogam no meio, pela beirada. O 3-5-2 pode ser com alas ou com meias.
+O Muro de Berlim caiu há poucos meses.
+Há times com três zagueiros e um líbero: dois marcam, um fica na sobra.
+A vitória passa a valer 3 pontos. Prepare o time para o calor.
+Os nomes aparecem nas costas das camisas, e os árbitros deixam de vestir só preto.
+O mesmo 4-4-2, de dois jeitos. Na Europa, em linha; no Brasil, com dois volantes e dois meias por dentro.
+São 32 seleções, e o gol de ouro decide prorrogações.
+Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a se espalhar.
+A primeira na Ásia e a primeira com dois anfitriões.
+O Brasil junta um terceiro zagueiro para soltar os laterais, que viram alas.
+O gol de ouro acabou: a prorrogação é jogada até o fim.
+Muitos times já deixam um só atacante na frente e enchem o meio.
+A primeira na África. Vai haver vuvuzelas.
+O 4-2-3-1 deixou de ser novidade e virou o esquema da moda.
+A bola que entra já é confirmada por tecnologia.
+Os três zagueiros, que pareciam coisa do passado, estão de volta.
+Estreia o árbitro de vídeo. Há uma troca extra na prorrogação.
+Escanteios e faltas são ensaiados como jogadas. Bola parada virou arma.
+Uma Copa em novembro, com cinco trocas por jogo.
+Os times defendem mais juntos, com poucos metros entre o primeiro e o último homem.
+São 48 seleções e três países. Há uma fase nova, os 16 avos de final.
+Há uma pausa para água no meio de cada tempo. Para os treinadores, é mais uma preleção.
+#desfalques
+{1} está fora: levou uma entrada de Liebrich no tornozelo, contra a Alemanha.
+{1} está fora: quebrou a perna num choque com Vavá, contra o Brasil.
+{1} está fora: sofreu uma distensão na coxa, contra a Tchecoslováquia.
+{1} está fora: levou 14 pontos na perna depois de uma entrada de Bonnel, contra a França.
+{1} está fora: deslocou o ombro contra a Itália e jogou até o fim com o braço na tipoia.
+{1} está fora: não passou no exame antidoping.
+{1} está fora: machucou o cotovelo contra a França.
+{1} está fora: foi atropelado pelo goleiro Schumacher e perdeu três dentes.
+{1} está fora: machucou o pé contra a Polônia.
+{1} está fora: pegou uma infecção intestinal.
+{1} está fora: deslocou o ombro contra o Marrocos.
+{1} está fora: quebrou a perna contra a União Soviética.
+{1} está fora: levou o segundo amarelo por pôr a mão na bola.
+{1} está fora: foi operado do joelho.
+{1} está fora: deu uma cotovelada em {2}.
+{1} está fora: levou uma cotovelada de Leonardo e fraturou o rosto.
+{1} está fora: quebrou o nariz de Luis Enrique com uma cotovelada que o juiz não viu.
+{1} está fora: fez um gesto obsceno à própria torcida e foi mandado para casa.
+{1} está fora: pisou em Fuad Amin, da Arábia Saudita.
+{1} está fora: foi expulso por encostar em Bilić, que caiu agarrado ao rosto.
+{1} está fora: machucou a coxa pouco antes da Copa.
+{1} está fora: participou nos dois gols da virada contra a Inglaterra e depois foi expulso por uma entrada em Danny Mills.
+{1} está fora: levou o segundo amarelo por uma falta que travou um contra-ataque da Coreia do Sul.
+{1} está fora: machucou o joelho logo no primeiro minuto contra a Suécia.
+{1} está fora: levou o segundo amarelo num lance em que Keita fingiu ter sido atingido no rosto.
+{1} está fora: insultou o técnico e foi mandado para casa.
+{1} está fora: defendeu com a mão um gol certo de Gana no último lance. Gana perdeu o pênalti e o Uruguai passou.
+{1} está fora: levou o segundo amarelo por atrapalhar a reposição de bola do goleiro Ospina.
+{1} está fora: levou uma joelhada de Zúñiga nas costas e fraturou uma vértebra.
+{1} está fora: mordeu o ombro de Chiellini dentro da área, contra a Itália.
+{1} está fora: agrediu um dirigente e foi mandado para casa.
+{1} está fora: se recusou a entrar em campo contra a Nigéria e foi mandado para casa.
+{1} está fora: machucou o ombro na final da Liga dos Campeões.
+{1} está fora: torceu o tornozelo.
+{1} está fora: se desentendeu com o técnico e foi afastado.
+{1} está fora: quebrou a perna numa entrada de Madibo, contra o Catar.
+{1} está fora: quebrou o braço ao comemorar a vitória sobre o México.
+{1} está fora: deu um soco em Cruz na confusão depois do jogo com a Argentina, e a televisão pegou tudo.
+{1} está fora: deu uma cabeçada em Müller, que estava sentado no chão, e foi expulso.
+{1} está fora: deu uma cotovelada nas costas de Mandžukić sem razão aparente e foi expulso.
+{1} está fora: entrou no jogo com a Alemanha e foi expulso quatro minutos depois.
+{1} está fora: foi expulso aos 56 segundos contra a Escócia, a expulsão mais rápida das Copas.
+{1} está fora: levou o segundo amarelo e chorou em campo, porque já não poderia jogar uma final.
+{1} está fora: foi expulso contra a Nigéria no dia em que fazia 28 anos.
+{1} está fora: levou o segundo amarelo contra a Bulgária. No mesmo ano já tinha perdido, suspenso, a final da Liga dos Campeões.
+{1} está fora: fez três gols na Bélgica, mas levou o segundo amarelo contra a União Soviética.
+{1} está fora: levou o segundo amarelo marcando Zico, no jogo com o Brasil.
+{1} está fora: derrubou Neeskens por trás e foi o primeiro brasileiro a ver o cartão vermelho numa Copa.
+{1} está fora: viu o primeiro cartão vermelho da história das Copas, contra a Alemanha Ocidental.
+{1} está fora: foi expulso por uma entrada dura em Bresciano, contra a Austrália.
+{1} está fora: se machucou contra a Tchéquia. Materazzi entrou no lugar dele e marcou.
+{1} está fora: fez os dois gols contra Portugal e saiu lesionado, amparado por Cristiano Ronaldo.
+{1} está fora: se machucou comemorando um gol contra a Inglaterra.
+{1} está fora: foi expulso aos três minutos por travar um chute com o braço, contra o Japão.
+{1} está fora: atirou a bola na direção do árbitro e foi expulso, contra o Marrocos.
+{1} está fora: se machucou no aquecimento, tentou jogar contra a Rússia e só aguentou meia hora.
+{1} está fora: quebrou o tornozelo contra a Coreia do Sul.
+{1} está fora: levou uma cuspida de Rijkaard, e os dois foram expulsos.
+{1} está fora: pôs a mão na bola fora da área, contra a Noruega, e foi o primeiro goleiro expulso numa Copa.
+{1} está fora: foi expulso por um chute no árbitro que não foi ele quem deu.
+{1} está fora: foi expulso contra a Argentina. Seis minutos depois, o irmão dele fez o gol da vitória.
+{1} está fora: derrubou Caniggia com tanta força que perdeu a chuteira, e foi expulso.
+{1} está fora: fez um gol no México e foi expulso logo a seguir.
+{1} está fora: cometeu um pênalti, fez o gol do empate e foi expulso, tudo no jogo com a Dinamarca.
+{1} está fora: chutou a bola nas pernas de Rivaldo, que caiu agarrado ao rosto, e foi expulso. Rivaldo levou só uma multa.
+{1} está fora: foi expulso contra a Grécia e recebeu mais de mil ameaças de morte.
+{1} está fora: parou a bola com o braço em cima da linha, contra Gana, e foi expulso.
+{1} está fora: pôs a mão na bola contra a Holanda e foi o primeiro dos quatro expulsos do jogo.
+{1} está fora: foi um dos quatro expulsos do jogo com a Holanda, recorde numa partida de Copa.
+{1} está fora: entrou no fim contra Portugal e levou dois amarelos em poucos minutos.
+{1} está fora: saiu da área e atropelou Taremi, contra o Irã.
+{1} está fora: foi o primeiro expulso de uma Copa por tapar a boca ao discutir com um adversário.
+{1} está fora: levou dois jogos de suspensão por uma entrada alta em Gallardo, contra o México.
+{1} está fora: travou as costas contra a Sérvia. O médico desconfiou do colchão do hotel.
+{1} está fora: machucou a coxa contra a Bélgica.
+{1} está fora: o Real Madrid pediu por carta que não jogasse a final, por causa da coxa. Ele rasgou a carta.
+{1} está fora: quebrou um osso do pé em abril, num jogo com o Chelsea.
+{1} está fora: fez o primeiro gol contra os Estados Unidos e saiu de maca, com a coxa machucada.
+#ideias
+À moda da época
+Meias recuados
+Homem na sobra
+Centroavante que recua
+Linha de quatro
+Ponta que volta
+Time sem pontas
+Sombra do craque
+Poupar os titulares
+Lateral que ataca
+Zagueiro que constrói
+Todos trocam de lugar
+O esquema da época, cada um no seu lugar e quase sempre os mesmos onze.
+Três atacantes em vez de cinco e mais dois homens no meio.
+Um meia no centro da defesa e o time fechado.
+Um meia no lugar do centroavante.
+Quatro defensores, dois meias e quatro atacantes.
+Um atacante jogando no meio, com três ou mais à frente dele.
+Quatro ou mais no meio, todos meias de origem, e nenhum ponta.
+Um bom marcador no caminho do craque deles.
+Meio time trocado na fase de grupos, pensando no que vem depois.
+Um defensor jogando no meio, com a zaga composta atrás dele.
+Um meia na zaga, sem fechar o time.
+Quatro homens que mudam de posição durante o jogo.
+Quando um homem só decide o jogo, alguém pode passar a tarde ao lado dele.
+Copa se ganha no fim. Nem todos os jogos pedem os mesmos onze.
+Os defensores também têm pernas para correr para a frente.
+E se o primeiro passe saísse de quem sabe passar?
+Se ninguém guarda o lugar, quem é que eles marcam?
+O lado mais fraco deles ficou por explorar.
+No meio-campo, quem mandou foram eles.
+Havia espaço nas costas deles, e ninguém o atacou.
+A defesa deles teve sempre tempo para sair jogando.
+Ninguém apareceu na frente dele.
+Os lados do nosso campo ficaram descobertos.
+Perto da nossa área, havia sempre um deles livre.
+Cartão novo
+Bronze
+Prata
+Ouro
+Platina
+À moda
+O diferencial da época
+À frente do seu tempo
+À frente do seu tempo, e com resultado
+Nível {1} de 10
+O time cresce com você. Cada cartão, meta batida e título faz você subir.
+{1} de {2} cartões
+Ninguém diz como se faz: experimente em campo, repita e veja o que o time aprende. O que você descobrir fica aqui para as próximas carreiras.
+Caderno
+O que o time está aprendendo
+sabe de cor
+quase lá
+entendendo
+estranhando
+O time ainda estranha:
+O time começa a entender:
+Já sai bem, mas falta um jogo de Copa sem perder:
+Atacamos por onde eles sofrem.
+Fechamos o caminho deles.
+Meta:
+Ganhar um jogo
+Passar da primeira fase
+Ficar entre os oito primeiros
+Ficar entre os quatro primeiros
+Chegar à final
+Ficar entre os dois primeiros
+Pela força, é a {1}ª seleção desta Copa.
+Meta superada!
+Meta cumprida.
+Meta não cumprida.
+#sugestoes
+O nome vai também para a lista de sugestões do jogo, sem dizer quem o mandou.
+#moral
+Horrorosa
+Má
+Abalada
+Neutra
+Boa
+Ótima
+Perfeita
+vitória do time
+vitória contra um favorito
+derrota do time
+derrota para um time mais fraco
+fez gol
+há {1} jogos sem entrar
+perdeu um pênalti
+foi expulso
+joga fora da posição
+cobriu um lesionado e ganhou
+folga na preparação
+De cabeça baixa:
+#hidratacao
+Pausa para hidratação
+{1}' Pausa para hidratação
+O adversário volta mais ofensivo.
+O adversário volta mais fechado.
+O adversário não mudou a postura.
+Os mais cansados
+Em 2026, o árbitro para todos os jogos no meio de cada tempo.
+Parar o jogo
+Seguir direto
+#jovens
+{n1} explodiu: está no seu máximo.
+{n1} está se soltando.
+{n1} está perdendo confiança.
+como chegou à convocação
+#treinador70
+Notas
+Notas do adversário
+melhor em campo
+média
+grande jogo
+jogo fraco
+traz a confiança do título
+vem de uma boa Copa
+ainda carrega a última Copa
+a seleção chega mais forte
+a seleção chega mais fraca
+O clima no grupo
+Atuais campeões, com {1} daquele grupo: chegam confiantes.
+Correu bem a última Copa, e {1} daquele grupo continuam.
+Ainda pesa a última Copa: {1} daquele grupo continuam.
+Grupo quase todo novo: chega sem peso nem embalo.
+Pela força, chega melhor do que na última Copa.
+Pela força, chega pior do que na última Copa.
+Arquivo
+Jovens
+Seleções
+Copas disputadas
+Títulos
+Carreiras anteriores
+incompleta
+Consultar
+Quando você recomeçar a carreira, a que acabou fica guardada aqui, inteira. O caderno, os cartões e o nível seguem com você.
+Recomeçar carreira
+O caderno, os cartões e o seu nível seguem com você. O time começa do zero, e a história das Copas também.
+Esta carreira ainda não acabou.
+Vai para o Arquivo como incompleta e não dá mais para continuar.
+A carreira que você terminou vai inteira para o Arquivo.
+Esta carreira ainda não tem nenhuma Copa acabada.
+Por isso, não fica no Arquivo.
+Começar carreira nova
+Com o mesmo diretor, outra seleção ou outro ano. A carreira de agora vai para o Arquivo, em História.
+Carreira arquivada
+Só para consulta.
+Voltar ao Arquivo
+Não deu para abrir esta carreira.
+Carreira nova, mesmo diretor.
+{1}ª carreira
+#zebras
+empate com sabor de vitória
+empate com sabor de derrota
+passou de fase contra as expectativas
+Moral deles
+#formacao
+Provável formação deles:
+Pelo que contam os jornais e quem os viu jogar.
+Pelo que o olheiro viu da arquibancada.
+Com filmes e relatórios dos últimos jogos.
+Com vídeos dos últimos jogos.
+Com vídeo e dados de cada jogador.
+Certeza: {1}%
+O olheiro acertou {1} dos 11.
+#olheiro2
+Quem joga
+Onde joga
+com líbero
+Dos 11, o olheiro acertou {1} nomes e, desses, {2} no lugar certo.
+O que sabem de nós
+Nada
+Pouco
+Alguma coisa
+Bastante
+De cor
+Eles já sabiam como jogamos.
+Mudamos, e eles não contavam com isso.
+Medalha de {1}
+Guardar no caderno
+#lesionados
+Lesionados:
+#versao
+Há uma versão nova do jogo.
+Atualizar
+#abas
+1 jogador
+{1} jogadores
+1 ainda joga
+{1} ainda jogam
+todos aposentados
+já aposentado
+Aposentado
+Geração de {1}
+Escalação, esquema e postura.
+O próximo adversário, o olheiro e o treino.
+O balanço desta Copa.
+Grupos, jogos e mata-mata desta Copa.
+Os seus convocados, um a um.
+As suas campanhas, os recordes e o caderno.
+Como correu cada Copa que você jogou.
+Os títulos de cada seleção, com a sua história.
+Os maiores goleadores de todas as Copas.
+Os jogadores que mais Copas ganharam.
+Quem fez mais gols numa só Copa.
+Os jovens que você mudou, por geração.
+Os cartões táticos que você já descobriu.
+As suas carreiras anteriores.
+Quem mais jogou por você.
+#noticia
+{1}: todos estreantes
+{1}: os campeões voltam
+{1}: sangue novo
+{1}: a base fica
+{1}: juventude e experiência
+Nunca houve uma Copa: é a primeira para todo mundo.
+Ninguém desta lista jogou uma Copa.
+O grupo que ganhou a última Copa parte para a defesa do título.
+A lista traz muitas caras novas.
+O treinador confia em quem já conhece.
+O treinador junta quem já foi com quem vai estrear.
+voltam da Copa de {1}
+volta da Copa de {1}
+vão à primeira Copa
+vai à primeira Copa
+estão de volta, depois de ficarem fora em {1}
+está de volta, depois de ficar fora em {1}
+{n1} vai para a {2}ª Copa.
+Edição da manhã
+Foto do nosso enviado especial
+Notícias
+agora mesmo
+A notícia da convocação
+#outra
+já foram à Copa por outra seleção
+já foi à Copa por outra seleção
+#rever
+Para rever:
+O que se disse de cada convocação.
+As notícias aparecem aqui quando você fechar uma convocação.
+#mar30
+Parte para Montevidéo o seleccionado brasileiro
+Embarcam no «Conte Verde» os nossos players. No mesmo vapor já viajam francezes, belgas e rumenos.
+Quinze dias de mar até Montevidéo
+A delegação atravessa o Atlantico no «Conte Verde», e os players fazem gymnastica no convés.
+O seleccionado embarca em Marselha
+Segue no vapor «Florida», longe das outras delegações da Europa.
+Montevidéo espera as delegações
+O paiz festeja o centenario da sua Constituição, e as obras do grande stadium não param.
+De Nova York para o Rio da Prata
+Norte-americanos e mexicanos fazem por mar a longa viagem até Montevidéo.
+O seleccionado segue para Montevidéo
+Treze paizes disputam no Uruguay o Campeonato Mundial de Football.
+Telegrammas
+Italia, Hespanha, Allemanha e Inglaterra não mandam quadros ao certamen.
+A FIFA offerece uma taça ao vencedor.
+Os players
+Os convocados
+O treinador trocou o grupo inteiro.
+A seleção não ia a uma Copa desde {1}.
+#est1
+{1}: a primeira Copa
+#vesp
+O Uruguay não vem
+Recusou o convite, em resposta aos europeus que não foram a Montevidéo em 1930. E, desta vez, quem perder o primeiro jogo volta para casa.
+Treinos a bordo do «Conte Biancamano»
+Onze dias de mar até a Italia, com gymnastica no convés. Quem perder o primeiro jogo volta para casa.
+Faltam a Austria e a Hespanha
+A Austria foi annexada á Allemanha e desistiu. A Hespanha, em guerra civil, tambem não manda quadro.
+O radio vae irradiar os jogos
+O speaker Gagliano Netto viaja no «Arlanza» com a delegação e falará directamente da França.
+O maior estádio do mundo
+O Rio corre para aprontar o Estádio Municipal. Os andaimes ainda estão de pé.
+A Copa chega à televisão
+Pela primeira vez, alguns países da Europa verão os jogos em casa, na hora em que acontecem.
+Camisa nova
+Sai o branco, entra o amarelo: o desenho venceu o concurso de um jornal.
+Os soviéticos vêm
+É a estréia da União Soviética. E, pela primeira vez, os quatro selecionados britânicos estarão juntos.
+O Chile ficou de pé
+Dois anos depois do grande terremoto, o país aprontou os estádios e espera dezesseis seleções.
+Acharam a taça!
+Roubada de uma exposição em Londres, ela foi encontrada por um cachorro, Pickles, ao pé de uma cêrca viva.
+Ao vivo, via satélite
+Esta Copa chega pela televisão na hora do jôgo. E o juiz leva dois cartões no bôlso: um amarelo e um vermelho.
+As duas Alemanhas no mesmo grupo
+O sorteio marcou o encontro para Hamburgo. Há também uma taça nova em disputa.
+Duas caras novas na Argentina
+Irã e Tunísia vão jogar a sua primeira Copa. São dezesseis seleções em cinco cidades.
+Agora são 24
+A Copa da Espanha tem oito seleções a mais. Argélia, Camarões, Honduras, Kuwait e Nova Zelândia estréiam.
+O México de novo
+A Colômbia desistiu de organizar, e a Copa voltou aos mexicanos, oito meses depois do terremoto.
+A Itália de casa arrumada
+Doze cidades recebem os jogos, com estádios novos em Turim e Bari. Costa Rica, Irlanda e Emirados Árabes estréiam.
+Vitória vale três pontos
+A regra é nova em Copas. E as camisas trazem o nome do jogador nas costas.
+Trinta e duas seleções
+É a maior Copa até hoje. Na prorrogação, quem fizer o primeiro gol ganha: é o gol de ouro.
+A Copa do outro lado do mundo
+Pela primeira vez na Ásia e com dois donos da casa, Coréia do Sul e Japão. Na América, os jogos serão de madrugada.
+Festa nas praças
+As cidades alemãs montam telões para quem ficou sem ingresso. São doze sedes, e a final será em Berlim.
+A primeira Copa na África
+A África do Sul recebe o mundo ao som das vuvuzelas.
+Olho eletrônico na linha do gol
+Câmeras avisam o juiz se a bola entrou. E ele leva um spray para marcar a barreira.
+Vem aí o VAR
+Pela primeira vez em uma Copa, o juiz poderá rever o lance no monitor.
+Copa em novembro
+O calor do Catar tirou os jogos do meio do ano. Cada seleção leva até 26 jogadores.
+Agora são 48
+Três países dividem a casa: Estados Unidos, México e Canadá. Serão 104 jogos.
+#trad
+Traduzir
+Ver no original
+#recorde
+{n1}: recorde de Copas
+{n1} chega à {2}ª Copa. Ninguém foi a tantas pelo país.
+#volta50
+Doze anos sem Copa
+A guerra levou os torneios de 1942 e 1946, e uma geração inteira ficou sem jogar.
+De volta depois de {1} anos
+#ideias97
+Líbero que sai jogando
+Um homem na sobra, com bola no pé, e o time sem se fechar.
+Alguns nasceram para jogar sem marcar ninguém.
+Time de atletas
+Preparação física em pelo menos duas semanas antes da estreia.
+Quem corre no segundo tempo começou a correr muito antes.
+Pressão no campo deles
+Postura ofensiva quase o jogo todo, com o time cheio de fôlego.
+O melhor lugar para roubar a bola é perto do gol deles.
+Ponta do pé trocado
+Um destro aberto na ponta esquerda, ou um canhoto na direita.
+De um lado se cruza. Do outro, se corta para dentro.
+Volante que arma
+Um meia de criação jogando de volante, na frente da zaga.
+O primeiro passe decide como começa o ataque.
+Fechado e rápido
+Postura defensiva, com alguém aberto na frente para correr.
+Ter a bola nem sempre é ter o jogo.
+Alas soltos
+Três zagueiros atrás e os dois laterais jogando no meio.
+Com mais um atrás, quem corre pelo lado perde o medo de subir.
+Um só na frente
+Cinco no meio e um atacante sozinho.
+O gol também pode nascer de quem chega de trás.
+Toque e posição
+Cinco ou mais meias de origem, bem entrosados, sem se fechar.
+Enquanto a bola é nossa, eles só correm.
+Bloco curto
+Duas linhas de quatro, sem líbero, com a defesa treinada antes do jogo.
+Dez homens podem se mexer como um só. Mas isso se treina.
+Jogo treinado
+Treino coletivo em pelo menos duas semanas e o mesmo esquema a Copa toda.
+E se cada treino já fosse um pedaço do jogo?
+Perdeu, recupera já
+Postura ofensiva com pernas jovens: meio e ataque com média de até 26 anos.
+Os primeiros segundos sem a bola são os melhores para recuperá-la.
+Lateral por dentro
+Um lateral jogando de volante ou meia central.
+O lateral não precisa morar na lateral.
+Banco que decide
+Usar todas as trocas do jogo.
+Hoje, onze não bastam para ganhar uma partida.
+Defesa e cobertura
+Espaço e movimento
+Método e bola
+Corpo e pressão
+Nomes ligados à ideia:
+Líbero:
+nenhum
+Fica na sobra, atrás da linha. Nem todo zagueiro serve.
+nunca jogou assim
+leva jeito para líbero
+já jogou de líbero
+#pe
+destro
+canhoto
+ambidestro
+#tecnicos
+Diretor de Seleções
+Quem vai comandar o time?
+Técnico
+Technico
+Técnicos
+Trocar
+Escolher o técnico
+Faltou alguém?
+Nome do técnico
+Escolher este
+Escreva o nome do técnico.
+{n1} assume a seleção.
+Quem ganhou mais Copas no banco e quem dirigiu cada seleção.
+Quem dirigiu cada seleção
+Os técnicos aparecem aqui quando a primeira Copa terminar.
+Campeão do mundo com você em {1}.
+Vice do mundo com você em {1}.
+Terceiro lugar com você em {1}.
+Quarto lugar com você em {1}.
+Dirigiu a sua seleção em {1}.

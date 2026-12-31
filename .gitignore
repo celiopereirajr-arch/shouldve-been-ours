@@ -1,3 +1,9 @@
 publico/
 fonte/dados.js
 node_modules/
+__pycache__/
+ferramentas/treinadores/[a-z][a-z]1.txt
+ferramentas/treinadores/[a-z][a-z]2.txt
+ferramentas/treinadores/[a-z][a-z]70.txt
+!ferramentas/treinadores/en*.txt
+!ferramentas/treinadores/es*.txt

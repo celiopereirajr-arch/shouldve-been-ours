@@ -1,0 +1,1162 @@
+#menu
+Taal
+Alle WK's, van 1930 tot 2026.
+Zoals het had moeten zijn.
+Alles is opgeslagen. Je gaat verder waar je was.
+Doorgaan
+Nieuw spel
+Spel laden
+{1} opgeslagen
+Opgeslagen spel wissen
+Zo speel je
+Ik heb een carrièrecode
+Opgeslagen spellen zoeken in je account…
+Credits
+Origineel spel van fans, zonder band met de FIFA of voetbalbonden.
+Thema
+Licht
+Donker
+Versie {1}
+Gemaakt door {n1}
+Links van de maker
+GitHub van {n1}
+LinkedIn van {n1}
+Terug
+Carrière herstellen
+Naam van de directeur
+Nationaal elftal
+Beginnen in
+Modus
+Normaal
+Moeilijk
+Je ziet de sterkte van elke speler en kunt om suggesties vragen.
+Je ziet van niemand de sterkte en er zijn geen suggesties. Alleen je voetbalkennis telt.
+Carrière beginnen
+Carrièrecode
+Plak hier de code
+Carrière uit bestand openen
+{1} (1 WK)
+{1} ({2} WK's)
+Opgeslagen kopie
+Laatst gespeeld: {1}
+Tik nog eens om te wissen
+Wissen
+Archief
+Coach
+1 titel ({n1})
+{1} titels ({n2})
+1 WK gespeeld
+{1} WK's gespeeld
+Eerste WK
+#ajuda
+Welkom, coach!
+Kies een land en leid het door alle WK's. Zo werkt het:
+Kies het land en het jaar
+Open <b>Nieuw spel</b>, maak je keuze en tik op <b>Carrière beginnen</b>.
+Selecteer de spelers
+Tik op elke naam die je mee wilt nemen. Als je wilt, maakt de <b>Suggestie van de assistent</b> de lijst voor je. Kies aan het eind <b>Selectie afsluiten</b>.
+Bereid het team voor
+Je hebt drie weken om te trainen of oefenduels te spelen. Bij <b>Team</b> kies je wie er begint.
+Speel het WK
+Tik bij <b>Duel</b> op <b>Nu spelen</b>. Je kunt altijd pauzeren om het team aan te passen.
+Begrepen, spelen maar
+#config
+Instellingen
+Terug naar het spel
+Geluid
+Aan
+Uit
+Geluid: aan
+Geluid: uit
+Moeilijke modus
+Als je eruit gaat, kun je pas bij de volgende selectie terug.
+Tik nog eens om te bevestigen
+Naar de normale modus
+Beeld uit die tijd
+Zoals toen: zwart-wit tot 1966, kleur vanaf 1970.
+Zoals toen
+Altijd in kleur
+Carrière meenemen
+Het spel slaat bij elke tik vanzelf op.
+Laatste kopie: {1}.
+nog geen
+op dit apparaat
+in je account, om {1}
+alleen op dit apparaat (het account reageerde niet)
+Maken en kopiëren
+Code laden
+Opslaan in bestand
+Bestand openen
+Meerdere carrières
+Ze staan allemaal in het hoofdmenu: tik op Doorgaan om naar een carrière terug te keren, zonder code.
+Je kunt er maximaal {1} hebben.
+Een kopie bewaart dit moment, zodat je er altijd naar terug kunt.
+Kopie van dit moment opslaan
+Terug naar het hoofdmenu
+Terug naar het menu
+#convocacao
+WK {1}
+WK {1}, {2}
+Selectie
+moeilijk
+{1} landen.
+Je selecteert {1} spelers, met {2} per duel.
+Je selecteert {1} spelers en er zijn geen wissels.
+{1} van {2} geselecteerd
+{1} keepers, {2} verdedigers, {3} middenvelders, {4} aanvallers
+Alle
+Doel
+Achter
+Midden
+Voor
+Hele verdediging
+Hele middenveld
+Hele aanval
+Keepers
+Verdedigers
+Middenvelders
+Aanvallers
+Keeper
+Middenvelder
+Aanvaller
+Vorige posities tonen
+Meer posities tonen
+Naar de moeilijke modus
+Moeilijke modus: geen sterktes en geen suggesties. Kies op wat je van ze weet.
+Suggestie van de assistent
+Leegmaken
+{1} jaar
+leeftijd onbekend
+wingback
+{1} en {2} bij jou
+Mis je iemand? Voeg een speler toe
+Naam
+Positie
+Geboortejaar
+Sterkte op zijn best
+Toevoegen
+Selectie afsluiten
+Nog {1}
+{1} te veel
+Centrale verdediger
+Centrale verdedigers
+Linksback
+Linksbacks
+Rechtsback
+Rechtsbacks
+Verdedigende middenvelder
+Verdedigende middenvelders
+Centrale middenvelder
+Centrale middenvelders
+Aanvallende middenvelder
+Aanvallende middenvelders
+Linkermiddenvelder
+Linkermiddenvelders
+Rechtermiddenvelder
+Rechtermiddenvelders
+Linksbuiten
+Linksbuitens
+Rechtsbuiten
+Rechtsbuitens
+Schaduwspits
+Schaduwspitsen
+Binnenspeler
+Binnenspelers
+Spits
+Spitsen
+Gevulde posities zijn al bezet in je lijst.
+#siglas
+K
+V
+M
+A
+CV
+LB
+RB
+VM
+CM
+AM
+LM
+RM
+LBU
+RBU
+SS
+BI
+SP
+LWB
+RWB
+#contagens
+1 duel
+{1} duels
+1 doelpunt
+{1} doelpunten
+1 wissel
+{1} wissels
+1 wissel toegestaan
+{1} wissels toegestaan
+1 week
+{1} weken
+1 titel
+{1} titels
+1 zege
+{1} zeges
+1 gelijkspel
+{1} gelijke spelen
+1 nederlaag
+{1} nederlagen
+1 doelpunt voor
+{1} doelpunten voor
+#time
+Team
+Duel
+Overzicht
+WK
+Spelers
+Opstelling
+Systeem
+Speelstijl
+Verdedigend
+In balans
+Aanvallend
+{1} vierkant
+{1} ruit
+{1} met AM
+{1} met middenvelders
+De besten opstellen, rekening houdend met vermoeidheid
+Moeilijke modus: de assistent stelt per positie alleen de eersten op die je hebt geselecteerd. De rest is aan jou.
+Tik op een speler en dan op een andere, op het veld of op de bank, om te wisselen. Het systeem past zich aan de nieuwe speler aan.
+gekozen.
+Speelt ook als: {1}.
+{1} en {2}
+Tik op wie met hem wisselt.
+Bank
+is {1}
+sterkte {1}
+energie {1}%
+Op scherp: nog een gele kaart en hij is geschorst
+Geschorst
+Geblesseerd
+mist het volgende duel
+mist de volgende {1} duels
+mist het WK
+Lichte blessure: kan geblesseerd spelen of rusten, duur: {1}
+#copa
+Groepen
+Knock-out
+Topscorers
+Nog niemand heeft op dit WK gescoord.
+Groep {n1}
+Finalegroep
+2e ronde, {1}
+Beslissingsduel
+Beslissingsduel, {1}
+{1}, extra duel
+Zestiende finales
+Achtste finales
+Kwartfinales
+Halve finale
+Troostfinale
+Finale
+GS
+W
+G
+Goals
+Ptn
+Beslissingsduel: {1} {2} – {3} {4}
+Strafschoppen: {1} – {2}
+Loting: {1}
+jij bent door
+{1} is door
+Na verlenging
+Extra duel, na {1} – {2}
+Duels
+#historia
+Directeur Nationale Elftallen: {n1}
+Je toernooien verschijnen hier als je het eerste WK hebt afgerond.
+Toernooien
+Landen
+Op één WK
+Meeste duels
+Rode kaarten op dit WK: {1} in {2} duels
+Meeste titels
+Wie won de meeste WK's
+Nog geen titels
+Kampioen: {1}.
+{1}W {2}G {3}V, goals {4}:{5}
+{1} terugkijken
+Meeste duels voor jouw land
+WK's: {1}
+Nog geen duels.
+Nog niemand heeft gescoord.
+Landen met de meeste WK-titels
+Er is nog geen WK afgelopen.
+Meeste goals op één WK
+Meer tonen
+Meer tonen (nog {1})
+Topscorers van alle WK's
+Bij de geschatte WK's tellen van jouw spelers alleen de topscorer van elk toernooi en wie uit het totaal af te leiden is.
+Geschat voor {1}: die WK's zijn gespeeld voordat deze ranglijst bestond. De goals van tegenstanders tegen jou en die uit duels die jouw toernooi veranderde ontbreken.
+Van jou: {n1}
+Van hen: {n1}
+De duels van dit WK zijn niet bewaard, omdat het is gespeeld voordat dit archief bestond.
+Selectie
+Wie erbij waren
+Rusland en Sovjet-Unie
+Tsjechië en Tsjecho-Slowakije
+Servië en Joegoslavië
+DR Congo en Zaïre
+potentieel tot {1}
+talent
+Talenten
+{n1} presteert boven verwachting.
+{n1} voelt de druk van het WK.
+Carrières
+Wat dit WK veranderde
+{n1} speelde goed en komt groter uit het WK.
+{n1} speelde goed in een team dat tekortschoot.
+{n1} had het zwaar, maar leerde van het team.
+{n1} voelde de druk en eindigt in een dip.
+{n1} zag het toernooi vanaf de bank en deed ervaring op.
+{n1} viel af en verloor zijn vaart.
+{n1} viel af en antwoordde bij zijn club.
+De carrières die jij veranderde: de talenten die je meenam, gebruikte of thuisliet.
+Nog geen carrière is door jou veranderd.
+#preparacao
+Voorbereiding
+Voorbereiding, {1}
+Nog 1 week tot de eerste wedstrijd.
+Nog {1} tot de eerste wedstrijd.
+Kies hoe je deze gebruikt.
+Oefenduel: {1} {2} – {3} {4}
+Oefenduel tegen {1}
+Geeft meer samenspel dan welke training ook, maar het vermoeit en iemand kan geblesseerd raken.
+Teamtraining
+Verbetert het samenspel
+Conditietraining
+Het team raakt minder snel moe tijdens het WK
+Strafschoppen oefenen
+Betere strafschoppen tot het einde van het WK
+Vrij geven
+Verhoogt het moreel en laat iedereen uitrusten
+Zo staat het team ervoor
+Samenspel
+Moreel
+Energie van de basisspelers
+uitstekend
+goed
+redelijk
+laag
+Moe:
+Geschorst:
+{1} ontbreekt: geblesseerd sinds de wedstrijd {2}–{3}.
+{1} ontbreekt: kwam al geblesseerd naar het WK.
+{1} ontbreekt: geschorst na de wedstrijd {2}–{3}.
+{1} ontbreekt: uit de selectie gezet na de wedstrijd {2}–{3}.
+{n1}. Ze presteren minder en raken vaker geblesseerd. Train herstel of spaar ze.
+Voor je begint:
+Bewaar je voortgang.
+Je carrière staat alleen in deze browser. Kom altijd via dezelfde weg terug en bewaar de code in je Notities of in WhatsApp: daarmee krijg je alles terug.
+Carrièrecode kopiëren
+Afgevallen door blessure
+{n1} is niet op tijd fit voor het WK. Tot je eerste duel kun je een ander oproepen.
+{n1} kan een groot deel van het WK missen. Wacht op hem of roep tot je eerste duel een ander op.
+Een ander oproepen
+Wie vervangt {n1}?
+{n1} oproepen
+{n1} valt af. {n2} komt erbij.
+Wissels door blessure
+{n1} werd vervangen door {n2}
+Twijfelachtig
+Geblesseerd spelen?
+Lichte blessure
+Hij presteert minder, wordt sneller moe en in ongeveer 1 op de 5 duels wordt de blessure erger.
+In zeldzame gevallen is het WK voor hem voorbij.
+Toch spelen
+Team aanpassen
+Jouw selectie
+Tik op een positie om te zien wie je ervoor kunt oproepen.
+Niemand van nature
+Kunnen daar ook spelen:
+Wie je kunt oproepen
+#proximo
+{1}, twee dagen later
+tegen {1}
+Het eerste duel eindigde in {1} – {2}.
+Nu spelen
+Afwezigen
+Training voor het duel
+Gedaan: {1}.
+Herstel
+10% meer energie voor iedereen
+Inspelen
+Beter op elkaar ingespeeld
+Aanval trainen
+Meer gevaar in het volgende duel
+Verdediging trainen
+Minder schrikmomenten in het volgende duel
+Geldt tot het einde van het WK
+{1}, verdedigende speelstijl.
+{1}, speelstijl in balans.
+{1}, aanvallende speelstijl.
+Geen wissels: wie begint, speelt alles uit.
+De tegenstander
+Let op: {n1}.
+De scout
+{n1} heeft het moeilijk op de flank en geeft ruimte weg.
+De backs zijn hun zwakke plek.
+Het middenveld is hun zwakste linie.
+Hun verdediging is log en maakt fouten onder druk.
+Ze vallen met veel man aan en laten ruimte achterin.
+Bijna alles loopt via {n1}.
+Hun gevaar komt over de flanken.
+Hun gevaar komt door het midden, met combinaties en afstandsschoten.
+Ze lijken sterker dan wij: open spelen is een risico.
+Wat het duel bepaalde
+{n1} hield {n2} uit het duel.
+{n1} zat er aan het eind helemaal doorheen.
+{n1} speelde uit positie.
+#resumo
+Wereldkampioen
+Tweede
+3e plaats
+4e plaats
+Eruit in de 2e ronde
+Eruit in de groepsfase
+Eruit: {1}
+{1} wint het WK {2}!
+Wereldkampioen {1}: {2}.
+{1}, {2} en {3}, met {4} en {5} tegen.
+Je topscorer was {n1}, met {2}.
+De topscorer van het WK was {n1} ({2}), met {3}.
+In het echt werd de titel gewonnen door {1}.
+In het echt verloor {1} de finale en ging de titel naar {2}.
+In het echt strandde {1} hier: {2}. De titel ging naar {3}.
+In het echt kwam {1} tot hier: {2}. De titel ging naar {3}.
+groepsfase
+2e ronde
+Einde van de carrière
+Je bent van het eerste tot het laatste WK gegaan. Je weg staat in Archief.
+Archief bekijken
+{1} deed niet mee: {2}.
+Naar het WK {1}
+Het hele WK bekijken
+#partida
+Bioscoopjournaal, {1}
+Op de radio, {1}
+Zwart-wittelevisie, {1}
+Kleurentelevisie, {1}
+Rechtstreeks, {1}
+Live, {1}
+Live in HD, {1}
+Strafschoppen
+Einde
+Rust
+Pauzeren en aanpassen
+2e helft beginnen
+Verlenging beginnen
+Verder spelen
+Langzaam
+Snel
+Mist het volgende duel
+Momenten en andere duels
+Momenten
+Andere duels van vandaag
+{n1} (e.d.)
+{n1} (pen.)
+Je hebt geen wissels meer.
+In deze tijd zijn er geen wissels.
+Je kunt het systeem, de posities op het veld en de speelstijl aanpassen.
+gaat eruit. Kies wie erin komt, of tik op een ander op het veld om van positie te wisselen.
+Tik op wie eruit gaat en dan op wie erin komt.
+Een korte balk is een vermoeide speler.
+Eruit
+Erin
+tik op het veld
+tik op de bank
+Wissel bevestigen
+Annuleren
+Ongedaan maken: {1}
+positiewissel
+systeem {1}
+{n1} voor {n2}
+wie komt erin?
+leeg
+Systeem op het veld
+Bank: nog {1}
+gaat naar {1}
+uit positie
+Strafschop voor jou!
+Jouw strafschop
+Wie neemt hem?
+Schieten
+Strafschop: {1}.
+Legt de bal goed, neemt afstand en loopt aan
+De keeper stopt hem!
+{n1} stopt hem!
+Genomen door {n1}, {2}
+Naast!
+Goal!
+Reeks
+● raak, ○ gemist
+Kop of munt?
+Nog steeds gelijk en strafschoppenseries bestaan nog niet: de munt beslist.
+Kop
+Munt
+Loting
+Je koos kop. De munt is in de lucht
+Je koos munt. De munt is in de lucht
+Het is kop!
+Het is munt!
+{1} wint.
+Blijft het gelijk, dan beslist de munt. Strafschoppenseries bestaan nog niet.
+Blijft het gelijk, dan wordt de wedstrijd overgespeeld.
+Snelheid
+#lances
+{1}' Doelpunt {2}: {n3}
+{1}' Doelpunt uit strafschop {2}: {n3}
+{1}' Strafschop voor {2}!
+{1}' Van het veld: {n2} ({3})
+{1}' Tweede waarschuwing, van het veld: {n2} ({3})
+{1}' Tweede gele kaart, van het veld: {n2} ({3})
+{1}' Waarschuwing: {n2} ({3})
+{1}' Geel: {n2} ({3})
+{n1} van het veld gestuurd
+{1} met {2} man verder. Pas het team aan voor je doorgaat.
+{1} met {2} man verder. Tijd om aan te vallen?
+De commissie beslist of hij het volgende duel speelt.
+Hij mist het volgende duel.
+{1}' Blessure: {n2} eruit, {n3} erin ({4})
+{1}' Blessure: {n2} eruit ({3})
+{1}' Blessure: {n2} valt uit, man minder: {3}
+{n1} geblesseerd
+Afwezig: {1}.
+Kies wie zijn plaats inneemt.
+Je hebt geen wissels: je gaat verder met {1}.
+{1}' Wissel, {2}: {n3} erin, {n4} eruit
+{1}' Wissel: {n2} erin, {n3} eruit
+Einde van de reguliere speeltijd. Er komt een verlenging.
+Golden goal! Het is voorbij.
+Nog steeds gelijk: {1} gaat door dankzij betere groepsresultaten.
+Nog steeds gelijk. Over twee dagen wordt er opnieuw gespeeld.
+Nog steeds gelijk, dus beslist het lot. De munt valt voor {1}.
+Beslissing door strafschoppen
+{1}' {n2} mist de strafschop ({3})
+{1} wint na strafschoppen, {2} tegen {3}
+De goal wordt bekeken.
+De scheidsrechter wacht op antwoord.
+Goal goedgekeurd!
+Goal afgekeurd!
+Buitenspel!
+Hands in de aanloop.
+Mogelijke strafschop: {1}.
+De scheidsrechter gaat naar het scherm.
+Strafschop!
+Geen strafschop. Er wordt doorgespeeld.
+Mogelijke rode kaart: {n1}.
+Rode kaart!
+Tweede geel!
+Het blijft bij geel.
+{1}' Goal afgekeurd, {2}: {n3}
+{1}' VAR: geen strafschop, {2}
+De goal van {n1} telt niet.
+Hij mist het WK.
+Na het duel kun je een ander oproepen.
+Blijft hij staan, dan presteert hij minder en kan het erger worden.
+Gaat hij eraf, dan houd je er {1} over.
+Laten staan
+Eraf halen
+{1}' Blessure: {n2} ({3})
+{1}' Blessure verergerd: {n2} eraf ({3})
+{1}' Geblesseerd eraf: {n2} ({3})
+{1}' {n2} speelt geblesseerd door
+De blessure van {n1} is erger geworden
+#avisos
+Je hebt al {1} carrières opgeslagen. Wis er een om plaats te maken.
+Carrière geladen, naast de andere.
+Deze browser heeft geen opslagruimte meer. Kopieer de code van deze carrière.
+Er zijn niet genoeg inzetbare spelers.
+Ik heb alleen de niet-inzetbare spelers vervangen. De rest is zoals je het liet.
+Carrière gewist.
+Deze browser heeft geen ruimte voor nog een carrière.
+Kopie opgeslagen. Je vindt hem in het hoofdmenu, bij Spel laden.
+Lijst vol. Haal eerst iemand weg.
+Lijst van de assistent klaar. Wijzig wie je wilt.
+Typ de naam van de speler.
+Met dat geboortejaar was hij te jong voor dit WK.
+{n1} staat al op de lijst.
+Neem minstens 2 keepers mee.
+Er ontbreekt een keeper.
+Week voltooid.
+De voorbereiding is voorbij. Tijd voor de eerste wedstrijd.
+Opstelling opnieuw gemaakt met de fitste spelers.
+Deze speler kan niet spelen.
+{n1} erin: het team gaat naar {2}.
+{n1} speelt uit positie: op zijn eigen plek was geen ruimte.
+Kies eerst een speler op het veld om deze plek te vullen.
+Posities gewisseld, geen wissel gebruikt.
+Nu in {1}, geen wissel gebruikt.
+Ongedaan gemaakt: {1}.
+{n1} erin, {n2} eruit.
+Nu in {1}.
+De commissie heeft {n1} vrijgesproken: hij mag het volgende duel spelen.
+Moeilijke modus aan. De selectie begint opnieuw.
+Je bent terug in de normale modus.
+Code gekopieerd. Plak hem meteen in je Notities of in een bericht aan jezelf.
+Code gekopieerd.
+Kopieer de tekst uit het vak.
+Die code hoort niet bij een geldige carrière.
+Carrière opgeslagen in je downloads.
+Dat bestand hoort niet bij een geldige carrière.
+Deze browser slaat niet vanzelf op. Voor je weggaat: tik op het tandwiel en op Opslaan in bestand.
+#paises
+Engeland
+Schotland
+Wales
+Noord-Ierland
+West-Duitsland
+Oost-Duitsland
+Sovjet-Unie
+Tsjecho-Slowakije
+Joegoslavië
+Servië en Montenegro
+Zaïre
+Nederlands-Indië
+Zuid-Korea en Japan
+Verenigde Staten, Mexico en Canada
+#anos
+Het allereerste. De Europese elftallen kwamen per schip.
+Er zijn nog geen kaarten. De scheidsrechter waarschuwt mondeling, noteert de naam in zijn boekje en wijst zo nodig naar de uitgang.
+Twee verdedigers, drie middenspelers en vijf aanvallers: bijna iedereen speelt de piramide.
+Knock-out vanaf de eerste dag. De kampioen van 1930 kwam liever niet.
+Sommigen halen twee aanvallers terug om het middenveld te helpen. In Italië heet dat Metodo.
+Europa staat op de rand van oorlog. Oostenrijk heeft geen elftal meer, en Zweden gaat zonder te spelen door.
+De masseur van Brazilië is een Argentijn, Carlos Volante. Later speelde hij bij Flamengo, en in Brazilië werd zijn achternaam de naam van een positie.
+Zwitserland laat een vrije man achter de verdediging. Dat is de grendel.
+Het eerste na de oorlog. Er is geen finale gepland: de titel komt uit een groep van vier.
+Ademir speelt verder naar voren dan de andere binnenspelers. In Brazilië krijgt dat een naam: ponta-de-lança.
+In Brazilië zakt een middenspeler terug en schuift een binnenspeler op. De WM komt scheef te staan, en men noemt het de diagonaal.
+Het eerste met wedstrijden op televisie. In de groepen volgt bij gelijkspel een verlenging.
+Elke speler heeft nu een vast rugnummer, van het eerste tot het laatste duel.
+Een middenspeler is in de verdediging gaan spelen, die nu uit drie man bestaat. En sommige spitsen laten zich terugzakken, zonder dat iemand weet wie ze moet dekken.
+Zweedse zomer, eindeloze dagen en 16 landen.
+De viermansdefensie scheidt centrale verdedigers van backs. Vanaf hier doet jouw lijst dat ook.
+Chili organiseert het WK twee jaar na de grote aardbeving.
+De linksbuiten van Brazilië helpt mee op het middenveld. De 4-2-4 wordt een 4-3-3 zonder iemand te wisselen.
+De beker werd in maart gestolen. Een hond genaamd Pickles vond hem.
+Sommigen laten de buitenspelers weg om meer mensen op het middenveld te zetten. De 4-1-3-2 komt op de lijst met systemen.
+De televisie krijgt kleur. Kaarten en wissels maken hun debuut.
+De bal heeft nu zwarte vlakken om goed zichtbaar te zijn op zwart-wit-tv's.
+Het middenveld splitst zich in wie dekt en wie creëert: de lijst heeft nu verdedigende en aanvallende middenvelders, en de 4-4-2 krijgt varianten.
+Een nieuwe beker, en de tweede ronde wordt nu in groepen gespeeld.
+Bij Nederland houdt niemand zijn plaats vast: gaat de back naar voren, dan dekt een ander hem af. En de pressing begint op de helft van de tegenstander.
+Papiersnippers dwarrelen van de tribunes.
+In Brazilië praat men over overlapping en het toekomstige punt: de back gaat buitenom, en de bal gaat naar waar hij straks is.
+Nu zijn er 24 landen.
+Brazilië speelt zonder rechtsbuiten. De flank blijft leeg, en wie wil, duikt daar op.
+Mexico is opnieuw gastland, in plaats van Colombia. Hoogte en middagzon.
+Met drie centrale verdedigers achter zich worden sommige backs wingbacks: ze verdedigen en spelen ook op het middenveld, langs de lijn. De 3-5-2 kan met wingbacks of met middenvelders.
+De Berlijnse Muur is pas enkele maanden geleden gevallen.
+Er zijn teams met drie centrale verdedigers en een libero: twee dekken, een blijft vrij.
+Een zege is nu 3 punten waard. Bereid het team voor op de hitte.
+Namen staan op de rug van de shirts, en scheidsrechters dragen niet langer alleen zwart.
+Dezelfde 4-4-2, op twee manieren. In Europa op één lijn; in Brazilië met twee controleurs en twee spelmakers binnendoor.
+Er zijn 32 landen, en de golden goal beslist verlengingen.
+Twee controleurs, drie aanvallende middenvelders en één spits: de 4-2-3-1 begint zich te verspreiden.
+Het eerste in Azië en het eerste met twee gastlanden.
+Brazilië voegt een derde centrale verdediger toe om de backs vrij te laten, die wingbacks worden.
+De golden goal is verdwenen: de verlenging wordt helemaal uitgespeeld.
+Veel teams laten nog maar één spits voorin en vullen het middenveld.
+Het eerste in Afrika. Er zullen vuvuzela's zijn.
+De 4-2-3-1 is geen nieuwigheid meer: het is het systeem dat in de mode is.
+De technologie bevestigt nu of de bal over de lijn was.
+Drie centrale verdedigers, dat leek verleden tijd, maar ze zijn terug.
+De videoscheidsrechter debuteert. In de verlenging is er een extra wissel.
+Corners en vrije trappen worden ingestudeerd. De dode bal is een wapen geworden.
+Een WK in november, met vijf wissels per duel.
+Teams verdedigen dichter op elkaar, met weinig meters tussen de eerste en de laatste man.
+Er zijn 48 landen en drie gastlanden. Er is een nieuwe ronde, de zestiende finales.
+Halverwege elke helft is er een drinkpauze. Voor de coaches is dat een extra praatje.
+#derrotas
+V
+#desfalques
+{1} ontbreekt: Liebrich schopte hem op de enkel tegen Duitsland.
+{1} ontbreekt: brak zijn been in een botsing met Vavá tegen Brazilië.
+{1} ontbreekt: verrekte zijn dij tegen Tsjechoslowakije.
+{1} ontbreekt: 14 hechtingen in zijn been na een tackle van Bonnel tegen Frankrijk.
+{1} ontbreekt: schouder uit de kom tegen Italië, hij speelde door met zijn arm in een mitella.
+{1} ontbreekt: testte positief op doping.
+{1} ontbreekt: raakte geblesseerd aan zijn elleboog tegen Frankrijk.
+{1} ontbreekt: werd omvergelopen door keeper Schumacher en verloor drie tanden.
+{1} ontbreekt: raakte geblesseerd aan zijn voet tegen Polen.
+{1} ontbreekt: kreeg een darminfectie.
+{1} ontbreekt: schouder uit de kom tegen Marokko.
+{1} ontbreekt: brak zijn been tegen de Sovjet-Unie.
+{1} ontbreekt: kreeg zijn tweede gele kaart voor hands.
+{1} ontbreekt: werd aan zijn knie geopereerd.
+{1} ontbreekt: gaf {2} een elleboog.
+{1} ontbreekt: kreeg een elleboog van Leonardo en brak botten in zijn gezicht.
+{1} ontbreekt: brak de neus van Luis Enrique met een elleboog die de scheidsrechter miste.
+{1} ontbreekt: maakte een obsceen gebaar naar de eigen fans en werd naar huis gestuurd.
+{1} ontbreekt: ging op Fuad Amin van Saoedi-Arabië staan.
+{1} ontbreekt: kreeg rood voor het aanraken van Bilić, die met zijn handen voor zijn gezicht neerging.
+{1} ontbreekt: raakte vlak voor het WK geblesseerd aan zijn dij.
+{1} ontbreekt: had een aandeel in beide goals van de comeback tegen Engeland en kreeg daarna rood voor een tackle op Danny Mills.
+{1} ontbreekt: kreeg zijn tweede gele kaart voor een overtreding die een counter van Zuid-Korea stopte.
+{1} ontbreekt: raakte in de eerste minuut tegen Zweden geblesseerd aan zijn knie.
+{1} ontbreekt: kreeg zijn tweede gele kaart toen Keita deed alsof hij in zijn gezicht was geraakt.
+{1} ontbreekt: beledigde de coach en werd naar huis gestuurd.
+{1} ontbreekt: hield in de laatste seconde een zeker doelpunt van Ghana tegen met zijn hand. Ghana miste de penalty en Uruguay ging door.
+{1} ontbreekt: kreeg zijn tweede gele kaart voor het hinderen van de uittrap van keeper Ospina.
+{1} ontbreekt: kreeg een knie in zijn rug van Zúñiga en brak een wervel.
+{1} ontbreekt: beet Chiellini in zijn schouder in het strafschopgebied, tegen Italië.
+{1} ontbreekt: viel een official aan en werd naar huis gestuurd.
+{1} ontbreekt: weigerde in te vallen tegen Nigeria en werd naar huis gestuurd.
+{1} ontbreekt: raakte geblesseerd aan zijn schouder in de Champions League-finale.
+{1} ontbreekt: verzwikte zijn enkel.
+{1} ontbreekt: kreeg ruzie met de coach en werd uit de selectie gezet.
+{1} ontbreekt: brak zijn been door een tackle van Madibo tegen Qatar.
+{1} ontbreekt: brak zijn arm bij het vieren van de zege op Mexico.
+{1} ontbreekt: sloeg Cruz in de vechtpartij na de wedstrijd tegen Argentinië, en de tv filmde alles.
+{1} ontbreekt: gaf Müller, die op de grond zat, een kopstoot en kreeg rood.
+{1} ontbreekt: gaf Mandžukić zonder duidelijke reden een elleboog in de rug en kreeg rood.
+{1} ontbreekt: viel in tegen Duitsland en kreeg vier minuten later rood.
+{1} ontbreekt: kreeg rood na 56 seconden tegen Schotland, de snelste rode kaart uit de WK-geschiedenis.
+{1} ontbreekt: kreeg zijn tweede gele kaart en huilde op het veld, omdat hij geen finale meer kon spelen.
+{1} ontbreekt: kreeg rood tegen Nigeria op zijn 28e verjaardag.
+{1} ontbreekt: kreeg zijn tweede gele kaart tegen Bulgarije. Dat jaar miste hij ook al geschorst de Champions League-finale.
+{1} ontbreekt: scoorde drie keer tegen België, maar kreeg zijn tweede gele kaart tegen de Sovjet-Unie.
+{1} ontbreekt: kreeg zijn tweede gele kaart als bewaker van Zico, tegen Brazilië.
+{1} ontbreekt: haalde Neeskens van achteren neer en kreeg als eerste Braziliaan rood op een WK.
+{1} ontbreekt: kreeg de eerste rode kaart uit de WK-geschiedenis, tegen West-Duitsland.
+{1} ontbreekt: kreeg rood voor een harde tackle op Bresciano, tegen Australië.
+{1} ontbreekt: raakte geblesseerd tegen Tsjechië. Materazzi viel voor hem in en scoorde.
+{1} ontbreekt: maakte beide goals tegen Portugal en ging geblesseerd van het veld, ondersteund door Cristiano Ronaldo.
+{1} ontbreekt: raakte geblesseerd bij het juichen na een goal tegen Engeland.
+{1} ontbreekt: kreeg in de derde minuut rood omdat hij een schot met zijn arm stopte, tegen Japan.
+{1} ontbreekt: gooide de bal richting scheidsrechter en kreeg rood, tegen Marokko.
+{1} ontbreekt: raakte geblesseerd bij de warming-up, probeerde het tegen Rusland en hield het een half uur vol.
+{1} ontbreekt: brak zijn enkel tegen Zuid-Korea.
+{1} ontbreekt: werd bespuugd door Rijkaard, en beiden kregen rood.
+{1} ontbreekt: handsbal buiten het strafschopgebied tegen Noorwegen, de eerste keeper met rood op een WK.
+{1} ontbreekt: kreeg rood voor een trap tegen de scheidsrechter die een ander had gegeven.
+{1} ontbreekt: kreeg rood tegen Argentinië. Zes minuten later maakte zijn broer het winnende doelpunt.
+{1} ontbreekt: ramde Caniggia zo hard dat hij zijn eigen schoen verloor, en kreeg rood.
+{1} ontbreekt: scoorde tegen Mexico en kreeg meteen daarna rood.
+{1} ontbreekt: veroorzaakte een strafschop, maakte gelijk en werd weggestuurd, allemaal tegen Denemarken.
+{1} ontbreekt: schoot de bal tegen de benen van Rivaldo, die naar zijn gezicht greep, en werd weggestuurd. Rivaldo kreeg alleen een boete.
+{1} ontbreekt: kreeg rood tegen Griekenland en ontving ruim duizend doodsbedreigingen.
+{1} ontbreekt: stopte de bal met zijn arm op de doellijn tegen Ghana en kreeg rood.
+{1} ontbreekt: handsbal tegen Nederland, de eerste van vier weggestuurde spelers in dat duel.
+{1} ontbreekt: een van de vier weggestuurde spelers tegen Nederland, een record voor een WK-wedstrijd.
+{1} ontbreekt: viel laat in tegen Portugal en kreeg binnen enkele minuten twee keer geel.
+{1} ontbreekt: stormde zijn strafschopgebied uit en vloerde Taremi, tegen Iran.
+{1} ontbreekt: kreeg als eerste op een WK rood omdat hij tijdens een ruzie zijn mond bedekte.
+{1} ontbreekt: twee duels schorsing voor een hoge tackle op Gallardo, tegen Mexico.
+{1} ontbreekt: zijn rug schoot op slot tegen Servië. De dokter verdacht de hotelmatras.
+{1} ontbreekt: raakte tegen België geblesseerd aan zijn dij.
+{1} ontbreekt: Real Madrid vroeg hem per brief de finale niet te spelen vanwege zijn dij. Hij verscheurde de brief.
+{1} ontbreekt: brak in april een botje in zijn voet, in een wedstrijd tegen Chelsea.
+{1} ontbreekt: maakte het eerste doelpunt tegen de Verenigde Staten en ging op een brancard af, met een dijblessure.
+#ideias
+Naar de mode van de tijd
+Teruggetrokken binnenspelers
+De vrije man
+De spits die terugzakt
+Viermansverdediging
+De vleugelspeler die terugkomt
+Elftal zonder vleugelspelers
+De schaduw van de ster
+Basisspelers rust geven
+De aanvallende back
+De opbouwende centrale verdediger
+Iedereen wisselt van plek
+Het systeem van de tijd, ieder op zijn plek en bijna altijd dezelfde elf.
+Drie aanvallers in plaats van vijf en twee man extra op het middenveld.
+Een middenvelder centraal in de verdediging en een gesloten elftal.
+Een middenvelder op de plek van de spits.
+Vier verdedigers, twee middenvelders en vier aanvallers.
+Een aanvaller op het middenveld, met drie of meer voor zich.
+Vier of meer op het middenveld, allemaal echte middenvelders, en geen vleugelspelers.
+Een goede mandekker op het pad van hun ster.
+Het halve elftal gewisseld in de groepsfase, met het oog op wat komt.
+Een verdediger op het middenveld, met een gedekte defensie achter zich.
+Een middenvelder centraal achterin, zonder het elftal dicht te gooien.
+Vier man die tijdens de wedstrijd van positie wisselen.
+Als één man de wedstrijd beslist, kan iemand de middag naast hem doorbrengen.
+Een WK win je aan het eind. Niet elke wedstrijd vraagt om dezelfde elf.
+Verdedigers hebben ook benen om naar voren te lopen.
+En als de eerste pass kwam van iemand die kan passen?
+Als niemand zijn plek houdt, wie dekken zij dan?
+Hun zwakste kant bleef onbenut.
+Op het middenveld waren zij de baas.
+Er lag ruimte achter hen, en niemand viel die aan.
+Hun verdediging had altijd tijd om op te bouwen.
+Niemand kwam hem in de weg te staan.
+Onze flanken lagen open.
+Bij ons strafschopgebied stond er altijd een van hen vrij.
+Nieuwe kaart
+Brons
+Zilver
+Goud
+Platina
+In de mode
+Wat toen het verschil maakte
+Zijn tijd vooruit
+Zijn tijd vooruit, en met resultaat
+Niveau {1} van 10
+Het team groeit met jou mee. Elke kaart, elk gehaald doel en elke titel brengt je hoger.
+{1} van {2} kaarten
+Niemand vertelt je hoe het moet: probeer het op het veld, herhaal het en kijk wat het elftal leert. Wat je ontdekt blijft hier staan voor je volgende carrières.
+Notitieboek
+Wat het elftal aan het leren is
+kent het uit het hoofd
+bijna zover
+begint het te snappen
+moet wennen
+Het elftal moet nog wennen:
+Het elftal begint het te snappen:
+Het lukt al goed, maar er ontbreekt een WK-wedstrijd zonder verlies:
+We vielen aan waar zij het moeilijk hebben.
+We sloten hun weg af.
+Doel:
+Een wedstrijd winnen
+De eerste ronde overleven
+Bij de eerste acht eindigen
+Bij de eerste vier eindigen
+De finale halen
+Bij de eerste twee eindigen
+Op kracht het nummer {1} van dit WK.
+Doel overtroffen!
+Doel gehaald.
+Doel gemist.
+#sugestoes
+De naam gaat ook naar de suggestielijst van het spel, zonder te zeggen wie hem stuurde.
+#moral
+Vreselijk
+Slecht
+Aangeslagen
+Neutraal
+Goed
+Heel goed
+Perfect
+zege van het elftal
+zege tegen een favoriet
+nederlaag van het elftal
+nederlaag tegen een zwakker elftal
+heeft gescoord
+{1} wedstrijden zonder speeltijd
+miste een strafschop
+werd weggestuurd
+speelt buiten zijn positie
+verving een geblesseerde en won
+vrije dagen in de voorbereiding
+Met hangend hoofd:
+#hidratacao
+Drinkpauze
+{1}' Drinkpauze
+De tegenstander komt aanvallender terug.
+De tegenstander komt verdedigender terug.
+De tegenstander veranderde zijn houding niet.
+De meest vermoeiden
+In 2026 legt de scheidsrechter elke wedstrijd halverwege elke helft stil.
+Wedstrijd stilleggen
+Doorspelen
+#jovens
+{n1} is losgebarsten: hij zit op zijn top.
+{n1} komt los.
+{n1} verliest vertrouwen.
+zo kwam hij bij de selectie
+#treinador70
+Cijfers
+Cijfers van de tegenstander
+man van de wedstrijd
+gemiddelde
+sterke wedstrijd
+zwakke wedstrijd
+brengt het vertrouwen van de titel mee
+komt van een goed WK
+draagt het vorige WK nog mee
+het elftal komt sterker
+het elftal komt zwakker
+De sfeer in de selectie
+Titelverdedigers, met {1} uit die selectie: ze komen vol vertrouwen.
+Het vorige WK ging goed, en {1} uit die selectie zijn er nog.
+Het vorige WK weegt nog: {1} uit die selectie zijn er nog.
+Bijna geheel nieuwe selectie: zonder last en zonder vaart.
+Op kracht beter dan bij het vorige WK.
+Op kracht slechter dan bij het vorige WK.
+Archief
+Jongeren
+Landenteams
+Gespeelde WK's
+Titels
+Eerdere carrières
+onvolledig
+Bekijken
+Als je opnieuw begint, blijft de afgelopen carrière hier volledig bewaard. Het notitieboek, de kaarten en het niveau gaan met je mee.
+Carrière opnieuw beginnen
+Het schrift, de kaarten en jouw niveau blijven bij je. Het team begint opnieuw, en de geschiedenis van de WK’s ook.
+Deze carrière is nog niet voorbij.
+Ze gaat als onvolledig naar het Archief en kan niet meer worden voortgezet.
+De afgeronde carrière gaat volledig naar het Archief.
+Deze carrière heeft nog geen afgerond WK.
+Daarom komt ze niet in het Archief.
+Nieuwe carrière beginnen
+Dezelfde directeur, een ander land of een ander jaar. De huidige carrière gaat naar het Archief, bij Geschiedenis.
+Gearchiveerde carrière
+Alleen om te bekijken.
+Terug naar het Archief
+Deze carrière kon niet worden geopend.
+Nieuwe carrière, dezelfde directeur.
+{1}e carrière
+#zebras
+gelijkspel dat voelt als winst
+gelijkspel dat voelt als verlies
+ging tegen de verwachting in door
+Hun moreel
+#formacao
+Hun vermoedelijke opstelling:
+Volgens de kranten en wie hen zag spelen.
+Volgens wat de scout vanaf de tribune zag.
+Met films en rapporten van de laatste wedstrijden.
+Met video's van de laatste wedstrijden.
+Met video en gegevens van elke speler.
+Zekerheid: {1}%
+De scout had er {1} van de 11 goed.
+#olheiro2
+Wie speelt
+Waar hij speelt
+met libero
+Van de 11 had de scout {1} namen goed en daarvan {2} op de juiste plek.
+Wat ze van ons weten
+Niets
+Weinig
+Iets
+Veel
+Uit het hoofd
+Ze wisten al hoe we spelen.
+We hebben gewisseld, en daar rekenden ze niet op.
+Medaille: {1}
+In het notitieboek bewaren
+#lesionados
+Geblesseerd:
+#versao
+Er is een nieuwe versie van het spel.
+Bijwerken
+#abas
+1 speler
+{1} spelers
+1 speelt nog
+{1} spelen nog
+allemaal gestopt
+gestopt
+Gestopt
+Generatie {1}
+Opstelling, formatie en speelwijze.
+De volgende tegenstander, de scout en de training.
+De balans van dit WK.
+Groepen, wedstrijden en knock-outfase van dit WK.
+Je selectie, één voor één.
+Je toernooien, de records en het notitieboek.
+Hoe elk WK dat je speelde verliep.
+De titels per land, met jouw geschiedenis.
+De topscorers van alle WK's.
+De spelers met de meeste wereldtitels.
+De meeste doelpunten op één WK.
+De jongeren die jij veranderde, per generatie.
+De tactische kaarten die je al hebt ontdekt.
+Je eerdere carrières.
+Wie het meest voor je speelde.
+#noticia
+{1}: allemaal debutanten
+{1}: de kampioenen keren terug
+{1}: vers bloed
+{1}: de basis blijft
+{1}: jeugd en ervaring
+Er is nog nooit een WK geweest: het is voor iedereen het eerste.
+Niemand op deze lijst speelde ooit een WK.
+De groep die het vorige WK won, gaat de titel verdedigen.
+De lijst brengt veel nieuwe gezichten.
+De coach vertrouwt op wie hij kent.
+De coach mengt wie er al was met wie gaat debuteren.
+terug van het WK van {1}
+terug van het WK van {1}
+naar een eerste WK
+naar een eerste WK
+terug na het missen van {1}
+terug na het missen van {1}
+{n1} gaat naar WK nummer {2}.
+Ochtendeditie
+Foto van onze speciale verslaggever
+Nieuws
+zojuist
+Het nieuws van de selectie
+#outra
+al op een WK voor een ander land
+al op een WK voor een ander land
+#rever
+Opnieuw bekijken:
+Wat er over elke selectie werd gezegd.
+Nieuws verschijnt hier zodra je een selectie vastlegt.
+#mar30
+Braziliaans elftal vertrekt naar Montevideo
+Onze spelers gaan aan boord van de «Conte Verde». Fransen, Belgen en Roemenen reizen al op hetzelfde stoomschip.
+Vijftien dagen op zee naar Montevideo
+De ploeg steekt de Atlantische Oceaan over op de «Conte Verde», en de spelers doen gymnastiek aan dek.
+Het elftal scheept in te Marseille
+Het reist met het stoomschip «Florida», ver van de andere Europese ploegen.
+Montevideo wacht op de ploegen
+Het land viert honderd jaar grondwet, en aan het grote stadion wordt onafgebroken gebouwd.
+Van New York naar de Río de la Plata
+Noord-Amerikanen en Mexicanen maken over zee de lange reis naar Montevideo.
+Het elftal vertrekt naar Montevideo
+Dertien landen strijden in Uruguay om het wereldkampioenschap voetbal.
+Telegrammen
+Italië, Spanje, Duitsland en Engeland sturen geen ploegen.
+De FIFA schenkt de winnaar een beker.
+De spelers
+De selectie
+De coach heeft de hele groep vervangen.
+Het elftal was sinds {1} niet meer op een WK.
+#est1
+{1}: het eerste WK
+#vesp
+Uruguay komt niet
+Het sloeg de uitnodiging af, als antwoord op de Europeanen die in 1930 niet naar Montevideo kwamen. En wie nu de eerste wedstrijd verliest, gaat naar huis.
+Training aan boord van de «Conte Biancamano»
+Elf dagen op zee naar Italië, met gymnastiek aan dek. Wie de eerste wedstrijd verliest, gaat naar huis.
+Oostenrijk en Spanje ontbreken
+Oostenrijk werd door Duitsland geannexeerd en trok zich terug. Spanje, in burgeroorlog, stuurt ook geen elftal.
+De radio zendt de wedstrijden uit
+Omroeper Gagliano Netto reist met de ploeg op de «Arlanza» en spreekt rechtstreeks vanuit Frankrijk.
+Het grootste stadion ter wereld
+Rio haast zich om het Gemeentestadion af te krijgen. De steigers staan er nog.
+Het WK komt op televisie
+Voor het eerst zien enkele landen in Europa de wedstrijden thuis, terwijl ze gespeeld worden.
+Een nieuw shirt
+Wit eruit, geel erin: het ontwerp won de prijsvraag van een krant.
+De Sovjets komen
+De Sovjet-Unie debuteert. En voor het eerst zijn alle vier de Britse elftallen erbij.
+Chili bleef overeind
+Twee jaar na de grote aardbeving heeft het land de stadions klaar en wacht het op zestien ploegen.
+De beker is gevonden!
+Gestolen van een tentoonstelling in Londen, gevonden door een hond, Pickles, bij een heg.
+Live, via de satelliet
+Dit WK komt op televisie terwijl er gespeeld wordt. En de scheidsrechter heeft twee kaarten op zak: een gele en een rode.
+Beide Duitslanden in één groep
+De loting bracht hen samen in Hamburg. Er is ook een nieuwe beker te winnen.
+Twee nieuwe gezichten in Argentinië
+Iran en Tunesië spelen hun eerste WK. Zestien ploegen in vijf steden.
+Nu zijn het er 24
+Het WK in Spanje heeft acht ploegen meer. Algerije, Kameroen, Honduras, Koeweit en Nieuw-Zeeland debuteren.
+Opnieuw Mexico
+Colombia zag af van de organisatie, en het WK keerde terug naar de Mexicanen, acht maanden na de aardbeving.
+Italië heeft het huis op orde
+Twaalf steden ontvangen de wedstrijden, met nieuwe stadions in Turijn en Bari. Costa Rica, Ierland en de Emiraten debuteren.
+Drie punten voor winst
+De regel is nieuw op een WK. En de shirts dragen de naam van de speler op de rug.
+Tweeëndertig ploegen
+Het is het grootste WK tot nu toe. In de verlenging wint wie het eerst scoort: de golden goal.
+Een WK aan de andere kant van de wereld
+Voor het eerst in Azië en met twee gastlanden, Zuid-Korea en Japan. In Amerika zijn de wedstrijden midden in de nacht.
+Feest op de pleinen
+Duitse steden zetten grote schermen neer voor wie geen kaartje heeft. Twaalf speelsteden, met de finale in Berlijn.
+Het eerste WK in Afrika
+Zuid-Afrika ontvangt de wereld op de klank van vuvuzela's.
+Elektronisch oog op de doellijn
+Camera's melden de scheidsrechter of de bal erin was. En hij heeft een spuitbus om de muur te markeren.
+De VAR komt eraan
+Voor het eerst op een WK kan de scheidsrechter de actie op een monitor terugzien.
+WK in november
+De hitte in Qatar haalde de wedstrijden weg uit het midden van het jaar. Elke ploeg neemt maximaal 26 spelers mee.
+Nu zijn het er 48
+Drie landen delen de organisatie: Verenigde Staten, Mexico en Canada. Er komen 104 wedstrijden.
+#trad
+Vertalen
+Origineel bekijken
+#recorde
+{n1}: WK-record
+{n1} gaat naar WK nummer {2}. Niemand ging er voor het land naar zoveel.
+#volta50
+Twaalf jaar zonder WK
+De oorlog nam de toernooien van 1942 en 1946, en een hele generatie kwam niet aan spelen toe.
+Terug na {1} jaar
+#ideias97
+De voetballende libero
+Een vrije man die kan voetballen, in een elftal dat zich niet ingraaft.
+Sommigen zijn geboren om te spelen zonder iemand te dekken.
+Elftal van atleten
+Conditietraining in minstens twee weken voor de eerste wedstrijd.
+Wie in de tweede helft loopt, begon veel eerder met lopen.
+Druk op hun helft
+Aanvallende instelling bijna de hele wedstrijd, met een elftal vol energie.
+De beste plek om de bal te veroveren is dicht bij hun doel.
+De buitenspeler op het verkeerde been
+Een rechtsbenige op de linkervleugel, of een linksbenige op rechts.
+Van de ene kant geef je voor. Van de andere kom je naar binnen.
+De spelmaker van achteruit
+Een creatieve middenvelder als verdedigende middenvelder, voor de verdediging.
+De eerste pass bepaalt hoe de aanval begint.
+Dicht en snel
+Verdedigende instelling, met iemand breed voorin om te lopen.
+De bal hebben is niet altijd de wedstrijd hebben.
+Vrije vleugelverdedigers
+Drie centrale verdedigers achterin en beide backs op het middenveld.
+Met één meer achterin verliest wie langs de lijn loopt de angst om op te komen.
+Eén man voorin
+Vijf op het middenveld en één eenzame spits.
+Een doelpunt kan ook komen van wie van achteren inloopt.
+Passen en positie
+Vijf of meer echte middenvelders, goed ingespeeld, zonder zich in te graven.
+Zolang de bal van ons is, lopen zij alleen maar.
+Compact blok
+Twee linies van vier, geen libero, en de verdediging voor de wedstrijd getraind.
+Tien man kunnen bewegen als één. Maar dat moet je trainen.
+Het getrainde spel
+Teamtraining in minstens twee weken en het hele WK hetzelfde systeem.
+En als elke training al een stukje wedstrijd was?
+Kwijt en meteen terug
+Aanvallende instelling met jonge benen: middenveld en aanval gemiddeld hooguit 26 jaar.
+De eerste seconden zonder bal zijn de beste om hem terug te winnen.
+De back naar binnen
+Een back als verdedigende of centrale middenvelder.
+Een back hoeft niet aan de zijlijn te wonen.
+De bank die beslist
+Alle wissels van de wedstrijd gebruiken.
+Tegenwoordig zijn elf man niet genoeg om een wedstrijd te winnen.
+Verdediging en rugdekking
+Ruimte en beweging
+Methode en bal
+Lichaam en druk
+Namen bij dit idee:
+Libero:
+geen
+Blijft vrij achter de linie. Niet elke centrale verdediger is geschikt.
+heeft nooit zo gespeeld
+heeft het in zich als libero
+heeft al libero gespeeld
+#pe
+rechtsbenig
+linksbenig
+tweebenig
+#tecnicos
+Directeur Nationale Elftallen
+Wie gaat het team leiden?
+Bondscoach
+Bondscoach
+Coaches
+Wijzigen
+Kies de bondscoach
+Iemand vergeten?
+Naam van de coach
+Kies deze
+Typ de naam van de coach.
+{n1} neemt het team over.
+Wie de meeste WK’s won vanaf de bank en wie elk land coachte.
+Wie elk land coachte
+De coaches verschijnen hier zodra het eerste WK voorbij is.
+Wereldkampioen met jou in {1}.
+Verliezend WK-finalist met jou in {1}.
+Derde met jou in {1}.
+Vierde met jou in {1}.
+Coachte jouw team in {1}.

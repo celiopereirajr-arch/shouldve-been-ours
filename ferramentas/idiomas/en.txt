@@ -1,0 +1,1162 @@
+#menu
+Language
+Every World Cup, from 1930 to 2026.
+The way it should have been.
+Everything is saved. You pick up right where you left off.
+Continue
+New game
+Load game
+{1} saved
+Delete a saved game
+How to play
+I have a career code
+Looking for saved games in your account…
+Credits
+An original fan-made game, not linked to FIFA or any federation.
+Theme
+Light
+Dark
+Version {1}
+Created by {n1}
+Creator's links
+{n1}'s GitHub
+{n1}'s LinkedIn
+Back
+Restore career
+Director's name
+National team
+Start in
+Mode
+Normal
+Hard
+You see every player's rating and can ask for suggestions.
+No ratings and no suggestions. Only your football knowledge counts.
+Start career
+Career code
+Paste the code here
+Open a career saved to a file
+{1} (1 World Cup)
+{1} ({2} World Cups)
+Saved copy
+Last played: {1}
+Tap again to delete
+Delete
+History
+Coach
+1 title ({n1})
+{1} titles ({n2})
+1 World Cup played
+{1} World Cups played
+First World Cup
+#ajuda
+Welcome, coach!
+Pick a country and take it through every World Cup. Here is how:
+Pick the team and the year
+Open <b>New game</b>, make your choice and tap <b>Start career</b>.
+Call up the players
+Tap each name you want to take. If you prefer, <b>Assistant's suggestion</b> fills the list for you. When you are done, <b>Confirm the squad</b>.
+Get the team ready
+You have three weeks to train or play friendlies. In <b>Team</b>, choose who starts.
+Play the World Cup
+In <b>Match</b>, tap <b>Play now</b>. You can pause at any time to change the team.
+Got it, let's play
+#config
+Settings
+Back to the game
+Sound
+On
+Off
+Sound: on
+Sound: off
+Hard mode
+If you leave it, you can only come back at the next squad selection.
+Tap again to confirm
+Switch to normal mode
+Period look
+As it was: black and white until 1966, colour from 1970.
+As it was
+Always in colour
+Take your career elsewhere
+The game saves by itself at every tap.
+Last save: {1}.
+none yet
+on this device
+in your account, at {1}
+only on this device (the account did not respond)
+Generate and copy
+Load code
+Save to a file
+Open file
+Several careers
+They are all in the main menu: tap Continue to return to one, no code needed.
+You can have up to {1}.
+A copy keeps this moment, so you can come back to it whenever you like.
+Save a copy of this moment
+Back to the main menu
+Back to the menu
+#convocacao
+{1} World Cup
+{1} World Cup, {2}
+Squad selection
+hard
+{1} teams.
+You call up {1} players, with {2} per match.
+You call up {1} players and there are no substitutions.
+{1} of {2} called up
+{1} goalkeepers, {2} defenders, {3} midfielders, {4} forwards
+All
+Goal
+Defence
+Midfield
+Attack
+All defence
+All midfield
+All attack
+Goalkeepers
+Defenders
+Midfielders
+Forwards
+Goalkeeper
+Midfielder
+Forward
+See previous positions
+See more positions
+Switch to hard mode
+Hard mode: no ratings and no suggestions. Choose by what you know of them.
+Assistant's suggestion
+Clear
+{1} years old
+age unknown
+wing-back
+{1} and {2} with you
+Someone missing? Add a player
+Name
+Position
+Year of birth
+Peak rating
+Add
+Confirm the squad
+{1} to go
+{1} too many
+Centre-back
+Centre-backs
+Left-back
+Left-backs
+Right-back
+Right-backs
+Defensive midfielder
+Defensive midfielders
+Central midfielder
+Central midfielders
+Attacking midfielder
+Attacking midfielders
+Left midfielder
+Left midfielders
+Right midfielder
+Right midfielders
+Left winger
+Left wingers
+Right winger
+Right wingers
+Second striker
+Second strikers
+Inside forward
+Inside forwards
+Centre-forward
+Centre-forwards
+Filled positions are already covered by your list.
+#siglas
+GK
+D
+M
+F
+CB
+LB
+RB
+DM
+CM
+AM
+LM
+RM
+LW
+RW
+SS
+IF
+CF
+LWB
+RWB
+#contagens
+1 match
+{1} matches
+1 goal
+{1} goals
+1 substitution
+{1} substitutions
+1 substitution allowed
+{1} substitutions allowed
+1 week
+{1} weeks
+1 title
+{1} titles
+1 win
+{1} wins
+1 draw
+{1} draws
+1 defeat
+{1} defeats
+1 goal scored
+{1} goals scored
+#time
+Team
+Match
+Summary
+World Cup
+Squad
+Line-up
+Formation
+Approach
+Defensive
+Balanced
+Attacking
+{1} square
+{1} diamond
+{1} with AM
+{1} with midfielders
+Pick the best, allowing for tiredness
+Hard mode: the assistant only fields the first players you called up in each position. The rest is up to you.
+Tap a player and then another, on the pitch or on the bench, to swap them. The formation adapts to whoever comes in.
+selected.
+Also plays as {1}.
+{1} and {2}
+Tap who to swap him with.
+Bench
+is {1}
+rating {1}
+energy {1}%
+One booking from a ban
+Suspended
+Injured
+out of the next match
+out of the next {1} matches
+out of the World Cup
+Minor injury: can play through it or rest for {1}
+#copa
+Groups
+Knockout
+Top scorers
+Nobody has scored in this World Cup yet.
+Group {n1}
+Final group
+2nd round, {1}
+Play-off
+Play-off, {1}
+{1}, replay
+Round of 32
+Round of 16
+Quarter-finals
+Semi-finals
+Third-place match
+Final
+P
+W
+D
+Goals
+Pts
+Play-off: {1} {2} – {3} {4}
+Penalties: {1} – {2}
+Drawing of lots: {1}
+you went through
+{1} went through
+After extra time
+Replay, after {1} – {2}
+Matches
+#historia
+National Teams Director: {n1}
+Your campaigns will appear here once you finish your first World Cup.
+Campaigns
+Countries
+In a single World Cup
+Most matches
+Sendings-off at this World Cup: {1} in {2} matches
+Most titles
+Who has won the most World Cups
+No titles yet
+Champion: {1}.
+W{1} D{2} L{3}, goals {4}:{5}
+Revisit {1}
+Most matches for your team
+World Cups: {1}
+No matches yet.
+Nobody has scored yet.
+Countries with most World Cups
+No World Cup has finished yet.
+Most goals in a single World Cup
+See more
+See more ({1} left)
+Top scorers of all World Cups
+For the estimated World Cups, only each one's top scorer and those who can be worked out from the totals are counted from your side.
+Estimated for {1}: these World Cups were played before this ranking existed, so goals scored against you and in matches your campaign changed are missing.
+Yours: {n1}
+Theirs: {n1}
+The matches of this World Cup were not kept, because it was played before this record existed.
+Squad
+Who was there
+Russia and Soviet Union
+Czechia and Czechoslovakia
+Serbia and Yugoslavia
+DR Congo and Zaire
+potential up to {1}
+prospect
+Prospects
+{n1} is playing above expectations.
+{n1} is feeling the weight of the World Cup.
+Careers
+What this World Cup changed
+{n1} played well and leaves the World Cup a bigger player.
+{n1} played well in a team that fell short.
+{n1} struggled but learned from the team.
+{n1} felt the pressure and leaves on a low.
+{n1} watched the run from the bench and gained experience.
+{n1} was left out and lost momentum.
+{n1} was left out and answered at his club.
+The careers you changed: the youngsters you took, used or left out.
+No career has changed because of you yet.
+#preparacao
+Preparation
+Preparation, {1}
+1 week to the opening match.
+{1} to the opening match.
+Choose how to use this one.
+Friendly: {1} {2} – {3} {4}
+Play a friendly against {1}
+Builds more chemistry than any training, but it tires the team and someone may get hurt.
+Team training
+Improves chemistry
+Fitness work
+The team tires less during the World Cup
+Practise penalties
+Better spot kicks until the end of the World Cup
+Give time off
+Lifts morale and rests everyone
+How the team is doing
+Chemistry
+Morale
+Starters' energy
+excellent
+good
+fair
+low
+Tired:
+Suspended:
+{1} is out: injured since {2}–{3}.
+{1} is out: arrived at the World Cup injured.
+{1} is out: suspended after {2}–{3}.
+{1} is out: sent home from the squad after {2}–{3}.
+{n1}. They play worse and get injured more. Train recovery or rest them.
+Before you start:
+Keep your progress safe.
+Your career is stored only in this browser. Always come back the same way and keep the code in your Notes or in WhatsApp: with it you can recover everything.
+Copy career code
+Injury withdrawal
+{n1} won't recover in time for the World Cup. You can call up someone else until your first match.
+{n1} may miss much of the World Cup. Wait for him or call up someone else until your first match.
+Call up someone else
+Who replaces {n1}?
+Call up {n1}
+{n1} is out of the squad. {n2} comes in.
+Injury withdrawals
+{n1} was replaced by {n2}
+Doubtful
+Play through injury?
+Minor injury
+He plays below his best, tires faster and, in about 1 in 5 matches, the injury gets worse.
+In rare cases, his World Cup is over.
+Play anyway
+Change the team
+Your squad
+Tap a position to see who you can call up for it.
+No natural player
+Can also play there:
+Who you can call up
+#proximo
+{1}, two days later
+v {1}
+The first match ended {1} – {2}.
+Play now
+Absentees
+Training before the match
+Done: {1}.
+Recovery
+10% more energy for everyone
+Build chemistry
+A better-drilled team
+Train the attack
+More danger in the next match
+Train the defence
+Fewer scares in the next match
+Lasts until the end of the World Cup
+{1}, defensive approach.
+{1}, balanced approach.
+{1}, attacking approach.
+No substitutions: whoever starts plays to the end.
+The opponent
+Watch out for: {n1}.
+The scout
+{n1} struggles at full-back and leaves space.
+The full-backs are their weak spot.
+Midfield is their weakest area.
+Their defence is slow and makes mistakes under pressure.
+They attack in numbers and leave space behind.
+Almost everything goes through {n1}.
+Their danger comes down the flanks.
+Their danger comes through the middle, with one-twos and long shots.
+They look stronger than us: playing open is a risk.
+What weighed on the match
+{n1} kept {n2} quiet.
+{n1} finished the match with no legs.
+{n1} played out of position.
+#resumo
+Champions
+Runners-up
+3rd place
+4th place
+Out in the 2nd round
+Out in the group stage
+Out: {1}
+{1} win the {2} World Cup!
+{1} World Cup champions: {2}.
+{1}, {2} and {3}, with {4} and {5} conceded.
+Your top scorer was {n1}, with {2}.
+The World Cup's top scorer was {n1} ({2}), with {3}.
+In real life, the champions were: {1}.
+In real life, {1} lost the final and the title went to {2}.
+In real life, {1} went out in the {2} and the title went to {3}.
+In real life, {1} got as far as the {2} and the title went to {3}.
+group stage
+2nd round
+End of the career
+You made it from the first World Cup to the last. Your journey is in History.
+See the history
+{1} did not take part in {2}.
+Go to the {1} World Cup
+See the full World Cup
+#partida
+Newsreel, {1}
+On the radio, {1}
+Black-and-white TV, {1}
+Colour TV, {1}
+Live, {1}
+Live on air, {1}
+Live in HD, {1}
+Penalties
+Full time
+Half-time
+Pause and make changes
+Start the 2nd half
+Start extra time
+Resume the match
+Slow
+Fast
+Out of the next match
+See events and other matches
+Events
+Other matches today
+{n1} (o.g.)
+{n1} (pen.)
+You have no substitutions left.
+There are no substitutions in this era.
+You can change the formation, the positions on the pitch and the approach.
+goes off. Choose who comes on, or tap another player on the pitch to swap positions.
+Tap who goes off and then who comes on.
+A short bar means a tired player.
+Off
+On
+tap the pitch
+tap the bench
+Confirm substitution
+Cancel
+Undo: {1}
+position swap
+formation {1}
+{n1} for {n2}
+who comes on?
+empty
+Formation on the pitch
+Bench: {1} left
+moves to {1}
+out of position
+Penalty to you!
+Your spot kick
+Who takes it?
+Shoot
+Penalty: {1}.
+Places the ball, steps back and runs up
+The keeper saves!
+{n1} saves!
+Penalty taken by {n1}, {2}
+Wide!
+Goal!
+Spot kicks
+● scored, ○ missed
+Heads or tails?
+Still level, and there are no shoot-outs yet: a coin decides.
+Heads
+Tails
+Coin toss
+You called heads. The coin is in the air
+You called tails. The coin is in the air
+It's heads!
+It's tails!
+{1} win it.
+If it stays level, a coin toss decides it. There are no shoot-outs yet.
+If it stays level, the match is replayed.
+Speed
+#lances
+{1}' Goal for {2}: {n3}
+{1}' Penalty goal for {2}: {n3}
+{1}' Penalty: {2}!
+{1}' Sent off: {n2} ({3})
+{1}' Second caution, sent off: {n2} ({3})
+{1}' Second yellow, sent off: {n2} ({3})
+{1}' Caution: {n2} ({3})
+{1}' Yellow card: {n2} ({3})
+{n1} sent off
+{1} down to {2}. Change the team before you go on.
+{1} down to {2}. Your moment to attack?
+The committee will decide whether he plays the next one.
+He misses the next match.
+{1}' Injury: {n2} off, {n3} on ({4})
+{1}' Injury: {n2} off ({3})
+{1}' Injury: {n2} goes off and {3} are a man down
+{n1} injured
+Out for {1}.
+Choose who takes his place.
+You have no substitutions: you are down to {1}.
+{1}' Substitution, {2}: {n3} on, {n4} off
+{1}' Substitution: {n2} on, {n3} off
+End of normal time. Extra time follows.
+Golden goal! It's over.
+Still level: {1} go through with the better group record.
+Still level. There will be a replay in two days.
+Still level, so lots are drawn. The coin falls for {1}.
+Decided on penalties
+{1}' {n2} misses the penalty ({3})
+{1} win on penalties, {2} to {3}
+Goal under review.
+The referee is waiting for the answer.
+Goal confirmed!
+Goal disallowed!
+Offside!
+Handball in the build-up.
+Possible penalty: {1}.
+The referee is going to the monitor.
+Penalty!
+No penalty. Play on.
+Possible red card: {n1}.
+Red card!
+Second yellow!
+It stays a yellow.
+{1}' Goal disallowed, {2}: {n3}
+{1}' VAR: no penalty, {2}
+The goal by {n1} does not count.
+He is out of the World Cup.
+You can call up someone else after the match.
+If he stays on, he plays below his best and it may get worse.
+If he goes off, you are down to {1}.
+Keep him on
+Take him off
+{1}' Injury: {n2} ({3})
+{1}' Injury worsens: {n2} off ({3})
+{1}' Off injured: {n2} ({3})
+{1}' {n2} plays on, injured
+{n1}'s injury got worse
+#avisos
+You already have {1} saved careers. Delete one to make room.
+Career loaded, next to the others.
+This browser has run out of space. Copy this career's code.
+Not enough players are available.
+I only replaced the unavailable ones. The rest is as you left it.
+Career deleted.
+This browser has no room for another career.
+Copy saved. It is in the main menu, under Load game.
+The list is full. Remove someone first.
+Assistant's list ready. Change whoever you like.
+Enter the player's name.
+Born that year, he was not old enough for this World Cup.
+{n1} is already on the list.
+Take at least 2 goalkeepers.
+A goalkeeper is missing.
+Week completed.
+Preparation is over. Time for the opening match.
+Line-up rebuilt with the players in the best condition.
+This player cannot play.
+{n1} came in: the team switches to {2}.
+{n1} plays out of position: there was no room in his own.
+First choose a player on the pitch to fill this spot.
+Positions swapped, no substitution used.
+Now in {1}, no substitutions used.
+Undone: {1}.
+{n1} on, {n2} off.
+Now in {1}.
+The committee cleared {n1}: he can play the next one.
+Hard mode on. Squad selection starts from scratch.
+You are back in normal mode.
+Code copied. Paste it right away into your Notes or a message to yourself.
+Code copied.
+Copy the text from the box.
+That code is not a valid career.
+Career saved to your downloads.
+That file is not a valid career.
+This browser does not save by itself. Before you leave: tap the gear and then Save to a file.
+#paises
+England
+Scotland
+Wales
+Northern Ireland
+West Germany
+East Germany
+Soviet Union
+Czechoslovakia
+Yugoslavia
+Serbia and Montenegro
+Zaire
+Dutch East Indies
+South Korea and Japan
+United States, Mexico and Canada
+#anos
+The very first. The European teams came by ship.
+There are no cards yet. The referee gives a verbal warning, writes the name in his notebook and, if need be, points to the exit.
+Two backs, three half-backs and five forwards: the pyramid is how almost everyone plays.
+Knockout from day one. The 1930 champions chose not to come.
+Some teams pull two forwards back to help the midfield. In Italy they call it the Metodo.
+Europe is on the brink of war. Austria no longer has a team, and Sweden go straight through.
+Brazil's masseur is an Argentine, Carlos Volante. He later played for Flamengo, and in Brazil his surname became the word for a defensive midfielder.
+Switzerland leave a spare man behind the defence. It is the bolt.
+The first after the war. No final is scheduled: the title comes from a group of four.
+Ademir plays further forward than the other inside men. Brazil gives the role a name: ponta-de-lança.
+In Brazil one half-back drops and one inside forward pushes up. The WM tilts, and they call it the diagonal.
+The first with matches on television. In the groups, a draw means extra time.
+Every player now has a fixed number on his back, from the first match to the last.
+One half-back has dropped into defence, which now has three. And some centre-forwards drop deep, with nobody sure who should mark them.
+Swedish summer, endless days and 16 teams.
+The back four separates centre-backs from full-backs. From here on, so does your list.
+Chile host the World Cup two years after the great earthquake.
+Brazil's left winger tracks back to help the midfield. The 4-2-4 becomes a 4-3-3 without changing anyone.
+The trophy was stolen in March. It was found by a dog called Pickles.
+Some teams start to give up wingers to put more people in midfield. The 4-1-3-2 joins the list of formations.
+Television gains colour. Cards and substitutions make their debut.
+The ball now has black panels so it stands out on black-and-white TVs.
+Midfield splits between those who mark and those who create: the list now has defensive and attacking midfielders, and the 4-4-2 gains variations.
+A new trophy, and the second round is now played in groups.
+With the Netherlands nobody keeps a fixed place: if the full-back goes up, someone covers. And the pressing starts in the opponent's half.
+Ticker tape falling from the stands.
+In Brazil they talk of overlapping and the future point: the full-back runs outside, and the ball goes to where he is going to be.
+Now there are 24 teams.
+Brazil play without a right winger. The flank is left empty, and whoever wants to turns up there.
+Mexico host again, in place of Colombia. Altitude and midday sun.
+With three centre-backs behind them, some full-backs become wing-backs: they defend and also play in midfield, along the touchline. The 3-5-2 can use wing-backs or midfielders.
+The Berlin Wall came down only months ago.
+Some teams play three centre-backs with a sweeper: two mark, one stays spare.
+A win is now worth 3 points. Get the team ready for the heat.
+Names appear on the backs of the shirts, and referees no longer wear only black.
+The same 4-4-2, two ways. In Europe, in a line; in Brazil, with two holding midfielders and two playmakers inside.
+There are 32 teams, and the golden goal decides extra time.
+Two holding midfielders, three attacking ones and a single striker: the 4-2-3-1 starts to spread.
+The first in Asia and the first with two hosts.
+Brazil add a third centre-back to free the full-backs, who become wing-backs.
+The golden goal is gone: extra time is played to the end.
+Many teams now leave a single striker up front and pack the midfield.
+The first in Africa. Expect vuvuzelas.
+The 4-2-3-1 is no longer a novelty: it is the formation in fashion.
+Technology now confirms when the ball crosses the line.
+Back threes, which seemed a thing of the past, have returned.
+The video referee makes its debut. There is an extra substitution in extra time.
+Corners and free kicks are rehearsed like plays. The set piece has become a weapon.
+A World Cup in November, with five substitutions per match.
+Teams defend closer together, with few metres between the first man and the last.
+There are 48 teams and three countries. There is a new stage, the round of 32.
+There is a water break midway through each half. For the coaches, it is one more team talk.
+#derrotas
+L
+#desfalques
+{1} is out: Liebrich kicked his ankle against Germany.
+{1} is out: broke his leg in a clash with Vavá against Brazil.
+{1} is out: strained his thigh against Czechoslovakia.
+{1} is out: needed 14 stitches in his leg after a Bonnel tackle against France.
+{1} is out: dislocated his shoulder against Italy and played on with his arm in a sling.
+{1} is out: failed a drug test.
+{1} is out: injured his elbow against France.
+{1} is out: was flattened by goalkeeper Schumacher and lost three teeth.
+{1} is out: injured his foot against Poland.
+{1} is out: caught an intestinal infection.
+{1} is out: dislocated his shoulder against Morocco.
+{1} is out: broke his leg against the Soviet Union.
+{1} is out: got a second yellow card for handball.
+{1} is out: had knee surgery.
+{1} is out: elbowed {2}.
+{1} is out: took an elbow from Leonardo and fractured his face.
+{1} is out: broke Luis Enrique's nose with an elbow the referee missed.
+{1} is out: made an obscene gesture at his own fans and was sent home.
+{1} is out: stamped on Fuad Amin of Saudi Arabia.
+{1} is out: was sent off for touching Bilić, who went down clutching his face.
+{1} is out: injured his thigh shortly before the World Cup.
+{1} is out: had a part in both goals of the comeback against England, then was sent off for a tackle on Danny Mills.
+{1} is out: got a second yellow card for a foul that stopped a South Korea counter-attack.
+{1} is out: injured his knee in the first minute against Sweden.
+{1} is out: got a second yellow card when Keita pretended to be hit in the face.
+{1} is out: insulted the coach and was sent home.
+{1} is out: stopped a certain Ghana goal with his hand in the last play. Ghana missed the penalty and Uruguay went through.
+{1} is out: got a second yellow card for blocking goalkeeper Ospina's clearance.
+{1} is out: took a knee in the back from Zúñiga and fractured a vertebra.
+{1} is out: bit Chiellini's shoulder in the box against Italy.
+{1} is out: assaulted a team official and was sent home.
+{1} is out: refused to come on against Nigeria and was sent home.
+{1} is out: injured his shoulder in the Champions League final.
+{1} is out: twisted his ankle.
+{1} is out: fell out with the coach and was dropped from the squad.
+{1} is out: broke his leg in a tackle by Madibo against Qatar.
+{1} is out: broke his arm celebrating the win over Mexico.
+{1} is out: punched Cruz in the brawl after the Argentina match, and TV caught it all.
+{1} is out: headbutted Müller, who was sitting on the ground, and was sent off.
+{1} is out: elbowed Mandžukić in the back for no apparent reason and was sent off.
+{1} is out: came on against Germany and was sent off four minutes later.
+{1} is out: was sent off after 56 seconds against Scotland, the fastest red card in World Cup history.
+{1} is out: got a second yellow card and wept on the pitch, because he could no longer play in a final.
+{1} is out: was sent off against Nigeria on his 28th birthday.
+{1} is out: got a second yellow card against Bulgaria. That same year he had already missed the Champions League final, suspended.
+{1} is out: scored three against Belgium, but got a second yellow card against the Soviet Union.
+{1} is out: got a second yellow card while marking Zico against Brazil.
+{1} is out: brought down Neeskens from behind and became the first Brazilian to see red at a World Cup.
+{1} is out: saw the first red card in World Cup history, against West Germany.
+{1} is out: was sent off for a hard tackle on Bresciano against Australia.
+{1} is out: got injured against the Czech Republic. Materazzi replaced him and scored.
+{1} is out: scored both goals against Portugal and went off injured, helped by Cristiano Ronaldo.
+{1} is out: got injured celebrating a goal against England.
+{1} is out: was sent off in the third minute for blocking a shot with his arm against Japan.
+{1} is out: threw the ball towards the referee and was sent off against Morocco.
+{1} is out: got injured warming up, tried to play against Russia and lasted half an hour.
+{1} is out: broke his ankle against South Korea.
+{1} is out: was spat on by Rijkaard, and both were sent off.
+{1} is out: handled the ball outside the box against Norway and became the first goalkeeper sent off at a World Cup.
+{1} is out: was sent off for a kick at the referee that somebody else gave.
+{1} is out: was sent off against Argentina. Six minutes later his brother scored the winner.
+{1} is out: hit Caniggia so hard that his own boot came off, and was sent off.
+{1} is out: scored against Mexico and was sent off moments later.
+{1} is out: gave away a penalty, scored the equaliser and was sent off, all against Denmark.
+{1} is out: kicked the ball at the legs of Rivaldo, who fell clutching his face, and was sent off. Rivaldo only got a fine.
+{1} is out: was sent off against Greece and received over a thousand death threats.
+{1} is out: stopped the ball with his arm on the line against Ghana and was sent off.
+{1} is out: handled the ball against the Netherlands and was the first of four players sent off.
+{1} is out: was one of four players sent off against the Netherlands, a World Cup match record.
+{1} is out: came on late against Portugal and got two yellow cards within minutes.
+{1} is out: rushed out of his box and flattened Taremi against Iran.
+{1} is out: was the first player sent off at a World Cup for covering his mouth in an argument.
+{1} is out: got a two-match ban for a high tackle on Gallardo against Mexico.
+{1} is out: his back seized up against Serbia. The doctor suspected the hotel mattress.
+{1} is out: injured his thigh against Belgium.
+{1} is out: Real Madrid wrote asking him not to play the final because of his thigh. He tore up the letter.
+{1} is out: broke a bone in his foot in April, in a match against Chelsea.
+{1} is out: scored the first goal against the United States and left on a stretcher with a thigh injury.
+#ideias
+In the fashion of the day
+Withdrawn inside forwards
+The spare man
+The centre-forward who drops deep
+Back four
+The winger who tracks back
+A team without wingers
+The star's shadow
+Resting the starters
+The attacking full-back
+The ball-playing centre-back
+Everyone swaps places
+The system of the day, everyone in his place and nearly always the same eleven.
+Three forwards instead of five and two more men in midfield.
+A midfielder in the centre of defence and a closed team.
+A midfielder in the centre-forward's place.
+Four defenders, two midfielders and four forwards.
+A forward playing in midfield, with three or more ahead of him.
+Four or more in midfield, all natural midfielders, and no wingers.
+A good marker in the path of their star.
+Half the team changed in the group stage, thinking of what comes next.
+A defender playing in midfield, with cover behind him.
+A midfielder in central defence, without closing the team up.
+Four men who change position during the match.
+When one man decides the match, somebody can spend the afternoon beside him.
+A World Cup is won at the end. Not every match needs the same eleven.
+Defenders have legs to run forward too.
+What if the first pass came from someone who can pass?
+If nobody holds his place, who do they mark?
+Their weaker side was never tested.
+They ran the midfield.
+There was space behind them, and nobody attacked it.
+Their defence always had time to play out.
+Nobody ever got in his way.
+Our flanks were left exposed.
+Near our box, one of them was always free.
+New card
+Bronze
+Silver
+Gold
+Platinum
+In fashion
+What made the difference back then
+Ahead of its time
+Ahead of its time, and with results
+Level {1} of 10
+The team grows with you. Every card, goal met and title moves you up.
+{1} of {2} cards
+Nobody tells you how: try things on the pitch, repeat them and see what the team learns. What you discover stays here for your next careers.
+Notebook
+What the team is learning
+knows it by heart
+almost there
+getting it
+finding it odd
+The team still finds it odd:
+The team is starting to get it:
+It works well now, but needs a World Cup match without losing:
+We attacked where they suffer.
+We closed off their path.
+Target:
+Win a match
+Get past the first round
+Finish in the top eight
+Finish in the top four
+Reach the final
+Finish in the top two
+On strength, number {1} at this World Cup.
+Target exceeded!
+Target met.
+Target missed.
+#sugestoes
+The name also goes to the game's suggestion list, without saying who sent it.
+#moral
+Dreadful
+Bad
+Shaken
+Neutral
+Good
+Great
+Perfect
+team win
+win against a favourite
+team defeat
+defeat to a weaker team
+scored
+{1} matches without playing
+missed a penalty
+was sent off
+playing out of position
+covered for an injured player and won
+days off in preparation
+Heads down:
+#hidratacao
+Hydration break
+{1}' Hydration break
+Your opponents come back more attacking.
+Your opponents come back more defensive.
+Your opponents kept the same stance.
+Most tired
+In 2026, the referee stops every match midway through each half.
+Stop the match
+Play on
+#jovens
+{n1} has exploded: he is at his very best.
+{n1} is loosening up.
+{n1} is losing confidence.
+how he arrived at the call-up
+#treinador70
+Ratings
+Opponents' ratings
+man of the match
+average
+great match
+poor match
+brings the confidence of the title
+coming off a good World Cup
+still carries the last World Cup
+the team arrives stronger
+the team arrives weaker
+Mood in the squad
+Reigning champions, with {1} of that squad: they arrive confident.
+The last World Cup went well, and {1} of that squad are still here.
+The last World Cup still weighs: {1} of that squad are still here.
+An almost entirely new squad: no burden, no momentum.
+On strength, better than at the last World Cup.
+On strength, worse than at the last World Cup.
+Archive
+Youngsters
+Teams
+World Cups played
+Titles
+Previous careers
+incomplete
+View
+When you restart your career, the finished one is kept here in full. The notebook, the cards and the level go with you.
+Restart career
+The notebook, the cards and your level stay with you. The team starts from scratch, and so does World Cup history.
+This career is not over yet.
+It goes to the Archive as incomplete and can no longer be continued.
+The career you finished goes to the Archive in full.
+This career has no finished World Cup yet.
+So it is not kept in the Archive.
+Start a new career
+Same director, another team or another year. Your current career goes to the Archive, in History.
+Archived career
+View only.
+Back to the Archive
+This career could not be opened.
+New career, same director.
+career no. {1}
+#zebras
+a draw that felt like a win
+a draw that felt like a defeat
+went through against the odds
+Their morale
+#formacao
+Their likely line-up:
+From the newspapers and people who saw them play.
+From what the scout saw in the stands.
+From film and reports of their latest matches.
+From video of their latest matches.
+From video and data on every player.
+Certainty: {1}%
+The scout got {1} of the 11 right.
+#olheiro2
+Who plays
+Where they play
+with a sweeper
+Of the 11, the scout got {1} names right and, of those, {2} in the right place.
+What they know about us
+Nothing
+A little
+Something
+A lot
+By heart
+They already knew how we play.
+We changed, and they didn't see it coming.
+{1} medal
+Keep it in the notebook
+#lesionados
+Injured:
+#versao
+There is a new version of the game.
+Update
+#abas
+1 player
+{1} players
+1 still playing
+{1} still playing
+all retired
+retired
+Retired
+Class of {1}
+Line-up, formation and approach.
+The next opponent, the scout and training.
+How this World Cup went.
+Groups, matches and knockouts of this World Cup.
+Your squad, one by one.
+Your campaigns, the records and the notebook.
+How each World Cup you played went.
+Titles by country, with your history.
+The top scorers of every World Cup.
+The players with the most World Cup wins.
+Most goals in a single World Cup.
+The youngsters you changed, by generation.
+The tactical cards you have found.
+Your earlier careers.
+Who played the most for you.
+#noticia
+{1}: newcomers all
+{1}: the champions return
+{1}: fresh blood
+{1}: the core stays
+{1}: youth and experience
+There has never been a World Cup: it is a first for everyone.
+Nobody on this list has played a World Cup.
+The group that won the last World Cup sets out to defend the title.
+The list brings many new faces.
+The coach trusts the men he knows.
+The coach mixes those who have been with those about to debut.
+back from the {1} World Cup
+back from the {1} World Cup
+at a first World Cup
+at a first World Cup
+returning after missing {1}
+returning after missing {1}
+{n1} is going to World Cup number {2}.
+Morning edition
+Photo by our special correspondent
+News
+just now
+The squad announcement
+#outra
+went to the World Cup with another country
+went to the World Cup with another country
+#rever
+See it again:
+What was said about each squad.
+News appears here once you confirm a squad.
+#mar30
+Brazilian eleven sails for Montevideo
+Our players board the «Conte Verde». French, Belgians and Romanians are already on the same steamer.
+Fifteen days at sea to Montevideo
+The party crosses the Atlantic on the «Conte Verde», and the players do gymnastics on deck.
+The eleven embarks at Marseilles
+It travels on the steamer «Florida», far from the other European parties.
+Montevideo awaits the delegations
+The country celebrates the centenary of its Constitution, and work on the great stadium goes on without pause.
+From New York to the River Plate
+North Americans and Mexicans make the long voyage to Montevideo by sea.
+The eleven heads for Montevideo
+Thirteen countries contest the World's Football Championship in Uruguay.
+Telegrams
+Italy, Spain, Germany and England send no teams to the contest.
+FIFA offers a cup to the winner.
+The players
+The squad
+The coach has changed the whole group.
+The team had not been to a World Cup since {1}.
+#est1
+{1}: a first World Cup
+#vesp
+Uruguay will not come
+They declined the invitation, in answer to the Europeans who stayed away from Montevideo in 1930. And this time, whoever loses the first match goes home.
+Training aboard the «Conte Biancamano»
+Eleven days at sea to Italy, with gymnastics on deck. Whoever loses the first match goes home.
+Austria and Spain are missing
+Austria was annexed by Germany and withdrew. Spain, in civil war, sends no team either.
+Radio will carry the matches
+Announcer Gagliano Netto sails on the «Arlanza» with the party and will speak direct from France.
+The biggest stadium in the world
+Rio is racing to finish the Municipal Stadium. The scaffolding is still up.
+The World Cup comes to television
+For the first time, some European countries will watch the matches at home as they happen.
+A new shirt
+Out goes white, in comes yellow: the design won a newspaper's contest.
+The Soviets are coming
+It is the Soviet Union's debut. And, for the first time, all four British teams will be there.
+Chile stood firm
+Two years after the great earthquake, the country has its stadiums ready and awaits sixteen teams.
+The cup is found!
+Stolen from an exhibition in London, it was found by a dog, Pickles, beside a hedge.
+Live, via satellite
+This World Cup reaches television as it is played. And the referee has two cards in his pocket: one yellow, one red.
+Both Germanies in one group
+The draw set their meeting for Hamburg. There is also a new trophy to play for.
+Two new faces in Argentina
+Iran and Tunisia will play their first World Cup. Sixteen teams, five cities.
+Now there are 24
+The World Cup in Spain has eight more teams. Algeria, Cameroon, Honduras, Kuwait and New Zealand make their debuts.
+Mexico again
+Colombia gave up hosting, and the World Cup returned to the Mexicans, eight months after the earthquake.
+Italy has its house in order
+Twelve cities host the matches, with new stadiums in Turin and Bari. Costa Rica, Ireland and the Emirates make their debuts.
+Three points for a win
+The rule is new to World Cups. And shirts carry the player's name on the back.
+Thirty-two teams
+It is the biggest World Cup so far. In extra time, the first goal wins: the golden goal.
+A World Cup on the other side of the world
+The first in Asia and with two hosts, South Korea and Japan. In the Americas, matches will be in the small hours.
+Party in the squares
+German cities are putting up big screens for those without tickets. Twelve venues, with the final in Berlin.
+The first World Cup in Africa
+South Africa welcomes the world to the sound of vuvuzelas.
+Electronic eye on the goal line
+Cameras tell the referee if the ball went in. And he carries a spray to mark the wall.
+Here comes VAR
+For the first time at a World Cup, the referee can review the play on a monitor.
+A World Cup in November
+Qatar's heat moved the matches from the middle of the year. Each team takes up to 26 players.
+Now there are 48
+Three countries share the hosting: United States, Mexico and Canada. There will be 104 matches.
+#trad
+Translate
+See the original
+#recorde
+{n1}: a World Cup record
+{n1} reaches World Cup number {2}. Nobody has been to as many for the country.
+#volta50
+Twelve years without a World Cup
+The war took the tournaments of 1942 and 1946, and a whole generation missed out.
+Back after {1} years
+#ideias97
+The ball-playing sweeper
+A spare man who can play, in a team that doesn't sit back.
+Some were born to play without marking anyone.
+A team of athletes
+Fitness work in at least two of the weeks before the opener.
+Those who run in the second half started running long before.
+Pressing in their half
+Attacking approach for most of the match, with a team full of energy.
+The best place to win the ball is close to their goal.
+The inverted winger
+A right-footer out on the left wing, or a left-footer on the right.
+From one side you cross. From the other, you cut inside.
+The deep playmaker
+A creative midfielder playing as holding midfielder, in front of the defence.
+The first pass decides how the attack begins.
+Tight and quick
+Defensive approach, with someone wide up front ready to run.
+Having the ball isn't always having the match.
+Free wing-backs
+Three centre-backs behind and both full-backs playing in midfield.
+With one more at the back, those out wide lose the fear of going forward.
+One up front
+Five in midfield and a lone striker.
+Goals can also come from those arriving late.
+Pass and position
+Five or more natural midfielders, well drilled together, without sitting back.
+While the ball is ours, all they do is run.
+Compact block
+Two lines of four, no sweeper, with the defence drilled before the match.
+Ten men can move as one. But that takes training.
+The rehearsed game
+Team training in at least two weeks and the same formation all World Cup.
+What if every session were already a piece of the match?
+Lose it, win it back
+Attacking approach on young legs: midfield and attack averaging 26 or under.
+The first seconds without the ball are the best for winning it back.
+The full-back inside
+A full-back playing as holding or central midfielder.
+A full-back doesn't have to live on the flank.
+The bench that decides
+Using every substitution in the match.
+These days, eleven aren't enough to win a match.
+Defence and cover
+Space and movement
+Method and ball
+Body and pressing
+Names linked to the idea:
+Sweeper:
+none
+Stays spare, behind the line. Not every centre-back is suited.
+has never played there
+could make a sweeper
+has played as sweeper
+#pe
+right-footed
+left-footed
+two-footed
+#tecnicos
+National Teams Director
+Who will lead the team?
+Coach
+Coach
+Coaches
+Change
+Choose the coach
+Someone missing?
+Coach's name
+Choose this one
+Type the coach's name.
+{n1} takes over the team.
+Who won the most World Cups from the bench and who coached each team.
+Who coached each team
+Coaches appear here once the first World Cup is over.
+World champion with you in {1}.
+World Cup runner-up with you in {1}.
+Third place with you in {1}.
+Fourth place with you in {1}.
+Coached your team in {1}.

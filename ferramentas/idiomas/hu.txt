@@ -1,0 +1,1162 @@
+#menu
+Nyelv
+Minden világbajnokság, 1930-tól 2026-ig.
+Ahogy lennie kellett volna.
+Minden el van mentve. Ugyanott folytatod.
+Folytatás
+Új játék
+Játék betöltése
+{1} mentés
+Mentett játék törlése
+Hogyan játssz
+Van egy karrierkódom
+Mentett játékok keresése a fiókodban…
+Névjegy
+Eredeti rajongói játék, nem áll kapcsolatban a FIFA-val vagy a szövetségekkel.
+Téma
+Világos
+Sötét
+{1} verzió
+Készítette: {n1}
+A készítő linkjei
+GitHub – {n1}
+LinkedIn – {n1}
+Vissza
+Karrier visszaállítása
+Az igazgató neve
+Válogatott
+Kezdés éve
+Mód
+Normál
+Nehéz
+Látod minden játékos erejét, és kérhetsz javaslatot.
+Nem látod senki erejét, és nincs javaslat. Csak az számít, mit tudsz a fociról.
+Karrier indítása
+Karrierkód
+Illeszd be ide a kódot
+Fájlba mentett karrier megnyitása
+{1} (1 vb)
+{1} ({2} vb)
+Mentett másolat
+Utoljára: {1}
+Koppints újra a törléshez
+Törlés
+Történet
+Edző
+1 cím ({n1})
+{1} cím ({n2})
+1 lejátszott vb
+{1} lejátszott vb
+Első vb
+#ajuda
+Üdv, mester!
+Válassz egy országot, és vezesd végig az összes világbajnokságon. Így megy:
+Válaszd ki a válogatottat és az évet
+Nyisd meg: <b>Új játék</b>, válassz, majd koppints ide: <b>Karrier indítása</b>.
+Hívd be a játékosokat
+Koppints minden névre, akit vinni akarsz. Ha jobban tetszik, a <b>Segédedző javaslata</b> elkészíti helyetted a listát. A végén: <b>Keret lezárása</b>.
+Készítsd fel a csapatot
+Három heted van edzésre vagy barátságos meccsekre. A <b>Csapat</b> fülön döntöd el, ki kezd.
+Játszd le a vb-t
+A <b>Meccs</b> fülön koppints ide: <b>Játék most</b>. Bármikor megállíthatod, hogy változtass a csapaton.
+Értem, játsszunk
+#config
+Beállítások
+Vissza a játékhoz
+Hang
+Be
+Ki
+Hang: be
+Hang: ki
+Nehéz mód
+Ha kilépsz belőle, csak a következő keretnél térhetsz vissza.
+Koppints újra a megerősítéshez
+Váltás normál módra
+Korabeli kép
+Mint akkoriban: 1966-ig fekete-fehér, 1970-től színes.
+Mint akkoriban
+Mindig színes
+Karrier átvitele máshová
+A játék minden koppintásnál magától ment.
+Utolsó mentés: {1}.
+még nincs
+ezen az eszközön
+a fiókodban, ekkor: {1}
+csak ezen az eszközön (a fiók nem válaszolt)
+Létrehozás és másolás
+Kód betöltése
+Mentés fájlba
+Fájl megnyitása
+Több karrier
+Mind a főmenüben van: koppints a Folytatás gombra, és kód nélkül visszatérhetsz bármelyikhez.
+Legfeljebb ennyi lehet: {1}.
+A másolat megőrzi ezt a pillanatot, hogy bármikor visszatérhess hozzá.
+Másolat mentése erről a pillanatról
+Vissza a főmenübe
+Vissza a menübe
+#convocacao
+Vb {1}
+Vb {1}, {2}
+Keretkihirdetés
+nehéz
+{1} csapat.
+{1} játékost hívsz be, meccsenként {2}.
+{1} játékost hívsz be, és nincs csere.
+{1} / {2} behívva
+{1} kapus, {2} védő, {3} középpályás, {4} csatár
+Mind
+Kapu
+Védelem
+Közép
+Támadás
+Teljes védelem
+Teljes középpálya
+Teljes támadósor
+Kapusok
+Védők
+Középpályások
+Csatárok
+Kapus
+Középpályás
+Csatár
+Előző posztok
+További posztok
+Váltás nehéz módra
+Nehéz mód: nincs erő és nincs javaslat. Válassz aszerint, amit tudsz róluk.
+Segédedző javaslata
+Ürítés
+{1} éves
+életkor ismeretlen
+szárnyvédő
+nálad: {1}, {2}
+Hiányzik valaki? Adj hozzá egy játékost
+Név
+Poszt
+Születési év
+Ereje csúcsformában
+Hozzáadás
+Keret lezárása
+Még {1}
+{1} fővel több
+Középső védő
+Középső védők
+Balhátvéd
+Balhátvédek
+Jobbhátvéd
+Jobbhátvédek
+Védekező középpályás
+Védekező középpályások
+Belső középpályás
+Belső középpályások
+Támadó középpályás
+Támadó középpályások
+Bal oldali középpályás
+Bal oldali középpályások
+Jobb oldali középpályás
+Jobb oldali középpályások
+Balszélső
+Balszélsők
+Jobbszélső
+Jobbszélsők
+Hátravont csatár
+Hátravont csatárok
+Összekötő
+Összekötők
+Középcsatár
+Középcsatárok
+A kitöltött posztokra már van embered a listán.
+#siglas
+K
+V
+KP
+CS
+KV
+BH
+JH
+VKP
+BKP
+TKP
+BK
+JK
+BSZ
+JSZ
+HCS
+ÖK
+KCS
+BSV
+JSV
+#contagens
+1 meccs
+{1} meccs
+1 gól
+{1} gól
+1 csere
+{1} csere
+1 csere engedélyezett
+{1} csere engedélyezett
+1 hét
+{1} hét
+1 cím
+{1} cím
+1 győzelem
+{1} győzelem
+1 döntetlen
+{1} döntetlen
+1 vereség
+{1} vereség
+1 lőtt gól
+{1} lőtt gól
+#time
+Csapat
+Meccs
+Összegzés
+Vb
+Keret
+Összeállítás
+Felállás
+Hozzáállás
+Védekező
+Kiegyensúlyozott
+Támadó
+{1} négyzet
+{1} rombusz
+{1}, TKP
+{1}, középpályásokkal
+A legjobbak felállítása, a fáradtsággal számolva
+Nehéz mód: a segédedző csak azokat állítja be, akiket posztonként elsőként hívtál be. A többi rád vár.
+Koppints egy játékosra, majd egy másikra, a pályán vagy a kispadon, hogy cseréld őket. A felállás igazodik a beálló posztjához.
+kiválasztva.
+Ezen is jó: {1}.
+{1} és {2}
+Koppints arra, akivel helyet cserél.
+Kispad
+poszt: {1}
+erő: {1}
+energia: {1}%
+Veszélyben: még egy sárga, és kihagy egy meccset
+Eltiltva
+Sérült
+kihagyja a következő meccset
+kihagyja a következő {1} meccset
+kihagyja a vébét
+Könnyű sérülés: vállalhatja a játékot, vagy pihen: {1}
+#copa
+Csoportok
+Kieséses szakasz
+Góllövők
+Ezen a vb-n még senki sem szerzett gólt.
+{n1} csoport
+Döntő csoport
+2. kör, {1}
+Rájátszás
+Rájátszás, {1}
+{1}, újrajátszás
+Legjobb 32
+Nyolcaddöntő
+Negyeddöntő
+Elődöntő
+Bronzmeccs
+Döntő
+M
+GY
+D
+Gólok
+P
+Rájátszás: {1} {2} – {3} {4}
+Tizenegyesek: {1} – {2}
+Sorsolás: {1}
+te jutottál tovább
+továbbjutó: {1}
+Hosszabbítás után
+Újrajátszás, előzmény: {1} – {2}
+Meccsek
+#historia
+Válogatottak igazgatója: {n1}
+A tornáid itt jelennek meg, ha befejezed az első vb-t.
+Tornák
+Országok
+Egyetlen vb-n
+Legtöbb meccs
+Kiállítások ezen a vb-n: {1} {2} meccsen
+Legtöbb cím
+Ki nyerte a legtöbb vb-t
+Még nincs cím
+Bajnok: {1}.
+{1}GY {2}D {3}V, gólok {4}:{5}
+{1} újranézése
+Legtöbb meccs a válogatottadban
+Vb-k: {1}
+Még nincsenek meccsek.
+Még senki sem szerzett gólt.
+A legtöbb vb-címet nyert országok
+Még egy vb sem ért véget.
+Legtöbb gól egyetlen vb-n
+Továbbiak
+Továbbiak (még {1})
+Minden vb góllövői
+A becsült vb-knél a tieid közül csak az adott torna legjobb góllövője számít, és azok, akik az összesítésből kikövetkeztethetők.
+Becsült adat: {1}. Ezeket a vb-ket még a ranglista létezése előtt játszottad, ezért hiányoznak az ellened lőtt gólok és azoké a meccseké, amelyeket a tornád megváltoztatott.
+Tieid: {n1}
+Övéik: {n1}
+Ennek a vb-nek a meccsei nem maradtak meg, mert még a nyilvántartás előtt játszottad.
+Behívottak
+Kik voltak ott
+Oroszország és Szovjetunió
+Csehország és Csehszlovákia
+Szerbia és Jugoszlávia
+Kongói DK és Zaire
+ígéret, akár {1}
+ígéret
+Ígéretek
+{n1} a vártnál jobban teljesít.
+{n1} érzi a vébé súlyát.
+Karrierek
+Amit ez a vébé megváltoztatott
+{n1} jól játszott, és nagyobb játékosként távozik.
+{n1} jól játszott egy elmaradó csapatban.
+{n1} szenvedett, de tanult a csapattól.
+{n1} megérezte a nyomást, és hullámvölgyben távozik.
+{n1} a padról nézte végig, és tapasztalatot szerzett.
+{n1} kimaradt, és elvesztette a lendületét.
+{n1} kimaradt, de a klubjában válaszolt.
+A karrierek, amelyeket megváltoztattál: a fiatalok, akiket vittél, játszattál vagy kihagytál.
+Miattad még egy karrier sem változott.
+#preparacao
+Felkészülés
+Felkészülés, {1}
+1 hét van a nyitányig.
+{1} van a nyitányig.
+Döntsd el, mire használod ezt a hetet.
+Barátságos: {1} {2} – {3} {4}
+Barátságos meccs, ellenfél: {1}
+Jobban összeszoktat bármely edzésnél, de fáraszt, és valaki megsérülhet.
+Csapatedzés
+Javítja az összhangot
+Erőnléti edzés
+A csapat kevésbé fárad a vb alatt
+Tizenegyesek gyakorlása
+Jobb tizenegyesek a vb végéig
+Pihenő
+Javítja a morált, és mindenki kipiheni magát
+Hogy áll a csapat
+Összhang
+Morál
+A kezdők energiája
+kiváló
+jó
+közepes
+gyenge
+Fáradtak:
+Eltiltottak:
+{1} hiányzik: sérült a(z) {2}–{3} meccs óta.
+{1} hiányzik: már sérülten érkezett a vébére.
+{1} hiányzik: eltiltva a(z) {2}–{3} meccs után.
+{1} hiányzik: kizárták a keretből a(z) {2}–{3} meccs után.
+{n1}. Gyengébben játszanak, és gyakrabban sérülnek. Eddzetek regenerálódást, vagy pihentesd őket.
+Mielőtt elkezded:
+Őrizd meg az utadat.
+A karriered csak ebben a böngészőben van elmentve. Mindig ugyanazon az úton térj vissza, és tedd el a kódot a Jegyzetekbe vagy a WhatsAppba: azzal mindent visszakapsz.
+Karrierkód másolása
+Kiesett sérülés miatt
+{n1} nem épül fel időben a vébére. Az első meccsig behívhatsz mást.
+{n1} a vébé nagy részét kihagyhatja. Várj rá, vagy hívj be mást az első meccsig.
+Más behívása
+Ki kerül {n1} helyére?
+Behívás: {n1}
+{n1} kikerült a keretből. Jön {n2}.
+Sérülés miatt kiesettek
+{n1} helyére {n2} érkezett
+Kérdéses
+Játsszon sérülten?
+Könnyű sérülés
+Gyengébben játszik, gyorsabban fárad, és nagyjából 5 meccsből 1-szer súlyosbodik a sérülés.
+Ritkán számára véget ér a vébé.
+Játsszon így is
+Csapat módosítása
+A kereted
+Koppints egy posztra, hogy lásd, kit hívhatsz be rá.
+Nincs posztos játékos
+Ott is játszhat:
+Kit hívhatsz be
+#proximo
+{1}, két nappal később
+ellenfél: {1}
+Az első meccs eredménye: {1} – {2}.
+Játék most
+Hiányzók
+Edzés a meccs előtt
+Kész: {1}.
+Regenerálódás
+10% plusz energia mindenkinek
+Összeszoktatás
+Jobban összeszokott csapat
+Támadás edzése
+Több veszély a következő meccsen
+Védekezés edzése
+Kevesebb ijedtség a következő meccsen
+A vb végéig érvényes
+{1}, védekező hozzáállás.
+{1}, kiegyensúlyozott hozzáállás.
+{1}, támadó hozzáállás.
+Nincs csere: aki kezd, végigjátssza.
+Az ellenfél
+Figyelj rájuk: {n1}.
+A megfigyelő
+{n1} szenved a szélen, és területet hagy.
+A szélső védők a gyenge pontjuk.
+A középpálya a leggyengébb soruk.
+Nehézkes a védelmük, és nyomás alatt hibázik.
+Sok emberrel támadnak, és területet hagynak maguk mögött.
+Szinte minden rajta megy át: {n1}.
+A széleken veszélyesek.
+Középen veszélyesek, kényszerítőkkel és távoli lövésekkel.
+Erősebbnek tűnnek nálunk: a nyílt játék kockázat.
+Ami a meccset eldöntötte
+{n1} kikapcsolta: {n2}.
+{n1} a végére elfáradt.
+{n1} nem a posztján játszott.
+#resumo
+Világbajnok
+Ezüstérmes
+3. hely
+4. hely
+Kiesés a 2. körben
+Kiesés a csoportkörben
+Kiesés: {1}
+{1} megnyeri a vb-t: {2}!
+Világbajnok, {1}: {2}.
+{1}, {2} és {3}, {4}, {5} kapott.
+Legjobb góllövőd: {n1}, {2}.
+A vb gólkirálya: {n1} ({2}), {3}.
+A valóságban a bajnok: {1}.
+A valóságban {1} elvesztette a döntőt, a bajnok: {2}.
+A valóságban {1} itt esett ki: {2}. A bajnok: {3}.
+A valóságban {1} eddig jutott: {2}. A bajnok: {3}.
+csoportkör
+2. kör
+A karrier vége
+Az első vb-től az utolsóig eljutottál. Az utad a Történet fülön van.
+Történet megnézése
+{1} nem vett részt: {2}.
+Tovább a vb-re: {1}
+A teljes vb megnézése
+#partida
+Filmhíradó, {1}
+A rádióban, {1}
+Fekete-fehér tévé, {1}
+Színes tévé, {1}
+Egyenes adás, {1}
+Élőben, {1}
+Élőben, HD, {1}
+Tizenegyesek
+Vége
+Szünet
+Megállítás és változtatás
+2. félidő indítása
+Hosszabbítás indítása
+Meccs folytatása
+Lassú
+Gyors
+Kihagyja a következő meccset
+Események és más meccsek
+Események
+A nap többi meccse
+{n1} (ög.)
+{n1} (11-es)
+Nincs több cseréd.
+Ebben a korban nincs csere.
+Változtathatsz a felálláson, a posztokon és a hozzáálláson.
+lejön. Válaszd ki, ki jön be, vagy koppints egy másikra a pályán, hogy posztot cseréljenek.
+Koppints arra, aki lejön, majd arra, aki bejön.
+A rövid sáv fáradt játékost jelent.
+Le
+Be
+koppints a pályán
+koppints a kispadon
+Csere megerősítése
+Mégse
+Visszavonás: {1}
+posztcsere
+felállás: {1}
+{n1}, helyette lejött: {n2}
+ki jön be?
+üres
+Felállás a pályán
+Kispad: még {1}
+új poszt: {1}
+idegen poszton
+Tizenegyes neked!
+A te rúgásod
+Ki rúgja?
+Lövés
+Tizenegyes: {1}.
+Leteszi a labdát, hátralép és nekifut
+A kapus véd!
+{n1} véd!
+Lövő: {n1}, {2}
+Mellé!
+Gól!
+Rúgások
+● bent, ○ kimaradt
+Fej vagy írás?
+Még mindig döntetlen, és tizenegyespárbaj még nincs: az érme dönt.
+Fej
+Írás
+Sorsolás
+Fejet választottál. Az érme a levegőben van
+Írást választottál. Az érme a levegőben van
+Fej lett!
+Írás lett!
+Győztes: {1}.
+Ha döntetlen marad, az érme dönt. Tizenegyespárbaj még nincs.
+Ha döntetlen marad, újrajátsszák a mérkőzést.
+Sebesség
+#lances
+{1}' Gól, {2}: {n3}
+{1}' Gól tizenegyesből, {2}: {n3}
+{1}' Tizenegyes: {2}!
+{1}' Kiállítva: {n2} ({3})
+{1}' Második figyelmeztetés, kiállítva: {n2} ({3})
+{1}' Második sárga, kiállítva: {n2} ({3})
+{1}' Figyelmeztetés: {n2} ({3})
+{1}' Sárga lap: {n2} ({3})
+{n1} kiállítva
+{1} emberhátrányban, játékosok: {2}. Igazíts a csapaton, mielőtt folytatod.
+{1} emberhátrányban, játékosok: {2}. Itt az ideje támadni?
+A bizottság dönt arról, játszhat-e a következőn.
+Kihagyja a következő meccset.
+{1}' Sérülés: le {n2}, be {n3} ({4})
+{1}' Sérülés: le {n2} ({3})
+{1}' Sérülés: {n2} lejön, eggyel kevesebben: {3}
+{n1} megsérült
+Kihagy: {1}.
+Válaszd ki, ki jön a helyére.
+Nincs cseréd, ennyien maradtatok: {1}.
+{1}' Csere, {2}: be {n3}, le {n4}
+{1}' Csere: be {n2}, le {n3}
+Vége a rendes játékidőnek. Hosszabbítás jön.
+Aranygól! Vége.
+Még mindig döntetlen: {1} jut tovább a jobb csoporteredménnyel.
+Még mindig döntetlen. Két nap múlva újrajátsszák.
+Még mindig döntetlen, sorsolás dönt. Az érme őket választotta: {1}.
+Tizenegyesek döntenek
+{1}' {n2} kihagyja a tizenegyest ({3})
+{1} nyer tizenegyesekkel, {2}–{3}
+A gólt ellenőrzik.
+A játékvezető a válaszra vár.
+A gól érvényes!
+Érvénytelen gól!
+Les!
+Kezezés az akcióban.
+Lehetséges tizenegyes: {1}.
+A játékvezető a monitorhoz megy.
+Tizenegyes!
+Nincs tizenegyes. Megy tovább a játék.
+Lehetséges piros lap: {n1}.
+Piros lap!
+Második sárga!
+Marad a sárga.
+{1}' Érvénytelen gól, {2}: {n3}
+{1}' VAR: nincs tizenegyes, {2}
+A gól nem számít: {n1}.
+Kihagyja a vébét.
+A meccs után behívhatsz mást.
+Ha pályán marad, gyengébben játszik, és súlyosbodhat.
+Ha lejön, ennyien maradtok: {1}.
+Maradjon a pályán
+Lehozom
+{1}' Sérülés: {n2} ({3})
+{1}' Súlyosbodó sérülés: lejön {n2} ({3})
+{1}' Sérülten lejön: {n2} ({3})
+{1}' {n2} sérülten játszik tovább
+{n1} sérülése súlyosbodott
+#avisos
+Már {1} mentett karriered van. Törölj egyet, hogy legyen hely.
+Karrier betöltve, a többi mellé.
+Ebben a böngészőben elfogyott a hely. Másold ki ennek a karriernek a kódját.
+Nincs elég bevethető játékos.
+Csak a hiányzókat cseréltem ki. A többi maradt, ahogy hagytad.
+Karrier törölve.
+Ebben a böngészőben nincs hely még egy karriernek.
+Másolat elmentve. A főmenüben van, a Játék betöltése alatt.
+Tele a lista. Előbb vegyél ki valakit.
+Kész a segédedző listája. Cserélj ki bárkit.
+Írd be a játékos nevét.
+Ezzel az évvel túl fiatal volt ehhez a vb-hez.
+{n1} már a listán van.
+Vigyél legalább 2 kapust.
+Hiányzik egy kapus.
+A hét letelt.
+Vége a felkészülésnek. Itt a nyitány.
+Új összeállítás a legjobb állapotban lévőkkel.
+Ez a játékos nem játszhat.
+Bejött {n1}: a csapat új felállása {2}.
+{n1} idegen poszton játszik: a sajátján nem volt hely.
+Előbb válassz egy játékost a pályáról, aki betölti ezt a helyet.
+Posztok felcserélve, csere felhasználása nélkül.
+Új felállás: {1}, csere felhasználása nélkül.
+Visszavonva: {1}.
+Be {n1}, le {n2}.
+Új felállás: {1}.
+A bizottság megbocsátott, {n1} játszhat a következőn.
+Nehéz mód bekapcsolva. A keret összeállítása elölről kezdődik.
+Visszatértél a normál módba.
+Kód kimásolva. Illeszd be most a Jegyzetekbe vagy egy magadnak küldött üzenetbe.
+Kód kimásolva.
+Másold ki a szöveget a dobozból.
+Ez a kód nem érvényes karrieré.
+Karrier elmentve a letöltések közé.
+Ez a fájl nem érvényes karrieré.
+Ez a böngésző nem ment magától. Kilépés előtt: koppints a fogaskerékre, majd a Mentés fájlba gombra.
+#paises
+Anglia
+Skócia
+Wales
+Észak-Írország
+NSZK
+NDK
+Szovjetunió
+Csehszlovákia
+Jugoszlávia
+Szerbia és Montenegró
+Zaire
+Holland Kelet-India
+Dél-Korea és Japán
+Egyesült Államok, Mexikó és Kanada
+#anos
+A legelső. Az európai válogatottak hajóval érkeztek.
+Még nincsenek lapok. A játékvezető szóban figyelmeztet, felírja a nevet a füzetébe, és ha kell, a kijárat felé mutat.
+Két hátvéd, három fedezet és öt csatár: szinte mindenki piramisban játszik.
+Kieséses rendszer az első naptól. Az 1930-as bajnok inkább nem jött el.
+Van, aki két csatárt visszahúz a középpálya segítésére. Olaszországban ezt Metodónak hívják.
+Európa a háború küszöbén áll. Ausztriának már nincs válogatottja, Svédország pedig játék nélkül továbbjut.
+A brazilok masszőrje egy argentin, Carlos Volante. Később a Flamengóban játszott, és Brazíliában a vezetékneve egy poszt neve lett.
+Svájc egy szabad embert hagy a védelem mögött. Ez a retesz.
+Az első a háború után. Nincs kiírt döntő: a cím egy négyes csoportban dől el.
+Ademir előrébb játszik a többi összekötőnél. Brazíliában ennek neve is lesz: ponta-de-lança.
+Brazíliában az egyik fedezet visszalép, az egyik összekötő előrelép. A WM elferdül, és átlónak nevezik.
+Az első televíziós meccsekkel. A csoportokban döntetlen után hosszabbítás jön.
+Mostantól minden játékos állandó mezszámot visel, az elsőtől az utolsó meccsig.
+Egy fedezet visszalépett a védelembe, amely így háromfős. És vannak visszahúzódó középcsatárok, akikről senki sem tudja, ki fogja őket.
+Svéd nyár, végtelen nappalok és 16 csapat.
+A négyvédős sor különválasztja a középső védőket a szélsőktől. Innentől a te listád is.
+Chile két évvel a nagy földrengés után rendezi a vb-t.
+A brazil balszélső visszajár segíteni a középpályára. A 4-2-4-ből csere nélkül 4-3-3 lesz.
+A kupát márciusban ellopták. Egy Pickles nevű kutya találta meg.
+Van, aki kezd lemondani a szélsőkről, hogy többen legyenek középen. A 4-1-3-2 felkerül a felállások listájára.
+A televízió színes lesz. Bemutatkoznak a lapok és a cserék.
+A labda fekete mezőket kapott, hogy jól látsszon a fekete-fehér tévéken.
+A középpálya szűrőkre és irányítókra válik szét: a listán már védekező és támadó középpályások vannak, a 4-4-2 pedig változatokat kap.
+Új kupa, és a második kört már csoportokban játsszák.
+A hollandoknál senki sem őrzi a helyét: ha a szélső védő előremegy, más fedezi. A letámadás pedig az ellenfél térfelén kezdődik.
+Papírfecnik hullanak a lelátókról.
+Brazíliában overlappingről és a jövő pontjáról beszélnek: a szélső védő kívülről előz, a labda pedig oda megy, ahol majd lesz.
+Most már 24 csapat van.
+Brazília jobbszélső nélkül játszik. Az oldal üres marad, és oda megy, aki akar.
+Ismét Mexikó a házigazda, Kolumbia helyett. Magaslat és déli nap.
+Három középső védővel a hátuk mögött néhány szélső védőből szárnyvédő lesz: védekeznek, és középen is játszanak, a vonal mentén. A 3-5-2 lehet szárnyvédőkkel vagy középpályásokkal.
+A berlini fal csak néhány hónapja omlott le.
+Vannak csapatok három középső védővel és liberóval: ketten fognak embert, egy szabad.
+A győzelem mostantól 3 pontot ér. Készítsd fel a csapatot a hőségre.
+Megjelennek a nevek a mezek hátán, és a játékvezetők már nem csak feketében járnak.
+Ugyanaz a 4-4-2, kétféleképpen. Európában egy vonalban; Brazíliában két szűrővel és két belső irányítóval.
+32 csapat van, és a hosszabbítást az aranygól dönti el.
+Két szűrő, három támadó középpályás és egyetlen csatár: a 4-2-3-1 kezd elterjedni.
+Az első Ázsiában, és az első két házigazdával.
+Brazília egy harmadik középső védőt is beállít, hogy felszabadítsa a szélsőket, akik szárnyvédők lesznek.
+Az aranygólnak vége: a hosszabbítást végig lejátsszák.
+Sok csapat már csak egy csatárt hagy elöl, és megtömi a középpályát.
+Az első Afrikában. Lesznek vuvuzelák.
+A 4-2-3-1 már nem újdonság, hanem a divatos felállás.
+Már technológia igazolja, ha a labda bement.
+A három középső védő, ami a múltnak tűnt, visszatért.
+Bemutatkozik a videobíró. A hosszabbításban van egy plusz csere.
+A szögleteket és szabadrúgásokat begyakorolják. A pontrúgás fegyver lett.
+Világbajnokság novemberben, meccsenként öt cserével.
+A csapatok szorosabban védekeznek, kevés méterrel az első és az utolsó ember között.
+48 csapat és három ország. Van egy új kör, a legjobb 32 között.
+Minden félidő közepén ivószünet van. Az edzőknek ez még egy eligazítás.
+#derrotas
+V
+#desfalques
+{1} hiányzik: Liebrich bokán rúgta Németország ellen.
+{1} hiányzik: lábtörés, Vavával ütközött Brazília ellen.
+{1} hiányzik: combhúzódás Csehszlovákia ellen.
+{1} hiányzik: 14 öltés a lábán Bonnel belépője után, Franciaország ellen.
+{1} hiányzik: kiugrott a válla Olaszország ellen, felkötött karral játszotta végig a meccset.
+{1} hiányzik: megbukott a doppingteszten.
+{1} hiányzik: könyöksérülés Franciaország ellen.
+{1} hiányzik: Schumacher kapus elgázolta, három fogát vesztette el.
+{1} hiányzik: lábfejsérülés Lengyelország ellen.
+{1} hiányzik: bélfertőzés.
+{1} hiányzik: kiugrott a válla Marokkó ellen.
+{1} hiányzik: lábtörés a Szovjetunió ellen.
+{1} hiányzik: második sárga lap kezezésért.
+{1} hiányzik: térdműtét.
+{1} hiányzik: könyökütés, az áldozat {2}.
+{1} hiányzik: Leonardo megkönyökölte, eltört az arccsontja.
+{1} hiányzik: könyökkel eltörte Luis Enrique orrát, a bíró nem látta.
+{1} hiányzik: obszcén mozdulatot mutatott a saját szurkolóinak, hazaküldték.
+{1} hiányzik: rátaposott a szaúdi Fuad Aminra.
+{1} hiányzik: piros lap, mert hozzáért Bilićhez, aki az arcát fogva esett el.
+{1} hiányzik: combsérülés nem sokkal a vébé előtt.
+{1} hiányzik: mindkét gólban benne volt az Anglia elleni fordításnál, majd piros lapot kapott a Danny Mills elleni belépőért.
+{1} hiányzik: második sárga lap egy szabálytalanságért, amely megállította Dél-Korea ellentámadását.
+{1} hiányzik: térdsérülés az első percben Svédország ellen.
+{1} hiányzik: második sárga lap, miután Keita arcütést színlelt.
+{1} hiányzik: megsértette a kapitányt, hazaküldték.
+{1} hiányzik: az utolsó pillanatban kézzel védte ki Ghána biztos gólját. Ghána kihagyta a tizenegyest, és Uruguay továbbjutott.
+{1} hiányzik: második sárga lap, mert zavarta Ospina kapus kirúgását.
+{1} hiányzik: Zúñiga hátba térdelte, eltört egy csigolyája.
+{1} hiányzik: vállon harapta Chiellinit a tizenhatoson belül, Olaszország ellen.
+{1} hiányzik: megtámadott egy vezetőt, hazaküldték.
+{1} hiányzik: nem volt hajlandó beállni Nigéria ellen, hazaküldték.
+{1} hiányzik: vállsérülés a Bajnokok Ligája döntőjében.
+{1} hiányzik: bokaficam.
+{1} hiányzik: összeveszett a kapitánnyal, kikerült a keretből.
+{1} hiányzik: lábtörés Madibo belépője után, Katar ellen.
+{1} hiányzik: eltörte a karját a Mexikó elleni győzelem ünneplésekor.
+{1} hiányzik: megütötte Cruzt az Argentína elleni meccs utáni dulakodásban, és a tévé mindent felvett.
+{1} hiányzik: lefejelte a földön ülő Müllert, piros lapot kapott.
+{1} hiányzik: látható ok nélkül hátba könyökölte Mandžukićot, piros lapot kapott.
+{1} hiányzik: beállt Németország ellen, és négy perccel később kiállították.
+{1} hiányzik: piros lap 56 másodperc után Skócia ellen, a vébék leggyorsabb kiállítása.
+{1} hiányzik: megkapta a második sárga lapját, és sírt a pályán, mert döntőt már nem játszhatott volna.
+{1} hiányzik: a 28. születésnapján állították ki Nigéria ellen.
+{1} hiányzik: második sárga lap Bulgária ellen. Ugyanabban az évben eltiltás miatt a Bajnokok Ligája döntőjéről is lemaradt.
+{1} hiányzik: három gólt lőtt Belgiumnak, de a Szovjetunió ellen megkapta a második sárga lapját.
+{1} hiányzik: második sárga lap Zico őrzése közben, Brazília ellen.
+{1} hiányzik: hátulról felrúgta Neeskenst, és első brazilként kapott piros lapot vébén.
+{1} hiányzik: ő kapta a vébék történetének első piros lapját, az NSZK ellen.
+{1} hiányzik: piros lap a Bresciano elleni kemény belépőért, Ausztrália ellen.
+{1} hiányzik: megsérült Csehország ellen. Materazzi állt be a helyére, és gólt lőtt.
+{1} hiányzik: ő lőtte mindkét gólt Portugáliának, majd sérülten ment le, Cristiano Ronaldo támogatta.
+{1} hiányzik: gólöröm közben sérült meg Anglia ellen.
+{1} hiányzik: a harmadik percben állították ki, mert karral fogott meg egy lövést Japán ellen.
+{1} hiányzik: a bíró felé dobta a labdát, és kiállították Marokkó ellen.
+{1} hiányzik: bemelegítés közben megsérült, megpróbált játszani Oroszország ellen, fél órát bírt.
+{1} hiányzik: bokatörés Dél-Korea ellen.
+{1} hiányzik: Rijkaard leköpte, és mindkettőjüket kiállították.
+{1} hiányzik: a tizenhatoson kívül kézzel ért a labdához Norvégia ellen, ő az első kapus, akit vébén kiállítottak.
+{1} hiányzik: a játékvezető megrúgásáért állították ki, pedig nem ő rúgta meg.
+{1} hiányzik: kiállították Argentína ellen. Hat perccel később a testvére lőtte a győztes gólt.
+{1} hiányzik: olyan keményen ütötte ki Caniggiát, hogy elvesztette a cipőjét, és kiállították.
+{1} hiányzik: gólt lőtt Mexikónak, és rögtön utána kiállították.
+{1} hiányzik: tizenegyest okozott, egyenlített, majd kiállították, mindez Dánia ellen.
+{1} hiányzik: Rivaldo lábára rúgta a labdát, aki az arcát fogva esett el, és kiállították. Rivaldo csak pénzbírságot kapott.
+{1} hiányzik: kiállították Görögország ellen, és több mint ezer halálos fenyegetést kapott.
+{1} hiányzik: karral állította meg a labdát a gólvonalon Ghána ellen, és kiállították.
+{1} hiányzik: kezezett Hollandia ellen, ő volt az első a négy kiállított közül.
+{1} hiányzik: egyike a Hollandia elleni meccs négy kiállítottjának, ez vébérekord.
+{1} hiányzik: a végén állt be Portugália ellen, és perceken belül két sárga lapot kapott.
+{1} hiányzik: kirohant a tizenhatosról, és elsodorta Taremit Irán ellen.
+{1} hiányzik: ő az első, akit vébén azért állítottak ki, mert vita közben eltakarta a száját.
+{1} hiányzik: két meccs eltiltás a Gallardo elleni magas becsúszásért, Mexikó ellen.
+{1} hiányzik: beállt a háta Szerbia ellen. Az orvos a szállodai matracra gyanakodott.
+{1} hiányzik: combsérülést szenvedett Belgium ellen.
+{1} hiányzik: a Real Madrid levélben kérte, hogy a combja miatt ne játsszon a döntőben. Széttépte a levelet.
+{1} hiányzik: áprilisban eltört egy csont a lábfejében, a Chelsea elleni meccsen.
+{1} hiányzik: ő lőtte az első gólt az Egyesült Államoknak, majd combsérüléssel hordágyon vitték le.
+#ideias
+A kor divatja szerint
+Visszahúzott összekötők
+A szabad ember
+A visszahúzódó középcsatár
+Négyvédős sor
+A visszazáró szélső
+Csapat szélsők nélkül
+A sztár árnyéka
+A kezdők pihentetése
+A támadó szélső védő
+A játékot építő középső védő
+Mindenki helyet cserél
+A kor felállása, mindenki a helyén, és szinte mindig ugyanaz a tizenegy.
+Három csatár öt helyett, és két emberrel több középen.
+Egy középpályás a védelem közepén és zárt csapat.
+Egy középpályás a középcsatár helyén.
+Négy védő, két középpályás és négy csatár.
+Egy csatár a középpályán, előtte hárman vagy többen.
+Négy vagy több ember középen, mind igazi középpályás, és egyetlen szélső sem.
+Egy jó emberfogó a sztárjuk útjában.
+Fél csapat cserélve a csoportkörben, a folytatásra gondolva.
+Egy védő a középpályán, mögötte rendezett védelemmel.
+Egy középpályás a középső védő helyén, a csapat bezárása nélkül.
+Négy ember, aki meccs közben posztot vált.
+Ha egyetlen ember dönti el a meccset, valaki mellette töltheti a délutánt.
+A vb-t a végén nyerik meg. Nem minden meccs kívánja ugyanazt a tizenegyet.
+A védőknek is van lábuk, hogy előre fussanak.
+És ha az első passz olyantól jönne, aki tud passzolni?
+Ha senki sem tartja a helyét, kit fognak ők?
+A gyengébb oldaluk kihasználatlan maradt.
+Középen ők uralkodtak.
+Volt hely a hátuk mögött, és senki sem támadta.
+A védelmüknek mindig volt ideje a labdakihozatalra.
+Senki sem állt az útjába.
+A széleink védtelenek maradtak.
+A tizenhatosunknál mindig volt egy szabad emberük.
+Új kártya
+Bronz
+Ezüst
+Arany
+Platina
+Divatos
+Ami akkor a különbséget jelentette
+Megelőzte a korát
+Megelőzte a korát, és eredményes is volt
+{1}. szint a 10-ből
+A csapat veled együtt fejlődik. Minden kártya, teljesített cél és cím feljebb visz.
+{2} kártyából {1}
+Senki sem mondja meg, hogyan kell: próbálkozz a pályán, ismételd, és figyeld, mit tanul a csapat. Amit felfedezel, itt marad a következő karrierekre.
+Jegyzetfüzet
+Amit a csapat éppen tanul
+kívülről tudja
+majdnem megvan
+kezdi érteni
+furcsállja
+A csapat még furcsállja:
+A csapat kezdi érteni:
+Már jól megy, de kell még egy vb-meccs vereség nélkül:
+Ott támadtunk, ahol szenvednek.
+Elzártuk az útjukat.
+Cél:
+Nyerni egy meccset
+Túljutni az első körön
+A legjobb nyolc közé jutni
+A legjobb négy közé jutni
+Eljutni a döntőbe
+Az első kettőben végezni
+Erő alapján ez a vb {1}. csapata.
+Cél túlteljesítve!
+Cél teljesítve.
+A cél nem sikerült.
+#sugestoes
+A név a játék javaslatlistájára is felkerül, a küldő megjelölése nélkül.
+#moral
+Szörnyű
+Rossz
+Megingott
+Semleges
+Jó
+Remek
+Tökéletes
+csapatgyőzelem
+győzelem egy esélyes ellen
+csapatvereség
+vereség egy gyengébb csapattól
+gólt szerzett
+{1} meccse nem játszott
+kihagyott egy tizenegyest
+kiállították
+nem a saját posztján játszik
+sérültet pótolt és nyert
+pihenő a felkészülésben
+Lehajtott fejjel:
+#hidratacao
+Ivószünet
+{1}' Ivószünet
+Az ellenfél támadóbban jön vissza.
+Az ellenfél zártabban jön vissza.
+Az ellenfél nem váltott hozzáállást.
+A legfáradtabbak
+2026-ban a játékvezető minden meccset megállít a félidők közepén.
+Meccs megállítása
+Tovább megállás nélkül
+#jovens
+{n1} berobbant: a csúcson van.
+{n1} kezd felszabadulni.
+{n1} veszít az önbizalmából.
+így érkezett a keretbe
+#treinador70
+Osztályzatok
+Az ellenfél osztályzatai
+a meccs embere
+átlag
+remek meccs
+gyenge meccs
+hozza a cím önbizalmát
+jó vb után érkezik
+még cipeli az előző vb-t
+a válogatott erősebben érkezik
+a válogatott gyengébben érkezik
+A keret hangulata
+Címvédők, abból a keretből {1} maradt: magabiztosan érkeznek.
+Az előző vb jól sikerült, és abból a keretből {1} maradt.
+Az előző vb még nyomaszt: abból a keretből {1} maradt.
+Szinte teljesen új keret: teher és lendület nélkül érkezik.
+Erőben jobb, mint az előző vb-n.
+Erőben rosszabb, mint az előző vb-n.
+Archívum
+Fiatalok
+Válogatottak
+Lejátszott vb-k
+Címek
+Korábbi karrierek
+befejezetlen
+Megnézem
+Ha újrakezded a karriert, a befejezett itt marad, teljes egészében. A jegyzetfüzet, a kártyák és a szint veled tartanak.
+Karrier újrakezdése
+A füzet, a kártyák és a szinted veled maradnak. A csapat nulláról indul, és a világbajnokságok története is.
+Ez a karrier még nem ért véget.
+Befejezetlenként kerül az Archívumba, és már nem folytatható.
+A befejezett karrier teljes egészében az Archívumba kerül.
+Ebben a karrierben még nincs befejezett vb.
+Ezért nem kerül az Archívumba.
+Új karrier indítása
+Ugyanaz az igazgató, másik válogatott vagy másik év. A mostani karrier az Archívumba kerül, a Történelemben.
+Archivált karrier
+Csak megtekintésre.
+Vissza az Archívumhoz
+Ezt a karriert nem sikerült megnyitni.
+Új karrier, ugyanaz az igazgató.
+{1}. karrier
+#zebras
+győzelemmel felérő döntetlen
+vereséggel felérő döntetlen
+a várakozások ellenére jutott tovább
+Az ő moráljuk
+#formacao
+Várható felállásuk:
+Az újságok és szemtanúk alapján.
+Amit a megfigyelő a lelátóról látott.
+Az utolsó meccsek filmjei és jelentései alapján.
+Az utolsó meccsek videói alapján.
+Videó és minden játékos adatai alapján.
+Bizonyosság: {1}%
+A megfigyelő 11-ből {1} játékost eltalált.
+#olheiro2
+Ki játszik
+Hol játszik
+söprögetővel
+A 11-ből a megfigyelő {1} nevet talált el, közülük {2} volt a helyén.
+Mit tudnak rólunk
+Semmit
+Keveset
+Valamit
+Sokat
+Kívülről
+Már tudták, hogyan játszunk.
+Változtattunk, és erre nem számítottak.
+Érem: {1}
+Mentés a füzetbe
+#lesionados
+Sérültek:
+#versao
+Megjelent a játék új verziója.
+Frissítés
+#abas
+1 játékos
+{1} játékos
+1 még játszik
+{1} még játszik
+mind visszavonultak
+visszavonult
+Visszavonult
+{1}-es nemzedék
+Kezdőcsapat, felállás és hozzáállás.
+A következő ellenfél, a megfigyelő és az edzés.
+Ennek a vb-nek a mérlege.
+A vb csoportjai, meccsei és kieséses szakasza.
+A kereted, egyenként.
+A tornáid, a rekordok és a füzet.
+Hogyan sikerült minden vb-d.
+Az országok címei, a te történeteddel.
+Az összes vb legjobb góllövői.
+A legtöbb vb-t nyert játékosok.
+A legtöbb gól egyetlen vb-n.
+A fiatalok, akiken változtattál, nemzedékenként.
+A már felfedezett taktikai kártyáid.
+A korábbi karriered.
+Akik a legtöbbet játszottak nálad.
+#noticia
+{1}: csupa újonc
+{1}: visszatérnek a bajnokok
+{1}: friss vér
+{1}: marad a mag
+{1}: ifjúság és tapasztalat
+Még sosem volt világbajnokság: mindenkinek ez az első.
+A listáról senki sem játszott még vb-n.
+A legutóbbi vb-t megnyerő csapat címvédésre indul.
+A lista sok új arcot hoz.
+Az edző azokban bízik, akiket már ismer.
+Az edző vegyíti a már ott jártakat az újoncokkal.
+a {1}-es vb-ről visszatérő
+a {1}-es vb-ről visszatérő
+első világbajnokságán
+első világbajnokságán
+visszatérő {1} kihagyása után
+visszatérő {1} kihagyása után
+{n1} a {2}. vb-jére utazik.
+Reggeli kiadás
+Különtudósítónk felvétele
+Hírek
+épp most
+A keret híre
+#outra
+már járt vb-n más ország színeiben
+már járt vb-n más ország színeiben
+#rever
+Újra megnézheted:
+Mit mondtak az egyes keretekről.
+A hírek itt jelennek meg, ha lezárod a keretet.
+#mar30
+A brazil válogatott Montevideóba hajózik
+Játékosaink a «Conte Verde» fedélzetére szállnak. Ugyanezen a gőzösön utaznak már a franciák, a belgák és a románok.
+Tizenöt nap a tengeren Montevideóig
+A csapat a «Conte Verdén» kel át az Atlanti-óceánon, a játékosok a fedélzeten tornáznak.
+A válogatott Marseille-ben száll hajóra
+A «Florida» gőzösön utazik, távol a többi európai csapattól.
+Montevideo várja a csapatokat
+Az ország alkotmánya századik évfordulóját ünnepli, a nagy stadion építése szünet nélkül folyik.
+New Yorkból a Río de la Platához
+Az észak-amerikaiak és a mexikóiak hosszú tengeri úton jutnak Montevideóba.
+A válogatott Montevideóba indul
+Tizenhárom ország küzd Uruguayban a labdarúgó-világbajnokságért.
+Táviratok
+Olaszország, Spanyolország, Németország és Anglia nem küld csapatot.
+A FIFA kupát ajánl fel a győztesnek.
+A játékosok
+A keret tagjai
+Az edző az egész csapatot lecserélte.
+A válogatott {1} óta nem járt világbajnokságon.
+#est1
+{1}: az első világbajnokság
+#vesp
+Uruguay nem jön
+Visszautasította a meghívást, válaszul az európaiaknak, akik 1930-ban nem mentek Montevideóba. És aki most az első meccset elveszíti, hazamegy.
+Edzés a «Conte Biancamano» fedélzetén
+Tizenegy nap a tengeren Olaszországig, fedélzeti tornával. Aki az első meccset elveszíti, hazamegy.
+Ausztria és Spanyolország hiányzik
+Ausztriát Németországhoz csatolták, és visszalépett. A polgárháborús Spanyolország sem küld csapatot.
+A rádió közvetíti a meccseket
+Gagliano Netto bemondó az «Arlanzán» utazik a csapattal, és egyenesen Franciaországból beszél majd.
+A világ legnagyobb stadionja
+Rio siet, hogy elkészüljön a Városi Stadion. Az állványok még állnak.
+A világbajnokság a televízióban
+Először láthatják Európa néhány országában otthon a meccseket, miközben zajlanak.
+Új mez
+A fehér helyett sárga jön: a terv egy újság pályázatát nyerte meg.
+Jönnek a szovjetek
+A Szovjetunió most mutatkozik be. És először lesz ott mind a négy brit válogatott.
+Chile talpon maradt
+Két évvel a nagy földrengés után az országban készen állnak a stadionok, és tizenhat csapatot várnak.
+Megvan a kupa!
+Egy londoni kiállításról lopták el, és egy Pickles nevű kutya találta meg egy sövény tövében.
+Élőben, műholdon át
+Ez a világbajnokság játék közben ér a televízióba. A bíró zsebében pedig két lap van: egy sárga és egy piros.
+A két Németország egy csoportban
+A sorsolás Hamburgba hozta össze őket. Új kupáért is megy a harc.
+Két új arc Argentínában
+Irán és Tunézia első világbajnokságát játssza. Tizenhat csapat öt városban.
+Már 24-en vannak
+A spanyolországi világbajnokságon nyolccal több csapat van. Algéria, Kamerun, Honduras, Kuvait és Új-Zéland most mutatkozik be.
+Megint Mexikó
+Kolumbia lemondott a rendezésről, és a világbajnokság nyolc hónappal a földrengés után visszatért a mexikóiakhoz.
+Olaszország rendben várja
+Tizenkét város rendez meccseket, új stadionokkal Torinóban és Bariban. Costa Rica, Írország és az Emírségek most mutatkozik be.
+A győzelem három pontot ér
+A szabály új a világbajnokságon. A mezek hátán pedig ott a játékos neve.
+Harminckét csapat
+Ez az eddigi legnagyobb világbajnokság. A hosszabbításban az nyer, aki először betalál: ez az aranygól.
+Világbajnokság a világ másik felén
+Először Ázsiában és két házigazdával, Dél-Koreával és Japánnal. Amerikában az éjszaka közepén lesznek a meccsek.
+Ünnep a tereken
+A német városok óriáskivetítőket állítanak azoknak, akiknek nincs jegyük. Tizenkét helyszín, a döntő Berlinben lesz.
+Az első világbajnokság Afrikában
+Dél-Afrika vuvuzelaszóval fogadja a világot.
+Elektronikus szem a gólvonalon
+Kamerák jelzik a bírónak, ha a labda bement. És spray is van nála, hogy kijelölje a sorfalat.
+Jön a VAR
+A világbajnokságok történetében először a bíró monitoron nézheti vissza az esetet.
+Világbajnokság novemberben
+A katari hőség miatt a meccsek nem az év közepén lesznek. Minden csapat legfeljebb 26 játékost visz.
+Már 48-an vannak
+Három ország osztozik a rendezésen: az Egyesült Államok, Mexikó és Kanada. 104 meccs lesz.
+#trad
+Fordítás
+Eredeti megtekintése
+#recorde
+{n1}: világbajnoki rekord
+{n1} világbajnokságainak száma már {2}. Senki sem járt ennyin az ország színeiben.
+#volta50
+Tizenkét év világbajnokság nélkül
+A háború elvitte az 1942-es és az 1946-os tornát, és egy egész nemzedék kimaradt.
+Vissza {1} év után
+#ideias97
+A játékos söprögető
+Egy szabad ember jó technikával, és egy csapat, amely nem zárkózik be.
+Vannak, akik arra születtek, hogy senkit se fogjanak.
+Atléták csapata
+Erőnléti edzés legalább két héten a nyitómeccs előtt.
+Aki a második félidőben fut, sokkal korábban kezdett futni.
+Letámadás az ő térfelükön
+Támadó felfogás szinte végig, energiával teli csapattal.
+A labdát a kapujukhoz közel a legjobb megszerezni.
+Fordított lábú szélső
+Jobblábas a bal szélen, vagy ballábas a jobb szélen.
+Az egyik oldalról beadnak. A másikról befelé törnek.
+A mélységi irányító
+Egy kreatív középpályás védekező szerepben, a védelem előtt.
+Az első passz dönti el, hogyan indul a támadás.
+Zártan és gyorsan
+Védekező felfogás, elöl a szélen valakivel, aki futhat.
+A labda nálunk nem mindig jelenti, hogy a meccs is.
+Szabad szárnyvédők
+Három belső védő hátul, és mindkét szélső védő a középpályán.
+Eggyel többen hátul, és a szélen futó már nem fél felmenni.
+Egy ember elöl
+Öten a középpályán és egy magányos csatár.
+Gól abból is születhet, aki hátulról érkezik.
+Passz és helyezkedés
+Öt vagy több eredeti középpályás, jól összeszokva, bezárkózás nélkül.
+Amíg nálunk a labda, ők csak futnak.
+Szűk blokk
+Két négyes sor, söprögető nélkül, a meccs előtt gyakorolt védelemmel.
+Tíz ember mozoghat egyként. De ezt gyakorolni kell.
+Az edzett játék
+Csapatedzés legalább két héten, és ugyanaz a felállás az egész vb-n.
+És ha minden edzés már a meccs egy darabja lenne?
+Elveszett, máris vissza
+Támadó felfogás fiatal lábakkal: a középpálya és a támadósor átlaga legfeljebb 26 év.
+A labda nélküli első másodpercek a legjobbak a visszaszerzésre.
+Szélső védő belül
+Egy szélső védő védekező vagy belső középpályásként.
+A szélső védőnek nem kell a szélen laknia.
+A döntő kispad
+A meccs összes cseréjének felhasználása.
+Ma már tizenegy ember kevés egy győzelemhez.
+Védelem és biztosítás
+Tér és mozgás
+Módszer és labda
+Test és letámadás
+Az ötlethez kötődő nevek:
+Söprögető:
+senki
+Szabadon marad a vonal mögött. Nem minden belső védő alkalmas.
+sosem játszott így
+lehet belőle söprögető
+már játszott söprögetőt
+#pe
+jobblábas
+ballábas
+kétlábas
+#tecnicos
+Válogatottak igazgatója
+Ki irányítsa a csapatot?
+Szövetségi kapitány
+Szövetségi kapitány
+Edzők
+Csere
+Edző választása
+Hiányzik valaki?
+Az edző neve
+Őt választom
+Írd be az edző nevét.
+{n1} átveszi a válogatottat.
+Ki nyerte a legtöbb világbajnokságot a kispadon, és ki irányította az egyes válogatottakat.
+Ki irányította az egyes válogatottakat
+Az edzők az első világbajnokság végén jelennek meg itt.
+Világbajnok veled: {1}.
+Világbajnoki ezüstérmes veled: {1}.
+Harmadik hely veled: {1}.
+Negyedik hely veled: {1}.
+A válogatottadat irányította: {1}.

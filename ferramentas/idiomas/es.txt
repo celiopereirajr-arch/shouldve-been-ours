@@ -1,0 +1,1162 @@
+#menu
+Idioma
+Todos los Mundiales, de 1930 a 2026.
+Como tendría que haber sido.
+Todo está guardado. Sigues en el mismo punto.
+Continuar
+Partida nueva
+Cargar partida
+{1} guardadas
+Borrar una partida guardada
+Cómo se juega
+Tengo el código de una carrera
+Buscando partidas guardadas en tu cuenta…
+Créditos
+Juego original hecho por aficionados, sin relación con la FIFA ni con las federaciones.
+Tema
+Claro
+Oscuro
+Versión {1}
+Creado por {n1}
+Enlaces del creador
+GitHub de {n1}
+LinkedIn de {n1}
+Volver
+Recuperar carrera
+Nombre del director
+Selección
+Empezar en
+Modo
+Normal
+Difícil
+Ves la valoración de cada jugador y puedes pedir sugerencias.
+No ves la valoración de nadie ni hay sugerencias. Solo cuenta lo que sabes de fútbol.
+Empezar carrera
+Código de la carrera
+Pega aquí el código
+Abrir una carrera guardada en un archivo
+{1} (1 Mundial)
+{1} ({2} Mundiales)
+Copia guardada
+Última vez: {1}
+Toca otra vez para borrar
+Borrar
+Historia
+Míster
+1 título ({n1})
+{1} títulos ({n2})
+1 Mundial jugado
+{1} Mundiales jugados
+Primer Mundial
+#ajuda
+¡Bienvenido, míster!
+Elige un país y llévalo por todos los Mundiales. Es así:
+Elige la selección y el año
+Entra en <b>Partida nueva</b>, elige y toca <b>Empezar carrera</b>.
+Convoca a los jugadores
+Toca cada nombre que quieras llevar. Si lo prefieres, la <b>Sugerencia del ayudante</b> hace la lista por ti. Al final, <b>Cerrar la convocatoria</b>.
+Prepara el equipo
+Tienes tres semanas para entrenar o jugar amistosos. En <b>Equipo</b> eliges quién empieza.
+Juega el Mundial
+En <b>Partido</b>, toca <b>Jugar ahora</b>. Puedes pausar en cualquier momento para cambiar el equipo.
+Entendido, a jugar
+#config
+Ajustes
+Volver al juego
+Sonido
+Activado
+Desactivado
+Sonido: activado
+Sonido: desactivado
+Modo difícil
+Si sales, solo podrás volver a él en la próxima convocatoria.
+Toca otra vez para confirmar
+Pasar al modo normal
+Imagen de época
+Como en la época: blanco y negro hasta 1966, color a partir de 1970.
+Como en la época
+Siempre en color
+Llevar la carrera a otro sitio
+El juego se guarda solo con cada toque.
+Última copia: {1}.
+ninguna todavía
+en este dispositivo
+en tu cuenta, a las {1}
+solo en este dispositivo (la cuenta no respondió)
+Generar y copiar
+Cargar código
+Guardar en un archivo
+Abrir archivo
+Varias carreras
+Están todas en el menú inicial: toca Continuar para volver a una, sin ningún código.
+Puedes tener hasta {1}.
+Una copia guarda este momento, para volver a él cuando quieras.
+Guardar una copia de este momento
+Volver al menú inicial
+Volver al menú
+#convocacao
+Mundial de {1}
+Mundial de {1}, {2}
+Convocatoria
+difícil
+{1} selecciones.
+Convocas a {1} jugadores, con {2} por partido.
+Convocas a {1} jugadores y no hay cambios.
+{1} de {2} convocados
+{1} porteros, {2} defensas, {3} centrocampistas, {4} delanteros
+Todos
+Portería
+Defensa
+Medio
+Ataque
+Toda la defensa
+Todo el medio
+Todo el ataque
+Porteros
+Defensas
+Centrocampistas
+Delanteros
+Portero
+Centrocampista
+Delantero
+Ver posiciones anteriores
+Ver más posiciones
+Pasar al modo difícil
+Modo difícil: sin valoraciones ni sugerencias. Elige por lo que sabes de ellos.
+Sugerencia del ayudante
+Vaciar
+{1} años
+edad desconocida
+carrilero
+{1} y {2} contigo
+¿Falta alguien? Añade un jugador
+Nombre
+Posición
+Año de nacimiento
+Valoración en su mejor momento
+Añadir
+Cerrar la convocatoria
+Faltan {1}
+Te sobran {1}
+Central
+Centrales
+Lateral izquierdo
+Laterales izquierdos
+Lateral derecho
+Laterales derechos
+Mediocentro defensivo
+Mediocentros defensivos
+Mediocentro
+Mediocentros
+Mediapunta
+Mediapuntas
+Interior izquierdo
+Interiores izquierdos
+Interior derecho
+Interiores derechos
+Extremo izquierdo
+Extremos izquierdos
+Extremo derecho
+Extremos derechos
+Segundo delantero
+Segundos delanteros
+Interior adelantado
+Interiores adelantados
+Delantero centro
+Delanteros centro
+Las siglas rellenas ya están cubiertas por tu lista.
+#siglas
+POR
+DEF
+MED
+DEL
+DFC
+LI
+LD
+MCD
+MC
+MP
+MI
+MD
+EI
+ED
+SD
+IA
+DC
+CAI
+CAD
+#contagens
+1 partido
+{1} partidos
+1 gol
+{1} goles
+1 cambio
+{1} cambios
+1 cambio permitido
+{1} cambios permitidos
+1 semana
+{1} semanas
+1 título
+{1} títulos
+1 victoria
+{1} victorias
+1 empate
+{1} empates
+1 derrota
+{1} derrotas
+1 gol a favor
+{1} goles a favor
+#time
+Equipo
+Partido
+Resumen
+Mundial
+Plantilla
+Alineación
+Sistema
+Actitud
+Defensiva
+Equilibrada
+Ofensiva
+{1} en cuadrado
+{1} en rombo
+{1} con MP
+{1} con interiores
+Alinear a los mejores, contando el cansancio
+Modo difícil: el ayudante solo alinea a los primeros que llamaste en cada posición. El resto es cosa tuya.
+Toca un jugador y después otro, en el campo o en el banquillo, para cambiarlos. El sistema se adapta a la posición de quien entra.
+elegido.
+También rinde de {1}.
+{1} y {2}
+Toca a quien se cambia con él.
+Banquillo
+es {1}
+valoración {1}
+energía {1}%
+Apercibido: una amarilla más y se pierde un partido
+Sancionado
+Lesionado
+baja en el próximo partido
+baja en los próximos {1} partidos
+fuera del Mundial
+Lesión leve: puede jugar tocado o descansar {1}
+#copa
+Grupos
+Eliminatorias
+Goleadores
+Nadie ha marcado todavía en este Mundial.
+Grupo {n1}
+Grupo final
+2.ª fase, {1}
+Partido de desempate
+Partido de desempate, {1}
+{1}, partido extra
+Dieciseisavos de final
+Octavos de final
+Cuartos de final
+Semifinal
+Tercer puesto
+Final
+PJ
+G
+E
+Goles
+Pts
+Desempate: {1} {2} – {3} {4}
+Penaltis: {1} – {2}
+Sorteo: {1}
+pasaste tú
+pasó {1}
+En la prórroga
+Partido extra, después de {1} – {2}
+Partidos
+#historia
+Director de Selecciones: {n1}
+Tus campañas aparecerán aquí cuando acabes el primer Mundial.
+Campañas
+Países
+En un solo Mundial
+Más partidos
+Expulsiones en este Mundial: {1} en {2} partidos
+Más títulos
+Quién ganó más Mundiales
+Aún sin títulos
+Campeón: {1}.
+{1}G {2}E {3}P, goles {4}:{5}
+Revisitar {1}
+Más partidos con tu selección
+Mundiales: {1}
+Todavía no hay partidos.
+Nadie ha marcado todavía.
+Países con más Mundiales
+Todavía no ha terminado ningún Mundial.
+Más goles en un solo Mundial
+Ver más
+Ver más ({1} por mostrar)
+Goleadores de todos los Mundiales
+En los Mundiales aproximados, de los tuyos solo cuentan el máximo goleador de cada uno y los que se pueden deducir por el total.
+Aproximado en {1}: en esos Mundiales, jugados antes de que existiera esta clasificación, faltan los goles de los rivales contra ti y los de los partidos que tu campaña cambió.
+Tuyos: {n1}
+Suyos: {n1}
+Los partidos de este Mundial no quedaron guardados, porque se jugó antes de que existiera este registro.
+Convocados
+Quién estuvo allí
+Rusia y Unión Soviética
+Chequia y Checoslovaquia
+Serbia y Yugoslavia
+RD Congo y Zaire
+promesa, hasta {1}
+promesa
+Promesas
+{n1} rinde por encima de lo esperado.
+{n1} está sintiendo el peso del Mundial.
+Carreras
+Lo que cambió este Mundial
+{n1} jugó bien y sale más grande del Mundial.
+{n1} jugó bien en un equipo que se quedó corto.
+{n1} sufrió, pero aprendió con el equipo.
+{n1} sintió el peso y sale a la baja.
+{n1} vio la campaña desde el banquillo y ganó experiencia.
+{n1} se quedó fuera y perdió impulso.
+{n1} se quedó fuera y respondió en su club.
+Las carreras que cambiaste: los jóvenes que llevaste, usaste o dejaste fuera.
+Todavía ninguna carrera cambió por ti.
+#preparacao
+Preparación
+Preparación, {1}
+Falta 1 semana para el estreno.
+Faltan {1} para el estreno.
+Elige cómo usar esta.
+Amistoso: {1} {2} – {3} {4}
+Jugar un amistoso contra {1}
+Da más compenetración que cualquier entrenamiento, pero cansa y puede lesionar a alguien.
+Entrenamiento colectivo
+Mejora la compenetración
+Preparación física
+El equipo se cansa menos durante el Mundial
+Entrenar penaltis
+Mejora los lanzamientos hasta el final del Mundial
+Dar descanso
+Sube la moral y descansa a todos
+Cómo está el equipo
+Compenetración
+Moral
+Energía de los titulares
+excelente
+buena
+regular
+baja
+Cansados:
+Suspendidos:
+{1} es baja: lesionado desde el partido {2}–{3}.
+{1} es baja: llegó lesionado al Mundial.
+{1} es baja: suspendido después del partido {2}–{3}.
+{1} es baja: apartado del grupo después del partido {2}–{3}.
+{n1}. Rinden menos y se lesionan más. Entrena la recuperación o dales descanso.
+Antes de empezar:
+Guarda tu recorrido.
+Tu carrera está guardada solo en este navegador. Vuelve siempre por el mismo sitio y guarda el código en las Notas o en WhatsApp: con él lo recuperas todo.
+Copiar código de la carrera
+Baja por lesión
+{n1} no se recupera a tiempo para el Mundial. Puedes convocar a otro hasta el debut.
+{n1} puede perderse buena parte del Mundial. Espéralo o convoca a otro hasta el debut.
+Convocar a otro
+¿Quién ocupa el lugar de {n1}?
+Convocar a {n1}
+{n1} queda fuera de la lista. Entra {n2}.
+Bajas por lesión
+{n1} dejó su lugar a {n2}
+En duda
+¿Jugar lesionado?
+Lesión leve
+Rinde menos, se cansa antes y, en 1 de cada 5 partidos más o menos, la lesión se agrava.
+En casos raros, se le acaba el Mundial.
+Jugar de todos modos
+Cambiar el equipo
+Tu plantilla
+Toca una posición para ver a quién puedes convocar para ella.
+Nadie de origen
+También pueden jugar ahí:
+A quién puedes convocar
+#proximo
+{1}, dos días después
+contra {1}
+El primer partido acabó {1} – {2}.
+Jugar ahora
+Bajas
+Entrenamiento antes del partido
+Hecho: {1}.
+Recuperar
+10 % más de energía para todos
+Compenetrar
+Equipo mejor ajustado
+Entrenar el ataque
+Más peligro en el próximo partido
+Entrenar la defensa
+Menos sustos en el próximo partido
+Vale hasta el final del Mundial
+{1}, actitud defensiva.
+{1}, actitud equilibrada.
+{1}, actitud ofensiva.
+Sin cambios: quien empieza juega hasta el final.
+El rival
+A vigilar: {n1}.
+El ojeador
+{n1} sufre en el lateral y deja espacio.
+Los laterales son su punto débil.
+El mediocampo es su zona más floja.
+Su defensa es pesada y falla cuando no tiene tiempo de pensar.
+Atacan con mucha gente y dejan campo a la espalda.
+Casi todo pasa por {n1}.
+Su peligro llega por las bandas.
+Su peligro entra por el centro, con paredes y tiros de lejos.
+Parecen más fuertes que nosotros: jugar abiertos es un riesgo.
+Lo que pesó en el partido
+{n1} no dejó jugar a {n2}.
+{n1} acabó el partido sin piernas.
+{n1} jugó fuera de su posición.
+#resumo
+Campeón
+Subcampeón
+3.er puesto
+4.º puesto
+Eliminado en la 2.ª fase
+Eliminado en la fase de grupos
+Eliminado: {1}
+¡{1} gana el Mundial de {2}!
+Campeón del Mundial de {1}: {2}.
+{1}, {2} y {3}, con {4} y {5} en contra.
+Tu máximo goleador fue {n1}, con {2}.
+El máximo goleador del Mundial fue {n1} ({2}), con {3}.
+En la vida real, el campeón fue {1}.
+En la vida real, {1} perdió la final y el título fue para {2}.
+En la vida real, el camino de {1} acabó en esta ronda: {2}. El título fue para {3}.
+En la vida real, {1} llegó a esta ronda: {2}. El título fue para {3}.
+fase de grupos
+2.ª fase
+Fin de la carrera
+Fuiste del primer Mundial al último. Tu recorrido está en Historia.
+Ver la historia
+{1} no disputó {2}.
+Ir al Mundial de {1}
+Ver el Mundial completo
+#partida
+Noticiero de cine, {1}
+Por la radio, {1}
+Televisión en blanco y negro, {1}
+Televisión en color, {1}
+En directo, {1}
+En vivo, {1}
+En vivo, HD, {1}
+Penaltis
+Final del partido
+Descanso
+Pausar y hacer cambios
+Empezar la 2.ª parte
+Empezar la prórroga
+Seguir el partido
+Lento
+Rápido
+Fuera del próximo partido
+Ver jugadas y otros partidos
+Jugadas
+Otros partidos del día
+{n1} (p. p.)
+{n1} (pen.)
+Ya no te quedan cambios.
+En esta época no hay cambios.
+Puedes cambiar el sistema, las posiciones en el campo y la actitud.
+sale. Elige quién entra, o toca a otro del campo para intercambiar posiciones.
+Toca a quien sale y después a quien entra.
+Barra corta es jugador cansado.
+Sale
+Entra
+toca en el campo
+toca en el banquillo
+Confirmar cambio
+Cancelar
+Deshacer: {1}
+intercambio de posiciones
+sistema {1}
+{n1} por {n2}
+¿quién entra?
+vacío
+Sistema en el campo
+Banquillo: {1} por hacer
+pasa a {1}
+fuera de posición
+¡Penalti a tu favor!
+Tu lanzamiento
+¿Quién lo tira?
+Lanzar
+Penalti: {1}.
+Coloca el balón, toma distancia y corre
+¡Para el portero!
+¡Para {n1}!
+Lanzó {n1}, {2}
+¡Fuera!
+¡Gol!
+Lanzamientos
+● marcó, ○ falló
+¿Cara o cruz?
+Sigue el empate y todavía no hay tandas de penaltis: decide la moneda.
+Cara
+Cruz
+Sorteo
+Has elegido cara. La moneda está en el aire
+Has elegido cruz. La moneda está en el aire
+¡Salió cara!
+¡Salió cruz!
+Gana {1}.
+Si sigue el empate, decide la moneda. Todavía no hay tandas de penaltis.
+Si sigue el empate, se juega otro partido.
+Velocidad
+#lances
+{1}' Gol de {2}: {n3}
+{1}' Gol de penalti de {2}: {n3}
+{1}' ¡Penalti para {2}!
+{1}' Expulsado: {n2} ({3})
+{1}' Segunda advertencia, expulsado: {n2} ({3})
+{1}' Segunda amarilla, expulsado: {n2} ({3})
+{1}' Advertencia: {n2} ({3})
+{1}' Amarilla: {n2} ({3})
+{n1} expulsado
+{1} se queda con {2}. Cambia el equipo antes de seguir.
+{1} se queda con {2}. ¿Es tu hora de atacar?
+La comisión decidirá si juega el próximo.
+Se pierde el próximo partido.
+{1}' Lesión: sale {n2}, entra {n3} ({4})
+{1}' Lesión: sale {n2} ({3})
+{1}' Lesión: {n2} sale y {3} se queda con uno menos
+{n1} lesionado
+Baja: {1}.
+Elige quién entra en su lugar.
+No tienes cambios: te quedas con {1}.
+{1}' Cambio en {2}: entra {n3}, sale {n4}
+{1}' Cambio: entra {n2}, sale {n3}
+Fin del tiempo reglamentario. Hay prórroga.
+¡Gol de oro! Se acabó.
+Sigue el empate: pasa {1}, con mejor campaña en el grupo.
+Sigue el empate. Se juega otro partido dentro de dos días.
+Sigue el empate y se decide por sorteo. La moneda cae para {1}.
+Decisión por penaltis
+{1}' {n2} falla el penalti ({3})
+{1} gana en los penaltis, {2} a {3}
+Gol en revisión.
+El árbitro espera la respuesta.
+¡Gol confirmado!
+¡Gol anulado!
+¡Fuera de juego!
+Mano en la jugada.
+Posible penalti: {1}.
+El árbitro va a ver la jugada en el monitor.
+¡Penalti!
+No hay penalti. Sigue el juego.
+Posible tarjeta roja: {n1}.
+¡Tarjeta roja!
+¡Segunda amarilla!
+Se queda en amarilla.
+{1}' Gol anulado, {2}: {n3}
+{1}' VAR: sin penalti, {2}
+El gol de {n1} no vale.
+Se pierde el Mundial.
+Puedes convocar a otro después del partido.
+Si sigue en el campo, rinde menos y puede agravarse.
+Si sale, te quedas con {1}.
+Dejarlo en el campo
+Sacarlo
+{1}' Lesión: {n2} ({3})
+{1}' Lesión agravada: sale {n2} ({3})
+{1}' Sale lesionado: {n2} ({3})
+{1}' {n2} sigue en el campo, lesionado
+La lesión de {n1} se agravó
+#avisos
+Ya tienes {1} carreras guardadas. Borra una para hacer sitio.
+Carrera cargada, junto a las otras.
+Este navegador se quedó sin espacio para guardar. Copia el código de esta carrera.
+No hay suficientes jugadores en condiciones.
+Solo cambié a los que no estaban disponibles. El resto quedó como lo dejaste.
+Carrera borrada.
+Este navegador no tiene espacio para otra carrera.
+Copia guardada. Está en el menú inicial, en Cargar partida.
+Lista llena. Quita a alguien primero.
+La lista del ayudante está lista. Cambia a quien quieras.
+Escribe el nombre del jugador.
+Con ese año no tenía edad para este Mundial.
+{n1} ya está en la lista.
+Lleva al menos 2 porteros.
+Falta un portero.
+Semana cumplida.
+Terminó la preparación. Llegó el estreno.
+Alineación rehecha con los que están en mejores condiciones.
+Este jugador no puede jugar.
+Entró {n1}: el equipo pasa a {2}.
+{n1} juega improvisado: no había sitio en su posición.
+Elige primero un jugador del campo para cubrir este lugar.
+Posiciones intercambiadas, sin gastar cambios.
+Ahora en {1}, sin gastar cambios.
+Deshecho: {1}.
+Entra {n1}, sale {n2}.
+Ahora en {1}.
+La comisión perdonó a {n1}: puede jugar el próximo.
+Modo difícil activado. La convocatoria empieza de cero.
+Has vuelto al modo normal.
+Código copiado. Pégalo ya en las Notas o en un mensaje para ti.
+Código copiado.
+Copia el texto de la caja.
+Ese código no es de una carrera válida.
+Carrera guardada en las descargas.
+Ese archivo no es de una carrera válida.
+Este navegador no guarda solo. Antes de salir: toca el engranaje y Guardar en un archivo.
+#paises
+Inglaterra
+Escocia
+Gales
+Irlanda del Norte
+Alemania Occidental
+Alemania Oriental
+Unión Soviética
+Checoslovaquia
+Yugoslavia
+Serbia y Montenegro
+Zaire
+Indias Orientales Neerlandesas
+Corea del Sur y Japón
+Estados Unidos, México y Canadá
+#anos
+El primero de todos. Las selecciones europeas llegaron en barco.
+Todavía no hay tarjetas. El árbitro avisa de palabra, apunta el nombre en su libreta y, si hace falta, señala la salida.
+Dos defensas, tres medios y cinco delanteros: la pirámide es la manera de jugar de casi todos.
+Eliminatorias desde el primer día. El campeón de 1930 prefirió no venir.
+Hay quien retrasa a dos delanteros para ayudar al medio. En Italia lo llaman Metodo.
+Europa está al borde de la guerra. Austria ya no tiene selección, y Suecia pasa directamente.
+El masajista de Brasil es un argentino, Carlos Volante. Después jugó en el Flamengo, y en Brasil su apellido se convirtió en nombre de posición.
+Suiza deja un hombre libre detrás de la defensa. Es el cerrojo.
+El primero después de la guerra. No hay final prevista: el título sale de un grupo de cuatro.
+Ademir juega más adelantado que los otros interiores. En Brasil eso recibe un nombre: ponta-de-lança.
+En Brasil, un medio se retrasa y un interior se adelanta. La WM queda torcida, y la llaman diagonal.
+El primero con partidos en televisión. En los grupos, el empate lleva a la prórroga.
+Cada jugador pasa a tener un número fijo en la espalda, del primer al último partido.
+Un medio bajó a la defensa, que pasa a tener tres. Y hay delanteros centro que se retrasan, sin que nadie sepa quién debe marcarlos.
+Verano sueco, días sin fin y 16 selecciones.
+La línea de cuatro separa a los centrales de los laterales. A partir de aquí, tu lista también.
+Chile recibe el Mundial dos años después del gran terremoto.
+El extremo izquierdo de Brasil baja a ayudar en el medio. El 4-2-4 se vuelve 4-3-3 sin cambiar a nadie.
+La copa fue robada en marzo. La encontró un perro llamado Pickles.
+Hay quien empieza a renunciar a los extremos para poner más gente en el medio. El 4-1-3-2 entra en la lista de sistemas.
+La televisión gana color. Se estrenan las tarjetas y los cambios.
+El balón tiene ahora paneles negros para que se vea bien en los televisores en blanco y negro.
+El medio se divide entre quien marca y quien crea: la lista pasa a tener mediocentros y mediapuntas, y el 4-4-2 gana variantes.
+Copa nueva, y la segunda fase pasa a jugarse en grupos.
+En Países Bajos nadie guarda el sitio: si el lateral sube, otro cubre. Y la presión empieza en el campo rival.
+Papelitos que caen de las gradas.
+En Brasil se habla de overlapping y de punto futuro: el lateral pasa por fuera, y el balón va adonde él va a estar.
+Ahora son 24 selecciones.
+Brasil juega sin extremo derecho. La banda queda vacía, y quien quiere aparece.
+México vuelve a ser sede, en lugar de Colombia. Altitud y sol de mediodía.
+Con tres centrales detrás, algunos laterales se hacen carrileros: defienden y también juegan en el medio, por la banda. El 3-5-2 puede ser con carrileros o con interiores.
+El Muro de Berlín cayó hace pocos meses.
+Hay equipos con tres centrales y un líbero: dos marcan, uno queda libre.
+La victoria pasa a valer 3 puntos. Prepara al equipo para el calor.
+Los nombres aparecen en la espalda de las camisetas, y los árbitros dejan de vestir solo de negro.
+El mismo 4-4-2, de dos maneras. En Europa, en línea; en Brasil, con dos mediocentros y dos mediapuntas por dentro.
+Son 32 selecciones, y el gol de oro decide las prórrogas.
+Dos mediocentros, tres mediapuntas y un solo delantero: el 4-2-3-1 empieza a extenderse.
+El primero en Asia y el primero con dos anfitriones.
+Brasil suma un tercer central para soltar a los laterales, que pasan a ser carrileros.
+Se acabó el gol de oro: la prórroga se juega hasta el final.
+Muchos equipos dejan ya un solo delantero arriba y llenan el medio.
+El primero en África. Habrá vuvuzelas.
+El 4-2-3-1 dejó de ser novedad y se volvió el sistema de moda.
+La tecnología ya confirma si el balón entró.
+Los tres centrales, que parecían cosa del pasado, están de vuelta.
+Debuta el videoarbitraje. Hay un cambio extra en la prórroga.
+Los córners y las faltas se ensayan como jugadas. El balón parado se volvió un arma.
+Un Mundial en noviembre, con cinco cambios por partido.
+Los equipos defienden más juntos, con pocos metros entre el primer hombre y el último.
+Son 48 selecciones y tres países. Hay una ronda nueva, los dieciseisavos de final.
+Hay una pausa para beber a mitad de cada tiempo. Para los entrenadores es una charla más.
+#derrotas
+P
+#desfalques
+{1} es baja: Liebrich le dio una patada en el tobillo, contra Alemania.
+{1} es baja: se rompió la pierna en un choque con Vavá, contra Brasil.
+{1} es baja: sufrió un tirón en el muslo, contra Checoslovaquia.
+{1} es baja: necesitó 14 puntos en la pierna tras una entrada de Bonnel, contra Francia.
+{1} es baja: se dislocó el hombro contra Italia y siguió jugando con el brazo en cabestrillo.
+{1} es baja: dio positivo en el control antidopaje.
+{1} es baja: se lesionó el codo contra Francia.
+{1} es baja: lo arrolló el portero Schumacher y perdió tres dientes.
+{1} es baja: se lesionó el pie contra Polonia.
+{1} es baja: sufrió una infección intestinal.
+{1} es baja: se dislocó el hombro contra Marruecos.
+{1} es baja: se rompió la pierna contra la Unión Soviética.
+{1} es baja: vio la segunda amarilla por una mano.
+{1} es baja: lo operaron de la rodilla.
+{1} es baja: le dio un codazo a {2}.
+{1} es baja: recibió un codazo de Leonardo y se fracturó la cara.
+{1} es baja: le rompió la nariz a Luis Enrique con un codazo que el árbitro no vio.
+{1} es baja: hizo un gesto obsceno a su propia afición y lo mandaron a casa.
+{1} es baja: pisó a Fuad Amin, de Arabia Saudí.
+{1} es baja: lo expulsaron por tocar a Bilić, que cayó agarrándose la cara.
+{1} es baja: se lesionó el muslo poco antes del Mundial.
+{1} es baja: participó en los dos goles de la remontada contra Inglaterra y luego lo expulsaron por una entrada a Danny Mills.
+{1} es baja: vio la segunda amarilla por una falta que frenó un contraataque de Corea del Sur.
+{1} es baja: se lesionó la rodilla en el primer minuto contra Suecia.
+{1} es baja: vio la segunda amarilla cuando Keita fingió un golpe en la cara.
+{1} es baja: insultó al técnico y lo mandaron a casa.
+{1} es baja: salvó con la mano un gol seguro de Ghana en la última jugada. Ghana falló el penalti y Uruguay pasó.
+{1} es baja: vio la segunda amarilla por estorbar el saque del portero Ospina.
+{1} es baja: Zúñiga le dio un rodillazo en la espalda y le fracturó una vértebra.
+{1} es baja: mordió a Chiellini en el hombro dentro del área, contra Italia.
+{1} es baja: agredió a un directivo y lo mandaron a casa.
+{1} es baja: se negó a entrar contra Nigeria y lo mandaron a casa.
+{1} es baja: se lesionó el hombro en la final de la Champions.
+{1} es baja: se torció el tobillo.
+{1} es baja: discutió con el técnico y quedó apartado.
+{1} es baja: se rompió la pierna en una entrada de Madibo, contra Catar.
+{1} es baja: se rompió el brazo al celebrar la victoria ante México.
+{1} es baja: le dio un puñetazo a Cruz en la pelea tras el partido con Argentina, y la televisión lo grabó todo.
+{1} es baja: le dio un cabezazo a Müller, que estaba sentado en el suelo, y lo expulsaron.
+{1} es baja: le dio un codazo en la espalda a Mandžukić sin razón aparente y lo expulsaron.
+{1} es baja: entró contra Alemania y lo expulsaron cuatro minutos después.
+{1} es baja: lo expulsaron a los 56 segundos contra Escocia, la expulsión más rápida de los Mundiales.
+{1} es baja: vio la segunda amarilla y lloró en el campo, porque ya no podría jugar una final.
+{1} es baja: lo expulsaron contra Nigeria el día en que cumplía 28 años.
+{1} es baja: vio la segunda amarilla contra Bulgaria. Ese mismo año ya se había perdido, sancionado, la final de la Champions.
+{1} es baja: marcó tres goles a Bélgica, pero vio la segunda amarilla contra la Unión Soviética.
+{1} es baja: vio la segunda amarilla marcando a Zico, contra Brasil.
+{1} es baja: derribó a Neeskens por detrás y fue el primer brasileño en ver la roja en un Mundial.
+{1} es baja: vio la primera tarjeta roja de la historia de los Mundiales, contra Alemania Occidental.
+{1} es baja: lo expulsaron por una entrada dura a Bresciano, contra Australia.
+{1} es baja: se lesionó contra Chequia. Materazzi entró en su lugar y marcó.
+{1} es baja: marcó los dos goles contra Portugal y salió lesionado, ayudado por Cristiano Ronaldo.
+{1} es baja: se lesionó al celebrar un gol contra Inglaterra.
+{1} es baja: lo expulsaron a los tres minutos por frenar un tiro con el brazo, contra Japón.
+{1} es baja: lanzó el balón hacia el árbitro y lo expulsaron, contra Marruecos.
+{1} es baja: se lesionó en el calentamiento, intentó jugar contra Rusia y aguantó media hora.
+{1} es baja: se rompió el tobillo contra Corea del Sur.
+{1} es baja: Rijkaard le escupió, y los expulsaron a los dos.
+{1} es baja: tocó el balón con la mano fuera del área, contra Noruega, y fue el primer portero expulsado en un Mundial.
+{1} es baja: lo expulsaron por una patada al árbitro que dio otro jugador.
+{1} es baja: lo expulsaron contra Argentina. Seis minutos después, su hermano marcó el gol de la victoria.
+{1} es baja: derribó a Caniggia con tanta fuerza que perdió la bota, y lo expulsaron.
+{1} es baja: le marcó un gol a México y lo expulsaron enseguida.
+{1} es baja: cometió un penalti, marcó el empate y lo expulsaron, todo contra Dinamarca.
+{1} es baja: le pateó el balón a las piernas a Rivaldo, que cayó agarrándose la cara, y lo expulsaron. Rivaldo solo recibió una multa.
+{1} es baja: lo expulsaron contra Grecia y recibió más de mil amenazas de muerte.
+{1} es baja: paró el balón con el brazo en la línea, contra Ghana, y lo expulsaron.
+{1} es baja: tocó el balón con la mano contra Países Bajos y fue el primero de los cuatro expulsados.
+{1} es baja: fue uno de los cuatro expulsados contra Países Bajos, récord en un partido de Mundial.
+{1} es baja: entró al final contra Portugal y vio dos amarillas en pocos minutos.
+{1} es baja: salió del área y arrolló a Taremi, contra Irán.
+{1} es baja: fue el primer expulsado de un Mundial por taparse la boca al discutir con un rival.
+{1} es baja: dos partidos de sanción por una entrada alta a Gallardo, contra México.
+{1} es baja: se le bloqueó la espalda contra Serbia. El médico sospechó del colchón del hotel.
+{1} es baja: se lesionó el muslo contra Bélgica.
+{1} es baja: el Real Madrid le pidió por carta que no jugara la final, por el muslo. Él rompió la carta.
+{1} es baja: se rompió un hueso del pie en abril, en un partido con el Chelsea.
+{1} es baja: marcó el primer gol contra Estados Unidos y salió en camilla, con el muslo lesionado.
+#ideias
+A la moda de la época
+Interiores retrasados
+El hombre libre
+El delantero centro que baja
+Línea de cuatro
+El extremo que baja
+Equipo sin extremos
+La sombra de la estrella
+Dar descanso a los titulares
+El lateral que ataca
+El central que construye
+Todos cambian de sitio
+El esquema de la época, cada uno en su sitio y casi siempre los mismos once.
+Tres delanteros en vez de cinco y dos hombres más en el medio.
+Un centrocampista en el centro de la defensa y el equipo cerrado.
+Un centrocampista en el lugar del delantero centro.
+Cuatro defensas, dos centrocampistas y cuatro delanteros.
+Un delantero jugando en el medio, con tres o más por delante.
+Cuatro o más en el medio, todos centrocampistas de origen, y ningún extremo.
+Un buen marcador en el camino de su estrella.
+Medio equipo cambiado en la fase de grupos, pensando en lo que viene después.
+Un defensa jugando en el medio, con la zaga cubierta detrás de él.
+Un centrocampista en la zaga, sin cerrar el equipo.
+Cuatro hombres que cambian de posición durante el partido.
+Cuando un solo hombre decide el partido, alguien puede pasar la tarde a su lado.
+Un Mundial se gana al final. No todos los partidos piden los mismos once.
+Los defensas también tienen piernas para correr hacia delante.
+¿Y si el primer pase saliera de quien sabe pasar?
+Si nadie guarda su sitio, ¿a quién marcan ellos?
+Su lado más débil quedó sin explotar.
+En el medio mandaron ellos.
+Había espacio a su espalda y nadie lo atacó.
+Su defensa siempre tuvo tiempo para salir jugando.
+Nadie se le puso por delante.
+Nuestras bandas quedaron desprotegidas.
+Cerca de nuestra área siempre había uno de ellos libre.
+Carta nueva
+Bronce
+Plata
+Oro
+Platino
+A la moda
+Lo que marcaba la diferencia en la época
+Adelantado a su tiempo
+Adelantado a su tiempo, y con resultados
+Nivel {1} de 10
+El equipo crece contigo. Cada carta, meta cumplida y título te hace subir.
+{1} de {2} cartas
+Nadie te dice cómo se hace: prueba en el campo, repite y mira lo que aprende el equipo. Lo que descubras se queda aquí para las próximas carreras.
+Cuaderno
+Lo que el equipo está aprendiendo
+se lo sabe de memoria
+casi
+lo va entendiendo
+le resulta raro
+Al equipo aún le resulta raro:
+El equipo empieza a entenderlo:
+Ya sale bien, pero falta un partido del Mundial sin perder:
+Atacamos por donde ellos sufren.
+Les cerramos el camino.
+Objetivo:
+Ganar un partido
+Pasar la primera fase
+Quedar entre los ocho primeros
+Quedar entre los cuatro primeros
+Llegar a la final
+Quedar entre los dos primeros
+Por fuerza, es la selección número {1} de este Mundial.
+¡Objetivo superado!
+Objetivo cumplido.
+Objetivo no cumplido.
+#sugestoes
+El nombre va también a la lista de sugerencias del juego, sin decir quién lo envió.
+#moral
+Horrorosa
+Mala
+Tocada
+Neutra
+Buena
+Muy buena
+Perfecta
+victoria del equipo
+victoria ante un favorito
+derrota del equipo
+derrota ante un equipo más débil
+marcó un gol
+{1} partidos sin entrar
+falló un penalti
+fue expulsado
+juega fuera de su posición
+cubrió a un lesionado y ganó
+descanso en la preparación
+Con la cabeza gacha:
+#hidratacao
+Pausa de hidratación
+{1}' Pausa de hidratación
+El rival vuelve más ofensivo.
+El rival vuelve más cerrado.
+El rival no cambió su postura.
+Los más cansados
+En 2026, el árbitro detiene todos los partidos a mitad de cada tiempo.
+Parar el partido
+Seguir directo
+#jovens
+{n1} explotó: está en su máximo.
+{n1} se está soltando.
+{n1} está perdiendo confianza.
+cómo llegó a la convocatoria
+#treinador70
+Notas del partido
+Notas del rival
+mejor del partido
+media
+gran partido
+partido flojo
+trae la confianza del título
+viene de un buen Mundial
+aún carga con el último Mundial
+la selección llega más fuerte
+la selección llega más débil
+El ambiente en el grupo
+Vigentes campeones, con {1} de aquel grupo: llegan confiados.
+El último Mundial fue bien, y {1} de aquel grupo siguen.
+El último Mundial aún pesa: {1} de aquel grupo siguen.
+Grupo casi nuevo: llega sin peso ni impulso.
+Por fuerza, llega mejor que en el último Mundial.
+Por fuerza, llega peor que en el último Mundial.
+Archivo
+Jóvenes
+Selecciones
+Mundiales disputados
+Títulos
+Carreras anteriores
+incompleta
+Consultar
+Cuando reinicies la carrera, la que terminó queda guardada aquí, entera. El cuaderno, las cartas y el nivel van contigo.
+Reiniciar carrera
+El cuaderno, las cartas y tu nivel siguen contigo. El equipo empieza de cero, y la historia de los Mundiales también.
+Esta carrera aún no ha terminado.
+Va al Archivo como incompleta y ya no se puede continuar.
+La carrera que terminaste va entera al Archivo.
+Esta carrera aún no tiene ningún Mundial terminado.
+Por eso no queda en el Archivo.
+Empezar carrera nueva
+Con el mismo director, otra selección u otro año. La carrera actual va al Archivo, en Historia.
+Carrera archivada
+Solo para consulta.
+Volver al Archivo
+No se pudo abrir esta carrera.
+Carrera nueva, mismo director.
+{1}.ª carrera
+#zebras
+empate con sabor a victoria
+empate con sabor a derrota
+pasó de ronda contra todo pronóstico
+Su moral
+#formacao
+Su probable alineación:
+Por lo que cuentan los periódicos y quienes los vieron jugar.
+Por lo que el ojeador vio desde la grada.
+Con películas e informes de los últimos partidos.
+Con vídeos de los últimos partidos.
+Con vídeo y datos de cada jugador.
+Certeza: {1}%
+El ojeador acertó {1} de los 11.
+#olheiro2
+Quién juega
+Dónde juega
+con líbero
+De los 11, el ojeador acertó {1} nombres y, de esos, {2} en su sitio.
+Lo que saben de nosotros
+Nada
+Poco
+Algo
+Bastante
+De memoria
+Ya sabían cómo jugamos.
+Cambiamos, y no se lo esperaban.
+Medalla de {1}
+Guardar en el cuaderno
+#lesionados
+Lesionados:
+#versao
+Hay una versión nueva del juego.
+Actualizar
+#abas
+1 jugador
+{1} jugadores
+1 sigue jugando
+{1} siguen jugando
+todos retirados
+ya retirado
+Retirado
+Generación de {1}
+Alineación, esquema y postura.
+El próximo rival, el ojeador y el entrenamiento.
+El balance de este Mundial.
+Grupos, partidos y eliminatorias de este Mundial.
+Tus convocados, uno a uno.
+Tus campañas, los récords y el cuaderno.
+Cómo te fue en cada Mundial.
+Los títulos de cada selección, con tu historia.
+Los máximos goleadores de todos los Mundiales.
+Los jugadores con más Mundiales ganados.
+Quién marcó más goles en un solo Mundial.
+Los jóvenes que cambiaste, por generación.
+Las cartas tácticas que ya descubriste.
+Tus carreras anteriores.
+Quién jugó más contigo.
+#noticia
+{1}: todos debutantes
+{1}: vuelven los campeones
+{1}: sangre nueva
+{1}: sigue la base
+{1}: juventud y experiencia
+Nunca hubo un Mundial: es el primero para todos.
+Nadie de esta lista jugó un Mundial.
+El grupo que ganó el último Mundial parte a defender el título.
+La lista trae muchas caras nuevas.
+El entrenador confía en quienes ya conoce.
+El entrenador junta a quienes ya fueron con quienes van a debutar.
+vuelven del Mundial de {1}
+vuelve del Mundial de {1}
+van a su primer Mundial
+va a su primer Mundial
+regresan tras faltar en {1}
+regresa tras faltar en {1}
+{n1} va a su Mundial número {2}.
+Edición de la mañana
+Foto de nuestro enviado especial
+Noticias
+ahora mismo
+La noticia de la convocatoria
+#outra
+ya fueron al Mundial con otra selección
+ya fue al Mundial con otra selección
+#rever
+Para volver a verlo:
+Lo que se dijo de cada convocatoria.
+Las noticias aparecen aquí cuando cierres una convocatoria.
+#mar30
+Parte hacia Montevideo el seleccionado brasileño
+Nuestros jugadores embarcan en el «Conte Verde». En el mismo vapor ya viajan franceses, belgas y rumanos.
+Quince días de mar hasta Montevideo
+La delegación cruza el Atlántico en el «Conte Verde», y los jugadores hacen gimnasia en cubierta.
+El seleccionado embarca en Marsella
+Viaja en el vapor «Florida», lejos de las otras delegaciones de Europa.
+Montevideo espera a las delegaciones
+El país festeja el centenario de su Constitución, y las obras del gran estadio no paran.
+De Nueva York al Río de la Plata
+Norteamericanos y mexicanos hacen por mar el largo viaje a Montevideo.
+El seleccionado marcha a Montevideo
+Trece países disputan en Uruguay el Campeonato Mundial de Football.
+Telegramas
+Italia, España, Alemania e Inglaterra no envían equipos al certamen.
+La FIFA ofrece una copa al vencedor.
+Los jugadores
+Los convocados
+El entrenador cambió el grupo entero.
+La selección no iba a un Mundial desde {1}.
+#est1
+{1}: el primer Mundial
+#vesp
+Uruguay no viene
+Rechazó la invitación, en respuesta a los europeos que no fueron a Montevideo en 1930. Y esta vez, quien pierda el primer partido vuelve a casa.
+Entrenamientos a bordo del «Conte Biancamano»
+Once días de mar hasta Italia, con gimnasia en cubierta. Quien pierda el primer partido vuelve a casa.
+Faltan Austria y España
+Austria fue anexionada por Alemania y se retiró. España, en guerra civil, tampoco envía equipo.
+La radio transmitirá los partidos
+El locutor Gagliano Netto viaja en el «Arlanza» con la delegación y hablará directamente desde Francia.
+El estadio más grande del mundo
+Río corre para terminar el Estadio Municipal. Los andamios siguen en pie.
+El Mundial llega a la televisión
+Por primera vez, algunos países de Europa verán los partidos en casa, en el momento en que se juegan.
+Camiseta nueva
+Sale el blanco, entra el amarillo: el diseño ganó el concurso de un diario.
+Vienen los soviéticos
+Es el debut de la Unión Soviética. Y, por primera vez, estarán juntas las cuatro selecciones británicas.
+Chile sigue en pie
+Dos años después del gran terremoto, el país tiene listos los estadios y espera a dieciséis selecciones.
+¡Apareció la copa!
+Robada de una exposición en Londres, la encontró un perro, Pickles, al pie de un seto.
+En directo, vía satélite
+Este Mundial llega por televisión a la hora del partido. Y el árbitro lleva dos tarjetas en el bolsillo: una amarilla y una roja.
+Las dos Alemanias en el mismo grupo
+El sorteo fijó el encuentro en Hamburgo. También hay una copa nueva en juego.
+Dos caras nuevas en Argentina
+Irán y Túnez jugarán su primer Mundial. Son dieciséis selecciones en cinco ciudades.
+Ahora son 24
+El Mundial de España tiene ocho selecciones más. Debutan Argelia, Camerún, Honduras, Kuwait y Nueva Zelanda.
+México otra vez
+Colombia renunció a organizarlo, y el Mundial volvió a los mexicanos, ocho meses después del terremoto.
+Italia, con la casa en orden
+Doce ciudades reciben los partidos, con estadios nuevos en Turín y Bari. Debutan Costa Rica, Irlanda y Emiratos Árabes.
+La victoria vale tres puntos
+La regla es nueva en los Mundiales. Y las camisetas llevan el nombre del jugador en la espalda.
+Treinta y dos selecciones
+Es el Mundial más grande hasta hoy. En la prórroga, gana quien marque primero: es el gol de oro.
+Un Mundial al otro lado del mundo
+Por primera vez en Asia y con dos anfitriones, Corea del Sur y Japón. En América, los partidos serán de madrugada.
+Fiesta en las plazas
+Las ciudades alemanas montan pantallas gigantes para quien no tiene entrada. Son doce sedes, y la final será en Berlín.
+El primer Mundial en África
+Sudáfrica recibe al mundo al son de las vuvuzelas.
+Ojo electrónico en la línea de gol
+Las cámaras avisan al árbitro si el balón entró. Y lleva un aerosol para marcar la barrera.
+Llega el VAR
+Por primera vez en un Mundial, el árbitro podrá revisar la jugada en el monitor.
+Mundial en noviembre
+El calor de Catar sacó los partidos de mitad de año. Cada selección lleva hasta 26 jugadores.
+Ahora son 48
+Tres países comparten la sede: Estados Unidos, México y Canadá. Serán 104 partidos.
+#trad
+Traducir
+Ver el original
+#recorde
+{n1}: récord de Mundiales
+{n1} llega a su Mundial número {2}. Nadie fue a tantos con el país.
+#volta50
+Doce años sin Mundial
+La guerra se llevó los torneos de 1942 y 1946, y toda una generación se quedó sin jugar.
+De vuelta después de {1} años
+#ideias97
+El líbero que sale jugando
+Un hombre libre, con buen pie, y el equipo sin encerrarse.
+Algunos nacieron para jugar sin marcar a nadie.
+Equipo de atletas
+Preparación física en al menos dos semanas antes del debut.
+Quien corre en el segundo tiempo empezó a correr mucho antes.
+Presión en su campo
+Postura ofensiva casi todo el partido, con el equipo lleno de energía.
+El mejor lugar para robar la pelota es cerca de su arco.
+Extremo a pierna cambiada
+Un diestro abierto en la banda izquierda, o un zurdo en la derecha.
+Desde un lado se centra. Desde el otro, se corta hacia dentro.
+El pivote que organiza
+Un mediocampista creativo jugando de pivote, delante de la defensa.
+El primer pase decide cómo empieza el ataque.
+Cerrado y veloz
+Postura defensiva, con alguien abierto arriba para correr.
+Tener la pelota no siempre es tener el partido.
+Carrileros libres
+Tres centrales atrás y los dos laterales jugando en el medio.
+Con uno más atrás, quien corre por la banda pierde el miedo a subir.
+Uno solo arriba
+Cinco en el medio y un delantero solo.
+El gol también puede nacer de quien llega desde atrás.
+Toque y posición
+Cinco o más mediocampistas naturales, bien compenetrados, sin encerrarse.
+Mientras la pelota es nuestra, ellos solo corren.
+Bloque corto
+Dos líneas de cuatro, sin líbero, con la defensa entrenada antes del partido.
+Diez hombres pueden moverse como uno solo. Pero eso se entrena.
+El juego entrenado
+Entrenamiento colectivo en al menos dos semanas y el mismo esquema todo el Mundial.
+¿Y si cada entrenamiento ya fuera un trozo del partido?
+Perder y recuperar ya
+Postura ofensiva con piernas jóvenes: medio y ataque con 26 años de media como máximo.
+Los primeros segundos sin la pelota son los mejores para recuperarla.
+El lateral por dentro
+Un lateral jugando de pivote o mediocentro.
+El lateral no tiene por qué vivir en la banda.
+El banquillo que decide
+Usar todos los cambios del partido.
+Hoy, once no bastan para ganar un partido.
+Defensa y cobertura
+Espacio y movimiento
+Método y pelota
+Cuerpo y presión
+Nombres ligados a la idea:
+Líbero:
+ninguno
+Queda libre, detrás de la línea. No todo central sirve.
+nunca jugó así
+tiene madera de líbero
+ya jugó de líbero
+#pe
+diestro
+zurdo
+ambidiestro
+#tecnicos
+Director de Selecciones
+¿Quién va a dirigir al equipo?
+Técnico
+Técnico
+Técnicos
+Cambiar
+Elegir al técnico
+¿Faltó alguien?
+Nombre del técnico
+Elegir a este
+Escribe el nombre del técnico.
+{n1} asume la selección.
+Quién ganó más Mundiales en el banquillo y quién dirigió a cada selección.
+Quién dirigió a cada selección
+Los técnicos aparecen aquí cuando termine el primer Mundial.
+Campeón del mundo contigo en {1}.
+Subcampeón del mundo contigo en {1}.
+Tercer puesto contigo en {1}.
+Cuarto puesto contigo en {1}.
+Dirigió a tu selección en {1}.

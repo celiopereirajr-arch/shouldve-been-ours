@@ -1,0 +1,3 @@
+from mun import *
+with sync_playwright() as p:
+    g=pagina(p);print(g.evaluate("""()=>{const X=__x;document.getElementById('tm').value='Brazil';document.getElementById('tm').dispatchEvent(new Event('change',{bubbles:true}));X.A.new();if(!X.S)X.A.new();X.novaCopa(9);X.A.sug();X.A.fecha();while(X.S.ph==='prep')X.A.sem('col');X.A.play();delete X.G.dc;delete X.S.C.ct;let k=0;while(!X.G.fim&&k++<900){const G=X.G;if(X.cob()){if(X.cob().f==='meu'){document.body.insertAdjacentHTML('beforeend','<input id=pk value='+(G.h.mine?G.h:G.a).xi.find(z=>z!=null)+'>');X.A.bate();document.getElementById('pk').remove()}else X.passo();continue}if(!G.run)X.A.pause();else{X.A.pause();X.A.pause()}}X.A.done();return [k,JSON.stringify(X.S.C.ct),X.S.ph]}"""))

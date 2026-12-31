@@ -1,0 +1,1162 @@
+#menu
+Limbă
+Toate Mondialele, din 1930 până în 2026.
+Așa cum ar fi trebuit să fie.
+Totul este salvat. Continui din același punct.
+Continuă
+Joc nou
+Încarcă jocul
+{1} salvate
+Șterge un joc salvat
+Cum se joacă
+Am codul unei cariere
+Caut jocuri salvate în contul tău…
+Credite
+Joc original făcut de fani, fără legătură cu FIFA sau cu federațiile.
+Temă
+Luminos
+Întunecat
+Versiunea {1}
+Creat de {n1}
+Linkurile autorului
+GitHub – {n1}
+LinkedIn – {n1}
+Înapoi
+Recuperează cariera
+Numele directorului
+Naționala
+Începe din
+Mod
+Normal
+Greu
+Vezi valoarea fiecărui jucător și poți cere sugestii.
+Nu vezi valoarea nimănui și nu există sugestii. Contează doar ce știi despre fotbal.
+Începe cariera
+Codul carierei
+Lipește codul aici
+Deschide o carieră salvată în fișier
+{1} (1 Mondial)
+{1} ({2} Mondiale)¦{1} ({2} Mondiale)¦{1} ({2} de Mondiale)
+Copie salvată
+Ultima dată: {1}
+Atinge din nou pentru a șterge
+Șterge
+Istoric
+Antrenor
+1 titlu ({n1})
+{1} titluri ({n2})¦{1} titluri ({n2})¦{1} de titluri ({n2})
+1 Mondial jucat
+{1} Mondiale jucate¦{1} Mondiale jucate¦{1} de Mondiale jucate
+Primul Mondial
+#ajuda
+Bun venit, antrenorule!
+Alege o țară și condu-o prin toate Mondialele. Uite cum:
+Alege naționala și anul
+Intră în <b>Joc nou</b>, alege și atinge <b>Începe cariera</b>.
+Convoacă jucătorii
+Atinge fiecare nume pe care vrei să-l iei. Dacă preferi, <b>Sugestia secundului</b> face lista în locul tău. La final, <b>Închide lotul</b>.
+Pregătește echipa
+Ai trei săptămâni pentru antrenamente sau amicale. În <b>Echipă</b> alegi cine începe.
+Joacă Mondialul
+În <b>Meci</b>, atinge <b>Joacă acum</b>. Poți pune pauză oricând ca să schimbi echipa.
+Am înțeles, să jucăm
+#config
+Setări
+Înapoi la joc
+Sunet
+Pornit
+Oprit
+Sunet: pornit
+Sunet: oprit
+Modul greu
+Dacă ieși, te poți întoarce la el doar la următoarea convocare.
+Atinge din nou pentru a confirma
+Treci la modul normal
+Imagine de epocă
+Ca în epocă: alb-negru până în 1966, color din 1970.
+Ca în epocă
+Mereu color
+Mută cariera în altă parte
+Jocul se salvează singur la fiecare atingere.
+Ultima copie: {1}.
+încă niciuna
+pe acest dispozitiv
+în contul tău, la {1}
+doar pe acest dispozitiv (contul nu a răspuns)
+Generează și copiază
+Încarcă un cod
+Salvează în fișier
+Deschide fișierul
+Mai multe cariere
+Toate sunt în meniul principal: atinge Continuă ca să te întorci la una, fără niciun cod.
+Poți avea cel mult {1}.
+O copie păstrează acest moment, ca să te întorci la el când vrei.
+Salvează o copie a acestui moment
+Înapoi la meniul principal
+Înapoi la meniu
+#convocacao
+Mondialul {1}
+Mondialul {1}, {2}
+Convocare
+greu
+Echipe: {1}.
+Convoci {1} jucători, cu {2} pe meci.¦Convoci {1} jucători, cu {2} pe meci.¦Convoci {1} de jucători, cu {2} pe meci.
+Convoci {1} jucători și nu există schimbări.¦Convoci {1} jucători și nu există schimbări.¦Convoci {1} de jucători și nu există schimbări.
+{1} din {2} convocați
+portari: {1}, fundași: {2}, mijlocași: {3}, atacanți: {4}
+Toți
+Poartă
+Apărare
+Mijloc
+Atac
+Toată apărarea
+Tot mijlocul
+Tot atacul
+Portari
+Fundași
+Mijlocași
+Atacanți
+Portar
+Mijlocaș
+Atacant
+Vezi pozițiile anterioare
+Vezi mai multe poziții
+Treci la modul greu
+Modul greu: fără valori și fără sugestii. Alege după ce știi despre ei.
+Sugestia secundului
+Golește
+{1} ani¦{1} ani¦{1} de ani
+vârstă necunoscută
+fundaș de bandă
+{1} și {2} cu tine
+Lipsește cineva? Adaugă un jucător
+Nume
+Poziție
+Anul nașterii
+Valoarea maximă
+Adaugă
+Închide lotul
+Mai trebuie {1}
+{1} în plus
+Fundaș central
+Fundași centrali
+Fundaș stânga
+Fundași stânga
+Fundaș dreapta
+Fundași dreapta
+Mijlocaș defensiv
+Mijlocași defensivi
+Mijlocaș central
+Mijlocași centrali
+Mijlocaș ofensiv
+Mijlocași ofensivi
+Mijlocaș stânga
+Mijlocași stânga
+Mijlocaș dreapta
+Mijlocași dreapta
+Extremă stânga
+Extreme stânga
+Extremă dreapta
+Extreme dreapta
+Al doilea atacant
+Al doilea atacant
+Inter
+Interi
+Atacant central
+Atacanți centrali
+Pozițiile pline sunt deja acoperite de lista ta.
+#siglas
+P
+F
+M
+A
+FC
+FS
+FD
+MDF
+MC
+MO
+MS
+MDR
+ES
+ED
+AS
+IN
+AC
+BS
+BD
+#contagens
+1 meci
+{1} meciuri¦{1} meciuri¦{1} de meciuri
+1 gol
+{1} goluri¦{1} goluri¦{1} de goluri
+1 schimbare
+{1} schimbări
+1 schimbare permisă
+{1} schimbări permise
+1 săptămână
+{1} săptămâni
+1 titlu
+{1} titluri¦{1} titluri¦{1} de titluri
+1 victorie
+{1} victorii¦{1} victorii¦{1} de victorii
+1 egal
+{1} egaluri¦{1} egaluri¦{1} de egaluri
+1 înfrângere
+{1} înfrângeri¦{1} înfrângeri¦{1} de înfrângeri
+1 gol marcat
+{1} goluri marcate¦{1} goluri marcate¦{1} de goluri marcate
+#time
+Echipă
+Meci
+Rezumat
+Mondial
+Lot
+Formație
+Sistem
+Atitudine
+Defensivă
+Echilibrată
+Ofensivă
+{1} în pătrat
+{1} în romb
+{1} cu MO
+{1} cu mijlocași
+Aliniază-i pe cei mai buni, ținând cont de oboseală
+Modul greu: secundul îi aliniază doar pe primii pe care i-ai chemat pe fiecare poziție. Restul ține de tine.
+Atinge un jucător și apoi altul, pe teren sau pe bancă, ca să-i schimbi. Sistemul se adaptează la poziția celui care intră.
+selectat.
+Joacă bine și ca: {1}.
+{1} și {2}
+Atinge-l pe cel cu care face schimb.
+Rezerve
+este {1}
+valoare {1}
+energie {1}%
+În pericol: încă un galben și lipsește un meci
+Suspendat
+Accidentat
+lipsește la următorul meci
+lipsește la următoarele {1} meciuri
+ratează Mondialul
+Accidentare ușoară: poate juca așa sau se odihnește {1}
+#copa
+Grupe
+Eliminatorii
+Golgheteri
+Încă nu a marcat nimeni la acest Mondial.
+Grupa {n1}
+Grupa finală
+Runda a 2-a, {1}
+Meci de baraj
+Meci de baraj, {1}
+{1}, rejucare
+Șaisprezecimi de finală
+Optimi de finală
+Sferturi de finală
+Semifinală
+Finala mică
+Finală
+M
+V
+E
+Goluri
+Pct
+Baraj: {1} {2} – {3} {4}
+Penaltyuri: {1} – {2}
+Tragere la sorți: {1}
+te califici tu
+se califică {1}
+După prelungiri
+Rejucare, după {1} – {2}
+Meciuri
+#historia
+Director al Naționalelor: {n1}
+Campaniile tale vor apărea aici după ce termini primul Mondial.
+Campanii
+Țări
+La un singur Mondial
+Cele mai multe meciuri
+Eliminări la acest Mondial: {1} în {2} meciuri
+Cele mai multe titluri
+Cine a câștigat cele mai multe Mondiale
+Încă fără titluri
+Campioana: {1}.
+{1}V {2}E {3}Î, goluri {4}:{5}
+Revezi {1}
+Cele mai multe meciuri pentru naționala ta
+Mondiale: {1}
+Încă nu sunt meciuri.
+Încă nu a marcat nimeni.
+Țările cu cele mai multe Mondiale
+Încă nu s-a încheiat niciun Mondial.
+Cele mai multe goluri la un singur Mondial
+Vezi mai mult
+Vezi mai mult (au rămas {1})
+Golgheterii tuturor Mondialelor
+La Mondialele aproximate, dintre ai tăi contează doar golgheterul fiecăruia și cei care se pot deduce din total.
+Aproximativ pentru {1}: acele Mondiale s-au jucat înainte să existe acest clasament, așa că lipsesc golurile adversarilor împotriva ta și cele din meciurile schimbate de campania ta.
+Ai tăi: {n1}
+Ai lor: {n1}
+Meciurile acestui Mondial nu s-au păstrat, pentru că s-a jucat înainte să existe acest registru.
+Convocați
+Cine a fost acolo
+Rusia și Uniunea Sovietică
+Cehia și Cehoslovacia
+Serbia și Iugoslavia
+RD Congo și Zair
+promisiune, până la {1}
+promisiune
+Promisiuni
+{n1} joacă peste așteptări.
+{n1} simte presiunea Mondialului.
+Cariere
+Ce a schimbat acest Mondial
+{n1} a jucat bine și pleacă mai mare de la Mondial.
+{n1} a jucat bine într-o echipă sub așteptări.
+{n1} a suferit, dar a învățat de la echipă.
+{n1} a simțit presiunea și pleacă în declin.
+{n1} a văzut parcursul de pe bancă și a prins experiență.
+{n1} a rămas acasă și și-a pierdut elanul.
+{n1} a rămas acasă și a răspuns la club.
+Carierele pe care le-ai schimbat: tinerii luați, folosiți sau lăsați acasă.
+Încă nicio carieră nu s-a schimbat din cauza ta.
+#preparacao
+Pregătire
+Pregătire, {1}
+Mai este 1 săptămână până la debut.
+Mai sunt {1} până la debut.
+Alege cum o folosești pe aceasta.
+Amical: {1} {2} – {3} {4}
+Joacă un amical cu {1}
+Sudează echipa mai mult decât orice antrenament, dar obosește și cineva se poate accidenta.
+Antrenament colectiv
+Îmbunătățește omogenitatea
+Pregătire fizică
+Echipa obosește mai puțin la Mondial
+Exersează penaltyurile
+Penaltyuri mai bune până la finalul Mondialului
+Dă liber
+Ridică moralul și îi odihnește pe toți
+Cum stă echipa
+Omogenitate
+Moral
+Energia titularilor
+excelent
+bun
+acceptabil
+scăzut
+Obosiți:
+Suspendați:
+{1} lipsește: accidentat de la meciul {2}–{3}.
+{1} lipsește: a venit deja accidentat la Mondial.
+{1} lipsește: suspendat după meciul {2}–{3}.
+{1} lipsește: exclus din lot după meciul {2}–{3}.
+{n1}. Joacă mai slab și se accidentează mai des. Antrenează recuperarea sau menajează-i.
+Înainte să începi:
+Păstrează-ți progresul.
+Cariera ta este salvată doar în acest browser. Revino mereu pe aceeași cale și păstrează codul în Notițe sau pe WhatsApp: cu el recuperezi tot.
+Copiază codul carierei
+Exclus din cauza accidentării
+{n1} nu se recuperează la timp pentru Mondial. Poți convoca pe altcineva până la debut.
+{n1} poate rata o bună parte din Mondial. Așteaptă-l sau convoacă pe altcineva până la debut.
+Convoacă pe altul
+Cine îi ia locul lui {n1}?
+Convoacă: {n1}
+{n1} iese din lot. Intră {n2}.
+Schimbări din cauza accidentărilor
+{n1} i-a lăsat locul lui {n2}
+Incert
+Să joace accidentat?
+Accidentare ușoară
+Joacă mai slab, obosește mai repede și, cam la 1 din 5 meciuri, accidentarea se agravează.
+În cazuri rare, Mondialul se termină pentru el.
+Joacă oricum
+Schimbă echipa
+Lotul tău
+Atinge o poziție ca să vezi pe cine poți convoca acolo.
+Nimeni pe postul lui
+Pot juca și acolo:
+Pe cine poți convoca
+#proximo
+{1}, două zile mai târziu
+cu {1}
+Primul meci s-a terminat {1} – {2}.
+Joacă acum
+Absenți
+Antrenament înainte de meci
+Făcut: {1}.
+Recuperare
+10% mai multă energie pentru toți
+Sudează echipa
+Echipă mai bine pusă la punct
+Antrenează atacul
+Mai mult pericol în următorul meci
+Antrenează apărarea
+Mai puține emoții în următorul meci
+Valabil până la finalul Mondialului
+{1}, atitudine defensivă.
+{1}, atitudine echilibrată.
+{1}, atitudine ofensivă.
+Fără schimbări: cine începe joacă până la capăt.
+Adversarul
+De urmărit: {n1}.
+Scouterul
+{n1} suferă în bandă și lasă spațiu.
+Fundașii laterali sunt punctul lor slab.
+Mijlocul e compartimentul lor cel mai slab.
+Apărarea lor e greoaie și greșește sub presiune.
+Atacă cu mulți oameni și lasă spațiu în spate.
+Aproape totul trece prin {n1}.
+Pericolul lor vine pe benzi.
+Pericolul lor vine prin centru, cu un-doiuri și șuturi de la distanță.
+Par mai puternici decât noi: jocul deschis e un risc.
+Ce a cântărit în meci
+{n1} nu l-a lăsat pe {n2} să joace.
+{n1} a terminat meciul fără picioare.
+{n1} a jucat în afara postului.
+#resumo
+Campioană
+Vicecampioană
+Locul 3
+Locul 4
+Eliminare în runda a 2-a
+Eliminare în faza grupelor
+Eliminare: {1}
+{1} câștigă Mondialul {2}!
+Campioana Mondialului {1}: {2}.
+{1}, {2} și {3}, cu {4} și {5} primite.
+Golgheterul tău a fost {n1}, cu {2}.
+Golgheterul Mondialului a fost {n1} ({2}), cu {3}.
+În realitate, titlul a mers la {1}.
+În realitate, {1} a pierdut finala, iar titlul a mers la {2}.
+În realitate, pentru {1} drumul s-a oprit aici: {2}. Titlul a mers la {3}.
+În realitate, {1} a ajuns până aici: {2}. Titlul a mers la {3}.
+faza grupelor
+runda a 2-a
+Sfârșitul carierei
+Ai mers de la primul până la ultimul Mondial. Drumul tău este în Istoric.
+Vezi istoricul
+{1} nu a participat: {2}.
+Mergi la Mondialul {1}
+Vezi tot Mondialul
+#partida
+Jurnal de cinema, {1}
+La radio, {1}
+Televiziune alb-negru, {1}
+Televiziune color, {1}
+În direct, {1}
+Live, {1}
+Live, HD, {1}
+Penaltyuri
+Final
+Pauză
+Pauză și modificări
+Începe repriza a 2-a
+Începe prelungirile
+Continuă meciul
+Lent
+Rapid
+Lipsește la următorul meci
+Vezi fazele și celelalte meciuri
+Faze
+Alte meciuri ale zilei
+{n1} (aut.)
+{n1} (pen.)
+Nu mai ai schimbări.
+În această epocă nu există schimbări.
+Poți schimba sistemul, pozițiile de pe teren și atitudinea.
+iese. Alege cine intră sau atinge altul de pe teren ca să schimbe pozițiile.
+Atinge-l pe cel care iese și apoi pe cel care intră.
+Bara scurtă înseamnă jucător obosit.
+Iese
+Intră
+atinge terenul
+atinge banca
+Confirmă schimbarea
+Anulează
+Anulează: {1}
+schimb de poziții
+sistem {1}
+{n1} în locul lui {n2}
+cine intră?
+gol
+Sistemul de pe teren
+Rezerve: {1} de făcut
+trece la {1}
+pe altă poziție
+Penalty pentru tine!
+Lovitura ta
+Cine execută?
+Șutează
+Penalty: {1}.
+Așază mingea, își ia elan și aleargă
+Portarul apără!
+{n1} apără!
+A executat {n1}, {2}
+Pe lângă!
+Gol!
+Lovituri
+● marcat, ○ ratat
+Cap sau pajură?
+Tot egal, iar loviturile de departajare nu există încă: decide moneda.
+Cap
+Pajură
+Tragere la sorți
+Ai ales cap. Moneda este în aer
+Ai ales pajură. Moneda este în aer
+A căzut cap!
+A căzut pajură!
+Câștigă {1}.
+Dacă rămâne egal, decide moneda. Loviturile de departajare nu există încă.
+Dacă rămâne egal, meciul se rejoacă.
+Viteză
+#lances
+{1}' Gol pentru {2}: {n3}
+{1}' Gol din penalty pentru {2}: {n3}
+{1}' Penalty pentru {2}!
+{1}' Eliminat: {n2} ({3})
+{1}' Al doilea avertisment, eliminat: {n2} ({3})
+{1}' Al doilea galben, eliminat: {n2} ({3})
+{1}' Avertisment: {n2} ({3})
+{1}' Galben: {n2} ({3})
+{n1} eliminat
+{1} rămâne în {2}. Modifică echipa înainte să continui.
+{1} rămâne în {2}. E momentul să ataci?
+Comisia va decide dacă joacă meciul următor.
+Lipsește la următorul meci.
+{1}' Accidentare: iese {n2}, intră {n3} ({4})
+{1}' Accidentare: iese {n2} ({3})
+{1}' Accidentare: {n2} iese și {3} rămâne cu un om în minus
+{n1} accidentat
+Indisponibil: {1}.
+Alege cine îi ia locul.
+Nu mai ai schimbări: rămâi în {1}.
+{1}' Schimbare, {2}: intră {n3}, iese {n4}
+{1}' Schimbare: intră {n2}, iese {n3}
+Sfârșitul timpului regulamentar. Urmează prelungiri.
+Gol de aur! S-a terminat.
+Tot egal: trece {1}, cu un parcurs mai bun în grupă.
+Tot egal. Se rejoacă peste două zile.
+Tot egal, așa că decid sorții. Moneda cade pentru {1}.
+Se decide la penaltyuri
+{1}' {n2} ratează penaltyul ({3})
+{1} câștigă la penaltyuri, {2} la {3}
+Golul este verificat.
+Arbitrul așteaptă răspunsul.
+Gol validat!
+Gol anulat!
+Ofsaid!
+Henț în faza golului.
+Posibil penalty: {1}.
+Arbitrul merge la monitor.
+Penalty!
+Fără penalty. Se joacă mai departe.
+Posibil cartonaș roșu: {n1}.
+Cartonaș roșu!
+Al doilea galben!
+Rămâne galben.
+{1}' Gol anulat, {2}: {n3}
+{1}' VAR: fără penalty, {2}
+Golul nu se pune: {n1}.
+Ratează Mondialul.
+Poți convoca pe altcineva după meci.
+Dacă rămâne pe teren, joacă mai slab și se poate agrava.
+Dacă iese, rămâi cu {1}.
+Lasă-l pe teren
+Scoate-l
+{1}' Accidentare: {n2} ({3})
+{1}' Accidentare agravată: iese {n2} ({3})
+{1}' Iese accidentat: {n2} ({3})
+{1}' {n2} rămâne pe teren, accidentat
+Accidentarea lui {n1} s-a agravat
+#avisos
+Ai deja {1} cariere salvate. Șterge una ca să faci loc.
+Carieră încărcată, alături de celelalte.
+Acest browser nu mai are spațiu de salvare. Copiază codul acestei cariere.
+Nu sunt destui jucători apți.
+I-am schimbat doar pe cei indisponibili. Restul a rămas cum l-ai lăsat.
+Carieră ștearsă.
+Acest browser nu are loc pentru încă o carieră.
+Copie salvată. Este în meniul principal, la Încarcă jocul.
+Lista este plină. Scoate mai întâi pe cineva.
+Lista secundului e gata. Schimbă pe cine vrei.
+Scrie numele jucătorului.
+Cu acel an, nu avea vârsta pentru acest Mondial.
+{n1} este deja pe listă.
+Ia cel puțin 2 portari.
+Lipsește un portar.
+Săptămână încheiată.
+Pregătirea s-a terminat. A venit debutul.
+Formație refăcută cu cei aflați în cea mai bună stare.
+Acest jucător nu poate juca.
+A intrat {n1}: echipa trece la {2}.
+{n1} joacă pe altă poziție: nu era loc pe a lui.
+Alege mai întâi un jucător de pe teren care să acopere acest loc.
+Poziții schimbate, fără a consuma schimbări.
+Acum în {1}, fără a consuma schimbări.
+Anulat: {1}.
+Intră {n1}, iese {n2}.
+Acum în {1}.
+Comisia l-a iertat pe {n1}: poate juca meciul următor.
+Modul greu pornit. Convocarea începe de la zero.
+Te-ai întors la modul normal.
+Cod copiat. Lipește-l imediat în Notițe sau într-un mesaj către tine.
+Cod copiat.
+Copiază textul din casetă.
+Acest cod nu este al unei cariere valide.
+Carieră salvată în descărcări.
+Acest fișier nu este al unei cariere valide.
+Acest browser nu salvează singur. Înainte să ieși: atinge rotița și Salvează în fișier.
+#paises
+Anglia
+Scoția
+Țara Galilor
+Irlanda de Nord
+Germania de Vest
+Germania de Est
+Uniunea Sovietică
+Cehoslovacia
+Iugoslavia
+Serbia și Muntenegru
+Zair
+Indiile Olandeze de Est
+Coreea de Sud și Japonia
+Statele Unite, Mexic și Canada
+#anos
+Primul dintre toate. Naționalele europene au venit cu vaporul.
+Încă nu există cartonașe. Arbitrul avertizează verbal, notează numele în carnețel și, dacă e nevoie, arată ieșirea.
+Doi fundași, trei mijlocași și cinci atacanți: piramida este felul în care joacă aproape toată lumea.
+Eliminatorii din prima zi. Campioana din 1930 a preferat să nu vină.
+Unii retrag doi atacanți ca să ajute mijlocul. În Italia i se spune Metodo.
+Europa este în pragul războiului. Austria nu mai are națională, iar Suedia trece direct mai departe.
+Maseurul Braziliei este un argentinian, Carlos Volante. Mai târziu a jucat la Flamengo, iar în Brazilia numele lui a devenit numele unei poziții.
+Elveția lasă un om liber în spatele apărării. Este zăvorul.
+Primul de după război. Nu e prevăzută nicio finală: titlul vine dintr-o grupă de patru.
+Ademir joacă mai avansat decât ceilalți interi. În Brazilia, asta capătă un nume: ponta-de-lança.
+În Brazilia, un mijlocaș se retrage și un inter avansează. WM-ul se strâmbă și i se spune diagonala.
+Primul cu meciuri la televizor. În grupe, egalul duce la prelungiri.
+Fiecare jucător are acum un număr fix pe spate, de la primul la ultimul meci.
+Un mijlocaș a coborât în apărare, care are acum trei oameni. Și unii atacanți centrali se retrag, fără ca cineva să știe cine îi marchează.
+Vară suedeză, zile fără sfârșit și 16 naționale.
+Linia de patru îi separă pe fundașii centrali de cei laterali. De aici încolo, și lista ta.
+Chile găzduiește Mondialul la doi ani după marele cutremur.
+Extrema stângă a Braziliei coboară să ajute la mijloc. 4-2-4 devine 4-3-3 fără nicio schimbare.
+Trofeul a fost furat în martie. L-a găsit un câine pe nume Pickles.
+Unii încep să renunțe la extreme ca să pună mai mulți oameni la mijloc. 4-1-3-2 intră pe lista sistemelor.
+Televiziunea capătă culoare. Debutează cartonașele și schimbările.
+Mingea are acum petice negre, ca să se vadă bine la televizoarele alb-negru.
+Mijlocul se împarte între cei care marchează și cei care creează: lista are acum mijlocași defensivi și ofensivi, iar 4-4-2 capătă variante.
+Trofeu nou, iar runda a doua se joacă acum pe grupe.
+La Olanda nimeni nu-și păstrează locul: dacă fundașul lateral urcă, altul acoperă. Iar presingul începe în terenul adversarului.
+Confetti de hârtie cad din tribune.
+În Brazilia se vorbește despre overlapping și punctul viitor: fundașul lateral trece prin exterior, iar mingea merge acolo unde va fi el.
+Acum sunt 24 de naționale.
+Brazilia joacă fără extremă dreapta. Banda rămâne goală și apare acolo cine vrea.
+Mexicul găzduiește din nou, în locul Columbiei. Altitudine și soare la amiază.
+Cu trei fundași centrali în spate, unii laterali devin fundași de bandă: apără și joacă și la mijloc, pe margine. 3-5-2 poate fi cu fundași de bandă sau cu mijlocași.
+Zidul Berlinului a căzut acum doar câteva luni.
+Unele echipe au trei fundași centrali și un libero: doi marchează, unul rămâne liber.
+Victoria valorează acum 3 puncte. Pregătește echipa pentru căldură.
+Numele apar pe spatele tricourilor, iar arbitrii nu mai poartă doar negru.
+Același 4-4-2, în două feluri. În Europa, în linie; în Brazilia, cu doi mijlocași defensivi și doi creatori prin interior.
+Sunt 32 de naționale, iar golul de aur decide prelungirile.
+Doi mijlocași defensivi, trei ofensivi și un singur atacant: 4-2-3-1 începe să se răspândească.
+Primul în Asia și primul cu două gazde.
+Brazilia adaugă un al treilea fundaș central ca să-i elibereze pe laterali, care devin fundași de bandă.
+Golul de aur a dispărut: prelungirile se joacă până la capăt.
+Multe echipe lasă deja un singur atacant în față și umplu mijlocul.
+Primul în Africa. Vor fi vuvuzele.
+4-2-3-1 nu mai este o noutate: a devenit sistemul la modă.
+Tehnologia confirmă acum dacă mingea a intrat.
+Cei trei fundași centrali, care păreau de domeniul trecutului, s-au întors.
+Debutează arbitrajul video. Există o schimbare în plus în prelungiri.
+Cornerele și loviturile libere se repetă ca niște scheme. Faza fixă a devenit o armă.
+Un Mondial în noiembrie, cu cinci schimbări pe meci.
+Echipele se apără mai strâns, cu puțini metri între primul și ultimul om.
+Sunt 48 de naționale și trei țări. Există o rundă nouă, șaisprezecimile de finală.
+La mijlocul fiecărei reprize este o pauză de hidratare. Pentru antrenori e încă o ședință.
+#derrotas
+Î
+#desfalques
+{1} lipsește: Liebrich l-a lovit la gleznă, cu Germania.
+{1} lipsește: și-a rupt piciorul într-o ciocnire cu Vavá, cu Brazilia.
+{1} lipsește: întindere la coapsă, cu Cehoslovacia.
+{1} lipsește: 14 copci la picior după o intrare a lui Bonnel, cu Franța.
+{1} lipsește: și-a luxat umărul cu Italia și a jucat până la final cu brațul legat.
+{1} lipsește: a ieșit pozitiv la testul antidoping.
+{1} lipsește: s-a accidentat la cot, cu Franța.
+{1} lipsește: portarul Schumacher l-a izbit și a pierdut trei dinți.
+{1} lipsește: s-a accidentat la laba piciorului, cu Polonia.
+{1} lipsește: a făcut o infecție intestinală.
+{1} lipsește: și-a luxat umărul cu Maroc.
+{1} lipsește: și-a rupt piciorul cu Uniunea Sovietică.
+{1} lipsește: al doilea galben, pentru henț.
+{1} lipsește: a fost operat la genunchi.
+{1} lipsește: i-a dat un cot lui {2}.
+{1} lipsește: a primit un cot de la Leonardo și și-a fracturat fața.
+{1} lipsește: i-a rupt nasul lui Luis Enrique cu un cot pe care arbitrul nu l-a văzut.
+{1} lipsește: le-a făcut un gest obscen propriilor suporteri și a fost trimis acasă.
+{1} lipsește: l-a călcat pe Fuad Amin, din Arabia Saudită.
+{1} lipsește: eliminat pentru că l-a atins pe Bilić, care a căzut ținându-se de față.
+{1} lipsește: s-a accidentat la coapsă chiar înainte de Mondial.
+{1} lipsește: a contribuit la ambele goluri ale revenirii cu Anglia, apoi a fost eliminat pentru o intrare la Danny Mills.
+{1} lipsește: al doilea galben, pentru un fault care a oprit un contraatac al Coreei de Sud.
+{1} lipsește: s-a accidentat la genunchi în primul minut, cu Suedia.
+{1} lipsește: al doilea galben, după ce Keita s-a prefăcut lovit la față.
+{1} lipsește: l-a insultat pe antrenor și a fost trimis acasă.
+{1} lipsește: a oprit cu mâna un gol sigur al Ghanei la ultima fază. Ghana a ratat penaltyul și Uruguay a mers mai departe.
+{1} lipsește: al doilea galben, pentru că l-a încurcat pe portarul Ospina la degajare.
+{1} lipsește: Zúñiga l-a lovit cu genunchiul în spate și i-a fracturat o vertebră.
+{1} lipsește: l-a mușcat de umăr pe Chiellini în careu, cu Italia.
+{1} lipsește: a agresat un oficial și a fost trimis acasă.
+{1} lipsește: a refuzat să intre cu Nigeria și a fost trimis acasă.
+{1} lipsește: s-a accidentat la umăr în finala Ligii Campionilor.
+{1} lipsește: și-a sucit glezna.
+{1} lipsește: s-a certat cu antrenorul și a fost exclus din lot.
+{1} lipsește: și-a rupt piciorul la o intrare a lui Madibo, cu Qatar.
+{1} lipsește: și-a rupt brațul sărbătorind victoria cu Mexic.
+{1} lipsește: l-a lovit cu pumnul pe Cruz în încăierarea de după meciul cu Argentina, iar televiziunea a filmat tot.
+{1} lipsește: i-a dat un cap lui Müller, care stătea pe jos, și a fost eliminat.
+{1} lipsește: i-a dat un cot în spate lui Mandžukić fără motiv și a fost eliminat.
+{1} lipsește: a intrat în meciul cu Germania și a fost eliminat după patru minute.
+{1} lipsește: eliminat după 56 de secunde cu Scoția, cel mai rapid roșu de la Mondiale.
+{1} lipsește: a luat al doilea galben și a plâns pe teren, pentru că nu mai putea juca o finală.
+{1} lipsește: eliminat cu Nigeria chiar în ziua în care împlinea 28 de ani.
+{1} lipsește: al doilea galben, cu Bulgaria. În același an ratase deja, suspendat, finala Ligii Campionilor.
+{1} lipsește: a marcat trei goluri cu Belgia, dar a luat al doilea galben cu Uniunea Sovietică.
+{1} lipsește: al doilea galben, marcându-l pe Zico, cu Brazilia.
+{1} lipsește: l-a doborât pe Neeskens din spate și a fost primul brazilian eliminat la un Mondial.
+{1} lipsește: a văzut primul cartonaș roșu din istoria Mondialelor, cu Germania de Vest.
+{1} lipsește: eliminat pentru o intrare dură la Bresciano, cu Australia.
+{1} lipsește: s-a accidentat cu Cehia. Materazzi a intrat în locul lui și a marcat.
+{1} lipsește: a marcat ambele goluri cu Portugalia și a ieșit accidentat, sprijinit de Cristiano Ronaldo.
+{1} lipsește: s-a accidentat sărbătorind un gol cu Anglia.
+{1} lipsește: eliminat în minutul trei pentru că a oprit un șut cu brațul, cu Japonia.
+{1} lipsește: a aruncat mingea spre arbitru și a fost eliminat, cu Maroc.
+{1} lipsește: s-a accidentat la încălzire, a încercat să joace cu Rusia și a rezistat jumătate de oră.
+{1} lipsește: și-a rupt glezna cu Coreea de Sud.
+{1} lipsește: Rijkaard l-a scuipat și au fost eliminați amândoi.
+{1} lipsește: a jucat mingea cu mâna în afara careului, cu Norvegia: primul portar eliminat la un Mondial.
+{1} lipsește: eliminat pentru o lovitură dată arbitrului de un alt jucător.
+{1} lipsește: eliminat cu Argentina. După șase minute, fratele lui a marcat golul victoriei.
+{1} lipsește: l-a lovit pe Caniggia atât de tare încât și-a pierdut gheata, și a fost eliminat.
+{1} lipsește: a marcat cu Mexic și a fost eliminat imediat după.
+{1} lipsește: a comis un penalty, a egalat și a fost eliminat, totul cu Danemarca.
+{1} lipsește: a șutat mingea în picioarele lui Rivaldo, care s-a ținut de față, și a fost eliminat. Rivaldo a primit doar o amendă.
+{1} lipsește: eliminat cu Grecia, a primit peste o mie de amenințări cu moartea.
+{1} lipsește: a oprit mingea cu brațul pe linia porții, cu Ghana, și a fost eliminat.
+{1} lipsește: henț cu Olanda, primul dintre cei patru eliminați ai meciului.
+{1} lipsește: unul dintre cei patru eliminați în meciul cu Olanda, record la un meci de Mondial.
+{1} lipsește: a intrat pe final cu Portugalia și a luat două galbene în câteva minute.
+{1} lipsește: a ieșit din careu și l-a doborât pe Taremi, cu Iran.
+{1} lipsește: primul eliminat de la un Mondial pentru că și-a acoperit gura într-o ceartă cu un adversar.
+{1} lipsește: două meciuri de suspendare pentru o intrare înaltă la Gallardo, cu Mexic.
+{1} lipsește: i s-a blocat spatele cu Serbia. Medicul a bănuit salteaua hotelului.
+{1} lipsește: s-a accidentat la coapsă cu Belgia.
+{1} lipsește: Real Madrid i-a cerut printr-o scrisoare să nu joace finala, din cauza coapsei. El a rupt-o.
+{1} lipsește: și-a rupt un os al piciorului în aprilie, într-un meci cu Chelsea.
+{1} lipsește: a marcat primul gol cu Statele Unite și a ieșit pe targă, accidentat la coapsă.
+#ideias
+După moda vremii
+Interi retrași
+Omul liber
+Vârful care se retrage
+Linie de patru
+Extrema care revine
+Echipă fără extreme
+Umbra vedetei
+Odihnirea titularilor
+Fundașul lateral care atacă
+Fundașul central care construiește
+Toți își schimbă locul
+Așezarea vremii, fiecare la locul lui și aproape mereu aceiași unsprezece.
+Trei atacanți în loc de cinci și doi oameni în plus la mijloc.
+Un mijlocaș în centrul apărării și echipa închisă.
+Un mijlocaș în locul vârfului.
+Patru fundași, doi mijlocași și patru atacanți.
+Un atacant care joacă la mijloc, cu trei sau mai mulți în fața lui.
+Patru sau mai mulți la mijloc, toți mijlocași de meserie, și nicio extremă.
+Un marcator bun în calea vedetei lor.
+Jumătate de echipă schimbată în grupe, cu gândul la ce urmează.
+Un fundaș care joacă la mijloc, cu apărarea acoperită în spatele lui.
+Un mijlocaș în centrul apărării, fără a închide echipa.
+Patru oameni care își schimbă poziția în timpul meciului.
+Când un singur om decide meciul, cineva poate petrece după-amiaza lângă el.
+Un Mondial se câștigă la final. Nu toate meciurile cer aceiași unsprezece.
+Și fundașii au picioare ca să alerge înainte.
+Și dacă prima pasă ar veni de la cineva care știe să paseze?
+Dacă nimeni nu-și păstrează locul, pe cine marchează ei?
+Partea lor mai slabă a rămas neexploatată.
+La mijloc au condus ei.
+Era spațiu în spatele lor și nimeni nu l-a atacat.
+Apărarea lor a avut mereu timp să construiască.
+Nimeni nu i-a ieșit în cale.
+Benzile noastre au rămas descoperite.
+Lângă careul nostru era mereu unul de-al lor liber.
+Cartonaș nou de idei
+Bronz
+Argint
+Aur
+Platină
+La modă
+Ce făcea diferența atunci
+Înaintea vremii sale
+Înaintea vremii sale, și cu rezultate
+Nivelul {1} din 10
+Echipa crește odată cu tine. Fiecare cartonaș, obiectiv atins și titlu te face să urci.
+{1} din {2} cartonașe
+Nimeni nu-ți spune cum se face: încearcă pe teren, repetă și vezi ce învață echipa. Ce descoperi rămâne aici pentru carierele următoare.
+Caiet
+Ce învață echipa
+știe pe de rost
+aproape
+începe să înțeleagă
+i se pare ciudat
+Echipei încă i se pare ciudat:
+Echipa începe să înțeleagă:
+Deja iese bine, dar lipsește un meci de Mondial fără înfrângere:
+Am atacat pe unde suferă ei.
+Le-am închis drumul.
+Obiectiv:
+Să câștige un meci
+Să treacă de prima fază
+Să termine între primele opt
+Să termine între primele patru
+Să ajungă în finală
+Să termine între primele două
+Ca forță, este echipa numărul {1} a acestui Mondial.
+Obiectiv depășit!
+Obiectiv îndeplinit.
+Obiectiv ratat.
+#sugestoes
+Numele ajunge și pe lista de sugestii a jocului, fără să se spună cine l-a trimis.
+#moral
+Groaznic
+Prost
+Zdruncinat
+Neutru
+Bun
+Foarte bun
+Perfect
+victoria echipei
+victorie cu o favorită
+înfrângerea echipei
+înfrângere cu o echipă mai slabă
+a marcat
+{1} meciuri fără să intre
+a ratat un penalty
+a fost eliminat
+joacă pe alt post
+a înlocuit un accidentat și a câștigat
+zile libere în pregătire
+Cu capul plecat:
+#hidratacao
+Pauză de hidratare
+{1}' Pauză de hidratare
+Adversarul revine mai ofensiv.
+Adversarul revine mai închis.
+Adversarul nu și-a schimbat atitudinea.
+Cei mai obosiți
+În 2026, arbitrul oprește toate meciurile la mijlocul fiecărei reprize.
+Oprește meciul
+Continuă direct
+#jovens
+{n1} a explodat: este la maximum.
+{n1} începe să se dezlănțuie.
+{n1} își pierde încrederea.
+așa a venit la lot
+#treinador70
+Note
+Notele adversarului
+omul meciului
+medie
+meci mare
+meci slab
+aduce încrederea titlului
+vine după un Mondial bun
+încă poartă ultimul Mondial
+naționala vine mai puternică
+naționala vine mai slabă
+Atmosfera în lot
+Campioni en-titre, cu {1} din acel lot: vin încrezători.
+Ultimul Mondial a mers bine, iar {1} din acel lot sunt încă aici.
+Ultimul Mondial încă apasă: {1} din acel lot sunt încă aici.
+Lot aproape complet nou: vine fără povară și fără elan.
+Ca forță, mai bine decât la ultimul Mondial.
+Ca forță, mai rău decât la ultimul Mondial.
+Arhivă
+Tineri
+Naționale
+Mondiale disputate
+Titluri
+Cariere anterioare
+incompletă
+Consultă
+Când reîncepi cariera, cea încheiată rămâne aici, întreagă. Caietul, cartonașele și nivelul merg cu tine.
+Reîncepe cariera
+Caietul, cartonașele și nivelul tău rămân cu tine. Echipa începe de la zero, la fel și istoria Cupelor Mondiale.
+Această carieră nu s-a încheiat încă.
+Merge în Arhivă ca incompletă și nu mai poate fi continuată.
+Cariera încheiată merge întreagă în Arhivă.
+Această carieră nu are încă niciun Mondial încheiat.
+De aceea nu rămâne în Arhivă.
+Începe o carieră nouă
+Același director, altă națională sau alt an. Cariera de acum merge în Arhivă, la Istorie.
+Carieră arhivată
+Doar pentru consultare.
+Înapoi la Arhivă
+Această carieră nu a putut fi deschisă.
+Carieră nouă, același director.
+cariera nr. {1}
+#zebras
+egal cu gust de victorie
+egal cu gust de înfrângere
+a trecut mai departe împotriva așteptărilor
+Moralul lor
+#formacao
+Formația lor probabilă:
+Din ce scriu ziarele și din ce spun cei care i-au văzut.
+Din ce a văzut observatorul din tribună.
+Cu filme și rapoarte din ultimele meciuri.
+Cu înregistrări video din ultimele meciuri.
+Cu video și date despre fiecare jucător.
+Certitudine: {1}%
+Observatorul a nimerit {1} din 11.
+#olheiro2
+Cine joacă
+Unde joacă
+cu libero
+Din cei 11, observatorul a nimerit {1} nume și, dintre acestea, {2} la locul potrivit.
+Ce știu despre noi
+Nimic
+Puțin
+Ceva
+Destul
+Pe de rost
+Știau deja cum jucăm.
+Am schimbat, și nu se așteptau.
+Medalie: {1}
+Păstrează în caiet
+#lesionados
+Accidentați:
+#versao
+Există o versiune nouă a jocului.
+Actualizează
+#abas
+1 jucător
+{1} jucător¦{1} jucători¦{1} de jucători
+1 încă joacă
+{1} încă joacă
+toți retrași
+deja retras
+Retras
+Generația {1}
+Echipa, așezarea și atitudinea.
+Următorul adversar, observatorul și antrenamentul.
+Bilanțul acestui Mondial.
+Grupele, meciurile și fazele eliminatorii ale acestui Mondial.
+Convocații tăi, unul câte unul.
+Campaniile tale, recordurile și caietul.
+Cum a mers fiecare Mondial jucat.
+Titlurile fiecărei țări, cu istoria ta.
+Cei mai buni marcatori din toate Mondialele.
+Jucătorii cu cele mai multe Mondiale câștigate.
+Cele mai multe goluri la un singur Mondial.
+Tinerii pe care i-ai schimbat, pe generații.
+Cartonașele tactice descoperite deja.
+Carierele tale anterioare.
+Cine a jucat cel mai mult pentru tine.
+#noticia
+{1}: numai debutanți
+{1}: campionii revin
+{1}: sânge nou
+{1}: baza rămâne
+{1}: tinerețe și experiență
+Nu a existat niciodată un Mondial: este primul pentru toți.
+Nimeni din această listă nu a jucat la un Mondial.
+Grupul care a câștigat ultimul Mondial pleacă să-și apere titlul.
+Lista aduce multe fețe noi.
+Antrenorul are încredere în cei pe care îi știe.
+Antrenorul îi unește pe cei care au mai fost cu debutanții.
+înapoi de la Mondialul din {1}
+înapoi de la Mondialul din {1}
+la primul Mondial
+la primul Mondial
+revin după ce au lipsit în {1}
+revine după ce a lipsit în {1}
+{n1} merge la Mondialul cu numărul {2}.
+Ediția de dimineață
+Foto: trimisul nostru special
+Știri
+chiar acum
+Știrea convocării
+#outra
+deja la Mondial cu altă națională
+deja la Mondial cu altă națională
+#rever
+Pentru a revedea:
+Ce s-a spus despre fiecare convocare.
+Știrile apar aici când închizi o convocare.
+#mar30
+Echipa Braziliei pleacă spre Montevideo
+Jucătorii noștri se îmbarcă pe «Conte Verde». Pe același vapor călătoresc deja francezii, belgienii și românii.
+Cincisprezece zile pe mare până la Montevideo
+Delegația traversează Atlanticul pe «Conte Verde», iar jucătorii fac gimnastică pe punte.
+Echipa se îmbarcă la Marsilia
+Călătorește cu vaporul «Florida», departe de celelalte delegații din Europa.
+Montevideo așteaptă delegațiile
+Țara sărbătorește centenarul Constituției, iar lucrările la marele stadion nu se opresc.
+De la New York la Río de la Plata
+Nord-americanii și mexicanii fac pe mare lunga călătorie până la Montevideo.
+Echipa pleacă spre Montevideo
+Treisprezece țări dispută în Uruguay Campionatul Mondial de Fotbal.
+Telegrame
+Italia, Spania, Germania și Anglia nu trimit echipe la concurs.
+FIFA oferă o cupă învingătorului.
+Jucătorii
+Convocații
+Antrenorul a schimbat tot grupul.
+Naționala nu mai fusese la un Mondial din {1}.
+#est1
+{1}: primul Mondial
+#vesp
+Uruguay nu vine
+A refuzat invitația, ca răspuns europenilor care nu au mers la Montevideo în 1930. Iar de data aceasta, cine pierde primul meci pleacă acasă.
+Antrenamente la bordul lui «Conte Biancamano»
+Unsprezece zile pe mare până în Italia, cu gimnastică pe punte. Cine pierde primul meci pleacă acasă.
+Lipsesc Austria și Spania
+Austria a fost anexată de Germania și s-a retras. Spania, în război civil, nu trimite nici ea echipă.
+Radioul va transmite meciurile
+Crainicul Gagliano Netto călătorește pe «Arlanza» cu delegația și va vorbi direct din Franța.
+Cel mai mare stadion din lume
+Rio se grăbește să termine Stadionul Municipal. Schelele sunt încă în picioare.
+Mondialul ajunge la televizor
+Pentru prima dată, câteva țări din Europa vor vedea meciurile acasă, chiar când se joacă.
+Tricou nou
+Iese albul, intră galbenul: modelul a câștigat concursul unui ziar.
+Vin sovieticii
+Este debutul Uniunii Sovietice. Și, pentru prima dată, vor fi împreună cele patru echipe britanice.
+Chile a rămas în picioare
+La doi ani după marele cutremur, țara are stadioanele gata și așteaptă șaisprezece echipe.
+S-a găsit cupa!
+Furată dintr-o expoziție la Londra, a fost găsită de un câine, Pickles, lângă un gard viu.
+În direct, prin satelit
+Acest Mondial ajunge la televizor chiar când se joacă. Iar arbitrul are două cartonașe în buzunar: unul galben și unul roșu.
+Cele două Germanii în aceeași grupă
+Tragerea la sorți a stabilit întâlnirea la Hamburg. Se joacă și pentru o cupă nouă.
+Două fețe noi în Argentina
+Iran și Tunisia vor juca primul lor Mondial. Șaisprezece echipe în cinci orașe.
+Acum sunt 24
+Mondialul din Spania are opt echipe în plus. Debutează Algeria, Camerun, Honduras, Kuweit și Noua Zeelandă.
+Din nou Mexic
+Columbia a renunțat la organizare, iar Mondialul s-a întors la mexicani, la opt luni după cutremur.
+Italia are casa în ordine
+Douăsprezece orașe găzduiesc meciurile, cu stadioane noi la Torino și Bari. Debutează Costa Rica, Irlanda și Emiratele.
+Victoria valorează trei puncte
+Regula este nouă la Mondiale. Iar tricourile poartă numele jucătorului pe spate.
+Treizeci și două de echipe
+Este cel mai mare Mondial de până acum. În prelungiri câștigă cine marchează primul: golul de aur.
+Un Mondial la celălalt capăt al lumii
+Pentru prima dată în Asia și cu două gazde, Coreea de Sud și Japonia. În America, meciurile vor fi în toiul nopții.
+Sărbătoare în piețe
+Orașele germane montează ecrane uriașe pentru cei fără bilet. Douăsprezece orașe, cu finala la Berlin.
+Primul Mondial în Africa
+Africa de Sud primește lumea în sunet de vuvuzele.
+Ochi electronic pe linia porții
+Camerele îi spun arbitrului dacă mingea a intrat. Și are un spray pentru a marca zidul.
+Vine VAR-ul
+Pentru prima dată la un Mondial, arbitrul va putea revedea faza pe monitor.
+Mondial în noiembrie
+Căldura din Qatar a mutat meciurile de la mijlocul anului. Fiecare echipă ia până la 26 de jucători.
+Acum sunt 48
+Trei țări împart organizarea: Statele Unite, Mexic și Canada. Vor fi 104 meciuri.
+#trad
+Traducere
+Vezi originalul
+#recorde
+{n1}: record de Mondiale
+{n1} ajunge la Mondialul numărul {2}. Nimeni nu a fost la atâtea pentru țară.
+#volta50
+Doisprezece ani fără Mondial
+Războiul a luat turneele din 1942 și 1946, iar o generație întreagă nu a mai jucat.
+Înapoi după {1} ani
+#ideias97
+Liberoul care construiește
+Un om liber, cu mingea la picior, și echipa fără să se închidă.
+Unii s-au născut să joace fără să marcheze pe nimeni.
+Echipă de atleți
+Pregătire fizică în cel puțin două săptămâni înainte de debut.
+Cine aleargă în repriza a doua a început să alerge mult mai devreme.
+Presing în terenul lor
+Atitudine ofensivă aproape tot meciul, cu echipa plină de energie.
+Cel mai bun loc să furi mingea e aproape de poarta lor.
+Extrema pe picior schimbat
+Un dreptaci pe aripa stângă sau un stângaci pe dreapta.
+Dintr-o parte se centrează. Din cealaltă se intră spre interior.
+Închizătorul care creează
+Un mijlocaș creativ jucând închizător, în fața apărării.
+Prima pasă hotărăște cum începe atacul.
+Strânși și rapizi
+Atitudine defensivă, cu cineva deschis în față, gata să alerge.
+Să ai mingea nu înseamnă mereu să ai meciul.
+Fundași de bandă liberi
+Trei fundași centrali în spate și ambii laterali jucând la mijloc.
+Cu unul în plus în spate, cine aleargă pe bandă nu se mai teme să urce.
+Unul singur în față
+Cinci la mijloc și un atacant singur.
+Golul se poate naște și din cine vine din spate.
+Pasă și poziție
+Cinci sau mai mulți mijlocași de meserie, bine sudați, fără să se închidă.
+Cât mingea e a noastră, ei doar aleargă.
+Bloc compact
+Două linii de patru, fără libero, cu apărarea antrenată înainte de meci.
+Zece oameni se pot mișca precum unul. Dar asta se antrenează.
+Jocul antrenat
+Antrenament colectiv în cel puțin două săptămâni și același sistem tot Mondialul.
+Și dacă fiecare antrenament ar fi deja o bucată de meci?
+Pierdută, recuperată imediat
+Atitudine ofensivă cu picioare tinere: mijloc și atac cu media de cel mult 26 de ani.
+Primele secunde fără minge sunt cele mai bune ca s-o recuperezi.
+Lateralul pe interior
+Un lateral jucând închizător sau mijlocaș central.
+Lateralul nu trebuie să locuiască pe bandă.
+Banca decisivă
+Folosirea tuturor schimbărilor din meci.
+Azi, unsprezece nu ajung ca să câștigi un meci.
+Apărare și acoperire
+Spațiu și mișcare
+Metodă și minge
+Corp și presing
+Nume legate de idee:
+Libero:
+niciunul
+Rămâne liber, în spatele liniei. Nu orice fundaș central e potrivit.
+n-a jucat niciodată așa
+are stofă de libero
+a mai jucat libero
+#pe
+dreptaci
+stângaci
+ambidextru
+#tecnicos
+Director al Naționalelor
+Cine va conduce echipa?
+Selecționer
+Selecționer
+Antrenori
+Schimbă
+Alege antrenorul
+Lipsește cineva?
+Numele antrenorului
+Alege-l pe acesta
+Scrie numele antrenorului.
+{n1} preia naționala.
+Cine a câștigat cele mai multe Cupe Mondiale de pe bancă și cine a condus fiecare națională.
+Cine a condus fiecare națională
+Antrenorii apar aici după ce se termină prima Cupă Mondială.
+Campion mondial cu tine în {1}.
+Vicecampion mondial cu tine în {1}.
+Locul al treilea cu tine în {1}.
+Locul al patrulea cu tine în {1}.
+A condus naționala ta în {1}.

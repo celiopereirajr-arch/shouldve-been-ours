@@ -38,7 +38,7 @@ for l in L('listas.txt'):
     if '|' in l:
         n,a,z=l.split('|')
         if c(n) in fim:ate(c(n),int(z))
-from motor import MORTE
+from mortes import MORTE
 F=dict(l.split('|')[:2] for l in L('fim.txt'))
 for n in F:
     if n not in fim:print('nome solto',n)

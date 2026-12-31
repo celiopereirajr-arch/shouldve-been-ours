@@ -1,0 +1,25 @@
+{
+  "name": "f",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/big-shoulders-display": "^6.0.1",
+    "@fontsource/chango": "^6.0.0",
+    "@fontsource/graduate": "^6.0.1",
+    "@fontsource/hanken-grotesk": "^6.0.0",
+    "@fontsource/passion-one": "^6.0.0",
+    "@fontsource/saira-extra-condensed": "^6.0.1",
+    "@fontsource/sofia-sans": "^6.0.0",
+    "@fontsource/sofia-sans-condensed": "^6.0.0",
+    "@fontsource/squada-one": "^6.0.0",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "esbuild": "^0.28.2"
+  }
+}

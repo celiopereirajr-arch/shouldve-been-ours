@@ -1,0 +1,1162 @@
+#menu
+Język
+Wszystkie mundiale, od 1930 do 2026.
+Tak, jak powinno było być.
+Wszystko jest zapisane. Wracasz w to samo miejsce.
+Kontynuuj
+Nowa gra
+Wczytaj grę
+zapisane: {1}
+Usuń zapisaną grę
+Jak grać
+Mam kod kariery
+Szukam zapisanych gier na twoim koncie…
+O grze
+Oryginalna gra fanowska, niezwiązana z FIFA ani z federacjami.
+Motyw
+Jasny
+Ciemny
+Wersja {1}
+Autor: {n1}
+Linki autora
+GitHub – {n1}
+LinkedIn – {n1}
+Wstecz
+Odzyskaj karierę
+Nazwisko dyrektora
+Reprezentacja
+Zacznij od roku
+Tryb
+Normalny
+Trudny
+Widzisz siłę każdego zawodnika i możesz prosić o podpowiedzi.
+Nie widzisz niczyjej siły i nie ma podpowiedzi. Liczy się tylko twoja wiedza o piłce.
+Rozpocznij karierę
+Kod kariery
+Wklej tu kod
+Otwórz karierę zapisaną w pliku
+{1} (1 mundial)
+{1} ({2} mundiali)¦{1} ({2} mundiale)¦{1} ({2} mundiali)
+Zapisana kopia
+Ostatnio: {1}
+Dotknij ponownie, aby usunąć
+Usuń
+Historia
+Trener
+1 tytuł ({n1})
+{1} tytułów ({n2})¦{1} tytuły ({n2})¦{1} tytułów ({n2})
+1 rozegrany mundial
+{1} rozegranych mundiali¦{1} rozegrane mundiale¦{1} rozegranych mundiali
+Pierwszy mundial
+#ajuda
+Witaj, trenerze!
+Wybierz kraj i poprowadź go przez wszystkie mundiale. To działa tak:
+Wybierz reprezentację i rok
+Wejdź w <b>Nowa gra</b>, dokonaj wyboru i dotknij <b>Rozpocznij karierę</b>.
+Powołaj zawodników
+Dotknij każdego nazwiska, które chcesz zabrać. Jeśli wolisz, <b>Podpowiedź asystenta</b> ułoży listę za ciebie. Na koniec <b>Zamknij kadrę</b>.
+Przygotuj zespół
+Masz trzy tygodnie na treningi lub mecze towarzyskie. W zakładce <b>Skład</b> wybierasz, kto zaczyna.
+Zagraj mundial
+W zakładce <b>Mecz</b> dotknij <b>Zagraj teraz</b>. W każdej chwili możesz zatrzymać mecz i zmienić zespół.
+Jasne, gramy
+#config
+Ustawienia
+Wróć do gry
+Dźwięk
+Włączony
+Wyłączony
+Dźwięk: włączony
+Dźwięk: wyłączony
+Tryb trudny
+Jeśli z niego wyjdziesz, wrócisz do niego dopiero przy następnych powołaniach.
+Dotknij ponownie, aby potwierdzić
+Przejdź do trybu normalnego
+Obraz z epoki
+Jak w epoce: czarno-biały do 1966, kolorowy od 1970.
+Jak w epoce
+Zawsze w kolorze
+Przenieś karierę gdzie indziej
+Gra zapisuje się sama przy każdym dotknięciu.
+Ostatni zapis: {1}.
+jeszcze żaden
+na tym urządzeniu
+na twoim koncie, o {1}
+tylko na tym urządzeniu (konto nie odpowiedziało)
+Utwórz i skopiuj
+Wczytaj kod
+Zapisz do pliku
+Otwórz plik
+Kilka karier
+Wszystkie są w menu głównym: dotknij Kontynuuj, aby wrócić do którejś, bez żadnego kodu.
+Możesz ich mieć maksymalnie {1}.
+Kopia zachowuje tę chwilę, abyś mógł do niej wrócić, kiedy zechcesz.
+Zapisz kopię tej chwili
+Wróć do menu głównego
+Wróć do menu
+#convocacao
+Mundial {1}
+Mundial {1}, {2}
+Powołania
+trudny
+Liczba drużyn: {1}.
+Powołujesz zawodników: {1}, w meczu: {2}.
+Powołujesz zawodników: {1}, bez zmian w trakcie meczu.
+Powołani: {1} z {2}
+bramkarze: {1}, obrońcy: {2}, pomocnicy: {3}, napastnicy: {4}
+Wszyscy
+Bramka
+Obrona
+Pomoc
+Atak
+Cała obrona
+Cała pomoc
+Cały atak
+Bramkarze
+Obrońcy
+Pomocnicy
+Napastnicy
+Bramkarz
+Pomocnik
+Napastnik
+Poprzednie pozycje
+Więcej pozycji
+Przejdź do trybu trudnego
+Tryb trudny: bez siły i bez podpowiedzi. Wybieraj na podstawie tego, co o nich wiesz.
+Podpowiedź asystenta
+Wyczyść
+wiek: {1}
+wiek nieznany
+wahadłowy
+u ciebie: {1}, {2}
+Kogoś brakuje? Dodaj zawodnika
+Nazwisko
+Pozycja
+Rok urodzenia
+Siła w szczycie formy
+Dodaj
+Zamknij kadrę
+Brakuje: {1}
+Za dużo: {1}
+Środkowy obrońca
+Środkowi obrońcy
+Lewy obrońca
+Lewi obrońcy
+Prawy obrońca
+Prawi obrońcy
+Defensywny pomocnik
+Defensywni pomocnicy
+Środkowy pomocnik
+Środkowi pomocnicy
+Ofensywny pomocnik
+Ofensywni pomocnicy
+Lewy pomocnik
+Lewi pomocnicy
+Prawy pomocnik
+Prawi pomocnicy
+Lewy skrzydłowy
+Lewi skrzydłowi
+Prawy skrzydłowy
+Prawi skrzydłowi
+Cofnięty napastnik
+Cofnięci napastnicy
+Łącznik
+Łącznicy
+Środkowy napastnik
+Środkowi napastnicy
+Wypełnione pozycje są już obsadzone na twojej liście.
+#siglas
+BR
+OB
+PM
+NA
+ŚO
+LO
+PO
+DP
+ŚP
+OP
+LP
+PP
+LS
+PS
+CN
+ŁA
+ŚN
+LW
+PW
+#contagens
+1 mecz
+{1} meczów¦{1} mecze¦{1} meczów
+1 gol
+{1} goli¦{1} gole¦{1} goli
+1 zmiana
+{1} zmian¦{1} zmiany¦{1} zmian
+dozwolone zmiany: 1
+dozwolone zmiany: {1}
+1 tydzień
+{1} tygodni¦{1} tygodnie¦{1} tygodni
+1 tytuł
+{1} tytułów¦{1} tytuły¦{1} tytułów
+1 zwycięstwo
+{1} zwycięstw¦{1} zwycięstwa¦{1} zwycięstw
+1 remis
+{1} remisów¦{1} remisy¦{1} remisów
+1 porażka
+{1} porażek¦{1} porażki¦{1} porażek
+strzelone gole: 1
+strzelone gole: {1}
+#time
+Skład
+Mecz
+Wynik
+Mundial
+Kadra
+Ustawienie
+Formacja
+Nastawienie
+Defensywne
+Zrównoważone
+Ofensywne
+{1} w kwadracie
+{1} w rombie
+{1} z OP
+{1} z pomocnikami
+Wystaw najlepszych, biorąc pod uwagę zmęczenie
+Tryb trudny: asystent wystawia tylko tych, których powołałeś jako pierwszych na każdą pozycję. Reszta należy do ciebie.
+Dotknij zawodnika, a potem innego, na boisku lub na ławce, aby ich zamienić. Formacja dopasuje się do pozycji wchodzącego.
+wybrany.
+Gra też jako: {1}.
+{1} i {2}
+Dotknij tego, z kim ma się zamienić.
+Ławka
+to {1}
+siła {1}
+energia {1}%
+Zagrożony: jeszcze jedna żółta i pauzuje
+Zawieszony
+Kontuzjowany
+nie zagra w następnym meczu
+nie zagra, liczba meczów: {1}
+nie zagra na mundialu
+Lekki uraz: może grać z bólem albo odpocząć: {1}
+#copa
+Grupy
+Faza pucharowa
+Strzelcy
+Na tym mundialu nikt jeszcze nie strzelił gola.
+Grupa {n1}
+Grupa finałowa
+2. runda, {1}
+Mecz dodatkowy
+Mecz dodatkowy, {1}
+{1}, mecz powtórzony
+1/16 finału
+1/8 finału
+Ćwierćfinał
+Półfinał
+Mecz o 3. miejsce
+Finał
+M
+Z
+R
+Gole
+Pkt
+Mecz dodatkowy: {1} {2} – {3} {4}
+Karne: {1} – {2}
+Losowanie: {1}
+awansujesz ty
+awans: {1}
+Po dogrywce
+Mecz powtórzony po {1} – {2}
+Mecze
+#historia
+Dyrektor Reprezentacji: {n1}
+Twoje turnieje pojawią się tutaj, gdy zakończysz pierwszy mundial.
+Turnieje
+Kraje
+Na jednym mundialu
+Najwięcej meczów
+Czerwone kartki na tym mundialu: {1} w {2} meczach
+Najwięcej tytułów
+Kto zdobył najwięcej mistrzostw świata
+Jeszcze bez tytułów
+Mistrz: {1}.
+{1}Z {2}R {3}P, gole {4}:{5}
+Wróć do {1}
+Najwięcej meczów w twojej reprezentacji
+Mundiale: {1}
+Nie ma jeszcze meczów.
+Nikt jeszcze nie strzelił gola.
+Kraje z największą liczbą tytułów
+Żaden mundial jeszcze się nie zakończył.
+Najwięcej goli na jednym mundialu
+Pokaż więcej
+Pokaż więcej (zostało: {1})
+Strzelcy wszystkich mundiali
+W mundialach szacunkowych z twoich zawodników liczą się tylko najlepszy strzelec każdego z nich i ci, których da się ustalić z sumy.
+Dane szacunkowe: {1}. Te mundiale rozegrano, zanim powstał ten ranking, więc brakuje goli rywali przeciw tobie i goli z meczów zmienionych przez twój turniej.
+Twoi: {n1}
+Ich: {n1}
+Mecze tego mundialu nie zostały zapisane, bo rozegrano go, zanim powstał ten rejestr.
+Powołani
+Kto tam był
+Rosja i Związek Radziecki
+Czechy i Czechosłowacja
+Serbia i Jugosławia
+DR Konga i Zair
+talent, nawet {1}
+talent
+Talenty
+{n1} gra powyżej oczekiwań.
+{n1} czuje ciężar mundialu.
+Kariery
+Co zmienił ten mundial
+{n1}: dobra gra, po mundialu jest większym piłkarzem.
+{n1}: dobra gra w drużynie poniżej oczekiwań.
+{n1}: było ciężko, ale to nauka od drużyny.
+{n1}: presja przytłoczyła, forma w dół.
+{n1}: turniej z ławki, ale cenne doświadczenie.
+{n1}: poza kadrą, kariera zwalnia.
+{n1}: poza kadrą, ale odpowiedź w klubie.
+Kariery, które zmieniasz: młodzi, których zabierasz, wystawiasz albo pomijasz.
+Żadna kariera jeszcze się przez ciebie nie zmieniła.
+#preparacao
+Przygotowania
+Przygotowania, {1}
+Do pierwszego meczu został 1 tydzień.
+Czas do pierwszego meczu: {1}.
+Wybierz, jak go wykorzystać.
+Mecz towarzyski: {1} {2} – {3} {4}
+Mecz towarzyski, rywal: {1}
+Zgrywa bardziej niż jakikolwiek trening, ale męczy i ktoś może doznać kontuzji.
+Trening zespołowy
+Poprawia zgranie
+Trening kondycyjny
+Zespół mniej się męczy podczas mundialu
+Trenuj karne
+Lepsze karne do końca mundialu
+Daj wolne
+Podnosi morale i wszyscy odpoczywają
+W jakiej formie jest zespół
+Zgranie
+Morale
+Energia podstawowego składu
+świetnie
+dobrze
+średnio
+słabo
+Zmęczeni:
+Zawieszeni:
+{1} nie zagra: kontuzja od meczu {2}–{3}.
+{1} nie zagra: na mundial przyjechał z kontuzją.
+{1} nie zagra: zawieszony po meczu {2}–{3}.
+{1} nie zagra: usunięty z kadry po meczu {2}–{3}.
+{n1}. Grają słabiej i częściej doznają kontuzji. Trenuj regenerację albo ich oszczędzaj.
+Zanim zaczniesz:
+Zabezpiecz swoje postępy.
+Twoja kariera jest zapisana tylko w tej przeglądarce. Wracaj zawsze tą samą drogą i zachowaj kod w Notatkach lub na WhatsAppie: dzięki niemu odzyskasz wszystko.
+Skopiuj kod kariery
+Wypada przez kontuzję
+{n1} nie zdąży wrócić na mundial. Do pierwszego meczu możesz powołać kogoś innego.
+{n1} może opuścić dużą część mundialu. Poczekaj na niego albo powołaj kogoś innego do pierwszego meczu.
+Powołaj innego
+Kto zastąpi zawodnika {n1}?
+Powołaj: {n1}
+{n1} wypada z kadry. Wchodzi {n2}.
+Zmiany z powodu kontuzji
+{n1}, zastąpił go {n2}
+Występ niepewny
+Grać z urazem?
+Lekki uraz
+Gra słabiej, szybciej się męczy, a mniej więcej w 1 meczu na 5 uraz się pogłębia.
+W rzadkich przypadkach mundial się dla niego kończy.
+Graj mimo to
+Zmień skład
+Twoja kadra
+Dotknij pozycji, aby zobaczyć, kogo możesz na nią powołać.
+Nikt nominalny
+Mogą też tam zagrać:
+Kogo możesz powołać
+#proximo
+{1}, dwa dni później
+rywal: {1}
+Pierwszy mecz zakończył się wynikiem {1} – {2}.
+Zagraj teraz
+Nieobecni
+Trening przed meczem
+Wykonano: {1}.
+Regeneracja
+10% więcej energii dla wszystkich
+Zgrywanie
+Lepiej zgrany zespół
+Trenuj atak
+Więcej zagrożenia w następnym meczu
+Trenuj obronę
+Mniej nerwów w następnym meczu
+Działa do końca mundialu
+{1}, nastawienie defensywne.
+{1}, nastawienie zrównoważone.
+{1}, nastawienie ofensywne.
+Bez zmian: kto zaczyna, gra do końca.
+Rywal
+Uważaj na: {n1}.
+Skaut
+{n1}: kłopoty na boku obrony i wolna przestrzeń.
+Boczni obrońcy to ich słaby punkt.
+Środek pola to ich najsłabsza formacja.
+Ich obrona jest ociężała i pod presją popełnia błędy.
+Atakują wieloma graczami i zostawiają miejsce za plecami.
+Prawie wszystko przechodzi przez: {n1}.
+Ich zagrożenie idzie skrzydłami.
+Ich zagrożenie idzie środkiem, z klepki i z dystansu.
+Wyglądają na silniejszych od nas: otwarta gra to ryzyko.
+Co zaważyło na meczu
+{n1} wyłącza z gry rywala: {n2}.
+{n1}: pod koniec brak sił.
+{n1}: gra nie na swojej pozycji.
+#resumo
+Mistrz świata
+Wicemistrz
+3. miejsce
+4. miejsce
+Odpadnięcie w 2. rundzie
+Odpadnięcie w fazie grupowej
+Odpadnięcie: {1}
+{1} wygrywa mundial {2}!
+Mistrz świata {1}: {2}.
+Bilans: {1}, {2}, {3}; {4}, stracone: {5}.
+Twój najlepszy strzelec: {n1}, {2}.
+Król strzelców mundialu: {n1} ({2}), {3}.
+W rzeczywistości mistrz to: {1}.
+W rzeczywistości {1} przegrywa finał, a mistrz to: {2}.
+W rzeczywistości dla drużyny {1} to był koniec: {2}. Mistrz: {3}.
+W rzeczywistości {1} dociera do etapu: {2}. Mistrz: {3}.
+faza grupowa
+2. runda
+Koniec kariery
+Przeszedłeś od pierwszego do ostatniego mundialu. Twoja droga jest w Historii.
+Zobacz historię
+{1} – bez udziału: {2}.
+Przejdź do mundialu {1}
+Zobacz cały mundial
+#partida
+Kronika filmowa, {1}
+W radiu, {1}
+Telewizja czarno-biała, {1}
+Telewizja kolorowa, {1}
+Transmisja, {1}
+Na żywo, {1}
+Na żywo w HD, {1}
+Rzuty karne
+Koniec
+Przerwa
+Zatrzymaj i zmień
+Rozpocznij 2. połowę
+Rozpocznij dogrywkę
+Wznów mecz
+Wolno
+Szybko
+Nie zagra w następnym meczu
+Zobacz akcje i inne mecze
+Akcje
+Inne mecze dnia
+{n1} (sam.)
+{n1} (k.)
+Nie masz już zmian.
+W tej epoce nie ma zmian.
+Możesz zmienić formację, pozycje na boisku i nastawienie.
+schodzi. Wybierz, kto wejdzie, albo dotknij innego na boisku, aby zamienić pozycje.
+Dotknij tego, kto schodzi, a potem tego, kto wchodzi.
+Krótki pasek oznacza zmęczonego zawodnika.
+Schodzi
+Wchodzi
+dotknij boiska
+dotknij ławki
+Potwierdź zmianę
+Anuluj
+Cofnij: {1}
+zamiana pozycji
+formacja {1}
+{n1} za {n2}
+kto wchodzi?
+puste
+Formacja na boisku
+Ławka, zostało: {1}
+zmienia pozycję na {1}
+nie na swojej pozycji
+Karny dla ciebie!
+Twój rzut karny
+Kto strzela?
+Strzelaj
+Rzut karny: {1}.
+Ustawia piłkę, bierze rozbieg i biegnie
+Bramkarz broni!
+{n1} broni!
+Strzelał {n1}, {2}
+Obok!
+Gol!
+Seria karnych
+● trafiony, ○ zmarnowany
+Orzeł czy reszka?
+Nadal remis, a serii rzutów karnych jeszcze nie ma: decyduje moneta.
+Orzeł
+Reszka
+Losowanie
+Wybrano orła. Moneta jest w powietrzu
+Wybrano reszkę. Moneta jest w powietrzu
+Wypadł orzeł!
+Wypadła reszka!
+Zwycięzca: {1}.
+Jeśli nadal będzie remis, zdecyduje moneta. Serii rzutów karnych jeszcze nie ma.
+Jeśli nadal będzie remis, mecz zostanie powtórzony.
+Prędkość
+#lances
+{1}' Gol, {2}: {n3}
+{1}' Gol z karnego, {2}: {n3}
+{1}' Rzut karny: {2}!
+{1}' Wykluczony: {n2} ({3})
+{1}' Drugie upomnienie, wykluczony: {n2} ({3})
+{1}' Druga żółta, wykluczony: {n2} ({3})
+{1}' Upomnienie: {n2} ({3})
+{1}' Żółta kartka: {n2} ({3})
+{n1} wykluczony
+{1} w osłabieniu, zawodników: {2}. Zmień zespół, zanim wznowisz grę.
+{1} w osłabieniu, zawodników: {2}. Czas na atak?
+Komisja zdecyduje, czy zagra w następnym.
+Nie zagra w następnym meczu.
+{1}' Kontuzja: schodzi {n2}, wchodzi {n3} ({4})
+{1}' Kontuzja: schodzi {n2} ({3})
+{1}' Kontuzja: schodzi {n2}, o jednego mniej: {3}
+{n1} kontuzjowany
+Przerwa w grze: {1}.
+Wybierz, kto go zastąpi.
+Nie masz zmian: zostało zawodników: {1}.
+{1}' Zmiana, {2}: wchodzi {n3}, schodzi {n4}
+{1}' Zmiana: wchodzi {n2}, schodzi {n3}
+Koniec regulaminowego czasu. Będzie dogrywka.
+Złoty gol! Koniec.
+Nadal remis: awansuje {1} dzięki lepszym wynikom w grupie.
+Nadal remis. Za dwa dni mecz zostanie powtórzony.
+Nadal remis, więc decyduje losowanie. Moneta wskazuje: {1}.
+Rozstrzygną rzuty karne
+{1}' {n2} nie wykorzystuje karnego ({3})
+{1} wygrywa w karnych, {2} do {3}
+Gol jest sprawdzany.
+Sędzia czeka na odpowiedź.
+Gol uznany!
+Gol nieuznany!
+Spalony!
+Zagranie ręką w akcji.
+Możliwy rzut karny: {1}.
+Sędzia idzie do monitora.
+Rzut karny!
+Nie ma karnego. Gramy dalej.
+Możliwa czerwona kartka: {n1}.
+Czerwona kartka!
+Druga żółta!
+Zostaje żółta.
+{1}' Gol nieuznany, {2}: {n3}
+{1}' VAR: bez karnego, {2}
+Gol nie liczy się: {n1}.
+Nie zagra na mundialu.
+Po meczu możesz powołać kogoś innego.
+Jeśli zostanie na boisku, gra słabiej i uraz może się pogłębić.
+Jeśli zejdzie, liczba graczy na boisku: {1}.
+Zostaw na boisku
+Zdejmij
+{1}' Kontuzja: {n2} ({3})
+{1}' Uraz się pogłębił: schodzi {n2} ({3})
+{1}' Schodzi z kontuzją: {n2} ({3})
+{1}' {n2} gra dalej z urazem
+Pogłębił się uraz, zawodnik: {n1}
+#avisos
+Masz już zapisane kariery: {1}. Usuń jedną, aby zrobić miejsce.
+Kariera wczytana, obok pozostałych.
+W tej przeglądarce skończyło się miejsce na zapis. Skopiuj kod tej kariery.
+Za mało zawodników zdolnych do gry.
+Zmieniłem tylko niedostępnych. Reszta została, jak ją zostawiłeś.
+Kariera usunięta.
+Ta przeglądarka nie ma miejsca na kolejną karierę.
+Kopia zapisana. Jest w menu głównym, w Wczytaj grę.
+Lista pełna. Najpierw kogoś usuń.
+Lista asystenta gotowa. Zmień, kogo chcesz.
+Wpisz nazwisko zawodnika.
+Z tym rokiem urodzenia był za młody na ten mundial.
+{n1} jest już na liście.
+Zabierz co najmniej 2 bramkarzy.
+Brakuje bramkarza.
+Tydzień zaliczony.
+Koniec przygotowań. Czas na pierwszy mecz.
+Skład ułożony na nowo z zawodników w najlepszej dyspozycji.
+Ten zawodnik nie może grać.
+Wszedł {n1}: zespół przechodzi na {2}.
+{n1} gra na obcej pozycji: na jego nie było miejsca.
+Najpierw wybierz zawodnika z boiska, który zajmie to miejsce.
+Pozycje zamienione, bez zużycia zmiany.
+Teraz {1}, bez zużycia zmian.
+Cofnięto: {1}.
+Wchodzi {n1}, schodzi {n2}.
+Teraz {1}.
+Komisja darowała karę: {n1} może zagrać w następnym.
+Tryb trudny włączony. Powołania zaczynają się od zera.
+Wróciłeś do trybu normalnego.
+Kod skopiowany. Wklej go od razu do Notatek albo do wiadomości do siebie.
+Kod skopiowany.
+Skopiuj tekst z pola.
+Ten kod nie należy do prawidłowej kariery.
+Kariera zapisana w pobranych plikach.
+Ten plik nie należy do prawidłowej kariery.
+Ta przeglądarka nie zapisuje sama. Przed wyjściem: dotknij koła zębatego i Zapisz do pliku.
+#paises
+Anglia
+Szkocja
+Walia
+Irlandia Północna
+RFN
+NRD
+Związek Radziecki
+Czechosłowacja
+Jugosławia
+Serbia i Czarnogóra
+Zair
+Holenderskie Indie Wschodnie
+Korea Południowa i Japonia
+Stany Zjednoczone, Meksyk i Kanada
+#anos
+Pierwszy ze wszystkich. Europejskie drużyny przypłynęły statkiem.
+Nie ma jeszcze kartek. Sędzia upomina słownie, zapisuje nazwisko w notesie i, jeśli trzeba, wskazuje wyjście.
+Dwóch obrońców, trzech pomocników i pięciu napastników: piramidą gra niemal każdy.
+Faza pucharowa od pierwszego dnia. Mistrz z 1930 wolał nie przyjechać.
+Niektórzy cofają dwóch napastników, by pomóc środkowi. We Włoszech nazywają to Metodo.
+Europa stoi na progu wojny. Austria nie ma już reprezentacji, a Szwecja przechodzi dalej bez gry.
+Masażystą Brazylii jest Argentyńczyk, Carlos Volante. Potem grał we Flamengo, a w Brazylii jego nazwisko stało się nazwą pozycji.
+Szwajcaria zostawia wolnego człowieka za obroną. To rygiel.
+Pierwszy po wojnie. Nie przewidziano finału: o tytule decyduje grupa czterech.
+Ademir gra wyżej niż pozostali łącznicy. W Brazylii ta rola dostaje nazwę: ponta-de-lança.
+W Brazylii jeden pomocnik się cofa, a jeden łącznik wysuwa. System WM się przekrzywia i nazywają go przekątną.
+Pierwszy z meczami w telewizji. W grupach remis oznacza dogrywkę.
+Każdy zawodnik ma teraz stały numer na plecach, od pierwszego do ostatniego meczu.
+Jeden pomocnik zszedł do obrony, która liczy teraz trzech. A niektórzy środkowi napastnicy się cofają i nikt nie wie, kto ma ich kryć.
+Szwedzkie lato, dni bez końca i 16 drużyn.
+Czwórka w obronie oddziela stoperów od bocznych. Odtąd twoja lista też.
+Chile gości mundial dwa lata po wielkim trzęsieniu ziemi.
+Lewoskrzydłowy Brazylii wraca pomagać w środku. Z 4-2-4 robi się 4-3-3 bez żadnej zmiany.
+Puchar skradziono w marcu. Znalazł go pies o imieniu Pickles.
+Niektórzy zaczynają rezygnować ze skrzydłowych, by zagęścić środek. Formacja 4-1-3-2 trafia na listę.
+Telewizja nabiera koloru. Debiutują kartki i zmiany.
+Piłka ma teraz czarne łaty, żeby było ją dobrze widać w czarno-białych telewizorach.
+Środek dzieli się na tych, którzy kryją, i tych, którzy tworzą: na liście są teraz pomocnicy defensywni i ofensywni, a 4-4-2 zyskuje warianty.
+Nowy puchar, a druga runda jest teraz rozgrywana w grupach.
+W Holandii nikt nie pilnuje miejsca: gdy boczny obrońca idzie do przodu, ktoś go zastępuje. A pressing zaczyna się na połowie rywala.
+Ścinki papieru spadają z trybun.
+W Brazylii mówi się o overlappingu i o punkcie przyszłości: boczny obrońca obiega po zewnętrznej, a piłka leci tam, gdzie on zaraz będzie.
+Teraz są 24 drużyny.
+Brazylia gra bez prawoskrzydłowego. Bok zostaje pusty i pojawia się tam, kto chce.
+Meksyk znów jest gospodarzem, w miejsce Kolumbii. Wysokość i słońce w samo południe.
+Mając za sobą trzech stoperów, niektórzy boczni obrońcy stają się wahadłowymi: bronią, a także grają w środku, przy linii. 3-5-2 może być z wahadłowymi albo z pomocnikami.
+Mur berliński runął zaledwie kilka miesięcy temu.
+Są zespoły z trzema stoperami i libero: dwóch kryje, jeden asekuruje.
+Zwycięstwo jest teraz warte 3 punkty. Przygotuj zespół na upał.
+Na koszulkach pojawiają się nazwiska, a sędziowie nie noszą już tylko czerni.
+To samo 4-4-2 na dwa sposoby. W Europie w linii; w Brazylii z dwoma defensywnymi i dwoma rozgrywającymi w środku.
+Są 32 drużyny, a dogrywki rozstrzyga złoty gol.
+Dwóch defensywnych pomocników, trzech ofensywnych i jeden napastnik: 4-2-3-1 zaczyna się rozpowszechniać.
+Pierwszy w Azji i pierwszy z dwoma gospodarzami.
+Brazylia dodaje trzeciego stopera, by uwolnić bocznych obrońców, którzy stają się wahadłowymi.
+Złotego gola już nie ma: dogrywkę gra się do końca.
+Wiele zespołów zostawia już z przodu jednego napastnika i zagęszcza środek.
+Pierwszy w Afryce. Będą wuwuzele.
+4-2-3-1 przestało być nowością i stało się modną formacją.
+Technologia potwierdza już, czy piłka wpadła do bramki.
+Trójka stoperów, która wydawała się przeszłością, wróciła.
+Debiutuje wideoweryfikacja. W dogrywce jest dodatkowa zmiana.
+Rzuty rożne i wolne ćwiczy się jak zagrywki. Stały fragment gry stał się bronią.
+Mundial w listopadzie, z pięcioma zmianami w meczu.
+Zespoły bronią bliżej siebie, z niewielką odległością między pierwszym a ostatnim zawodnikiem.
+Jest 48 drużyn i trzy kraje. Jest nowa runda, 1/16 finału.
+W połowie każdej części jest przerwa na wodę. Dla trenerów to dodatkowa odprawa.
+#derrotas
+P
+#desfalques
+{1} nie zagra: Liebrich kopnął go w kostkę w meczu z Niemcami.
+{1} nie zagra: złamał nogę w starciu z Vavą w meczu z Brazylią.
+{1} nie zagra: naciągnął mięsień uda w meczu z Czechosłowacją.
+{1} nie zagra: 14 szwów na nodze po wejściu Bonnela w meczu z Francją.
+{1} nie zagra: zwichnął bark w meczu z Włochami i dograł z ręką na temblaku.
+{1} nie zagra: nie przeszedł testu antydopingowego.
+{1} nie zagra: doznał urazu łokcia w meczu z Francją.
+{1} nie zagra: staranował go bramkarz Schumacher, stracił trzy zęby.
+{1} nie zagra: doznał urazu stopy w meczu z Polską.
+{1} nie zagra: zakażenie jelitowe.
+{1} nie zagra: zwichnął bark w meczu z Marokiem.
+{1} nie zagra: złamał nogę w meczu ze Związkiem Radzieckim.
+{1} nie zagra: druga żółta kartka za zagranie ręką.
+{1} nie zagra: operacja kolana.
+{1} nie zagra: uderzenie łokciem, ofiara: {2}.
+{1} nie zagra: dostał łokciem od Leonardo i ma złamaną twarz.
+{1} nie zagra: złamał łokciem nos Luisowi Enrique, a sędzia tego nie zauważył.
+{1} nie zagra: pokazał obsceniczny gest własnym kibicom i odesłano go do domu.
+{1} nie zagra: nadepnął Fuada Amina z Arabii Saudyjskiej.
+{1} nie zagra: czerwona kartka za dotknięcie Bilicia, który upadł, trzymając się za twarz.
+{1} nie zagra: doznał urazu uda tuż przed mundialem.
+{1} nie zagra: miał udział w obu golach, które odwróciły mecz z Anglią, a potem dostał czerwoną kartkę za wejście w Danny'ego Millsa.
+{1} nie zagra: druga żółta kartka za faul, który zatrzymał kontrę Korei Południowej.
+{1} nie zagra: doznał urazu kolana w pierwszej minucie meczu ze Szwecją.
+{1} nie zagra: druga żółta kartka, gdy Keita udał, że dostał w twarz.
+{1} nie zagra: obraził trenera i odesłano go do domu.
+{1} nie zagra: w ostatniej akcji zatrzymał ręką pewnego gola Ghany. Ghana zmarnowała karnego i Urugwaj awansował.
+{1} nie zagra: druga żółta kartka za przeszkadzanie bramkarzowi Ospinie przy wybiciu.
+{1} nie zagra: Zúñiga uderzył go kolanem w plecy i złamał mu kręg.
+{1} nie zagra: ugryzł Chielliniego w ramię w polu karnym w meczu z Włochami.
+{1} nie zagra: zaatakował działacza i odesłano go do domu.
+{1} nie zagra: odmówił wejścia na boisko w meczu z Nigerią i odesłano go do domu.
+{1} nie zagra: doznał urazu barku w finale Ligi Mistrzów.
+{1} nie zagra: skręcił kostkę.
+{1} nie zagra: pokłócił się z trenerem i wypadł z kadry.
+{1} nie zagra: złamał nogę po wejściu Madibo w meczu z Katarem.
+{1} nie zagra: złamał rękę, świętując wygraną z Meksykiem.
+{1} nie zagra: uderzył Cruza w bójce po meczu z Argentyną, a telewizja wszystko nagrała.
+{1} nie zagra: uderzył głową siedzącego na murawie Müllera i dostał czerwoną kartkę.
+{1} nie zagra: bez wyraźnego powodu uderzył łokciem w plecy Mandžukicia i dostał czerwoną kartkę.
+{1} nie zagra: wszedł na boisko w meczu z Niemcami i cztery minuty później dostał czerwoną kartkę.
+{1} nie zagra: czerwona kartka po 56 sekundach meczu ze Szkocją, najszybsza w historii mundiali.
+{1} nie zagra: dostał drugą żółtą kartkę i płakał na boisku, bo nie mógłby już zagrać w finale.
+{1} nie zagra: dostał czerwoną kartkę w meczu z Nigerią w dniu swoich 28. urodzin.
+{1} nie zagra: druga żółta kartka w meczu z Bułgarią. W tym samym roku przez zawieszenie opuścił już finał Ligi Mistrzów.
+{1} nie zagra: strzelił trzy gole Belgii, ale dostał drugą żółtą kartkę w meczu ze Związkiem Radzieckim.
+{1} nie zagra: druga żółta kartka, gdy krył Zico w meczu z Brazylią.
+{1} nie zagra: powalił Neeskensa od tyłu i jako pierwszy Brazylijczyk dostał czerwoną kartkę na mundialu.
+{1} nie zagra: dostał pierwszą czerwoną kartkę w historii mundiali, w meczu z RFN.
+{1} nie zagra: czerwona kartka za ostre wejście w Bresciano w meczu z Australią.
+{1} nie zagra: doznał urazu w meczu z Czechami. Zastąpił go Materazzi i strzelił gola.
+{1} nie zagra: strzelił oba gole Portugalii i zszedł z urazem, podtrzymywany przez Cristiano Ronaldo.
+{1} nie zagra: doznał urazu, ciesząc się z gola w meczu z Anglią.
+{1} nie zagra: czerwona kartka w trzeciej minucie za zatrzymanie strzału ręką w meczu z Japonią.
+{1} nie zagra: rzucił piłką w stronę sędziego i dostał czerwoną kartkę w meczu z Marokiem.
+{1} nie zagra: doznał urazu na rozgrzewce, spróbował zagrać z Rosją i wytrzymał pół godziny.
+{1} nie zagra: złamał kostkę w meczu z Koreą Południową.
+{1} nie zagra: Rijkaard na niego napluł i obaj dostali czerwone kartki.
+{1} nie zagra: zagrał ręką poza polem karnym w meczu z Norwegią, pierwszy bramkarz wyrzucony z boiska na mundialu.
+{1} nie zagra: czerwona kartka za kopnięcie sędziego, choć kopnął kto inny.
+{1} nie zagra: dostał czerwoną kartkę w meczu z Argentyną. Sześć minut później jego brat strzelił zwycięskiego gola.
+{1} nie zagra: wjechał w Caniggię tak mocno, że zgubił but, i wyleciał z boiska.
+{1} nie zagra: strzelił gola Meksykowi i zaraz potem dostał czerwoną kartkę.
+{1} nie zagra: spowodował rzut karny, strzelił na remis i wyleciał z boiska, wszystko w meczu z Danią.
+{1} nie zagra: kopnął piłkę w nogi Rivaldo, który złapał się za twarz, i wyleciał z boiska. Rivaldo dostał tylko grzywnę.
+{1} nie zagra: dostał czerwoną kartkę w meczu z Grecją i ponad tysiąc gróźb śmierci.
+{1} nie zagra: zatrzymał piłkę ręką na linii w meczu z Ghaną i dostał czerwoną kartkę.
+{1} nie zagra: zagrał ręką w meczu z Holandią, pierwszy z czterech wyrzuconych w tym spotkaniu.
+{1} nie zagra: jeden z czterech wyrzuconych w meczu z Holandią, rekord w jednym spotkaniu mundialu.
+{1} nie zagra: wszedł pod koniec meczu z Portugalią i w kilka minut dostał dwie żółte kartki.
+{1} nie zagra: wybiegł z pola karnego i staranował Taremiego w meczu z Iranem.
+{1} nie zagra: jako pierwszy na mundialu dostał czerwoną kartkę za zasłonięcie ust w kłótni z rywalem.
+{1} nie zagra: dwa mecze zawieszenia za wysoki wślizg w Gallardo w meczu z Meksykiem.
+{1} nie zagra: zablokowały mu się plecy w meczu z Serbią. Lekarz podejrzewał hotelowy materac.
+{1} nie zagra: doznał urazu uda w meczu z Belgią.
+{1} nie zagra: Real Madryt poprosił go listem, by nie grał w finale z powodu uda. Podarł list.
+{1} nie zagra: w kwietniu złamał kość stopy w meczu z Chelsea.
+{1} nie zagra: strzelił pierwszego gola Stanom Zjednoczonym i zjechał na noszach z urazem uda.
+#ideias
+Zgodnie z modą epoki
+Cofnięci łącznicy
+Wolny człowiek
+Cofający się środkowy napastnik
+Czwórka w obronie
+Skrzydłowy, który wraca
+Drużyna bez skrzydłowych
+Cień gwiazdy
+Oszczędzanie podstawowych
+Atakujący boczny obrońca
+Rozgrywający stoper
+Wszyscy zamieniają się miejscami
+Ustawienie epoki, każdy na swoim miejscu i prawie zawsze ta sama jedenastka.
+Trzech napastników zamiast pięciu i dwóch ludzi więcej w pomocy.
+Pomocnik w środku obrony i zamknięta drużyna.
+Pomocnik w miejscu środkowego napastnika.
+Czterech obrońców, dwóch pomocników i czterech napastników.
+Napastnik grający w pomocy, z trzema lub więcej przed sobą.
+Czterech lub więcej w pomocy, sami nominalni pomocnicy, i żadnego skrzydłowego.
+Dobry obrońca na drodze ich gwiazdy.
+Pół drużyny zmienione w fazie grupowej, z myślą o tym, co potem.
+Obrońca grający w pomocy, z zabezpieczoną obroną za plecami.
+Pomocnik na stoperze, bez zamykania drużyny.
+Czterech ludzi, którzy zmieniają pozycję w trakcie meczu.
+Gdy jeden człowiek rozstrzyga mecz, ktoś może spędzić popołudnie obok niego.
+Mundial wygrywa się na końcu. Nie każdy mecz wymaga tej samej jedenastki.
+Obrońcy też mają nogi, żeby biec do przodu.
+A gdyby pierwsze podanie wychodziło od kogoś, kto umie podawać?
+Jeśli nikt nie trzyma pozycji, to kogo oni kryją?
+Ich słabsza strona została niewykorzystana.
+W pomocy rządzili oni.
+Za ich plecami było miejsce i nikt go nie zaatakował.
+Ich obrona zawsze miała czas na rozegranie.
+Nikt nie stanął mu na drodze.
+Nasze boki zostały odsłonięte.
+Przy naszym polu karnym zawsze któryś z nich był wolny.
+Nowa karta
+Brąz
+Srebro
+Złoto
+Platyna
+Zgodnie z modą
+To, co wtedy robiło różnicę
+Wyprzedzając swój czas
+Wyprzedzając swój czas, i z wynikiem
+Poziom {1} z 10
+Drużyna rośnie razem z tobą. Każda karta, zrealizowany cel i tytuł podnosi twój poziom.
+{1} z {2} kart
+Nikt nie powie ci, jak to zrobić: próbuj na boisku, powtarzaj i patrz, czego uczy się drużyna. To, co odkryjesz, zostaje tu na następne kariery.
+Notatnik
+Czego uczy się drużyna
+zna na pamięć
+już prawie
+zaczyna rozumieć
+czuje się nieswojo
+Drużyna czuje się jeszcze nieswojo:
+Drużyna zaczyna rozumieć:
+Już wychodzi, ale brakuje meczu mundialu bez porażki:
+Atakowaliśmy tam, gdzie cierpią.
+Zamknęliśmy im drogę.
+Cel:
+Wygrać mecz
+Przejść pierwszą fazę
+Zająć miejsce w pierwszej ósemce
+Zająć miejsce w pierwszej czwórce
+Dojść do finału
+Zająć miejsce w pierwszej dwójce
+Pod względem siły to drużyna numer {1} tego mundialu.
+Cel przekroczony!
+Cel osiągnięty.
+Cel nieosiągnięty.
+#sugestoes
+Nazwisko trafia też na listę propozycji gry, bez informacji, kto je wysłał.
+#moral
+Fatalne
+Złe
+Zachwiane
+Neutralne
+Dobre
+Świetne
+Idealne
+wygrana drużyny
+wygrana z faworytem
+porażka drużyny
+porażka ze słabszą drużyną
+strzelił gola
+mecze bez gry: {1}
+zmarnował karnego
+został wyrzucony z boiska
+gra nie na swojej pozycji
+zastąpił kontuzjowanego i wygrał
+wolne w przygotowaniach
+Ze spuszczoną głową:
+#hidratacao
+Przerwa na nawodnienie
+{1}' Przerwa na nawodnienie
+Rywal wraca bardziej ofensywny.
+Rywal wraca bardziej cofnięty.
+Rywal nie zmienił nastawienia.
+Najbardziej zmęczeni
+W 2026 roku sędzia przerywa każdy mecz w środku każdej połowy.
+Zatrzymaj mecz
+Graj dalej
+#jovens
+{n1} eksplodował: gra na maksimum.
+{n1} nabiera swobody.
+{n1} traci pewność siebie.
+tak przyjechał na zgrupowanie
+#treinador70
+Oceny
+Oceny rywala
+najlepszy na boisku
+średnia
+świetny mecz
+słaby mecz
+przywozi pewność mistrza
+przyjeżdża po dobrym mundialu
+wciąż dźwiga ostatni mundial
+reprezentacja przyjeżdża silniejsza
+reprezentacja przyjeżdża słabsza
+Atmosfera w kadrze
+Obrońcy tytułu, z tamtej kadry zostało {1}: przyjeżdżają pewni siebie.
+Ostatni mundial poszedł dobrze, a z tamtej kadry zostało {1}.
+Ostatni mundial wciąż ciąży: z tamtej kadry zostało {1}.
+Kadra niemal całkiem nowa: bez ciężaru i bez rozpędu.
+Pod względem siły lepiej niż na ostatnim mundialu.
+Pod względem siły gorzej niż na ostatnim mundialu.
+Archiwum
+Młodzi
+Reprezentacje
+Rozegrane mundiale
+Tytuły
+Poprzednie kariery
+niepełna
+Zobacz
+Gdy zaczniesz karierę od nowa, ta zakończona zostanie tu w całości. Notatnik, karty i poziom idą z tobą.
+Zacznij karierę od nowa
+Notes, karty i twój poziom zostają z tobą. Drużyna zaczyna od zera, a historia mundiali też.
+Ta kariera jeszcze się nie skończyła.
+Trafi do Archiwum jako niepełna i nie da się jej kontynuować.
+Zakończona kariera trafia w całości do Archiwum.
+Ta kariera nie ma jeszcze żadnego zakończonego mundialu.
+Dlatego nie trafi do Archiwum.
+Zacznij nową karierę
+Ten sam dyrektor, inna reprezentacja albo inny rok. Obecna kariera trafia do Archiwum, w Historii.
+Kariera z archiwum
+Tylko do wglądu.
+Wróć do Archiwum
+Nie udało się otworzyć tej kariery.
+Nowa kariera, ten sam dyrektor.
+kariera nr {1}
+#zebras
+remis o smaku zwycięstwa
+remis o smaku porażki
+awansował wbrew oczekiwaniom
+Ich morale
+#formacao
+Ich prawdopodobny skład:
+Z gazet i od tych, którzy widzieli ich w grze.
+Z tego, co skaut zobaczył z trybun.
+Z filmów i raportów z ostatnich meczów.
+Z nagrań wideo z ostatnich meczów.
+Z wideo i danych o każdym zawodniku.
+Pewność: {1}%
+Skaut trafił {1} z 11.
+#olheiro2
+Kto gra
+Gdzie gra
+z libero
+Z 11 skaut trafił {1} nazwisk, a z nich {2} na właściwym miejscu.
+Co o nas wiedzą
+Nic
+Mało
+Coś
+Sporo
+Na pamięć
+Już wiedzieli, jak gramy.
+Zmieniliśmy grę i zaskoczyliśmy ich.
+Medal: {1}
+Zachowaj w notatniku
+#lesionados
+Kontuzjowani:
+#versao
+Jest nowa wersja gry.
+Zaktualizuj
+#abas
+1 zawodnik
+{1} zawodnik¦{1} zawodników¦{1} zawodników
+1 jeszcze gra
+{1} jeszcze gra¦{1} jeszcze gra¦{1} jeszcze gra
+wszyscy zakończyli karierę
+zakończył karierę
+Zakończył karierę
+Pokolenie {1}
+Skład, ustawienie i nastawienie.
+Następny rywal, skaut i trening.
+Podsumowanie tych mistrzostw.
+Grupy, mecze i faza pucharowa tych mistrzostw.
+Twoja kadra, jeden po drugim.
+Twoje turnieje, rekordy i notatnik.
+Jak poszły ci kolejne mistrzostwa.
+Tytuły każdego kraju, z twoją historią.
+Najlepsi strzelcy wszystkich mistrzostw.
+Zawodnicy z największą liczbą tytułów.
+Najwięcej goli na jednych mistrzostwach.
+Młodzi, których zmieniłeś, według pokoleń.
+Karty taktyczne, które już odkryłeś.
+Twoje poprzednie kariery.
+Kto najczęściej u ciebie grał.
+#noticia
+{1}: sami debiutanci
+{1}: mistrzowie wracają
+{1}: świeża krew
+{1}: trzon zostaje
+{1}: młodość i doświadczenie
+Mistrzostw jeszcze nigdy nie było: dla wszystkich to pierwszy raz.
+Nikt z tej listy nie grał na mistrzostwach.
+Grupa, która wygrała ostatnie mistrzostwa, rusza bronić tytułu.
+Lista przynosi wiele nowych twarzy.
+Trener ufa tym, których już zna.
+Trener łączy tych, którzy już byli, z debiutantami.
+z mistrzostw {1}
+z mistrzostw {1}
+pierwszy raz na mistrzostwach
+pierwszy raz na mistrzostwach
+z powrotem, po nieobecności w {1}
+z powrotem, po nieobecności w {1}
+{n1} jedzie na mistrzostwa numer {2}.
+Wydanie poranne
+Zdjęcie naszego specjalnego wysłannika
+Wiadomości
+przed chwilą
+Wiadomość o powołaniach
+#outra
+już na mistrzostwach w barwach innego kraju
+już na mistrzostwach w barwach innego kraju
+#rever
+Zobacz ponownie:
+Co mówiono o każdych powołaniach.
+Wiadomości pojawią się tu, gdy zamkniesz powołania.
+#mar30
+Brazylijska jedenastka płynie do Montevideo
+Nasi gracze wsiadają na «Conte Verde». Tym samym parowcem płyną już Francuzi, Belgowie i Rumuni.
+Piętnaście dni morzem do Montevideo
+Ekipa płynie przez Atlantyk na «Conte Verde», a gracze gimnastykują się na pokładzie.
+Jedenastka zaokrętowana w Marsylii
+Płynie parowcem «Florida», z dala od innych ekip z Europy.
+Montevideo czeka na ekipy
+Kraj świętuje stulecie konstytucji, a budowa wielkiego stadionu nie ustaje.
+Z Nowego Jorku nad La Platę
+Amerykanie i Meksykanie odbywają długą podróż morską do Montevideo.
+Jedenastka rusza do Montevideo
+Trzynaście krajów walczy w Urugwaju o mistrzostwo świata w futbolu.
+Telegramy
+Włochy, Hiszpania, Niemcy i Anglia nie wysyłają drużyn na turniej.
+FIFA funduje zwycięzcy puchar.
+Gracze
+Powołani
+Trener wymienił całą grupę.
+Reprezentacji nie było na mistrzostwach od {1} roku.
+#est1
+{1}: pierwsze mistrzostwa
+#vesp
+Urugwaj nie przyjedzie
+Odrzucił zaproszenie, w odpowiedzi Europejczykom, którzy w 1930 nie popłynęli do Montevideo. A tym razem kto przegra pierwszy mecz, wraca do domu.
+Treningi na pokładzie «Conte Biancamano»
+Jedenaście dni morzem do Włoch, z gimnastyką na pokładzie. Kto przegra pierwszy mecz, wraca do domu.
+Brakuje Austrii i Hiszpanii
+Austria została przyłączona do Niemiec i się wycofała. Hiszpania, pogrążona w wojnie domowej, też nie wysyła drużyny.
+Radio nada mecze
+Spiker Gagliano Netto płynie z ekipą na «Arlanzie» i będzie mówił wprost z Francji.
+Największy stadion świata
+Rio spieszy się z ukończeniem Stadionu Miejskiego. Rusztowania wciąż stoją.
+Mistrzostwa trafiają do telewizji
+Po raz pierwszy w kilku krajach Europy mecze będzie można oglądać w domu, gdy się toczą.
+Nowa koszulka
+Koniec z bielą, czas na żółty: projekt wygrał konkurs gazety.
+Jadą Sowieci
+To debiut Związku Radzieckiego. I po raz pierwszy zagrają wszystkie cztery drużyny brytyjskie.
+Chile się nie poddało
+Dwa lata po wielkim trzęsieniu ziemi kraj ma gotowe stadiony i czeka na szesnaście drużyn.
+Puchar odnaleziony!
+Skradziony z wystawy w Londynie, znalazł go pies Pickles przy żywopłocie.
+Na żywo, przez satelitę
+Te mistrzostwa trafią do telewizji w czasie gry. A sędzia ma w kieszeni dwie kartki: żółtą i czerwoną.
+Oba państwa niemieckie w jednej grupie
+Losowanie wyznaczyło ich mecz na Hamburg. Jest też nowy puchar do zdobycia.
+Dwie nowe twarze w Argentynie
+Iran i Tunezja zagrają na swoich pierwszych mistrzostwach. Szesnaście drużyn w pięciu miastach.
+Teraz jest ich 24
+Na mistrzostwach w Hiszpanii gra o osiem drużyn więcej. Debiutują Algieria, Kamerun, Honduras, Kuwejt i Nowa Zelandia.
+Znowu Meksyk
+Kolumbia zrezygnowała z organizacji i mistrzostwa wróciły do Meksykanów, osiem miesięcy po trzęsieniu ziemi.
+Włochy gotowe na gości
+Mecze odbędą się w dwunastu miastach, z nowymi stadionami w Turynie i Bari. Debiutują Kostaryka, Irlandia i Emiraty.
+Trzy punkty za zwycięstwo
+To nowa zasada na mistrzostwach. A koszulki mają na plecach nazwisko gracza.
+Trzydzieści dwie drużyny
+To największe mistrzostwa w dziejach. W dogrywce wygrywa ten, kto pierwszy strzeli: to złoty gol.
+Mistrzostwa na drugim końcu świata
+Po raz pierwszy w Azji i z dwoma gospodarzami, Koreą Południową i Japonią. W Ameryce mecze będą w środku nocy.
+Święto na placach
+Niemieckie miasta stawiają telebimy dla tych bez biletów. Dwanaście miast, a finał w Berlinie.
+Pierwsze mistrzostwa w Afryce
+Republika Południowej Afryki wita świat przy dźwięku wuwuzeli.
+Elektroniczne oko na linii bramkowej
+Kamery powiedzą sędziemu, czy piłka wpadła. Ma też spray do zaznaczania muru.
+Nadchodzi VAR
+Po raz pierwszy na mistrzostwach sędzia obejrzy akcję na monitorze.
+Mistrzostwa w listopadzie
+Upał w Katarze przesunął mecze ze środka roku. Każda drużyna zabiera do 26 graczy.
+Teraz jest ich 48
+Gospodarzami są trzy kraje: Stany Zjednoczone, Meksyk i Kanada. Będą 104 mecze.
+#trad
+Przetłumacz
+Pokaż oryginał
+#recorde
+{n1}: rekord mistrzostw
+{n1} jedzie na mistrzostwa numer {2}. Nikt nie był dla kraju na tylu.
+#volta50
+Dwanaście lat bez mistrzostw
+Wojna zabrała turnieje z 1942 i 1946 roku, a całe pokolenie nie zagrało.
+Powrót po {1} latach
+#ideias97
+Libero, który rozgrywa
+Wolny człowiek z dobrą techniką i drużyna, która się nie zamyka.
+Niektórzy urodzili się, by grać bez krycia kogokolwiek.
+Drużyna atletów
+Przygotowanie fizyczne w co najmniej dwóch tygodniach przed pierwszym meczem.
+Kto biega w drugiej połowie, zaczął biegać dużo wcześniej.
+Pressing na ich połowie
+Ofensywne nastawienie przez prawie cały mecz, z drużyną pełną sił.
+Najlepiej odebrać piłkę blisko ich bramki.
+Odwrócony skrzydłowy
+Prawonożny na lewym skrzydle albo lewonożny na prawym.
+Z jednej strony się dośrodkowuje. Z drugiej schodzi do środka.
+Cofnięty rozgrywający
+Kreatywny pomocnik grający jako defensywny, przed obroną.
+Pierwsze podanie decyduje, jak zacznie się atak.
+Zwarci i szybcy
+Defensywne nastawienie i ktoś szeroko z przodu, gotowy do biegu.
+Mieć piłkę to nie zawsze mieć mecz.
+Wolni wahadłowi
+Trzech stoperów z tyłu, a obaj boczni obrońcy grają w pomocy.
+Z jednym więcej z tyłu ci z boku przestają się bać iść do przodu.
+Jeden z przodu
+Pięciu w pomocy i samotny napastnik.
+Gol może też paść po wejściu z głębi.
+Podanie i pozycja
+Pięciu lub więcej nominalnych pomocników, dobrze zgranych, bez zamykania się.
+Dopóki piłka jest nasza, oni tylko biegają.
+Zwarty blok
+Dwie linie po czterech, bez libero, z obroną ćwiczoną przed meczem.
+Dziesięciu ludzi może ruszać się jak jeden. Ale to trzeba wytrenować.
+Wytrenowana gra
+Trening zespołowy w co najmniej dwóch tygodniach i to samo ustawienie przez cały mundial.
+A gdyby każdy trening był już kawałkiem meczu?
+Strata i od razu odbiór
+Ofensywne nastawienie i młode nogi: pomoc i atak ze średnią do 26 lat.
+Pierwsze sekundy bez piłki są najlepsze, by ją odzyskać.
+Boczny obrońca w środku
+Boczny obrońca grający jako defensywny lub środkowy pomocnik.
+Boczny obrońca nie musi mieszkać przy linii.
+Ławka, która decyduje
+Wykorzystać wszystkie zmiany w meczu.
+Dziś jedenastu nie wystarcza, by wygrać mecz.
+Obrona i asekuracja
+Przestrzeń i ruch
+Metoda i piłka
+Ciało i pressing
+Nazwiska związane z pomysłem:
+Libero:
+brak
+Zostaje wolny, za linią obrony. Nie każdy stoper się nadaje.
+nigdy tak nie grał
+nadaje się na libero
+grał już jako libero
+#pe
+prawonożny
+lewonożny
+obunożny
+#tecnicos
+Dyrektor Reprezentacji
+Kto poprowadzi drużynę?
+Selekcjoner
+Selekcjoner
+Trenerzy
+Zmień
+Wybierz trenera
+Kogoś brakuje?
+Nazwisko trenera
+Wybierz tego
+Wpisz nazwisko trenera.
+{n1} obejmuje reprezentację.
+Kto wygrał najwięcej mundiali na ławce i kto prowadził każdą reprezentację.
+Kto prowadził każdą reprezentację
+Trenerzy pojawią się tutaj po zakończeniu pierwszego mundialu.
+Mistrz świata z tobą: {1}.
+Wicemistrz świata z tobą: {1}.
+Trzecie miejsce z tobą: {1}.
+Czwarte miejsce z tobą: {1}.
+Prowadził twoją reprezentację: {1}.

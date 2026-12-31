@@ -1,0 +1,1162 @@
+#menu
+Bahasa
+Semua Piala Dunia, dari 1930 sampai 2026.
+Seperti seharusnya terjadi.
+Semuanya tersimpan. Kamu lanjut dari titik yang sama.
+Lanjutkan
+Permainan baru
+Muat permainan
+{1} tersimpan
+Hapus permainan tersimpan
+Cara bermain
+Aku punya kode karier
+Mencari permainan tersimpan di akunmu…
+Kredit
+Permainan orisinal buatan penggemar, tanpa hubungan dengan FIFA atau federasi mana pun.
+Tema
+Terang
+Gelap
+Versi {1}
+Dibuat oleh {n1}
+Tautan pembuat
+GitHub {n1}
+LinkedIn {n1}
+Kembali
+Pulihkan karier
+Nama direktur
+Tim nasional
+Mulai dari
+Mode
+Normal
+Sulit
+Kamu melihat kekuatan setiap pemain dan bisa meminta saran.
+Kekuatan pemain tidak terlihat dan tidak ada saran. Hanya pengetahuan bolamu yang dihitung.
+Mulai karier
+Kode karier
+Tempel kode di sini
+Buka karier yang disimpan di berkas
+{1} (1 Piala Dunia)
+{1} ({2} Piala Dunia)
+Salinan tersimpan
+Terakhir: {1}
+Ketuk sekali lagi untuk menghapus
+Hapus
+Riwayat
+Pelatih
+1 gelar ({n1})
+{1} gelar ({n2})
+1 Piala Dunia dimainkan
+{1} Piala Dunia dimainkan
+Piala Dunia pertama
+#ajuda
+Selamat datang, pelatih!
+Pilih satu negara dan bawa melewati semua Piala Dunia. Begini caranya:
+Pilih tim nasional dan tahunnya
+Buka <b>Permainan baru</b>, pilih, lalu ketuk <b>Mulai karier</b>.
+Panggil para pemain
+Ketuk setiap nama yang ingin kamu bawa. Kalau mau, <b>Saran asisten</b> menyusun daftarnya untukmu. Terakhir, <b>Tutup skuad</b>.
+Siapkan tim
+Kamu punya tiga minggu untuk berlatih atau bermain uji coba. Di <b>Tim</b>, pilih siapa yang tampil sejak awal.
+Mainkan Piala Dunia
+Di <b>Laga</b>, ketuk <b>Main sekarang</b>. Kamu bisa menjeda kapan saja untuk mengubah tim.
+Mengerti, ayo main
+#config
+Pengaturan
+Kembali ke permainan
+Suara
+Nyala
+Mati
+Suara: nyala
+Suara: mati
+Mode sulit
+Kalau keluar, kamu baru bisa kembali pada pemanggilan berikutnya.
+Ketuk sekali lagi untuk konfirmasi
+Pindah ke mode normal
+Gambar sesuai zaman
+Seperti zamannya: hitam putih sampai 1966, berwarna mulai 1970.
+Seperti zamannya
+Selalu berwarna
+Bawa karier ke tempat lain
+Permainan tersimpan sendiri setiap kali kamu mengetuk.
+Simpanan terakhir: {1}.
+belum ada
+di perangkat ini
+di akunmu, pukul {1}
+hanya di perangkat ini (akun tidak merespons)
+Buat dan salin
+Muat kode
+Simpan ke berkas
+Buka berkas
+Beberapa karier
+Semuanya ada di menu utama: ketuk Lanjutkan untuk kembali ke salah satunya, tanpa kode.
+Kamu bisa punya sampai {1}.
+Salinan menyimpan momen ini, supaya kamu bisa kembali kapan saja.
+Simpan salinan momen ini
+Kembali ke menu utama
+Kembali ke menu
+#convocacao
+Piala Dunia {1}
+Piala Dunia {1}, {2}
+Pemanggilan
+sulit
+{1} tim.
+Kamu memanggil {1} pemain, dengan {2} per laga.
+Kamu memanggil {1} pemain dan tidak ada pergantian.
+{1} dari {2} dipanggil
+{1} kiper, {2} bek, {3} gelandang, {4} penyerang
+Semua
+Kiper
+Bek
+Tengah
+Depan
+Semua lini belakang
+Semua lini tengah
+Semua lini depan
+Kiper
+Bek
+Gelandang
+Penyerang
+Kiper
+Gelandang
+Penyerang
+Lihat posisi sebelumnya
+Lihat posisi lainnya
+Pindah ke mode sulit
+Mode sulit: tanpa kekuatan dan tanpa saran. Pilih berdasarkan yang kamu tahu tentang mereka.
+Saran asisten
+Kosongkan
+{1} tahun
+umur tidak diketahui
+bek sayap
+{1} dan {2} bersamamu
+Ada yang kurang? Tambahkan pemain
+Nama
+Posisi
+Tahun lahir
+Kekuatan puncak
+Tambahkan
+Tutup skuad
+Kurang {1}
+Kelebihan {1}
+Bek tengah
+Bek tengah
+Bek kiri
+Bek kiri
+Bek kanan
+Bek kanan
+Gelandang bertahan
+Gelandang bertahan
+Gelandang tengah
+Gelandang tengah
+Gelandang serang
+Gelandang serang
+Gelandang kiri
+Gelandang kiri
+Gelandang kanan
+Gelandang kanan
+Sayap kiri
+Sayap kiri
+Sayap kanan
+Sayap kanan
+Penyerang kedua
+Penyerang kedua
+Penyerang dalam
+Penyerang dalam
+Penyerang tengah
+Penyerang tengah
+Posisi yang terisi warna sudah ada pemainnya di daftarmu.
+#siglas
+K
+B
+G
+P
+BT
+BKI
+BKA
+GB
+GT
+GS
+GKI
+GKA
+SKI
+SKA
+PK
+PD
+PT
+BSI
+BSA
+#contagens
+1 laga
+{1} laga
+1 gol
+{1} gol
+1 pergantian
+{1} pergantian
+1 pergantian diizinkan
+{1} pergantian diizinkan
+1 minggu
+{1} minggu
+1 gelar
+{1} gelar
+1 menang
+{1} menang
+1 seri
+{1} seri
+1 kalah
+{1} kalah
+1 gol dicetak
+{1} gol dicetak
+#time
+Tim
+Laga
+Ringkasan
+Piala
+Skuad
+Susunan pemain
+Formasi
+Gaya
+Bertahan
+Seimbang
+Menyerang
+{1} kotak
+{1} berlian
+{1} dengan GS
+{1} dengan gelandang
+Pasang yang terbaik, dengan memperhitungkan kelelahan
+Mode sulit: asisten hanya memasang pemain pertama yang kamu panggil di tiap posisi. Sisanya terserah kamu.
+Ketuk satu pemain lalu pemain lain, di lapangan atau di bangku cadangan, untuk menukarnya. Formasi menyesuaikan posisi pemain yang masuk.
+dipilih.
+Juga bagus sebagai {1}.
+{1} dan {2}
+Ketuk pemain yang akan bertukar dengannya.
+Cadangan
+adalah {1}
+kekuatan {1}
+energi {1}%
+Rawan: satu kartu kuning lagi dan ia absen
+Diskors
+Cedera
+absen di laga berikutnya
+absen di {1} laga berikutnya
+absen di Piala Dunia
+Cedera ringan: bisa memaksakan main atau istirahat {1}
+#copa
+Grup
+Sistem gugur
+Pencetak gol
+Belum ada yang mencetak gol di Piala Dunia ini.
+Grup {n1}
+Grup final
+Babak ke-2, {1}
+Laga penentuan
+Laga penentuan, {1}
+{1}, laga ulang
+32 besar
+16 besar
+Perempat final
+Semifinal
+Perebutan juara 3
+Final
+L
+M
+S
+Gol
+Poin
+Laga penentuan: {1} {2} – {3} {4}
+Adu penalti: {1} – {2}
+Undian: {1}
+kamu lolos
+{1} lolos
+Lewat perpanjangan waktu
+Laga ulang, setelah {1} – {2}
+Laga
+#historia
+Direktur Tim Nasional: {n1}
+Perjalananmu akan muncul di sini setelah kamu menyelesaikan Piala Dunia pertama.
+Perjalanan
+Negara
+Dalam satu Piala Dunia
+Laga terbanyak
+Kartu merah di Piala Dunia ini: {1} dalam {2} laga
+Gelar terbanyak
+Peraih Piala Dunia terbanyak
+Belum ada gelar
+Juara: {1}.
+{1}M {2}S {3}K, gol {4}:{5}
+Lihat lagi {1}
+Laga terbanyak untuk timmu
+Piala Dunia: {1}
+Belum ada laga.
+Belum ada yang mencetak gol.
+Negara dengan gelar terbanyak
+Belum ada Piala Dunia yang selesai.
+Gol terbanyak dalam satu Piala Dunia
+Lihat lagi
+Lihat lagi ({1} tersisa)
+Pencetak gol semua Piala Dunia
+Pada Piala Dunia perkiraan, dari timmu hanya dihitung pencetak gol terbanyak tiap turnamen dan yang bisa disimpulkan dari totalnya.
+Perkiraan untuk {1}: Piala Dunia itu dimainkan sebelum peringkat ini ada, jadi gol lawan ke gawangmu dan gol di laga yang berubah karena perjalananmu tidak tercatat.
+Punyamu: {n1}
+Lawan: {n1}
+Laga Piala Dunia ini tidak tersimpan, karena dimainkan sebelum catatan ini ada.
+Skuad
+Siapa saja yang tampil
+Rusia dan Uni Soviet
+Ceko dan Cekoslowakia
+Serbia dan Yugoslavia
+RD Kongo dan Zaire
+potensi hingga {1}
+talenta muda
+Talenta muda
+{n1} tampil di atas harapan.
+{n1} merasakan beban Piala Dunia.
+Karier
+Yang diubah Piala Dunia ini
+{n1} tampil bagus dan pulang sebagai pemain lebih besar.
+{n1} tampil bagus di tim yang mengecewakan.
+{n1} kesulitan, tetapi belajar dari tim.
+{n1} terbebani dan pulang dengan performa turun.
+{n1} menonton dari bangku cadangan dan menambah pengalaman.
+{n1} ditinggal dan kehilangan momentum.
+{n1} ditinggal dan menjawab di klubnya.
+Karier yang kamu ubah: pemain muda yang kamu bawa, mainkan, atau tinggalkan.
+Belum ada karier yang berubah karena kamu.
+#preparacao
+Persiapan
+Persiapan, {1}
+1 minggu lagi menuju laga pertama.
+{1} lagi menuju laga pertama.
+Pilih cara memakai minggu ini.
+Uji coba: {1} {2} – {3} {4}
+Uji coba melawan {1}
+Lebih memadukan tim daripada latihan apa pun, tetapi melelahkan dan bisa ada yang cedera.
+Latihan tim
+Meningkatkan kekompakan
+Latihan fisik
+Tim lebih tahan lelah selama Piala Dunia
+Latihan penalti
+Tendangan penalti lebih baik sampai akhir Piala Dunia
+Beri libur
+Menaikkan moral dan mengistirahatkan semua
+Kondisi tim
+Kekompakan
+Moral
+Energi pemain inti
+sangat baik
+baik
+cukup
+rendah
+Lelah:
+Diskors:
+{1} absen: cedera sejak laga {2}–{3}.
+{1} absen: sudah cedera saat tiba di Piala Dunia.
+{1} absen: diskors setelah laga {2}–{3}.
+{1} absen: dikeluarkan dari tim setelah laga {2}–{3}.
+{n1}. Mereka tampil lebih buruk dan lebih mudah cedera. Latih pemulihan atau istirahatkan mereka.
+Sebelum mulai:
+Simpan perjalananmu.
+Kariermu hanya tersimpan di peramban ini. Selalu kembali lewat tempat yang sama dan simpan kodenya di Catatan atau WhatsApp: dengan itu semuanya bisa dipulihkan.
+Salin kode karier
+Dicoret karena cedera
+{n1} tidak akan pulih tepat waktu untuk Piala Dunia. Kamu bisa memanggil pemain lain sampai laga pertama.
+{n1} bisa absen di sebagian besar Piala Dunia. Tunggu dia atau panggil pemain lain sampai laga pertama.
+Panggil pemain lain
+Siapa pengganti {n1}?
+Panggil {n1}
+{n1} dicoret. {n2} masuk.
+Pergantian karena cedera
+{n1} digantikan {n2}
+Diragukan
+Main dalam kondisi cedera?
+Cedera ringan
+Performanya turun, lebih cepat lelah, dan di sekitar 1 dari 5 laga cederanya memburuk.
+Dalam kasus langka, Piala Dunianya berakhir.
+Tetap main
+Ubah tim
+Skuadmu
+Ketuk posisi untuk melihat siapa yang bisa dipanggil ke sana.
+Tak ada pemain asli
+Bisa juga main di sana:
+Siapa yang bisa dipanggil
+#proximo
+{1}, dua hari kemudian
+melawan {1}
+Laga pertama berakhir {1} – {2}.
+Main sekarang
+Absen
+Latihan sebelum laga
+Selesai: {1}.
+Pemulihan
+Energi semua pemain naik 10%
+Padukan tim
+Tim lebih kompak
+Latih serangan
+Lebih berbahaya di laga berikutnya
+Latih pertahanan
+Lebih aman di laga berikutnya
+Berlaku sampai akhir Piala Dunia
+{1}, gaya bertahan.
+{1}, gaya seimbang.
+{1}, gaya menyerang.
+Tanpa pergantian: yang mulai bermain sampai akhir.
+Lawan
+Waspadai: {n1}.
+Pemandu bakat
+{n1} kesulitan di sisi dan meninggalkan ruang.
+Bek sayap adalah titik lemah mereka.
+Lini tengah adalah sektor terlemah mereka.
+Pertahanan mereka lamban dan salah saat ditekan.
+Mereka menyerang ramai-ramai dan meninggalkan ruang di belakang.
+Hampir semuanya lewat {n1}.
+Bahaya mereka datang dari sayap.
+Bahaya mereka datang dari tengah, dengan umpan satu-dua dan tembakan jauh.
+Mereka tampak lebih kuat: bermain terbuka itu berisiko.
+Yang menentukan laga
+{n1} mematikan {n2}.
+{n1} kehabisan tenaga di akhir laga.
+{n1} bermain di luar posisinya.
+#resumo
+Juara
+Runner-up
+Juara 3
+Peringkat 4
+Tersingkir di babak ke-2
+Tersingkir di fase grup
+Tersingkir: {1}
+{1} menjuarai Piala Dunia {2}!
+Juara Piala Dunia {1}: {2}.
+{1}, {2} dan {3}, dengan {4} dan {5} kebobolan.
+Pencetak gol terbanyakmu {n1}, dengan {2}.
+Pencetak gol terbanyak Piala Dunia {n1} ({2}), dengan {3}.
+Di dunia nyata, juaranya {1}.
+Di dunia nyata, {1} kalah di final dan gelar jatuh ke {2}.
+Di dunia nyata, {1} terhenti di {2} dan gelar jatuh ke {3}.
+Di dunia nyata, {1} mencapai {2} dan gelar jatuh ke {3}.
+fase grup
+babak ke-2
+Akhir karier
+Kamu melewati Piala Dunia pertama sampai terakhir. Perjalananmu ada di Riwayat.
+Lihat riwayat
+{1} tidak ikut {2}.
+Ke Piala Dunia {1}
+Lihat seluruh Piala Dunia
+#partida
+Warta bioskop, {1}
+Lewat radio, {1}
+Televisi hitam putih, {1}
+Televisi berwarna, {1}
+Siaran langsung, {1}
+Langsung, {1}
+Langsung, HD, {1}
+Adu penalti
+Selesai
+Turun minum
+Jeda dan ubah
+Mulai babak ke-2
+Mulai perpanjangan waktu
+Lanjutkan laga
+Lambat
+Cepat
+Absen di laga berikutnya
+Lihat kejadian dan laga lain
+Kejadian
+Laga lain hari ini
+{n1} (b.d.)
+{n1} (pen.)
+Jatah pergantianmu habis.
+Di zaman ini tidak ada pergantian.
+Kamu bisa mengubah formasi, posisi di lapangan, dan gaya.
+keluar. Pilih siapa yang masuk, atau ketuk pemain lain di lapangan untuk bertukar posisi.
+Ketuk yang keluar lalu yang masuk.
+Bilah pendek berarti pemain lelah.
+Keluar
+Masuk
+ketuk di lapangan
+ketuk di bangku cadangan
+Konfirmasi pergantian
+Batal
+Batalkan: {1}
+tukar posisi
+formasi {1}
+{n1} menggantikan {n2}
+siapa masuk?
+kosong
+Formasi di lapangan
+Cadangan: sisa {1}
+pindah ke {1}
+bukan posisinya
+Penalti untukmu!
+Tendanganmu
+Siapa penendangnya?
+Tendang
+Penalti: {1}.
+Menaruh bola, ambil ancang-ancang, lalu berlari
+Kiper menepis!
+{n1} menepis!
+Penendang: {n1}, {2}
+Melenceng!
+Gol!
+Penendang
+● gol, ○ gagal
+Kepala atau ekor?
+Masih imbang dan adu penalti belum ada: koin yang menentukan.
+Kepala
+Ekor
+Undian
+Kamu memilih kepala. Koin melayang di udara
+Kamu memilih ekor. Koin melayang di udara
+Keluar kepala!
+Keluar ekor!
+Pemenang: {1}.
+Jika tetap imbang, koin yang menentukan. Adu penalti belum ada.
+Jika tetap imbang, pertandingan diulang.
+Kecepatan
+#lances
+{1}' Gol {2}: {n3}
+{1}' Gol penalti {2}: {n3}
+{1}' Penalti untuk {2}!
+{1}' Dikeluarkan: {n2} ({3})
+{1}' Peringatan kedua, dikeluarkan: {n2} ({3})
+{1}' Kuning kedua, dikeluarkan: {n2} ({3})
+{1}' Peringatan: {n2} ({3})
+{1}' Kartu kuning: {n2} ({3})
+{n1} dikeluarkan
+{1} tinggal {2} pemain. Ubah tim sebelum lanjut.
+{1} tinggal {2} pemain. Saatnya menyerang?
+Komisi akan memutuskan apakah ia bisa main di laga berikutnya.
+Ia absen di laga berikutnya.
+{1}' Cedera: {n2} keluar, {n3} masuk ({4})
+{1}' Cedera: {n2} keluar ({3})
+{1}' Cedera: {n2} keluar dan {3} kekurangan satu pemain
+{n1} cedera
+Absen {1}.
+Pilih siapa penggantinya.
+Tidak ada jatah pergantian: tinggal {1} pemain.
+{1}' Pergantian {2}: {n3} masuk, {n4} keluar
+{1}' Pergantian: {n2} masuk, {n3} keluar
+Waktu normal selesai. Lanjut ke perpanjangan waktu.
+Gol emas! Selesai.
+Masih seri: {1} lolos berkat hasil grup yang lebih baik.
+Masih seri. Laga diulang dua hari lagi.
+Masih seri dan ditentukan lewat undian. Koin memilih {1}.
+Ditentukan lewat adu penalti
+{1}' {n2} gagal mengeksekusi penalti ({3})
+{1} menang adu penalti, {2} lawan {3}
+Gol sedang ditinjau.
+Wasit menunggu jawaban.
+Gol disahkan!
+Gol dianulir!
+Offside!
+Handball dalam prosesnya.
+Kemungkinan penalti: {1}.
+Wasit menuju monitor.
+Penalti!
+Tidak ada penalti. Main terus.
+Kemungkinan kartu merah: {n1}.
+Kartu merah!
+Kartu kuning kedua!
+Tetap kartu kuning.
+{1}' Gol dianulir, {2}: {n3}
+{1}' VAR: tanpa penalti, {2}
+Gol {n1} tidak sah.
+Dia absen di Piala Dunia.
+Kamu bisa memanggil pemain lain setelah laga.
+Jika tetap di lapangan, performanya turun dan bisa memburuk.
+Jika keluar, pemainmu tinggal {1}.
+Biarkan di lapangan
+Keluarkan
+{1}' Cedera: {n2} ({3})
+{1}' Cedera memburuk: {n2} keluar ({3})
+{1}' Keluar karena cedera: {n2} ({3})
+{1}' {n2} tetap bermain meski cedera
+Cedera {n1} memburuk
+#avisos
+Kamu sudah punya {1} karier tersimpan. Hapus satu untuk memberi tempat.
+Karier dimuat, di samping yang lain.
+Peramban ini kehabisan ruang. Salin kode karier ini.
+Pemain yang siap tampil tidak cukup.
+Aku hanya mengganti yang tidak bisa tampil. Sisanya tetap seperti semula.
+Karier dihapus.
+Peramban ini tidak punya ruang untuk satu karier lagi.
+Salinan tersimpan. Ada di menu utama, di Muat permainan.
+Daftar penuh. Keluarkan seseorang dulu.
+Daftar asisten siap. Ganti siapa pun yang kamu mau.
+Tulis nama pemainnya.
+Dengan tahun lahir itu, ia belum cukup umur untuk Piala Dunia ini.
+{n1} sudah ada di daftar.
+Bawa sedikitnya 2 kiper.
+Kurang satu kiper.
+Minggu selesai.
+Persiapan berakhir. Saatnya laga pertama.
+Susunan dibuat ulang dengan pemain yang paling bugar.
+Pemain ini tidak bisa tampil.
+{n1} masuk: tim beralih ke {2}.
+{n1} bermain di posisi darurat: posisinya sudah penuh.
+Pilih dulu pemain di lapangan untuk mengisi tempat ini.
+Posisi ditukar, tanpa memakai jatah pergantian.
+Sekarang {1}, tanpa memakai jatah pergantian.
+Dibatalkan: {1}.
+{n1} masuk, {n2} keluar.
+Sekarang {1}.
+Komisi memaafkan {n1}: ia bisa main di laga berikutnya.
+Mode sulit aktif. Pemanggilan dimulai dari nol.
+Kamu kembali ke mode normal.
+Kode disalin. Segera tempel di Catatan atau di pesan untuk dirimu sendiri.
+Kode disalin.
+Salin teks dari kotak.
+Kode itu bukan karier yang valid.
+Karier tersimpan di unduhan.
+Berkas itu bukan karier yang valid.
+Peramban ini tidak menyimpan sendiri. Sebelum keluar: ketuk roda gigi lalu Simpan ke berkas.
+#paises
+Inggris
+Skotlandia
+Wales
+Irlandia Utara
+Jerman Barat
+Jerman Timur
+Uni Soviet
+Cekoslowakia
+Yugoslavia
+Serbia dan Montenegro
+Zaire
+Hindia Belanda
+Korea Selatan dan Jepang
+Amerika Serikat, Meksiko dan Kanada
+#anos
+Yang pertama dari semuanya. Tim-tim Eropa datang naik kapal.
+Belum ada kartu. Wasit menegur secara lisan, mencatat nama di buku kecilnya, dan bila perlu menunjuk ke arah keluar.
+Dua bek, tiga gelandang, dan lima penyerang: hampir semua bermain dengan piramida.
+Sistem gugur sejak hari pertama. Juara 1930 memilih tidak datang.
+Ada yang menarik dua penyerang untuk membantu lini tengah. Di Italia itu disebut Metodo.
+Eropa di ambang perang. Austria tidak lagi punya tim, dan Swedia langsung lolos.
+Tukang pijat Brasil adalah orang Argentina, Carlos Volante. Ia kemudian bermain di Flamengo, dan di Brasil nama belakangnya menjadi nama posisi.
+Swiss menyisakan satu orang bebas di belakang pertahanan. Itulah sistem gerendel.
+Yang pertama setelah perang. Tidak ada final yang dijadwalkan: gelar ditentukan dalam grup berisi empat tim.
+Ademir bermain lebih maju daripada penyerang dalam lainnya. Di Brasil, peran ini punya nama: ponta-de-lança.
+Di Brasil, satu gelandang mundur dan satu penyerang dalam maju. Formasi WM jadi miring, dan disebut diagonal.
+Yang pertama dengan laga di televisi. Di fase grup, hasil seri berlanjut ke perpanjangan waktu.
+Setiap pemain kini memakai nomor punggung tetap, dari laga pertama sampai terakhir.
+Satu gelandang turun ke pertahanan, yang kini berisi tiga orang. Ada pula penyerang tengah yang turun menjemput bola, dan tak ada yang tahu siapa harus menjaganya.
+Musim panas Swedia, siang tanpa akhir, dan 16 tim.
+Empat bek sejajar memisahkan bek tengah dari bek sisi. Mulai dari sini, daftarmu juga begitu.
+Chile menjadi tuan rumah dua tahun setelah gempa besar.
+Sayap kiri Brasil turun membantu lini tengah. 4-2-4 menjadi 4-3-3 tanpa mengganti siapa pun.
+Trofinya dicuri pada bulan Maret. Yang menemukannya seekor anjing bernama Pickles.
+Ada yang mulai meninggalkan pemain sayap demi menambah orang di tengah. 4-1-3-2 masuk daftar formasi.
+Televisi mulai berwarna. Kartu dan pergantian pemain muncul pertama kali.
+Bola kini punya panel hitam supaya jelas terlihat di TV hitam putih.
+Lini tengah terbagi antara yang merebut dan yang mencipta: daftar kini punya gelandang bertahan dan serang, dan 4-4-2 mendapat variasi.
+Trofi baru, dan babak kedua kini memakai grup.
+Di Belanda tak ada yang terpaku pada posisinya: jika bek sisi maju, yang lain menutup. Dan tekanan dimulai di daerah lawan.
+Potongan kertas berhamburan dari tribun.
+Di Brasil orang bicara tentang overlapping dan titik masa depan: bek sisi lewat luar, dan bola dikirim ke tempat ia akan berada.
+Kini ada 24 tim.
+Brasil bermain tanpa sayap kanan. Sisi itu dibiarkan kosong, dan siapa pun boleh muncul di sana.
+Meksiko kembali menjadi tuan rumah, menggantikan Kolombia. Dataran tinggi dan terik tengah hari.
+Dengan tiga bek tengah di belakang, sebagian bek sisi menjadi bek sayap: mereka bertahan sekaligus bermain di tengah, menyusuri tepi lapangan. 3-5-2 bisa memakai bek sayap atau gelandang.
+Tembok Berlin baru runtuh beberapa bulan lalu.
+Ada tim dengan tiga bek tengah dan seorang libero: dua menjaga lawan, satu bebas.
+Kemenangan kini bernilai 3 poin. Siapkan tim menghadapi panas.
+Nama tertera di punggung kaus, dan wasit tidak lagi hanya berbaju hitam.
+4-4-2 yang sama, dua cara. Di Eropa, sejajar; di Brasil, dengan dua gelandang bertahan dan dua pengatur serangan di dalam.
+Ada 32 tim, dan gol emas menentukan perpanjangan waktu.
+Dua gelandang bertahan, tiga gelandang serang, dan satu penyerang: 4-2-3-1 mulai menyebar.
+Yang pertama di Asia dan yang pertama dengan dua tuan rumah.
+Brasil menambah bek tengah ketiga untuk membebaskan bek sisi, yang menjadi bek sayap.
+Gol emas dihapus: perpanjangan waktu dimainkan sampai habis.
+Banyak tim kini hanya memasang satu penyerang dan memadati lini tengah.
+Yang pertama di Afrika. Akan ada vuvuzela.
+4-2-3-1 bukan hal baru lagi: kini formasi yang sedang tren.
+Teknologi kini memastikan apakah bola sudah masuk.
+Tiga bek tengah, yang tampak seperti masa lalu, telah kembali.
+Asisten wasit video tampil pertama kali. Ada satu pergantian tambahan di perpanjangan waktu.
+Sepak pojok dan tendangan bebas dilatih seperti skema. Bola mati menjadi senjata.
+Piala Dunia di bulan November, dengan lima pergantian per laga.
+Tim bertahan lebih rapat, hanya beberapa meter antara orang pertama dan terakhir.
+Ada 48 tim dan tiga negara. Ada babak baru, 32 besar.
+Ada jeda minum di tengah setiap babak. Bagi pelatih, itu satu arahan tambahan.
+#derrotas
+K
+#desfalques
+{1} absen: pergelangan kakinya ditendang Liebrich saat melawan Jerman.
+{1} absen: patah kaki setelah bertabrakan dengan Vavá saat melawan Brasil.
+{1} absen: cedera paha saat melawan Cekoslowakia.
+{1} absen: 14 jahitan di kaki setelah tekel Bonnel saat melawan Prancis.
+{1} absen: bahunya terkilir saat melawan Italia dan ia bermain sampai akhir dengan lengan digendong.
+{1} absen: gagal tes doping.
+{1} absen: cedera siku saat melawan Prancis.
+{1} absen: ditabrak kiper Schumacher dan kehilangan tiga gigi.
+{1} absen: cedera telapak kaki saat melawan Polandia.
+{1} absen: terkena infeksi usus.
+{1} absen: bahunya terkilir saat melawan Maroko.
+{1} absen: patah kaki saat melawan Uni Soviet.
+{1} absen: kartu kuning kedua karena handball.
+{1} absen: menjalani operasi lutut.
+{1} absen: menyikut {2}.
+{1} absen: disikut Leonardo dan mengalami patah tulang wajah.
+{1} absen: mematahkan hidung Luis Enrique dengan sikutan yang tak dilihat wasit.
+{1} absen: membuat gestur cabul ke suporter sendiri dan dipulangkan.
+{1} absen: menginjak Fuad Amin dari Arab Saudi.
+{1} absen: kartu merah karena menyentuh Bilić, yang jatuh sambil memegangi wajah.
+{1} absen: cedera paha tak lama sebelum Piala Dunia.
+{1} absen: terlibat dalam kedua gol saat Brasil berbalik unggul atas Inggris, lalu mendapat kartu merah karena menekel Danny Mills.
+{1} absen: kartu kuning kedua karena pelanggaran yang menghentikan serangan balik Korea Selatan.
+{1} absen: cedera lutut di menit pertama saat melawan Swedia.
+{1} absen: kartu kuning kedua ketika Keita pura-pura terkena pukulan di wajah.
+{1} absen: menghina pelatih dan dipulangkan.
+{1} absen: menahan gol pasti Ghana dengan tangan di detik terakhir. Ghana gagal penalti dan Uruguay lolos.
+{1} absen: kartu kuning kedua karena menghalangi tendangan kiper Ospina.
+{1} absen: punggungnya dihantam lutut Zúñiga dan tulang belakangnya retak.
+{1} absen: menggigit bahu Chiellini di kotak penalti saat melawan Italia.
+{1} absen: menyerang seorang pengurus tim dan dipulangkan.
+{1} absen: menolak masuk saat melawan Nigeria dan dipulangkan.
+{1} absen: cedera bahu di final Liga Champions.
+{1} absen: pergelangan kakinya terkilir.
+{1} absen: berselisih dengan pelatih dan dikeluarkan dari tim.
+{1} absen: patah kaki akibat tekel Madibo saat melawan Qatar.
+{1} absen: patah lengan saat merayakan kemenangan atas Meksiko.
+{1} absen: memukul Cruz dalam keributan usai laga melawan Argentina, dan televisi merekam semuanya.
+{1} absen: menanduk Müller yang sedang duduk di lapangan dan mendapat kartu merah.
+{1} absen: menyikut punggung Mandžukić tanpa alasan jelas dan mendapat kartu merah.
+{1} absen: masuk saat melawan Jerman dan mendapat kartu merah empat menit kemudian.
+{1} absen: kartu merah setelah 56 detik melawan Skotlandia, yang tercepat dalam sejarah Piala Dunia.
+{1} absen: mendapat kartu kuning kedua dan menangis di lapangan, karena tak bisa lagi bermain di final.
+{1} absen: mendapat kartu merah melawan Nigeria tepat di ulang tahunnya yang ke-28.
+{1} absen: kartu kuning kedua saat melawan Bulgaria. Pada tahun yang sama ia sudah absen di final Liga Champions karena skorsing.
+{1} absen: mencetak tiga gol ke gawang Belgia, tetapi mendapat kartu kuning kedua melawan Uni Soviet.
+{1} absen: kartu kuning kedua saat menjaga Zico melawan Brasil.
+{1} absen: menjatuhkan Neeskens dari belakang dan menjadi orang Brasil pertama yang mendapat kartu merah di Piala Dunia.
+{1} absen: mendapat kartu merah pertama dalam sejarah Piala Dunia, melawan Jerman Barat.
+{1} absen: kartu merah karena tekel keras terhadap Bresciano saat melawan Australia.
+{1} absen: cedera saat melawan Ceko. Materazzi menggantikannya dan mencetak gol.
+{1} absen: mencetak kedua gol ke gawang Portugal lalu keluar karena cedera, dipapah Cristiano Ronaldo.
+{1} absen: cedera saat merayakan gol melawan Inggris.
+{1} absen: kartu merah di menit ketiga karena menahan tembakan dengan lengan saat melawan Jepang.
+{1} absen: melempar bola ke arah wasit dan mendapat kartu merah saat melawan Maroko.
+{1} absen: cedera saat pemanasan, mencoba bermain melawan Rusia dan hanya bertahan setengah jam.
+{1} absen: patah pergelangan kaki saat melawan Korea Selatan.
+{1} absen: diludahi Rijkaard, dan keduanya mendapat kartu merah.
+{1} absen: menyentuh bola dengan tangan di luar kotak saat melawan Norwegia, kiper pertama yang diusir di Piala Dunia.
+{1} absen: diusir karena tendangan ke wasit yang dilakukan pemain lain.
+{1} absen: kartu merah saat melawan Argentina. Enam menit kemudian, saudaranya mencetak gol kemenangan.
+{1} absen: menabrak Caniggia begitu keras sampai sepatunya sendiri lepas, lalu diusir.
+{1} absen: mencetak gol ke gawang Meksiko dan langsung diusir setelahnya.
+{1} absen: menyebabkan penalti, mencetak gol penyeimbang, lalu diusir, semuanya melawan Denmark.
+{1} absen: menendang bola ke kaki Rivaldo, yang jatuh memegangi wajah, dan diusir. Rivaldo hanya didenda.
+{1} absen: kartu merah saat melawan Yunani dan menerima lebih dari seribu ancaman pembunuhan.
+{1} absen: menahan bola dengan lengan di garis gawang saat melawan Ghana dan diusir.
+{1} absen: handball saat melawan Belanda, yang pertama dari empat pemain yang diusir di laga itu.
+{1} absen: salah satu dari empat pemain yang diusir di laga melawan Belanda, rekor Piala Dunia.
+{1} absen: masuk di akhir laga melawan Portugal dan mendapat dua kartu kuning dalam beberapa menit.
+{1} absen: berlari keluar kotak dan menabrak Taremi saat melawan Iran.
+{1} absen: pemain pertama yang diusir di Piala Dunia karena menutup mulut saat bertengkar dengan lawan.
+{1} absen: skorsing dua laga karena tekel tinggi terhadap Gallardo saat melawan Meksiko.
+{1} absen: punggungnya kaku saat melawan Serbia. Dokter mencurigai kasur hotel.
+{1} absen: cedera paha saat melawan Belgia.
+{1} absen: Real Madrid memintanya lewat surat agar tak bermain di final karena pahanya. Ia merobek surat itu.
+{1} absen: patah tulang kaki pada bulan April, dalam laga melawan Chelsea.
+{1} absen: mencetak gol pertama ke gawang Amerika Serikat lalu keluar dengan tandu karena cedera paha.
+#ideias
+Mengikuti mode zaman
+Penyerang dalam yang mundur
+Orang bebas
+Penyerang tengah yang turun
+Empat bek
+Sayap yang turun membantu
+Tim tanpa sayap
+Bayangan sang bintang
+Mengistirahatkan pemain inti
+Bek sayap yang menyerang
+Bek tengah yang membangun serangan
+Semua bertukar tempat
+Formasi zaman itu, semua di tempatnya dan hampir selalu sebelas pemain yang sama.
+Tiga penyerang, bukan lima, dan dua orang tambahan di tengah.
+Seorang gelandang di tengah pertahanan dan tim yang rapat.
+Seorang gelandang di tempat penyerang tengah.
+Empat bek, dua gelandang, dan empat penyerang.
+Seorang penyerang bermain di tengah, dengan tiga atau lebih di depannya.
+Empat atau lebih di tengah, semuanya gelandang asli, dan tanpa sayap.
+Seorang penjaga yang bagus di jalur bintang mereka.
+Setengah tim diganti di fase grup, memikirkan yang akan datang.
+Seorang bek bermain di tengah, dengan pertahanan terjaga di belakangnya.
+Seorang gelandang di bek tengah, tanpa menutup tim.
+Empat orang yang berganti posisi selama pertandingan.
+Kalau satu orang saja menentukan laga, seseorang bisa menghabiskan sore di sampingnya.
+Piala Dunia dimenangkan di akhir. Tidak semua laga butuh sebelas pemain yang sama.
+Bek juga punya kaki untuk berlari ke depan.
+Bagaimana kalau umpan pertama datang dari orang yang pandai mengumpan?
+Kalau tak ada yang menjaga tempatnya, siapa yang mereka kawal?
+Sisi terlemah mereka tidak dimanfaatkan.
+Di lini tengah, merekalah yang berkuasa.
+Ada ruang di belakang mereka, dan tak ada yang menyerangnya.
+Pertahanan mereka selalu punya waktu membangun serangan.
+Tak seorang pun menghadangnya.
+Sisi lapangan kita terbuka.
+Di dekat kotak kita, selalu ada satu dari mereka yang bebas.
+Kartu ide baru
+Perunggu
+Perak
+Emas
+Platinum
+Sesuai mode
+Pembeda pada masa itu
+Mendahului zamannya
+Mendahului zamannya, dan berhasil
+Level {1} dari 10
+Tim tumbuh bersamamu. Setiap kartu, target yang tercapai, dan gelar membuatmu naik.
+{1} dari {2} kartu
+Tak ada yang memberi tahu caranya: coba di lapangan, ulangi, dan lihat apa yang dipelajari tim. Yang kamu temukan tersimpan di sini untuk karier berikutnya.
+Buku catatan
+Yang sedang dipelajari tim
+sudah hafal
+hampir bisa
+mulai paham
+masih canggung
+Tim masih canggung:
+Tim mulai paham:
+Sudah lancar, tetapi masih perlu satu laga Piala Dunia tanpa kalah:
+Kita menyerang di titik lemah mereka.
+Kita menutup jalan mereka.
+Target:
+Memenangkan satu laga
+Lolos dari fase pertama
+Finis di delapan besar
+Finis di empat besar
+Mencapai final
+Finis di dua besar
+Dari kekuatan, ini tim nomor {1} di Piala Dunia ini.
+Target terlampaui!
+Target tercapai.
+Target gagal.
+#sugestoes
+Nama ini juga masuk ke daftar saran gim, tanpa menyebut pengirimnya.
+#moral
+Parah
+Buruk
+Goyah
+Netral
+Baik
+Bagus
+Sempurna
+kemenangan tim
+menang atas favorit
+kekalahan tim
+kalah dari tim yang lebih lemah
+mencetak gol
+{1} laga tanpa bermain
+gagal penalti
+dikeluarkan wasit
+bermain di luar posisinya
+menggantikan pemain cedera dan menang
+libur saat persiapan
+Sedang tertunduk:
+#hidratacao
+Jeda minum
+{1}' Jeda minum
+Lawan kembali lebih menyerang.
+Lawan kembali lebih bertahan.
+Lawan tidak mengubah sikap.
+Yang paling lelah
+Pada 2026, wasit menghentikan setiap laga di tengah tiap babak.
+Hentikan laga
+Lanjut terus
+#jovens
+{n1} meledak: ia di puncaknya.
+{n1} mulai lepas.
+{n1} kehilangan kepercayaan diri.
+kondisinya saat dipanggil
+#treinador70
+Nilai
+Nilai lawan
+pemain terbaik laga
+rata-rata
+laga hebat
+laga buruk
+membawa kepercayaan diri juara
+datang dari Piala Dunia yang bagus
+masih memikul Piala Dunia lalu
+tim datang lebih kuat
+tim datang lebih lemah
+Suasana dalam skuad
+Juara bertahan, dengan {1} dari skuad itu: mereka datang percaya diri.
+Piala Dunia lalu berjalan baik, dan {1} dari skuad itu masih ada.
+Piala Dunia lalu masih membebani: {1} dari skuad itu masih ada.
+Skuad hampir seluruhnya baru: tanpa beban, tanpa momentum.
+Dari kekuatan, lebih baik daripada Piala Dunia lalu.
+Dari kekuatan, lebih buruk daripada Piala Dunia lalu.
+Arsip
+Pemain muda
+Tim nasional
+Piala Dunia dimainkan
+Gelar
+Karier sebelumnya
+belum selesai
+Lihat
+Saat kamu memulai karier lagi, karier yang selesai tersimpan utuh di sini. Buku catatan, kartu, dan level ikut denganmu.
+Mulai ulang karier
+Buku catatan, kartu, dan levelmu tetap bersamamu. Tim mulai dari nol, begitu juga sejarah Piala Dunia.
+Karier ini belum selesai.
+Karier ini masuk Arsip sebagai belum selesai dan tidak bisa dilanjutkan.
+Karier yang kamu selesaikan masuk Arsip secara utuh.
+Karier ini belum punya Piala Dunia yang selesai.
+Karena itu, tidak masuk Arsip.
+Mulai karier baru
+Direktur yang sama, tim nasional lain atau tahun lain. Karier sekarang masuk ke Arsip, di Sejarah.
+Karier diarsipkan
+Hanya untuk dilihat.
+Kembali ke Arsip
+Karier ini tidak bisa dibuka.
+Karier baru, direktur yang sama.
+karier ke-{1}
+#zebras
+seri rasa kemenangan
+seri rasa kekalahan
+lolos di luar dugaan
+Moral mereka
+#formacao
+Perkiraan susunan mereka:
+Dari kabar koran dan orang yang melihat mereka bermain.
+Dari yang dilihat pemandu bakat di tribun.
+Dari film dan laporan laga terakhir.
+Dari video laga terakhir.
+Dari video dan data tiap pemain.
+Kepastian: {1}%
+Pemandu bakat menebak benar {1} dari 11.
+#olheiro2
+Siapa yang main
+Main di mana
+dengan libero
+Dari 11, pemandu bakat menebak {1} nama dengan benar dan {2} di antaranya di posisi yang tepat.
+Yang mereka tahu tentang kita
+Tidak ada
+Sedikit
+Lumayan
+Banyak
+Hafal
+Mereka sudah tahu cara kita bermain.
+Kita berubah, dan mereka tidak menduganya.
+Medali {1}
+Simpan di buku catatan
+#lesionados
+Cedera:
+#versao
+Ada versi baru permainan ini.
+Perbarui
+#abas
+1 pemain
+{1} pemain
+1 masih bermain
+{1} masih bermain
+semua sudah pensiun
+sudah pensiun
+Pensiun
+Generasi {1}
+Susunan, formasi, dan pendekatan.
+Lawan berikutnya, pemandu bakat, dan latihan.
+Rangkuman Piala Dunia ini.
+Grup, laga, dan fase gugur Piala Dunia ini.
+Skuadmu, satu per satu.
+Perjalananmu, rekor, dan buku catatan.
+Hasil tiap Piala Dunia yang kamu jalani.
+Gelar tiap negara, dengan sejarahmu.
+Pencetak gol terbanyak di semua Piala Dunia.
+Pemain dengan gelar Piala Dunia terbanyak.
+Gol terbanyak dalam satu Piala Dunia.
+Pemain muda yang kamu ubah, per generasi.
+Kartu taktik yang sudah kamu temukan.
+Karier-kariermu sebelumnya.
+Siapa yang paling sering bermain untukmu.
+#noticia
+{1}: semuanya debutan
+{1}: sang juara kembali
+{1}: darah segar
+{1}: tulang punggung bertahan
+{1}: muda dan berpengalaman
+Belum pernah ada Piala Dunia: ini yang pertama bagi semua.
+Tak seorang pun di daftar ini pernah main di Piala Dunia.
+Tim juara Piala Dunia terakhir berangkat mempertahankan gelar.
+Daftar ini membawa banyak wajah baru.
+Pelatih percaya pada yang sudah dikenalnya.
+Pelatih memadukan yang sudah pernah dengan para debutan.
+kembali dari Piala Dunia {1}
+kembali dari Piala Dunia {1}
+ke Piala Dunia pertama
+ke Piala Dunia pertama
+kembali setelah absen pada {1}
+kembali setelah absen pada {1}
+{n1} menuju Piala Dunia ke-{2}.
+Edisi pagi
+Foto wartawan khusus kami
+Berita
+baru saja
+Berita pemanggilan
+#outra
+pernah ke Piala Dunia bersama negara lain
+pernah ke Piala Dunia bersama negara lain
+#rever
+Lihat lagi:
+Apa kata orang tentang tiap pemanggilan.
+Berita muncul di sini setelah kamu menutup pemanggilan.
+#mar30
+Tim Brasil berlayar ke Montevideo
+Para pemain kita naik «Conte Verde». Di kapal yang sama sudah ada orang Prancis, Belgia, dan Rumania.
+Lima belas hari di laut menuju Montevideo
+Rombongan menyeberangi Atlantik dengan «Conte Verde», dan para pemain bersenam di geladak.
+Tim naik kapal di Marseille
+Mereka menumpang kapal «Florida», jauh dari rombongan Eropa lainnya.
+Montevideo menanti para rombongan
+Negeri ini merayakan seratus tahun konstitusinya, dan pembangunan stadion besar tak pernah berhenti.
+Dari New York ke Río de la Plata
+Orang Amerika dan Meksiko menempuh perjalanan laut panjang ke Montevideo.
+Tim berangkat ke Montevideo
+Tiga belas negara memperebutkan Kejuaraan Dunia Sepak Bola di Uruguay.
+Telegram
+Italia, Spanyol, Jerman, dan Inggris tidak mengirim tim.
+FIFA menyediakan piala bagi pemenang.
+Para pemain
+Para pemain terpanggil
+Pelatih mengganti seluruh tim.
+Tim ini tidak tampil di Piala Dunia sejak {1}.
+#est1
+{1}: Piala Dunia pertama
+#vesp
+Uruguay tidak datang
+Mereka menolak undangan, sebagai balasan bagi tim Eropa yang tidak ke Montevideo pada 1930. Dan kali ini, yang kalah di laga pertama langsung pulang.
+Latihan di atas «Conte Biancamano»
+Sebelas hari di laut menuju Italia, dengan senam di geladak. Yang kalah di laga pertama langsung pulang.
+Austria dan Spanyol absen
+Austria dianeksasi Jerman dan mundur. Spanyol, dalam perang saudara, juga tidak mengirim tim.
+Radio akan menyiarkan pertandingan
+Penyiar Gagliano Netto berlayar dengan «Arlanza» bersama tim dan akan berbicara langsung dari Prancis.
+Stadion terbesar di dunia
+Rio berpacu menyelesaikan Stadion Kota. Perancahnya masih berdiri.
+Piala Dunia masuk televisi
+Untuk pertama kalinya, beberapa negara Eropa akan menonton pertandingan di rumah saat berlangsung.
+Kaus baru
+Putih pergi, kuning masuk: rancangannya menang lomba sebuah koran.
+Soviet datang
+Ini debut Uni Soviet. Dan untuk pertama kalinya, keempat tim Britania hadir bersama.
+Cile tetap tegak
+Dua tahun setelah gempa besar, negeri ini telah menyiapkan stadion dan menanti enam belas tim.
+Pialanya ditemukan!
+Dicuri dari pameran di London, piala itu ditemukan seekor anjing, Pickles, di dekat pagar tanaman.
+Langsung, lewat satelit
+Piala Dunia ini tampil di televisi saat dimainkan. Dan wasit membawa dua kartu di saku: kuning dan merah.
+Dua Jerman di satu grup
+Undian mempertemukan mereka di Hamburg. Ada juga piala baru yang diperebutkan.
+Dua wajah baru di Argentina
+Iran dan Tunisia akan memainkan Piala Dunia pertama mereka. Enam belas tim di lima kota.
+Kini ada 24
+Piala Dunia di Spanyol punya delapan tim lebih banyak. Aljazair, Kamerun, Honduras, Kuwait, dan Selandia Baru debut.
+Meksiko lagi
+Kolombia batal menjadi tuan rumah, dan Piala Dunia kembali ke Meksiko, delapan bulan setelah gempa.
+Italia sudah siap
+Dua belas kota menggelar pertandingan, dengan stadion baru di Turin dan Bari. Kosta Rika, Irlandia, dan Emirat debut.
+Menang bernilai tiga poin
+Aturan ini baru di Piala Dunia. Dan kaus memuat nama pemain di punggung.
+Tiga puluh dua tim
+Ini Piala Dunia terbesar sejauh ini. Di perpanjangan waktu, pencetak gol pertama menang: gol emas.
+Piala Dunia di belahan dunia lain
+Pertama kali di Asia dan dengan dua tuan rumah, Korea Selatan dan Jepang. Di Amerika, pertandingan digelar dini hari.
+Pesta di alun-alun
+Kota-kota Jerman memasang layar besar bagi yang tak punya tiket. Dua belas kota, dengan final di Berlin.
+Piala Dunia pertama di Afrika
+Afrika Selatan menyambut dunia dengan suara vuvuzela.
+Mata elektronik di garis gawang
+Kamera memberi tahu wasit apakah bola masuk. Ia juga membawa semprotan untuk menandai pagar betis.
+VAR datang
+Untuk pertama kalinya di Piala Dunia, wasit dapat meninjau kejadian di monitor.
+Piala Dunia di bulan November
+Panas Qatar memindahkan pertandingan dari tengah tahun. Tiap tim membawa hingga 26 pemain.
+Kini ada 48
+Tiga negara berbagi tuan rumah: Amerika Serikat, Meksiko, dan Kanada. Akan ada 104 pertandingan.
+#trad
+Terjemahkan
+Lihat aslinya
+#recorde
+{n1}: rekor Piala Dunia
+{n1} menuju Piala Dunia nomor {2}. Belum ada yang sebanyak itu untuk negeri ini.
+#volta50
+Dua belas tahun tanpa Piala Dunia
+Perang merenggut turnamen 1942 dan 1946, dan satu generasi tak sempat bermain.
+Kembali setelah {1} tahun
+#ideias97
+Libero yang membangun serangan
+Seorang pemain bebas yang pandai mengolah bola, dan tim yang tidak bertahan total.
+Ada yang terlahir untuk bermain tanpa menjaga siapa pun.
+Tim atlet
+Latihan fisik setidaknya dalam dua pekan sebelum laga perdana.
+Yang masih berlari di babak kedua sudah mulai berlari jauh sebelumnya.
+Menekan di area mereka
+Sikap menyerang hampir sepanjang laga, dengan tim penuh tenaga.
+Tempat terbaik merebut bola adalah dekat gawang mereka.
+Sayap kaki terbalik
+Pemain kaki kanan di sayap kiri, atau pemain kaki kiri di sayap kanan.
+Dari satu sisi, umpan silang. Dari sisi lain, menusuk ke dalam.
+Gelandang bertahan pengatur
+Gelandang kreatif bermain sebagai gelandang bertahan, di depan bek.
+Umpan pertama menentukan bagaimana serangan dimulai.
+Rapat dan cepat
+Sikap bertahan, dengan seseorang melebar di depan untuk berlari.
+Menguasai bola tidak selalu berarti menguasai laga.
+Bek sayap bebas
+Tiga bek tengah di belakang dan kedua bek sayap bermain di tengah.
+Dengan satu orang lagi di belakang, pemain sisi tak takut naik.
+Hanya satu di depan
+Lima di tengah dan satu penyerang sendirian.
+Gol juga bisa lahir dari yang datang dari belakang.
+Umpan dan posisi
+Lima atau lebih gelandang asli, padu, tanpa bertahan total.
+Selama bola milik kita, mereka hanya berlari.
+Blok rapat
+Dua baris empat pemain, tanpa libero, dengan pertahanan dilatih sebelum laga.
+Sepuluh orang bisa bergerak sebagai satu. Tapi itu harus dilatih.
+Permainan yang dilatih
+Latihan tim setidaknya dalam dua pekan dan formasi yang sama sepanjang Piala Dunia.
+Bagaimana kalau setiap latihan sudah menjadi sepotong laga?
+Hilang, langsung rebut lagi
+Sikap menyerang dengan kaki muda: lini tengah dan depan rata-rata paling tua 26 tahun.
+Detik-detik pertama tanpa bola adalah yang terbaik untuk merebutnya kembali.
+Bek sayap ke dalam
+Bek sayap bermain sebagai gelandang bertahan atau gelandang tengah.
+Bek sayap tak harus tinggal di sisi lapangan.
+Bangku cadangan penentu
+Memakai semua pergantian dalam laga.
+Kini sebelas orang tak cukup untuk memenangi laga.
+Pertahanan dan perlindungan
+Ruang dan gerak
+Metode dan bola
+Fisik dan tekanan
+Nama yang terkait dengan ide ini:
+Libero:
+tidak ada
+Bebas di belakang garis. Tidak semua bek tengah cocok.
+belum pernah bermain begitu
+berbakat jadi libero
+pernah bermain sebagai libero
+#pe
+kaki kanan
+kaki kiri
+dua kaki
+#tecnicos
+Direktur Tim Nasional
+Siapa yang akan memimpin tim?
+Pelatih
+Pelatih
+Pelatih
+Ganti
+Pilih pelatih
+Ada yang kurang?
+Nama pelatih
+Pilih yang ini
+Tulis nama pelatih.
+{n1} menangani tim nasional.
+Siapa yang paling banyak menjuarai Piala Dunia dari bangku pelatih dan siapa yang melatih setiap tim.
+Siapa yang melatih setiap tim
+Pelatih muncul di sini setelah Piala Dunia pertama selesai.
+Juara dunia bersamamu pada {1}.
+Runner-up dunia bersamamu pada {1}.
+Peringkat ketiga bersamamu pada {1}.
+Peringkat keempat bersamamu pada {1}.
+Melatih timmu pada {1}.
