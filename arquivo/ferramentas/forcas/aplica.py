@@ -23,7 +23,7 @@ OLD={}
 for i in cops:
     for y,(t,v) in cops[i].items():OLD[i,y]=v
 NEW={}
-# o modelo encosta as equipas umas às outras; devolve-lhes a distância que têm nas Copas com notas da época
+# o modelo encosta as equipes umas às outras; devolve a elas a distância que têm nas Copas com notas da época
 MB={}
 for y in CO:
     if y>=2006:continue

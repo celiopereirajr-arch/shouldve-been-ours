@@ -18,7 +18,7 @@ for p in EA.values():
     if not b:continue
     for e,ant in((18,(15,14)),(19,(18,15)),(20,(19,18)),(22,(20,19)),(23,(22,20)),(26,(23,22))):
         if e in r and 2000+e-1-b>=33 and not any(q in r for q in ant):r.pop(e)
-# ---------- Elo com todos os jogos de seleções até à véspera
+# ---------- Elo com todos os jogos de seleções até a véspera
 ALN={'German DR':'East Germany','Russia':'Soviet Union','Serbia':'Yugoslavia','Czech Republic':'Czechoslovakia','DR Congo':'Zaire'}
 el=collections.defaultdict(lambda:1500.);jogos=sorted(csv.DictReader(open('../pos/dl/intl/results.csv')),key=lambda r:r['date']);PRE={};dt=sorted((d,y) for y,d in DATA.items());n=collections.Counter();k0=0
 def K(t):return 60 if t=='FIFA World Cup' else 50 if t in('Copa América','UEFA Euro','African Cup of Nations','AFC Asian Cup','Gold Cup','Confederations Cup') else 40 if 'qualification' in t or 'Nations League' in t else 20 if t=='Friendly' else 30

@@ -1,4 +1,4 @@
-// Recebe o nome de um jogador que alguém acrescentou na carreira e junta-o à lista de sugestões (Vercel Blob, privado).
+// Recebe o nome de um jogador que alguém adicionou na carreira e junta à lista de sugestões (Vercel Blob, privado).
 // Não guarda quem mandou. Quem lê e limpa a lista é ferramentas/sugestoes.mjs, a cada montagem do site.
 import {get,put} from '@vercel/blob';
 import fs from 'node:fs';

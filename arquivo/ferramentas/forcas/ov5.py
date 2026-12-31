@@ -44,7 +44,7 @@ for i in cops:
             if d>0:x+=d*(.45 if so else .7);w.append('prémio')
             elif d<-4 and i in AUG:x+=max(-2,.2*(d+4))
         if w==['modelo'] or (w==['modelo','jogo da época'] and x>90):
-            # sem estrela nem prémio conhecido não passa à frente dos craques; a Argentina de 1934 levou só amadores
+            # sem estrela nem prêmio conhecido não passa à frente dos craques; a Argentina de 1934 levou só amadores
             if y==1934 and t=='Argentina':x-=9
             l=84.5 if w==['modelo'] else 90
             if x>l:x=l+(x-l)*.42
