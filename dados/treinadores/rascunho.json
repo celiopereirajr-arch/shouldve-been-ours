@@ -165,7 +165,7 @@
     "Boško Simonović",
     "c",
     "1930",
-    null
+    "Arquiteto que nunca exerceu. Já foi goleiro e árbitro."
    ],
    [
     "Herbert Chapman",
@@ -367,7 +367,7 @@
     "Ödön Nádas",
     "c",
     "1932 a 1934",
-    null
+    "Jogou no BEAC e no 33 FC, dois times de Budapeste."
    ],
    [
     "Mihály Pataki",
@@ -547,7 +547,7 @@
     "Karel Petrů",
     "c",
     "1932 a 1934",
-    null
+    "Ganhou da Polônia em Varsóvia para chegar à Copa."
    ],
    [
     "Árpád Weisz",
@@ -678,10 +678,10 @@
     "Advogado. Foi chefe da polícia de Budapeste."
    ],
    [
-    "Mihály Pataki",
+    "Ödön Nádas",
     "a",
-    "1930",
-    "Um dos grandes atacantes húngaros do começo do século, pelo Ferencváros."
+    "1932 a 1934",
+    "Jogou no BEAC e no 33 FC, dois times de Budapeste."
    ]
   ],
   "Germany": [
@@ -806,16 +806,16 @@
   ],
   "Czechoslovakia": [
    [
-    "Josef Fanta",
-    "c",
-    "1935 a 1937",
-    null
-   ],
-   [
     "Josef Meissner",
     "c",
     "1938",
-    null
+    "Tem a missão de repetir o time vice do mundo em 1934."
+   ],
+   [
+    "Karel Petrů",
+    "a",
+    "1932 a 1934",
+    "Ganhou da Polônia em Varsóvia para chegar à Copa."
    ],
    [
     "Árpád Weisz",
@@ -849,7 +849,7 @@
     "José Tapia",
     "c",
     "1937 a 1938",
-    null
+    "Primeiro técnico da história da seleção cubana. Também apita jogos."
    ],
    [
     "Árpád Weisz",
@@ -869,7 +869,7 @@
     "Johan Mastenbroek",
     "c",
     "1934 a 1938",
-    null
+    "Holandês, ex-professor de escola. É também o presidente da federação."
    ],
    [
     "Jimmy Hogan",
@@ -969,7 +969,7 @@
     "Alberto Buccicardi",
     "c",
     "1950",
-    null
+    "Campeão chileno com a Universidad Católica em 1949."
    ]
   ],
   "Mexico": [
@@ -1069,7 +1069,7 @@
     "Franco Andreoli",
     "c",
     "1950",
-    null
+    "Jogou 13 vezes pela Suíça e passou 12 anos no Lugano."
    ],
    [
     "Helenio Herrera",
@@ -1143,7 +1143,7 @@
     "Mario Pretto",
     "c",
     "1950",
-    null
+    "Italiano. Foram 12 anos na lateral do Napoli."
    ],
    [
     "Guillermo Stábile",
@@ -1328,16 +1328,16 @@
     "Austríaco, pai do ferrolho. Eliminou a Alemanha na Copa de 1938."
    ],
    [
+    "Franco Andreoli",
+    "a",
+    "1950",
+    "Jogou 13 vezes pela Suíça e passou 12 anos no Lugano."
+   ],
+   [
     "Guillermo Stábile",
     "m",
     "",
     "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
-   ],
-   [
-    "Manuel Fleitas Solich",
-    "m",
-    "",
-    "Paraguaio, campeão da Copa América de 1953."
    ]
   ],
   "South Korea": [
@@ -1354,10 +1354,10 @@
     "Um dos pioneiros do futebol coreano."
    ],
    [
-    "Béla Guttmann",
+    "Manuel Fleitas Solich",
     "m",
     "",
-    "Húngaro que roda o mundo e ganha onde passa."
+    "Paraguaio, campeão da Copa América de 1953."
    ]
   ],
   "Yugoslavia": [
@@ -1374,10 +1374,10 @@
     "Fez gol no Brasil na Copa de 1930. Foi da comissão da prata olímpica de 1952."
    ],
    [
-    "Albert Batteux",
+    "Béla Guttmann",
     "m",
     "",
-    "Francês, campeão com o Reims em 1953."
+    "Húngaro que roda o mundo e ganha onde passa."
    ]
   ],
   "Scotland": [
@@ -1408,16 +1408,16 @@
     "Capitão do Wunderteam dos anos 30."
    ],
    [
+    "Albert Batteux",
+    "m",
+    "",
+    "Francês, campeão com o Reims em 1953."
+   ],
+   [
     "Guillermo Stábile",
     "m",
     "",
     "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
-   ],
-   [
-    "Manuel Fleitas Solich",
-    "m",
-    "",
-    "Paraguaio, campeão da Copa América de 1953."
    ]
   ],
   "Czechoslovakia": [
@@ -1425,19 +1425,19 @@
     "Karol Borhy",
     "c",
     "1953 a 1954",
-    null
+    "Nasceu em Budapeste e faz parte da minoria húngara da Eslováquia."
+   ],
+   [
+    "Manuel Fleitas Solich",
+    "m",
+    "",
+    "Paraguaio, campeão da Copa América de 1953."
    ],
    [
     "Béla Guttmann",
     "m",
     "",
     "Húngaro que roda o mundo e ganha onde passa."
-   ],
-   [
-    "Albert Batteux",
-    "m",
-    "",
-    "Francês, campeão com o Reims em 1953."
    ]
   ],
   "Turkey": [
@@ -1454,10 +1454,10 @@
     "Baba. Ídolo e treinador do Galatasaray."
    ],
    [
-    "Guillermo Stábile",
+    "Albert Batteux",
     "m",
     "",
-    "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
+    "Francês, campeão com o Reims em 1953."
    ]
   ],
   "West Germany": [
@@ -1688,10 +1688,10 @@
     "Jogou na seleção austríaca dos anos 20 e auxiliou Meisl."
    ],
    [
-    "Karl Argauer",
+    "Josef Argauer",
     "c",
     "1956 a 1958",
-    null
+    "Divide o banco com Josef Molzer. Também é jornalista."
    ],
    [
     "Walter Nausch",
@@ -1896,16 +1896,16 @@
     "Primeiro chileno a jogar na Europa. Voltou do Belenenses para comandar a seleção."
    ],
    [
+    "Luis Álamos",
+    "c",
+    "",
+    "Campeão chileno em 1959 com o Ballet Azul da Universidad de Chile."
+   ],
+   [
     "Ladislao Pakozdi",
     "a",
     "1957",
-    "Húngaro, radicado no futebol chileno."
-   ],
-   [
-    "Miguel Muñoz",
-    "m",
-    "",
-    "Espanhol, campeão da Europa com o Real Madrid em 1960."
+    "Húngaro, campeão chileno com o Audax Italiano em 1957."
    ]
   ],
   "Hungary": [
@@ -2022,16 +2022,16 @@
     "Austríaco, pai do ferrolho. Levou a Suíça às quartas em 1938 e 1954."
    ],
    [
-    "Nereo Rocco",
-    "m",
-    "",
-    "Italiano, campeão com o Milan em 1962."
+    "Franco Andreoli",
+    "a",
+    "1950",
+    "Jogou 13 vezes pela Suíça e passou 12 anos no Lugano."
    ],
    [
-    "Albert Batteux",
+    "Miguel Muñoz",
     "m",
     "",
-    "Francês, terceiro lugar na Copa de 1958."
+    "Espanhol, campeão da Europa com o Real Madrid em 1960."
    ]
   ],
   "Yugoslavia": [
@@ -2068,10 +2068,10 @@
     "Multicampeão colombiano com o Millonarios."
    ],
    [
-    "Béla Guttmann",
+    "Nereo Rocco",
     "m",
     "",
-    "Húngaro, bicampeão da Europa com o Benfica."
+    "Italiano, campeão com o Milan em 1962."
    ]
   ],
   "Soviet Union": [
@@ -2227,7 +2227,7 @@
     "Luis Álamos",
     "c",
     "1962 a 1966",
-    "Criou o Ballet Azul da Universidad de Chile."
+    "Campeão chileno em 1959 com o Ballet Azul da Universidad de Chile."
    ],
    [
     "Fernando Riera",
@@ -3127,7 +3127,7 @@
     "Telê Santana",
     "c",
     "1980 a 1982",
-    "Primeiro campeão brasileiro, com o Atlético em 1971. Gosta de time que joga bonito."
+    "Campeão brasileiro com o Atlético em 1971. Gosta de time que joga bonito."
    ],
    [
     "Osvaldo Brandão",

@@ -21,7 +21,7 @@ Zagallo|1970|Campeão do mundo em 1970. O primeiro a ganhar como jogador e como 
 Zagallo|1994|Tetracampeão: ganhou como jogador, técnico e coordenador.
 Zagallo|1997|Campeão da Copa América e da Copa das Confederações em 1997.
 Cláudio Coutinho|1977|Preparador físico do tri em 1970. Fala em overlapping e polivalência.
-Telê Santana|1977|Primeiro campeão brasileiro, com o Atlético em 1971. Gosta de time que joga bonito.
+Telê Santana|1977|Campeão brasileiro com o Atlético em 1971. Gosta de time que joga bonito.
 Telê Santana|1982|Montou o time de 1982, que encantou o mundo e caiu para a Itália.
 Telê Santana|1993|Bicampeão da Libertadores e do mundo com o São Paulo.
 Carlos Alberto Parreira|1982|Levou o Kuwait à sua primeira Copa, em 1982.
@@ -164,8 +164,8 @@ György Orth|1929|Húngaro. Foi um dos grandes craques da Europa nos anos 20, pe
 Franz Platko|1941|Goleiro lendário do Barcelona. Campeão chileno invicto com o Colo-Colo em 1941.
 Luis Tirado|1949|Campeão chileno com a Universidad de Chile.
 Fernando Riera|1962|Terceiro lugar na Copa de 1962. Vice da Europa com o Benfica.
-Ladislao Pakozdi|1957|Húngaro, radicado no futebol chileno.
-Luis Álamos|1962|Criou o Ballet Azul da Universidad de Chile.
+Ladislao Pakozdi|1957|Húngaro, campeão chileno com o Audax Italiano em 1957.
+Luis Álamos|1961|Campeão chileno em 1959 com o Ballet Azul da Universidad de Chile.
 Luis Álamos|1973|Criou o Ballet Azul e foi vice da Libertadores com o Colo-Colo em 1973.
 Francisco Hormazábal|1955|Craque dos anos 50, duas vezes vice da Copa América.
 Rudi Gutendorf|1972|Alemão que já dirigiu times em quase todos os continentes.
@@ -998,3 +998,14 @@ Georg Schmidt|1981|Divide o banco com Felix Latzke.
 James McCrae|1932|Escocês que jogou na Inglaterra nos anos 20.
 Kim Jong-hun|2009|Classificou a Coreia do Norte depois de 44 anos.
 Myung Rye-hyun|1965|Ganhou da Austrália duas vezes para chegar à Copa.
+Franco Andreoli|1949|Jogou 13 vezes pela Suíça e passou 12 anos no Lugano.
+Alberto Buccicardi|1949|Campeão chileno com a Universidad Católica em 1949.
+Boško Simonović|1929|Arquiteto que nunca exerceu. Já foi goleiro e árbitro.
+Mario Pretto|1949|Italiano. Foram 12 anos na lateral do Napoli.
+José Tapia|1937|Primeiro técnico da história da seleção cubana. Também apita jogos.
+Johan Mastenbroek|1937|Holandês, ex-professor de escola. É também o presidente da federação.
+Karol Borhy|1953|Nasceu em Budapeste e faz parte da minoria húngara da Eslováquia.
+Josef Argauer|1957|Divide o banco com Josef Molzer. Também é jornalista.
+Ödön Nádas|1931|Jogou no BEAC e no 33 FC, dois times de Budapeste.
+Karel Petrů|1933|Ganhou da Polônia em Varsóvia para chegar à Copa.
+Josef Meissner|1937|Tem a missão de repetir o time vice do mundo em 1934.

@@ -2,13 +2,15 @@ from motor import *
 import os
 D='../shouldve-been-ours/dados/treinadores/'
 C26=dict(x.split('=') for x in '''Czech Republic=Miroslav Koubek;Mexico=Javier Aguirre;South Africa=Hugo Broos;South Korea=Hong Myung-bo;Bosnia and Herzegovina=Sergej Barbarez;Canada=Jesse Marsch;Qatar=Julen Lopetegui;Switzerland=Murat Yakin;Brazil=Carlo Ancelotti;Haiti=Sébastien Migné;Morocco=Mohamed Ouahbi;Scotland=Steve Clarke;Australia=Tony Popovic;Paraguay=Gustavo Alfaro;Turkey=Vincenzo Montella;United States=Mauricio Pochettino;Curaçao=Dick Advocaat;Ecuador=Sebastián Beccacece;Germany=Julian Nagelsmann;Ivory Coast=Emerse Faé;Japan=Hajime Moriyasu;Netherlands=Ronald Koeman;Sweden=Graham Potter;Tunisia=Sabri Lamouchi/Hervé Renard;Belgium=Rudi Garcia;Egypt=Hossam Hassan;Iran=Amir Ghalenoei;New Zealand=Darren Bazeley;Cape Verde=Bubista;Saudi Arabia=Georgios Donis;Spain=Luis de la Fuente;Uruguay=Marcelo Bielsa;France=Didier Deschamps;Iraq=Graham Arnold;Norway=Ståle Solbakken;Senegal=Pape Thiaw;Algeria=Vladimir Petković;Argentina=Lionel Scaloni;Austria=Ralf Rangnick;Jordan=Jamal Sellami;Colombia=Néstor Lorenzo;DR Congo=Sébastien Desabre;Portugal=Roberto Martínez;Uzbekistan=Fabio Cannavaro;Croatia=Zlatko Dalić;England=Thomas Tuchel;Ghana=Carlos Queiroz;Panama=Thomas Christiansen'''.split(';'))
+COMUM={'josef','jose','juan','carlos','luis','jorge','karl','francisco'}
 R={y:{t:(C26[t].split('/') if y=='2026' else [n for n,_ in C[(y,t)]]) for t in G[y]} for y in G}
+R['1958']['Austria']=['Josef Argauer']
 json.dump(R,open(D+'reais.json','w'),ensure_ascii=False,indent=1)
 import unicodedata as U
 def norm(x):
     x=U.normalize('NFD',x);x=''.join(c for c in x if not U.combining(c)).lower().replace('-','')
     x=x.replace('trellez','trelles').replace('lobanovsky ','lobanovskyi ').replace('algohari','elgohary')
-    return {w for w in x.split() if len(w)>3 or len(x.split())<3}
+    return {w for w in x.split() if w not in COMUM and (len(w)>3 or len(x.split())<3)}
 W={};usos={}
 for l in open('mundo.txt'):
     y,n,z=l.strip().split('|');W.setdefault(y,[]).append((n,z))
