@@ -124,3 +124,12 @@ Norway|1998|Åge Hareide|Campeão da copa com o Molde em 1994.
 Norway|2026|Kjetil Knutsen|Levou o Bodø/Glimt, do Ártico, à semifinal da Liga Europa.
 South Africa|2010|Gavin Hunt|Tricampeão sul-africano com o SuperSport United.
 South Africa|2026|Pitso Mosimane|Tricampeão da Champions africana.
+Turkey|2002|Fatih Terim|O Imperador. Campeão da Copa da UEFA com o Galatasaray em 2000.
+Turkey|1954|Gündüz Kılıç|Baba. Ídolo e treinador do Galatasaray.
+Ukraine|2006|Myron Markevych|Faz milagre com time pequeno na Ucrânia.
+Angola|2006|Carlos Queiroz|Português nascido em Moçambique. Bicampeão mundial sub-20.
+Republic of Ireland|1994|Joe Kinnear|Levou o Wimbledon ao sexto lugar no Inglês.
+Republic of Ireland|1994|Liam Brady|Bicampeão italiano com a Juventus como jogador.
+Republic of Ireland|1998|Joe Kinnear|Levou o Wimbledon ao sexto lugar no Inglês.
+Republic of Ireland|2002|Brian Kerr|Campeão europeu sub-16 e sub-18 em 1998.
+Republic of Ireland|1990|Liam Tuohy|Terceiro no Europeu sub-18 com os garotos irlandeses.

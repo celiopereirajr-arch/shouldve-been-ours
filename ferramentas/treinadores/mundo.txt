@@ -1,0 +1,86 @@
+1930|Vittorio Pozzo|Italiano. Acaba de ganhar a Copa Internacional goleando a Hungria.
+1930|Hugo Meisl|Austríaco, uma das cabeças mais respeitadas da Europa.
+1930|Herbert Chapman|Inglês do Arsenal. Inventou o WM.
+1930|Jimmy Hogan|Inglês que ensinou o passe curto à Europa Central.
+1934|Jimmy Hogan|Inglês que ajudou a criar o Wunderteam da Áustria.
+1934|Árpád Weisz|Húngaro, campeão italiano com a Inter em 1930.
+1934|Jack Reynolds|Inglês que transformou o Ajax no melhor time da Holanda.
+1938|Árpád Weisz|Húngaro, três vezes campeão italiano, com a Inter e o Bologna.
+1938|George Allison|Campeão inglês com o Arsenal em 1935 e 1938.
+1938|Jimmy Hogan|Inglês. Levou a Áustria à final olímpica de 1936.
+1950|Béla Guttmann|Húngaro que roda o mundo e ganha onde passa.
+1950|Helenio Herrera|Argentino, campeão espanhol com o Atlético de Madrid em 1950.
+1950|Tom Whittaker|Inglês, campeão com o Arsenal em 1948.
+1950|Guillermo Stábile|Argentino, tricampeão da Copa América nos anos 40.
+1954|Guillermo Stábile|Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América.
+1954|Manuel Fleitas Solich|Paraguaio, campeão da Copa América de 1953.
+1954|Béla Guttmann|Húngaro que roda o mundo e ganha onde passa.
+1954|Albert Batteux|Francês, bicampeão com o Reims.
+1958|Luis Carniglia|Argentino, campeão da Europa com o Real Madrid em 1958.
+1958|José Villalonga|Espanhol, bicampeão da Europa com o Real Madrid.
+1958|Béla Guttmann|Húngaro, campeão paulista com o São Paulo em 1957.
+1958|Helenio Herrera|Argentino, duas vezes campeão espanhol com o Atlético de Madrid.
+1962|Béla Guttmann|Húngaro, bicampeão da Europa com o Benfica.
+1962|Miguel Muñoz|Espanhol, campeão da Europa com o Real Madrid em 1960.
+1962|Nereo Rocco|Italiano, campeão com o Milan em 1962.
+1962|Albert Batteux|Francês, terceiro lugar na Copa de 1958.
+1966|Helenio Herrera|Argentino, bicampeão da Europa com a Inter.
+1966|Miguel Muñoz|Espanhol, bicampeão da Europa com o Real Madrid.
+1966|Nereo Rocco|Italiano, campeão da Europa com o Milan em 1963.
+1966|Béla Guttmann|Húngaro, bicampeão da Europa com o Benfica.
+1974|Ernst Happel|Austríaco, campeão da Europa com o Feyenoord em 1970.
+1974|Udo Lattek|Alemão, campeão da Europa com o Bayern.
+1974|Ștefan Kovács|Romeno, bicampeão da Europa com o Ajax.
+1974|Jock Stein|Escocês, campeão da Europa com o Celtic em 1967.
+1978|Bob Paisley|Inglês, bicampeão da Europa com o Liverpool.
+1978|Udo Lattek|Alemão, campeão da Europa com o Bayern.
+1978|Hennes Weisweiler|Alemão, campeão e da copa com o Colônia.
+1978|Rinus Michels|Holandês, pai do Futebol Total e vice do mundo em 1974.
+1982|Bob Paisley|Inglês, tricampeão da Europa com o Liverpool.
+1982|Brian Clough|Inglês, bicampeão da Europa com o Nottingham Forest.
+1982|Ernst Happel|Austríaco, vice do mundo com a Holanda em 1978.
+1982|Giovanni Trapattoni|Italiano, multicampeão com a Juventus.
+1986|Ernst Happel|Austríaco, campeão da Europa por dois clubes diferentes.
+1986|Giovanni Trapattoni|Italiano, campeão de tudo com a Juventus.
+1986|Udo Lattek|Alemão, multicampeão com o Bayern.
+1986|Rinus Michels|Holandês, pai do Futebol Total.
+1990|Arrigo Sacchi|Italiano, bicampeão da Europa com o Milan.
+1990|Johan Cruyff|Holandês, campeão da Recopa com o Barcelona em 1989.
+1990|Alex Ferguson|Escocês, campeão da Recopa com o Aberdeen.
+1990|Giovanni Trapattoni|Italiano, sete vezes campeão nacional.
+1994|Johan Cruyff|Holandês, tetracampeão espanhol com o Barcelona.
+1994|Fabio Capello|Italiano, tricampeão e campeão da Europa com o Milan.
+1994|Telê Santana|Brasileiro, bicampeão do mundo com o São Paulo.
+1994|Raymond Goethals|Belga, campeão da Europa com o Marseille.
+1998|Marcello Lippi|Italiano, campeão da Europa com a Juventus em 1996.
+1998|Ottmar Hitzfeld|Alemão, campeão da Europa com o Dortmund em 1997.
+1998|Louis van Gaal|Holandês, campeão da Europa com o Ajax em 1995.
+1998|Alex Ferguson|Escocês, quatro vezes campeão inglês com o Manchester United.
+2002|Ottmar Hitzfeld|Alemão, campeão da Europa com o Dortmund e com o Bayern.
+2002|Alex Ferguson|Escocês, campeão da Europa com o Manchester United em 1999.
+2002|Carlos Bianchi|Argentino, três Libertadores e duas vezes campeão do mundo.
+2002|Arsène Wenger|Francês, campeonato e copa com o Arsenal em 2002.
+2006|José Mourinho|Português, campeão da Europa com o Porto e bi inglês com o Chelsea.
+2006|Carlo Ancelotti|Italiano, campeão da Europa com o Milan em 2003.
+2006|Carlos Bianchi|Argentino, quatro vezes campeão da Libertadores.
+2006|Rafa Benítez|Espanhol, campeão da Europa com o Liverpool em 2005.
+2010|José Mourinho|Português, campeão da Europa com o Porto e com a Inter.
+2010|Pep Guardiola|Espanhol, ganhou os seis títulos de 2009 com o Barcelona.
+2010|Guus Hiddink|Holandês, quarto lugar em duas Copas.
+2010|Alex Ferguson|Escocês, bicampeão da Europa com o Manchester United.
+2014|Pep Guardiola|Espanhol, bicampeão da Europa com o Barcelona.
+2014|Carlo Ancelotti|Italiano, tricampeão da Europa, a última com o Real Madrid.
+2014|Diego Simeone|Argentino, campeão espanhol com o Atlético de Madrid.
+2014|Jürgen Klopp|Alemão, bicampeão nacional com o Dortmund.
+2018|Zinedine Zidane|Francês, tricampeão da Champions com o Real Madrid.
+2018|Pep Guardiola|Espanhol, campeão inglês com 100 pontos pelo Manchester City.
+2018|Diego Simeone|Argentino, bicampeão da Liga Europa com o Atlético de Madrid.
+2018|Carlo Ancelotti|Italiano, três vezes campeão da Champions.
+2022|Pep Guardiola|Espanhol, quatro vezes campeão inglês com o Manchester City.
+2022|Carlo Ancelotti|Italiano, quatro vezes campeão da Champions.
+2022|Zinedine Zidane|Francês, tricampeão da Champions com o Real Madrid.
+2022|Thomas Tuchel|Alemão, campeão da Champions com o Chelsea em 2021.
+2026|Pep Guardiola|Espanhol, três Champions e uma prateleira de ligas.
+2026|Zinedine Zidane|Francês, tricampeão da Champions com o Real Madrid.
+2026|Jürgen Klopp|Alemão, campeão da Champions com o Liverpool.
+2026|Luis Enrique|Espanhol, campeão da Champions com o Barcelona e com o Paris.

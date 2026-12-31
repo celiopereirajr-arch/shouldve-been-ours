@@ -928,3 +928,193 @@ Dragan Stojković|2021|2025
 Vujadin Boškov|1999|2000
 Dejan Savićević|2001|2003
 Ilija Petković|2003|2006
+#Turkey
+Sandro Puppo|1952|1954
+Mustafa Denizli|1996|2000
+Fatih Terim|1993|1996
+Şenol Güneş|2000|2004
+Şenol Güneş|2019|2021
+Stefan Kuntz|2021|2023
+Vincenzo Montella|2023|2026
+#Honduras
+Carlos Padilla|1968|1973
+José de la Paz Herrera|1980|1986
+Ramón Maradiaga|1998|2002
+Bora Milutinović|2003|2004
+Reinaldo Rueda|2007|2010
+Juan de Dios Castillo|2010|2011
+Luis Fernando Suárez|2011|2014
+#Bolivia
+José de la Cerda|1926|1926
+Jorge Valderrama|1927|1929
+Ulises Saucedo|1930|1937
+Julio Borelli|1938|1945
+Diógenes Lara|1945|1947
+Félix Deheza|1948|1950
+Mario Pretto|1950|1952
+Ramiro Blacut|1991|1992
+Xabier Azkargorta|1993|1994
+#Canada
+Eckhard Krautzun|1973|1977
+Barrie Clarke|1979|1981
+Tony Waiters|1983|1986
+Bruce Wilson|1985|1985
+Octavio Zambrano|2017|2018
+Benito Floro|2013|2016
+John Herdman|2018|2023
+Mauro Biello|2023|2024
+Jesse Marsch|2024|2026
+#New Zealand
+John Adshead|1979|1982
+Barrie Truman|1970|1976
+Mick Waitt|2002|2004
+Ricki Herbert|2005|2013
+Anthony Hudson|2014|2017
+Danny Hay|2019|2022
+Darren Bazeley|2023|2026
+#Iraq
+Anwar Jassam|1980|1985
+Ammo Baba|1978|1984
+Evaristo de Macedo|1986|1986
+Srečko Katanec|2018|2021
+Dick Advocaat|2021|2021
+Jesús Casas|2022|2025
+Graham Arnold|2025|2026
+#Republic of Ireland
+Johnny Giles|1973|1980
+Eoin Hand|1980|1985
+Jack Charlton|1986|1995
+Mick McCarthy|1996|2002
+#Northern Ireland
+Peter Doherty|1951|1962
+Terry Neill|1971|1974
+Danny Blanchflower|1976|1979
+Billy Bingham|1980|1993
+#Haiti
+Antoine Tassy|1965|1973
+Ettore Trevisan|1973|1973
+Antoine Tassy|1973|1974
+Jean-Jacques Pierre|2021|2023
+Gabriel Calderón|2023|2024
+Sébastien Migné|2024|2026
+#Slovenia
+Zdenko Verdenik|1994|1997
+Bojan Prašnikar|1998|1998
+Srečko Katanec|1998|2002
+Bojan Prašnikar|2002|2004
+Branko Oblak|2004|2006
+Matjaž Kek|2007|2011
+#Bosnia and Herzegovina
+Blaž Slišković|2002|2006
+Miroslav Blažević|2008|2009
+Safet Sušić|2009|2014
+Meho Kodro|2008|2008
+Faruk Hadžibegić|2023|2023
+Savo Milošević|2023|2024
+Sergej Barbarez|2024|2026
+Dušan Bajević|2019|2020
+#Panama
+Julio Dely Valdés|2010|2013
+Hernán Darío Gómez|2014|2018
+Américo Gallego|2019|2020
+Alexandre Guimarães|2006|2008
+Thomas Christiansen|2020|2026
+#Qatar
+Jorge Fossati|2016|2017
+Félix Sánchez|2017|2022
+Carlos Queiroz|2023|2023
+Tintín Márquez|2023|2024
+Luis García|2024|2025
+Julen Lopetegui|2025|2026
+José Daniel Carreño|2015|2016
+#Zaire
+Léon Mokuna|1968|1970
+Ferenc Csanádi|1967|1968
+Blagoje Vidinić|1970|1974
+#DR Congo
+Florent Ibengé|2014|2019
+Héctor Cúper|2021|2022
+Sébastien Desabre|2022|2026
+#United Arab Emirates
+Heshmat Mohajerani|1980|1984
+Carlos Alberto Parreira|1984|1988
+Zagallo|1988|1990
+Carlos Alberto Parreira|1990|1990
+#China
+Qi Wusheng|1994|1997
+Bobby Houghton|1998|1999
+Bora Milutinović|2000|2002
+#Trinidad and Tobago
+Ian Porterfield|2000|2001
+Renê Simões|2001|2002
+Bertille St. Clair|2004|2005
+Leo Beenhakker|2005|2006
+#Uzbekistan
+Srečko Katanec|2021|2025
+Timur Kapadze|2025|2025
+Héctor Cúper|2018|2019
+Fabio Cannavaro|2025|2026
+#Curaçao
+Patrick Kluivert|2015|2016
+Remko Bicentini|2022|2023
+Dean Gorré|2023|2023
+Guus Hiddink|2020|2021
+Dick Advocaat|2024|2026
+#Jordan
+Adnan Hamad|2021|2023
+Hussein Ammouta|2023|2024
+Vital Borkelmans|2018|2021
+Jamal Sellami|2024|2026
+#Wales
+Jimmy Murphy|1956|1963
+Walley Barnes|1954|1956
+Chris Coleman|2012|2017
+Ryan Giggs|2018|2020
+Rob Page|2020|2024
+#East Germany
+Károly Sós|1961|1967
+Harald Seeger|1967|1969
+Georg Buschner|1970|1981
+#Kuwait
+Zagallo|1976|1978
+Carlos Alberto Parreira|1978|1982
+#Jamaica
+Carl Brown|1990|1994
+Renê Simões|1994|1998
+#Angola
+Oliveira Gonçalves|2003|2008
+#Czech Republic
+Dušan Uhrin|1994|1997
+Jozef Chovanec|1998|2001
+Karel Brückner|2001|2008
+Jaroslav Šilhavý|2018|2023
+Ivan Hašek|2024|2025
+Miroslav Koubek|2025|2026
+#Togo
+Stephen Keshi|2004|2006
+Otto Pfister|2006|2006
+#Ukraine
+Valeriy Lobanovskyi|2000|2001
+Leonid Buryak|2002|2003
+Oleg Blokhin|2003|2007
+#Slovakia
+Dušan Galis|2004|2006
+Ján Kocian|2006|2008
+Vladimír Weiss|2008|2012
+#Iceland
+Ólafur Jóhannesson|2007|2011
+Lars Lagerbäck|2012|2016
+Heimir Hallgrímsson|2013|2018
+#El Salvador
+Mauricio Rodríguez|1979|1982
+#Cape Verde
+Lúcio Antunes|2010|2013
+Rui Águas|2014|2019
+Bubista|2020|2026
+#North Korea
+Myung Rye-hyun|1964|1966
+Kim Jong-hun|2008|2010
+#Cuba
+José Tapia|1937|1938
+#Dutch East Indies
+Johan Mastenbroek|1934|1938

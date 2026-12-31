@@ -28,30 +28,36 @@
     "Escocês, ouro olímpico com a Bélgica em 1920."
    ],
    [
-    "Viktor Löwenfeld",
-    "c",
-    "1928 a 1930",
-    null
-   ],
-   [
     "Hector Goetinck",
     "c",
     "1930",
     "Craque do Club Brugge, campeão belga em 1920."
+   ],
+   [
+    "Vittorio Pozzo",
+    "m",
+    "",
+    "Italiano. Acaba de ganhar a Copa Internacional goleando a Hungria."
    ]
   ],
   "Chile": [
-   [
-    "Frank Powell",
-    "c",
-    "1928",
-    null
-   ],
    [
     "György Orth",
     "c",
     "1930",
     "Húngaro. Foi um dos grandes craques da Europa nos anos 20, pelo MTK."
+   ],
+   [
+    "Hugo Meisl",
+    "m",
+    "",
+    "Austríaco, uma das cabeças mais respeitadas da Europa."
+   ],
+   [
+    "Herbert Chapman",
+    "m",
+    "",
+    "Inglês do Arsenal. Inventou o WM."
    ]
   ],
   "Argentina": [
@@ -100,6 +106,18 @@
     "c",
     "1928 a 1930",
     "Uruguaio de Colônia, ex-jogador do Nacional."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ensinou o passe curto à Europa Central."
+   ],
+   [
+    "Vittorio Pozzo",
+    "m",
+    "",
+    "Italiano. Acaba de ganhar a Copa Internacional goleando a Hungria."
    ]
   ],
   "France": [
@@ -114,6 +132,12 @@
     "c",
     "1930",
     null
+   ],
+   [
+    "Hugo Meisl",
+    "m",
+    "",
+    "Austríaco, uma das cabeças mais respeitadas da Europa."
    ]
   ],
   "United States": [
@@ -138,30 +162,42 @@
   ],
   "Yugoslavia": [
    [
-    "Ante Pandaković",
-    "c",
-    "1926 a 1930",
-    null
-   ],
-   [
     "Boško Simonović",
     "c",
     "1930",
     null
+   ],
+   [
+    "Herbert Chapman",
+    "m",
+    "",
+    "Inglês do Arsenal. Inventou o WM."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ensinou o passe curto à Europa Central."
    ]
   ],
   "Romania": [
-   [
-    "Teofil Moraru",
-    "c",
-    "1924 a 1928",
-    null
-   ],
    [
     "Costel Rădulescu",
     "c",
     "1928 a 1930",
     "Foi goleiro, árbitro e dirigente antes de escalar a seleção."
+   ],
+   [
+    "Vittorio Pozzo",
+    "m",
+    "",
+    "Italiano. Acaba de ganhar a Copa Internacional goleando a Hungria."
+   ],
+   [
+    "Hugo Meisl",
+    "m",
+    "",
+    "Austríaco, uma das cabeças mais respeitadas da Europa."
    ]
   ],
   "Paraguay": [
@@ -170,26 +206,58 @@
     "c",
     "1921 a 1930",
     "Argentino que trabalha no Paraguai desde 1921."
+   ],
+   [
+    "Herbert Chapman",
+    "m",
+    "",
+    "Inglês do Arsenal. Inventou o WM."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ensinou o passe curto à Europa Central."
    ]
   ],
   "Peru": [
-   [
-    "Pedro Olivieri",
-    "c",
-    "1927",
-    null
-   ],
-   [
-    "Julio Borelli",
-    "c",
-    "1929",
-    null
-   ],
    [
     "Francisco Bru",
     "c",
     "1930",
     "Espanhol, prata olímpica com a Espanha em 1920."
+   ],
+   [
+    "Vittorio Pozzo",
+    "m",
+    "",
+    "Italiano. Acaba de ganhar a Copa Internacional goleando a Hungria."
+   ],
+   [
+    "Hugo Meisl",
+    "m",
+    "",
+    "Austríaco, uma das cabeças mais respeitadas da Europa."
+   ]
+  ],
+  "Bolivia": [
+   [
+    "Ulises Saucedo",
+    "c",
+    "1930",
+    "Joga, apita e treina. Tudo ao mesmo tempo."
+   ],
+   [
+    "Herbert Chapman",
+    "m",
+    "",
+    "Inglês do Arsenal. Inventou o WM."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ensinou o passe curto à Europa Central."
    ]
   ]
  },
@@ -286,15 +354,15 @@
     "a",
     "1920 a 1928",
     "Escocês, ouro olímpico com a Bélgica em 1920."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Hungary": [
-   [
-    "Lajos Máriássy",
-    "c",
-    "1930 a 1932",
-    null
-   ],
    [
     "Ödön Nádas",
     "c",
@@ -306,6 +374,12 @@
     "a",
     "1930",
     "Um dos grandes atacantes húngaros do começo do século, pelo Ferencváros."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, campeão italiano com a Inter em 1930."
    ]
   ],
   "Argentina": [
@@ -340,6 +414,12 @@
     "m",
     "",
     "Bumbes. Campeão alemão com o Fürth e com o Schalke."
+   ],
+   [
+    "Jack Reynolds",
+    "m",
+    "",
+    "Inglês que transformou o Ajax no melhor time da Holanda."
    ]
   ],
   "France": [
@@ -354,6 +434,12 @@
     "a",
     "1928",
     "Escocês que rodou a Europa. Dirigiu a França em 1928."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Sweden": [
@@ -362,6 +448,18 @@
     "c",
     "1921 a 1934",
     "Bronze olímpico em 1924."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, campeão italiano com a Inter em 1930."
+   ],
+   [
+    "Jack Reynolds",
+    "m",
+    "",
+    "Inglês que transformou o Ajax no melhor time da Holanda."
    ]
   ],
   "Switzerland": [
@@ -376,6 +474,12 @@
     "a",
     "1924",
     "O professor inglês que ajudou a criar o Wunderteam da Áustria."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, campeão italiano com a Inter em 1930."
    ]
   ],
   "United States": [
@@ -430,6 +534,12 @@
     "c",
     "1934",
     "Austríaco, o Tanque do Rapid Viena."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Czechoslovakia": [
@@ -438,6 +548,18 @@
     "c",
     "1932 a 1934",
     null
+   ],
+   [
+    "Jack Reynolds",
+    "m",
+    "",
+    "Inglês que transformou o Ajax no melhor time da Holanda."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Egypt": [
@@ -452,6 +574,12 @@
     "a",
     "1920 a 1924",
     "O pai do futebol egípcio. Jogou na Inglaterra e em duas Olimpíadas."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, campeão italiano com a Inter em 1930."
    ]
   ]
  },
@@ -518,12 +646,6 @@
   ],
   "Belgium": [
    [
-    "Jules Turnauer",
-    "c",
-    "1935",
-    null
-   ],
-   [
     "Jack Butler",
     "c",
     "1935 a 1938",
@@ -534,6 +656,12 @@
     "a",
     "1930 a 1934",
     "Craque do Club Brugge, campeão belga em 1920."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, três vezes campeão italiano, com a Inter e o Bologna."
    ]
   ],
   "Hungary": [
@@ -642,6 +770,18 @@
     "c",
     "1932 a 1938",
     "Craque do Cracovia. Quarto lugar nas Olimpíadas de 1936."
+   ],
+   [
+    "George Allison",
+    "m",
+    "",
+    "Campeão inglês com o Arsenal em 1935 e 1938."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês. Levou a Áustria à final olímpica de 1936."
    ]
   ],
   "Romania": [
@@ -676,6 +816,12 @@
     "c",
     "1938",
     null
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, três vezes campeão italiano, com a Inter e o Bologna."
    ]
   ],
   "Norway": [
@@ -684,6 +830,58 @@
     "c",
     "1936 a 1938",
     "Bronze olímpico em 1936, depois de tirar a Alemanha na frente de Hitler."
+   ],
+   [
+    "George Allison",
+    "m",
+    "",
+    "Campeão inglês com o Arsenal em 1935 e 1938."
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês. Levou a Áustria à final olímpica de 1936."
+   ]
+  ],
+  "Cuba": [
+   [
+    "José Tapia",
+    "c",
+    "1937 a 1938",
+    null
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, três vezes campeão italiano, com a Inter e o Bologna."
+   ],
+   [
+    "George Allison",
+    "m",
+    "",
+    "Campeão inglês com o Arsenal em 1935 e 1938."
+   ]
+  ],
+  "Dutch East Indies": [
+   [
+    "Johan Mastenbroek",
+    "c",
+    "1934 a 1938",
+    null
+   ],
+   [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês. Levou a Áustria à final olímpica de 1936."
+   ],
+   [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, três vezes campeão italiano, com a Inter e o Bologna."
    ]
   ]
  },
@@ -842,12 +1040,6 @@
   ],
   "Sweden": [
    [
-    "Gustaf Carlson",
-    "c",
-    "1938 a 1942",
-    null
-   ],
-   [
     "Rudolf Kock",
     "c",
     "1943 a 1950",
@@ -858,6 +1050,12 @@
     "c",
     "1946 a 1950",
     "Inglês, ouro olímpico em 1948."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro que roda o mundo e ganha onde passa."
    ]
   ],
   "Switzerland": [
@@ -872,15 +1070,15 @@
     "c",
     "1950",
     null
+   ],
+   [
+    "Helenio Herrera",
+    "m",
+    "",
+    "Argentino, campeão espanhol com o Atlético de Madrid em 1950."
    ]
   ],
   "United States": [
-   [
-    "Andrew Brown",
-    "c",
-    "1947",
-    null
-   ],
    [
     "Walter Giesler",
     "c",
@@ -892,6 +1090,12 @@
     "c",
     "1950",
     "Escocês. Ficou anos sem perder com a universidade de Penn State."
+   ],
+   [
+    "Tom Whittaker",
+    "m",
+    "",
+    "Inglês, campeão com o Arsenal em 1948."
    ]
   ],
   "Yugoslavia": [
@@ -902,10 +1106,16 @@
     "Jogou a Copa de 1930. Prata olímpica em 1948 como técnico."
    ],
    [
-    "Svetozar Popović",
-    "c",
-    "1939 a 1941",
-    null
+    "Guillermo Stábile",
+    "m",
+    "",
+    "Argentino, tricampeão da Copa América nos anos 40."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro que roda o mundo e ganha onde passa."
    ]
   ],
   "Paraguay": [
@@ -914,6 +1124,38 @@
     "c",
     "1945 a 1950",
     "O Bruxo. Vice da Copa América de 1949."
+   ],
+   [
+    "Helenio Herrera",
+    "m",
+    "",
+    "Argentino, campeão espanhol com o Atlético de Madrid em 1950."
+   ],
+   [
+    "Tom Whittaker",
+    "m",
+    "",
+    "Inglês, campeão com o Arsenal em 1948."
+   ]
+  ],
+  "Bolivia": [
+   [
+    "Mario Pretto",
+    "c",
+    "1950",
+    null
+   ],
+   [
+    "Guillermo Stábile",
+    "m",
+    "",
+    "Argentino, tricampeão da Copa América nos anos 40."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro que roda o mundo e ganha onde passa."
    ]
   ]
  },
@@ -1084,6 +1326,18 @@
     "c",
     "1937 a 1938, 1942 a 1949, 1953 a 1954",
     "Austríaco, pai do ferrolho. Eliminou a Alemanha na Copa de 1938."
+   ],
+   [
+    "Guillermo Stábile",
+    "m",
+    "",
+    "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
+   ],
+   [
+    "Manuel Fleitas Solich",
+    "m",
+    "",
+    "Paraguaio, campeão da Copa América de 1953."
    ]
   ],
   "South Korea": [
@@ -1098,6 +1352,12 @@
     "a",
     "1948 a 1949",
     "Um dos pioneiros do futebol coreano."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro que roda o mundo e ganha onde passa."
    ]
   ],
   "Yugoslavia": [
@@ -1114,10 +1374,10 @@
     "Fez gol no Brasil na Copa de 1930. Foi da comissão da prata olímpica de 1952."
    ],
    [
-    "Leo Lemešić",
-    "c",
-    "1952 a 1954",
-    null
+    "Albert Batteux",
+    "m",
+    "",
+    "Francês, bicampeão com o Reims."
    ]
   ],
   "Scotland": [
@@ -1146,15 +1406,21 @@
     "c",
     "1948 a 1954",
     "Capitão do Wunderteam dos anos 30."
+   ],
+   [
+    "Guillermo Stábile",
+    "m",
+    "",
+    "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
+   ],
+   [
+    "Manuel Fleitas Solich",
+    "m",
+    "",
+    "Paraguaio, campeão da Copa América de 1953."
    ]
   ],
   "Czechoslovakia": [
-   [
-    "Ladislav Ženíšek",
-    "c",
-    "1950 a 1952",
-    null
-   ],
    [
     "Karol Borhy",
     "c",
@@ -1162,10 +1428,36 @@
     null
    ],
    [
-    "Antonín Rýgr",
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro que roda o mundo e ganha onde passa."
+   ],
+   [
+    "Albert Batteux",
+    "m",
+    "",
+    "Francês, bicampeão com o Reims."
+   ]
+  ],
+  "Turkey": [
+   [
+    "Sandro Puppo",
     "c",
-    "1954",
+    "1952 a 1954",
     null
+   ],
+   [
+    "Gündüz Kılıç",
+    "m",
+    "",
+    "Baba. Ídolo e treinador do Galatasaray."
+   ],
+   [
+    "Guillermo Stábile",
+    "m",
+    "",
+    "Argentino, artilheiro de 1930 e quatro vezes campeão da Copa América."
    ]
   ],
   "West Germany": [
@@ -1340,6 +1632,12 @@
     "c",
     "1946 a 1958",
     "Inglês. Ouro olímpico em 1948 e terceiro na Copa de 1950."
+   ],
+   [
+    "Luis Carniglia",
+    "m",
+    "",
+    "Argentino, campeão da Europa com o Real Madrid em 1958."
    ]
   ],
   "Yugoslavia": [
@@ -1354,6 +1652,12 @@
     "a",
     "1946 a 1952",
     "Jogou a Copa de 1930. Prata olímpica em 1948 como técnico."
+   ],
+   [
+    "José Villalonga",
+    "m",
+    "",
+    "Espanhol, bicampeão da Europa com o Real Madrid."
    ]
   ],
   "Scotland": [
@@ -1408,6 +1712,12 @@
     "a",
     "1945 a 1950, 1953",
     "O Bruxo. Campeão da Copa América de 1953 e tri carioca com o Flamengo."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, campeão paulista com o São Paulo em 1957."
    ]
   ],
   "Soviet Union": [
@@ -1444,10 +1754,50 @@
     "Campeão com o Dukla de Masopust."
    ],
    [
-    "Rudolf Vytlačil",
+    "Helenio Herrera",
+    "m",
+    "",
+    "Argentino, duas vezes campeão espanhol com o Atlético de Madrid."
+   ]
+  ],
+  "Northern Ireland": [
+   [
+    "Peter Doherty",
     "c",
-    "1958",
-    null
+    "1951 a 1958",
+    "Craque dos anos 40. Tirou a Itália da Copa de 1958."
+   ],
+   [
+    "Luis Carniglia",
+    "m",
+    "",
+    "Argentino, campeão da Europa com o Real Madrid em 1958."
+   ],
+   [
+    "José Villalonga",
+    "m",
+    "",
+    "Espanhol, bicampeão da Europa com o Real Madrid."
+   ]
+  ],
+  "Wales": [
+   [
+    "Jimmy Murphy",
+    "c",
+    "1956 a 1958",
+    "Braço direito de Matt Busby no Manchester United."
+   ],
+   [
+    "Walley Barnes",
+    "c",
+    "1954 a 1956",
+    "Ex-capitão de Gales e do Arsenal."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, campeão paulista com o São Paulo em 1957."
    ]
   ],
   "West Germany": [
@@ -1520,12 +1870,6 @@
   ],
   "Spain": [
    [
-    "Pablo Hernández",
-    "c",
-    "1947, 1962",
-    null
-   ],
-   [
     "Helenio Herrera",
     "c",
     "1959 a 1962",
@@ -1536,6 +1880,12 @@
     "c",
     "1961",
     "Foi árbitro internacional e escreve sobre futebol."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, bicampeão da Europa com o Benfica."
    ]
   ],
   "Chile": [
@@ -1546,16 +1896,16 @@
     "Primeiro chileno a jogar na Europa. Voltou do Belenenses para comandar a seleção."
    ],
    [
-    "Luis Álamos",
-    "c",
-    "",
-    null
-   ],
-   [
     "Ladislao Pakozdi",
     "a",
     "1957",
     "Húngaro, radicado no futebol chileno."
+   ],
+   [
+    "Miguel Muñoz",
+    "m",
+    "",
+    "Espanhol, campeão da Europa com o Real Madrid em 1960."
    ]
   ],
   "Hungary": [
@@ -1672,10 +2022,16 @@
     "Austríaco, pai do ferrolho. Levou a Suíça às quartas em 1938 e 1954."
    ],
    [
-    "Willibald Hahn",
-    "c",
-    "1958 a 1959",
-    null
+    "Nereo Rocco",
+    "m",
+    "",
+    "Italiano, campeão com o Milan em 1962."
+   ],
+   [
+    "Albert Batteux",
+    "m",
+    "",
+    "Francês, terceiro lugar na Copa de 1958."
    ]
   ],
   "Yugoslavia": [
@@ -1710,6 +2066,12 @@
     "m",
     "",
     "Multicampeão colombiano com o Millonarios."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, bicampeão da Europa com o Benfica."
    ]
   ],
   "Soviet Union": [
@@ -2006,6 +2368,12 @@
     "c",
     "1964 a 1966",
     "Italiano, campeão do mundo como jogador em 1938 e bicampeão italiano com a Inter."
+   ],
+   [
+    "Helenio Herrera",
+    "m",
+    "",
+    "Argentino, bicampeão da Europa com a Inter."
    ]
   ],
   "Portugal": [
@@ -2056,16 +2424,36 @@
     "Bronze olímpico em 1956."
    ],
    [
-    "Béla Volentik",
-    "c",
-    "1963 a 1965",
-    null
-   ],
-   [
     "Rudolf Vytlačil",
     "c",
     "1965 a 1966",
     "Tchecoslovaco, vice do mundo em 1962."
+   ],
+   [
+    "Miguel Muñoz",
+    "m",
+    "",
+    "Espanhol, bicampeão da Europa com o Real Madrid."
+   ]
+  ],
+  "North Korea": [
+   [
+    "Myung Rye-hyun",
+    "c",
+    "1964 a 1966",
+    null
+   ],
+   [
+    "Nereo Rocco",
+    "m",
+    "",
+    "Italiano, campeão da Europa com o Milan em 1963."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, bicampeão da Europa com o Benfica."
    ]
   ],
   "West Germany": [
@@ -2158,16 +2546,16 @@
     "Criou o Ballet Azul e foi vice da Libertadores com o Colo-Colo em 1973."
    ],
    [
-    "Raúl Pino",
-    "c",
-    "1971 a 1972",
-    null
-   ],
-   [
     "Rudi Gutendorf",
     "c",
     "1972 a 1973",
     "Alemão que já dirigiu times em quase todos os continentes."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, campeão da Europa com o Feyenoord em 1970."
    ]
   ],
   "Argentina": [
@@ -2222,6 +2610,12 @@
     "a",
     "1966 a 1970",
     "Lateral vice do mundo em 1958. Levou a Suécia à Copa de 1970."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Bayern."
    ]
   ],
   "Yugoslavia": [
@@ -2250,6 +2644,18 @@
     "c",
     "1971 a 1974",
     "Ouro olímpico em 1972. Eliminou a Inglaterra em Wembley."
+   ],
+   [
+    "Ștefan Kovács",
+    "m",
+    "",
+    "Romeno, bicampeão da Europa com o Ajax."
+   ],
+   [
+    "Jock Stein",
+    "m",
+    "",
+    "Escocês, campeão da Europa com o Celtic em 1967."
    ]
   ],
   "Scotland": [
@@ -2298,6 +2704,78 @@
     "c",
     "1970 a 1974",
     "Iugoslavo de nascimento. Levou a Austrália à sua primeira Copa."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, campeão da Europa com o Feyenoord em 1970."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Bayern."
+   ]
+  ],
+  "Haiti": [
+   [
+    "Antoine Tassy",
+    "c",
+    "1965 a 1973, 1973 a 1974",
+    "Campeão da Concacaf em 1973."
+   ],
+   [
+    "Ettore Trevisan",
+    "c",
+    "1973",
+    "Italiano que preparou o time para as Eliminatórias."
+   ],
+   [
+    "Ștefan Kovács",
+    "m",
+    "",
+    "Romeno, bicampeão da Europa com o Ajax."
+   ]
+  ],
+  "Zaire": [
+   [
+    "Blagoje Vidinić",
+    "c",
+    "1970 a 1974",
+    "Iugoslavo, goleiro campeão olímpico em 1960. Levou Marrocos à Copa de 1970."
+   ],
+   [
+    "Léon Mokuna",
+    "a",
+    "1968 a 1970",
+    "O Trovão. Primeiro congolês a brilhar em Portugal, no Sporting."
+   ],
+   [
+    "Ferenc Csanádi",
+    "a",
+    "1967 a 1968",
+    "Húngaro, campeão africano com o Congo em 1968."
+   ]
+  ],
+  "East Germany": [
+   [
+    "Georg Buschner",
+    "c",
+    "1970 a 1974",
+    "Bronze olímpico em 1972. Campeão com o Carl Zeiss Jena."
+   ],
+   [
+    "Harald Seeger",
+    "a",
+    "1967 a 1969",
+    "Professor de treinadores em Leipzig."
+   ],
+   [
+    "Károly Sós",
+    "a",
+    "1961 a 1967",
+    "Húngaro, bronze olímpico em 1964."
    ]
   ],
   "West Germany": [
@@ -2339,7 +2817,7 @@
     "Zagallo",
     "a",
     "1970 a 1974",
-    "Campeão do mundo em 1970. O primeiro a ganhar como jogador e como técnico."
+    "Tricampeão mundial, em 1958, 1962 e 1970."
    ]
   ],
   "Italy": [
@@ -2410,16 +2888,16 @@
     "Levou a Hungria às quartas em 1962 e em 1966."
    ],
    [
-    "Ede Moór",
-    "c",
-    "1974 a 1975",
-    null
-   ],
-   [
     "Rudolf Illovszky",
     "a",
     "1966 a 1967, 1971 a 1974",
     "Três vezes campeão húngaro com o Vasas."
+   ],
+   [
+    "Bob Paisley",
+    "m",
+    "",
+    "Inglês, bicampeão da Europa com o Liverpool."
    ]
   ],
   "Argentina": [
@@ -2514,6 +2992,12 @@
     "c",
     "1976 a 1978",
     "Engenheiro. Foi auxiliar de Górski em 1974."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Bayern."
    ]
   ],
   "Scotland": [
@@ -2568,6 +3052,12 @@
     "c",
     "1974 a 1975",
     "Irlandês, ex-técnico do Manchester United."
+   ],
+   [
+    "Hennes Weisweiler",
+    "m",
+    "",
+    "Alemão, campeão e da copa com o Colônia."
    ]
   ],
   "Tunisia": [
@@ -2576,6 +3066,18 @@
     "c",
     "1975 a 1978",
     "Ex-capitão da seleção. Levou a Tunísia à sua primeira Copa."
+   ],
+   [
+    "Rinus Michels",
+    "m",
+    "",
+    "Holandês, pai do Futebol Total e vice do mundo em 1974."
+   ],
+   [
+    "Bob Paisley",
+    "m",
+    "",
+    "Inglês, bicampeão da Europa com o Liverpool."
    ]
   ],
   "Peru": [
@@ -2586,10 +3088,16 @@
     "Campeão da Copa América de 1975."
    ],
    [
-    "Juan José Tan",
-    "c",
-    "1977",
-    null
+    "Udo Lattek",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Bayern."
+   ],
+   [
+    "Hennes Weisweiler",
+    "m",
+    "",
+    "Alemão, campeão e da copa com o Colônia."
    ]
   ],
   "West Germany": [
@@ -2631,7 +3139,7 @@
     "Zagallo",
     "a",
     "1970 a 1974",
-    "Campeão do mundo em 1970. O primeiro a ganhar como jogador e como técnico."
+    "Tricampeão mundial, em 1958, 1962 e 1970."
    ]
   ],
   "Italy": [
@@ -2886,6 +3394,12 @@
     "c",
     "1982",
     "Francês, terceiro na Copa de 1958 e campeão com o Nantes."
+   ],
+   [
+    "Bob Paisley",
+    "m",
+    "",
+    "Inglês, tricampeão da Europa com o Liverpool."
    ]
   ],
   "Soviet Union": [
@@ -2920,6 +3434,12 @@
     "a",
     "1972 a 1978",
     "Campeão da Europa em 1976, com a cavadinha de Panenka."
+   ],
+   [
+    "Brian Clough",
+    "m",
+    "",
+    "Inglês, bicampeão da Europa com o Nottingham Forest."
    ]
   ],
   "Peru": [
@@ -2966,6 +3486,106 @@
     "c",
     "1981 a 1982",
     "Auxiliar na campanha de 1982 e formador de jovens."
+   ]
+  ],
+  "Honduras": [
+   [
+    "José de la Paz Herrera",
+    "c",
+    "1980 a 1982",
+    "Chelato Uclés. Campeão da Concacaf em 1981."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, vice do mundo com a Holanda em 1978."
+   ],
+   [
+    "Giovanni Trapattoni",
+    "m",
+    "",
+    "Italiano, multicampeão com a Juventus."
+   ]
+  ],
+  "New Zealand": [
+   [
+    "John Adshead",
+    "c",
+    "1979 a 1982",
+    "Inglês. Levou a Nova Zelândia à Copa depois de 15 jogos."
+   ],
+   [
+    "Bob Paisley",
+    "m",
+    "",
+    "Inglês, tricampeão da Europa com o Liverpool."
+   ],
+   [
+    "Brian Clough",
+    "m",
+    "",
+    "Inglês, bicampeão da Europa com o Nottingham Forest."
+   ]
+  ],
+  "Northern Ireland": [
+   [
+    "Danny Blanchflower",
+    "c",
+    "1976 a 1979",
+    "Capitão do Tottenham da dobradinha e da Copa de 1958."
+   ],
+   [
+    "Billy Bingham",
+    "c",
+    "1980 a 1982",
+    "Jogou a Copa de 1958. Campeão britânico em 1980."
+   ],
+   [
+    "Terry Neill",
+    "a",
+    "1971 a 1974",
+    "Campeão da Copa da Inglaterra com o Arsenal em 1979."
+   ]
+  ],
+  "Kuwait": [
+   [
+    "Carlos Alberto Parreira",
+    "c",
+    "1978 a 1982",
+    "Campeão da Ásia com o Kuwait em 1980."
+   ],
+   [
+    "Zagallo",
+    "a",
+    "1976 a 1978",
+    "Tricampeão mundial, em 1958, 1962 e 1970."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, vice do mundo com a Holanda em 1978."
+   ]
+  ],
+  "El Salvador": [
+   [
+    "Mauricio Rodríguez",
+    "c",
+    "1979 a 1982",
+    "Pipo. Tirou o México da Copa de 1982."
+   ],
+   [
+    "Giovanni Trapattoni",
+    "m",
+    "",
+    "Italiano, multicampeão com a Juventus."
+   ],
+   [
+    "Bob Paisley",
+    "m",
+    "",
+    "Inglês, tricampeão da Europa com o Liverpool."
    ]
   ],
   "West Germany": [
@@ -3198,28 +3818,22 @@
   ],
   "South Korea": [
    [
-    "Choi Eun-taek",
-    "c",
-    "1982 a 1983",
-    null
-   ],
-   [
     "Park Jong-hwan",
     "c",
     "1983 a 1984",
     "Semifinalista do Mundial sub-20 de 1983."
    ],
    [
-    "Moon Jung-sik",
-    "c",
-    "1984 a 1985",
-    null
-   ],
-   [
     "Kim Jung-nam",
     "c",
     "1980 a 1982, 1985 a 1986",
     "Classificou a Coreia para a Copa depois de 32 anos."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, campeão da Europa por dois clubes diferentes."
    ]
   ],
   "Poland": [
@@ -3294,6 +3908,12 @@
     "a",
     "1979 a 1980",
     "Treze gols numa Copa só, em 1958."
+   ],
+   [
+    "Giovanni Trapattoni",
+    "m",
+    "",
+    "Italiano, campeão de tudo com a Juventus."
    ]
   ],
   "Denmark": [
@@ -3308,6 +3928,12 @@
     "a",
     "1976 a 1979",
     "Conhecido como Nikkelaj."
+   ],
+   [
+    "Udo Lattek",
+    "m",
+    "",
+    "Alemão, multicampeão com o Bayern."
    ]
   ],
   "Paraguay": [
@@ -3322,6 +3948,12 @@
     "m",
     "",
     "Uruguaio, campeão da Libertadores e do mundo com o Olimpia em 1979."
+   ],
+   [
+    "Rinus Michels",
+    "m",
+    "",
+    "Holandês, pai do Futebol Total."
    ]
   ],
   "Soviet Union": [
@@ -3382,6 +4014,66 @@
     "a",
     "1979 a 1982",
     "Multicampeão argelino com o JS Kabylie. Vice africano em 1980."
+   ]
+  ],
+  "Canada": [
+   [
+    "Tony Waiters",
+    "c",
+    "1983 a 1986",
+    "Inglês, ex-goleiro da seleção inglesa. Quartas nas Olimpíadas de 1984."
+   ],
+   [
+    "Bruce Wilson",
+    "c",
+    "1985",
+    "Capitão do Canadá."
+   ],
+   [
+    "Eckhard Krautzun",
+    "a",
+    "1973 a 1977",
+    "Alemão que já trabalhou em quatro continentes."
+   ]
+  ],
+  "Iraq": [
+   [
+    "Ammo Baba",
+    "c",
+    "1978 a 1984",
+    "Lenda do Iraque: campeão asiático em 1982 e três vezes da Copa do Golfo."
+   ],
+   [
+    "Evaristo de Macedo",
+    "c",
+    "1986",
+    "Craque do Barcelona e do Real Madrid. Fez cinco gols num só jogo pelo Brasil."
+   ],
+   [
+    "Ernst Happel",
+    "m",
+    "",
+    "Austríaco, campeão da Europa por dois clubes diferentes."
+   ]
+  ],
+  "Northern Ireland": [
+   [
+    "Billy Bingham",
+    "c",
+    "1980 a 1986",
+    "Jogou a Copa de 1958 e ganhou da Espanha na de 1982."
+   ],
+   [
+    "Danny Blanchflower",
+    "a",
+    "1976 a 1979",
+    "Capitão do Tottenham da dobradinha e da Copa de 1958."
+   ],
+   [
+    "Terry Neill",
+    "a",
+    "1971 a 1974",
+    "Campeão da Copa da Inglaterra com o Arsenal em 1979."
    ]
   ],
   "West Germany": [
@@ -3826,6 +4518,46 @@
     "Alemão, professor de treinadores."
    ]
   ],
+  "Republic of Ireland": [
+   [
+    "Jack Charlton",
+    "c",
+    "1986 a 1990",
+    "Inglês, campeão do mundo em 1966. Levou a Irlanda à sua primeira Eurocopa."
+   ],
+   [
+    "Eoin Hand",
+    "a",
+    "1980 a 1985",
+    "Ficou fora da Copa de 1982 só no saldo de gols."
+   ],
+   [
+    "Johnny Giles",
+    "a",
+    "1973 a 1980",
+    "Cérebro do Leeds de Don Revie."
+   ]
+  ],
+  "United Arab Emirates": [
+   [
+    "Carlos Alberto Parreira",
+    "c",
+    "1984 a 1988, 1990",
+    "Campeão da Ásia com o Kuwait e com a Arábia Saudita."
+   ],
+   [
+    "Zagallo",
+    "c",
+    "1988 a 1990",
+    "Tricampeão mundial, em 1958, 1962 e 1970."
+   ],
+   [
+    "Heshmat Mohajerani",
+    "a",
+    "1980 a 1984",
+    "Iraniano. Levou o Irã à Copa de 1978."
+   ]
+  ],
   "West Germany": [
    [
     "Franz Beckenbauer",
@@ -3853,7 +4585,7 @@
     "Zagallo",
     "c",
     "1970 a 1974",
-    "Campeão do mundo em 1970. O primeiro a ganhar como jogador e como técnico."
+    "Tricampeão mundial, em 1958, 1962 e 1970."
    ],
    [
     "Carlos Alberto Parreira",
@@ -4070,12 +4802,6 @@
   ],
   "South Korea": [
    [
-    "Ko Jae-wook",
-    "c",
-    "1991",
-    null
-   ],
-   [
     "Kim Ho",
     "c",
     "1992 a 1994",
@@ -4086,15 +4812,15 @@
     "a",
     "1988 a 1990",
     "Levou a Coreia à Copa de 1990."
+   ],
+   [
+    "Johan Cruyff",
+    "m",
+    "",
+    "Holandês, tetracampeão espanhol com o Barcelona."
    ]
   ],
   "Cameroon": [
-   [
-    "Philippe Redon",
-    "c",
-    "1990 a 1993",
-    null
-   ],
    [
     "Henri Michel",
     "c",
@@ -4106,15 +4832,15 @@
     "a",
     "1988 a 1990",
     "Soviético. Levou Camarões às quartas em 1990."
+   ],
+   [
+    "Fabio Capello",
+    "m",
+    "",
+    "Italiano, tricampeão e campeão da Europa com o Milan."
    ]
   ],
   "Romania": [
-   [
-    "Mircea Rădulescu",
-    "c",
-    "1990 a 1992",
-    null
-   ],
    [
     "Cornel Dinu",
     "c",
@@ -4126,6 +4852,12 @@
     "c",
     "1993 a 1994",
     "Finalista da Copa dos Campeões com o Steaua em 1989."
+   ],
+   [
+    "Telê Santana",
+    "m",
+    "",
+    "Brasileiro, bicampeão do mundo com o São Paulo."
    ]
   ],
   "Morocco": [
@@ -4200,6 +4932,12 @@
     "c",
     "1991 a 1994",
     "Campeão búlgaro com o CSKA de Stoichkov."
+   ],
+   [
+    "Raymond Goethals",
+    "m",
+    "",
+    "Belga, campeão da Europa com o Marseille."
    ]
   ],
   "Saudi Arabia": [
@@ -4286,6 +5024,46 @@
     "m",
     "",
     "Bósnio, tricampeão grego com o AEK."
+   ]
+  ],
+  "Bolivia": [
+   [
+    "Ramiro Blacut",
+    "c",
+    "1991 a 1992",
+    "Ponta da Bolívia campeã da América em 1963."
+   ],
+   [
+    "Xabier Azkargorta",
+    "c",
+    "1993 a 1994",
+    "Espanhol do bigodão. Fez a Bolívia ganhar do Brasil em La Paz."
+   ],
+   [
+    "Johan Cruyff",
+    "m",
+    "",
+    "Holandês, tetracampeão espanhol com o Barcelona."
+   ]
+  ],
+  "Republic of Ireland": [
+   [
+    "Jack Charlton",
+    "c",
+    "1986 a 1994",
+    "Inglês, campeão do mundo em 1966. Levou a Irlanda às quartas em 1990."
+   ],
+   [
+    "Eoin Hand",
+    "a",
+    "1980 a 1985",
+    "Ficou fora da Copa de 1982 só no saldo de gols."
+   ],
+   [
+    "Johnny Giles",
+    "a",
+    "1973 a 1980",
+    "Cérebro do Leeds de Don Revie."
    ]
   ]
  },
@@ -4830,10 +5608,16 @@
     "Polonês, vice africano com a Tunísia em 1996."
    ],
    [
-    "Francesco Scoglio",
-    "c",
-    "1998",
-    null
+    "Marcello Lippi",
+    "m",
+    "",
+    "Italiano, campeão da Europa com a Juventus em 1996."
+   ],
+   [
+    "Ottmar Hitzfeld",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Dortmund em 1997."
    ]
   ],
   "Saudi Arabia": [
@@ -4920,6 +5704,26 @@
     "c",
     "1998",
     "Francês. O Feiticeiro Branco do futebol africano."
+   ]
+  ],
+  "Jamaica": [
+   [
+    "Renê Simões",
+    "c",
+    "1994 a 1998",
+    "Brasileiro. Fez da Jamaica os Reggae Boyz."
+   ],
+   [
+    "Carl Brown",
+    "a",
+    "1990 a 1994",
+    "Campeão do Caribe com a Jamaica em 1991."
+   ],
+   [
+    "Louis van Gaal",
+    "m",
+    "",
+    "Holandês, campeão da Europa com o Ajax em 1995."
    ]
   ]
  },
@@ -5161,7 +5965,7 @@
     "Bora Milutinović",
     "a",
     "1991 a 1995",
-    "Levou três seleções diferentes às oitavas em três Copas seguidas."
+    "Sérvio. Quatro Copas com quatro seleções, e a China na quinta."
    ]
   ],
   "South Korea": [
@@ -5450,16 +6254,16 @@
     "Bolillo. Colombiano, levou a Colômbia à Copa de 1998."
    ],
    [
-    "Carlos Sevilla",
-    "c",
-    "1999",
-    null
-   ],
-   [
     "Francisco Maturana",
     "a",
     "1995 a 1997",
     "Colombiano, campeão da Copa América de 2001."
+   ],
+   [
+    "Ottmar Hitzfeld",
+    "m",
+    "",
+    "Alemão, campeão da Europa com o Dortmund e com o Bayern."
    ]
   ],
   "South Africa": [
@@ -5500,6 +6304,86 @@
     "a",
     "1989 a 1992",
     "Francês, campeão africano com Camarões em 1988."
+   ]
+  ],
+  "Turkey": [
+   [
+    "Mustafa Denizli",
+    "c",
+    "1996 a 2000",
+    "Levou a Turquia às quartas da Eurocopa de 2000."
+   ],
+   [
+    "Şenol Güneş",
+    "c",
+    "2000 a 2002",
+    "Ex-goleiro. Vice turco com o Trabzonspor."
+   ],
+   [
+    "Fatih Terim",
+    "a",
+    "1993 a 1996",
+    "O Imperador. Campeão da Copa da UEFA com o Galatasaray em 2000."
+   ]
+  ],
+  "Republic of Ireland": [
+   [
+    "Mick McCarthy",
+    "c",
+    "1996 a 2002",
+    "Capitão da Irlanda em 1990. Tirou a Holanda da Copa de 2002."
+   ],
+   [
+    "Jack Charlton",
+    "a",
+    "1986 a 1995",
+    "Inglês, campeão do mundo em 1966. Levou a Irlanda às quartas em 1990."
+   ],
+   [
+    "Brian Kerr",
+    "m",
+    "",
+    "Campeão europeu sub-16 e sub-18 em 1998."
+   ]
+  ],
+  "Slovenia": [
+   [
+    "Srečko Katanec",
+    "c",
+    "1998 a 2002",
+    "Levou a Eslovênia à Eurocopa de 2000."
+   ],
+   [
+    "Zdenko Verdenik",
+    "a",
+    "1994 a 1997",
+    "Professor de treinadores na Eslovênia."
+   ],
+   [
+    "Alex Ferguson",
+    "m",
+    "",
+    "Escocês, campeão da Europa com o Manchester United em 1999."
+   ]
+  ],
+  "China": [
+   [
+    "Bobby Houghton",
+    "c",
+    "1998 a 1999",
+    "Inglês, vice da Europa com o Malmö em 1979."
+   ],
+   [
+    "Bora Milutinović",
+    "c",
+    "2000 a 2002",
+    "Sérvio. Quatro Copas com quatro seleções, e a China na quinta."
+   ],
+   [
+    "Qi Wusheng",
+    "a",
+    "1994 a 1997",
+    "Comandou a China nas Eliminatórias de 1998."
    ]
   ]
  },
@@ -5741,7 +6625,7 @@
     "Bora Milutinović",
     "a",
     "1991 a 1995",
-    "Levou três seleções diferentes às oitavas em três Copas seguidas."
+    "Sérvio. Cinco Copas com cinco seleções diferentes."
    ]
   ],
   "South Korea": [
@@ -5786,12 +6670,6 @@
   ],
   "Portugal": [
    [
-    "Agostinho Oliveira",
-    "c",
-    "2002 a 2003",
-    null
-   ],
-   [
     "Luiz Felipe Scolari",
     "c",
     "2003 a 2006",
@@ -5802,6 +6680,12 @@
     "a",
     "2000 a 2002",
     "Bicampeão português com o Porto."
+   ],
+   [
+    "José Mourinho",
+    "m",
+    "",
+    "Português, campeão da Europa com o Porto e bi inglês com o Chelsea."
    ]
   ],
   "Japan": [
@@ -5878,10 +6762,10 @@
     "Holandês, quarto lugar em duas Copas. Campeão da Europa com o PSV."
    ],
    [
-    "Graham Arnold",
-    "c",
+    "Carlo Ancelotti",
+    "m",
     "",
-    null
+    "Italiano, campeão da Europa com o Milan em 2003."
    ]
   ],
   "Iran": [
@@ -5892,16 +6776,16 @@
     "Croata, terceiro na Copa da Ásia de 2004."
    ],
    [
-    "Amir Ghalenoei",
-    "c",
-    "",
-    null
-   ],
-   [
     "Miroslav Blažević",
     "a",
     "2001",
     "O técnico dos técnicos. Terceiro lugar na Copa de 1998."
+   ],
+   [
+    "Carlos Bianchi",
+    "m",
+    "",
+    "Argentino, quatro vezes campeão da Libertadores."
    ]
   ],
   "Tunisia": [
@@ -5990,6 +6874,18 @@
     "c",
     "2004 a 2006",
     "Sérvio. Levou Gana à sua primeira Copa."
+   ],
+   [
+    "Rafa Benítez",
+    "m",
+    "",
+    "Espanhol, campeão da Europa com o Liverpool em 2005."
+   ],
+   [
+    "José Mourinho",
+    "m",
+    "",
+    "Português, campeão da Europa com o Porto e bi inglês com o Chelsea."
    ]
   ],
   "Ivory Coast": [
@@ -6004,6 +6900,12 @@
     "c",
     "2002 a 2004",
     "Francês, treinou o Saint-Étienne."
+   ],
+   [
+    "Carlo Ancelotti",
+    "m",
+    "",
+    "Italiano, campeão da Europa com o Milan em 2003."
    ]
   ],
   "Serbia and Montenegro": [
@@ -6024,6 +6926,106 @@
     "a",
     "1999 a 2000",
     "Campeão espanhol com o Real Madrid e italiano com a Sampdoria."
+   ]
+  ],
+  "Trinidad and Tobago": [
+   [
+    "Bertille St. Clair",
+    "c",
+    "2004 a 2005",
+    "Descobridor de Dwight Yorke."
+   ],
+   [
+    "Leo Beenhakker",
+    "c",
+    "2005 a 2006",
+    "Holandês. Conseguiu a primeira Copa de Trinidad e Tobago."
+   ],
+   [
+    "Renê Simões",
+    "a",
+    "2001 a 2002",
+    "Brasileiro. Levou a Jamaica à Copa de 1998."
+   ]
+  ],
+  "Angola": [
+   [
+    "Oliveira Gonçalves",
+    "c",
+    "2003 a 2006",
+    "Campeão africano sub-20 com Angola em 2001."
+   ],
+   [
+    "Carlos Queiroz",
+    "m",
+    "",
+    "Português nascido em Moçambique. Bicampeão mundial sub-20."
+   ],
+   [
+    "Carlos Bianchi",
+    "m",
+    "",
+    "Argentino, quatro vezes campeão da Libertadores."
+   ]
+  ],
+  "Czech Republic": [
+   [
+    "Karel Brückner",
+    "c",
+    "2001 a 2006",
+    "O bruxo Kleki-petra. Semifinalista da Eurocopa de 2004."
+   ],
+   [
+    "Jozef Chovanec",
+    "a",
+    "1998 a 2001",
+    "Classificou a equipe para a Euro de 2000 ganhando todos os jogos."
+   ],
+   [
+    "Dušan Uhrin",
+    "a",
+    "1994 a 1997",
+    "Vice da Eurocopa de 1996."
+   ]
+  ],
+  "Togo": [
+   [
+    "Stephen Keshi",
+    "c",
+    "2004 a 2006",
+    "Nigeriano. Levou Togo à sua primeira Copa."
+   ],
+   [
+    "Otto Pfister",
+    "c",
+    "2006",
+    "Alemão, campeão mundial sub-17 com Gana em 1991."
+   ],
+   [
+    "Rafa Benítez",
+    "m",
+    "",
+    "Espanhol, campeão da Europa com o Liverpool em 2005."
+   ]
+  ],
+  "Ukraine": [
+   [
+    "Leonid Buryak",
+    "c",
+    "2002 a 2003",
+    "Meia do Dínamo de Kiev campeão da Recopa."
+   ],
+   [
+    "Oleg Blokhin",
+    "c",
+    "2003 a 2006",
+    "Bola de Ouro em 1975. Classificou a Ucrânia para a primeira Copa."
+   ],
+   [
+    "Valeriy Lobanovskyi",
+    "a",
+    "2000 a 2001",
+    "Semifinalista da Champions com o Dínamo de Kiev em 1999."
    ]
   ]
  },
@@ -6410,12 +7412,6 @@
   ],
   "Australia": [
    [
-    "Graham Arnold",
-    "c",
-    "2006 a 2007",
-    null
-   ],
-   [
     "Pim Verbeek",
     "c",
     "2007 a 2010",
@@ -6426,6 +7422,12 @@
     "c",
     "2010",
     "Alemão, campeão da Ásia com o Urawa Reds. Auxiliar de Beckenbauer em 1990."
+   ],
+   [
+    "José Mourinho",
+    "m",
+    "",
+    "Português, campeão da Europa com o Porto e com a Inter."
    ]
   ],
   "Nigeria": [
@@ -6466,6 +7468,12 @@
     "c",
     "2006 a 2007",
     "Francês que rodou os clubes do sul da França."
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, ganhou os seis títulos de 2009 com o Barcelona."
    ]
   ],
   "Ghana": [
@@ -6534,6 +7542,18 @@
     "c",
     "2001 a 2010",
     "Alemão, campeão da Europa com a Grécia em 2004."
+   ],
+   [
+    "Guus Hiddink",
+    "m",
+    "",
+    "Holandês, quarto lugar em duas Copas."
+   ],
+   [
+    "Alex Ferguson",
+    "m",
+    "",
+    "Escocês, bicampeão da Europa com o Manchester United."
    ]
   ],
   "Serbia": [
@@ -6544,16 +7564,116 @@
     "Espanhol, bicampeão espanhol com o Athletic Bilbao."
    ],
    [
-    "Miroslav Đukić",
-    "c",
-    "2007 a 2008",
-    null
-   ],
-   [
     "Radomir Antić",
     "c",
     "2008 a 2010",
     "Campeonato e copa com o Atlético de Madrid em 1996."
+   ],
+   [
+    "José Mourinho",
+    "m",
+    "",
+    "Português, campeão da Europa com o Porto e com a Inter."
+   ]
+  ],
+  "Honduras": [
+   [
+    "Reinaldo Rueda",
+    "c",
+    "2007 a 2010",
+    "Colombiano. Levou Honduras à Copa depois de 28 anos."
+   ],
+   [
+    "Bora Milutinović",
+    "a",
+    "2003 a 2004",
+    "Sérvio. Cinco Copas com cinco seleções diferentes."
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, ganhou os seis títulos de 2009 com o Barcelona."
+   ]
+  ],
+  "New Zealand": [
+   [
+    "Ricki Herbert",
+    "c",
+    "2005 a 2010",
+    "Zagueiro da Copa de 1982. Levou o país de volta em 2010."
+   ],
+   [
+    "Guus Hiddink",
+    "m",
+    "",
+    "Holandês, quarto lugar em duas Copas."
+   ],
+   [
+    "Alex Ferguson",
+    "m",
+    "",
+    "Escocês, bicampeão da Europa com o Manchester United."
+   ]
+  ],
+  "Slovenia": [
+   [
+    "Matjaž Kek",
+    "c",
+    "2007 a 2010",
+    "Bicampeão esloveno com o Maribor. Tirou a Rússia da Copa."
+   ],
+   [
+    "Branko Oblak",
+    "a",
+    "2004 a 2006",
+    "Craque iugoslavo da Copa de 1974."
+   ],
+   [
+    "Srečko Katanec",
+    "a",
+    "1998 a 2002",
+    "Esloveno. Levou a Eslovênia a uma Eurocopa e a uma Copa."
+   ]
+  ],
+  "Slovakia": [
+   [
+    "Ján Kocian",
+    "c",
+    "2006 a 2008",
+    "Zagueiro da Copa de 1990."
+   ],
+   [
+    "Vladimír Weiss",
+    "c",
+    "2008 a 2010",
+    "Levou o Artmedia à fase de grupos da Champions em 2005."
+   ],
+   [
+    "Dušan Galis",
+    "a",
+    "2004 a 2006",
+    "Levou a Eslováquia à repescagem de 2006."
+   ]
+  ],
+  "North Korea": [
+   [
+    "Kim Jong-hun",
+    "c",
+    "2008 a 2010",
+    null
+   ],
+   [
+    "José Mourinho",
+    "m",
+    "",
+    "Português, campeão da Europa com o Porto e com a Inter."
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, ganhou os seis títulos de 2009 com o Barcelona."
    ]
   ]
  },
@@ -7035,7 +8155,7 @@
     "Alexandre Guimarães",
     "a",
     "2001 a 2002, 2005 a 2006",
-    "Brasileiro de nascimento. Levou a Costa Rica à Copa de 2002."
+    "Brasileiro de nascimento. Duas Copas com a Costa Rica."
    ]
   ],
   "Nigeria": [
@@ -7060,12 +8180,6 @@
   ],
   "Algeria": [
    [
-    "Abdelhak Benchikha",
-    "c",
-    "2010 a 2011",
-    null
-   ],
-   [
     "Vahid Halilhodžić",
     "c",
     "2011 a 2014",
@@ -7076,6 +8190,12 @@
     "a",
     "1981 a 1982, 1984 a 1986, 2007 a 2010",
     "Classificou a Argélia depois de 24 anos, naquele jogo contra o Egito."
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, bicampeão da Europa com o Barcelona."
    ]
   ],
   "Ecuador": [
@@ -7095,7 +8215,7 @@
     "Luis Fernando Suárez",
     "a",
     "2004 a 2007",
-    "Colombiano. Levou o Equador às oitavas em 2006."
+    "Colombiano. Levou Honduras às quartas das Olimpíadas de 2012."
    ]
   ],
   "Ghana": [
@@ -7150,6 +8270,52 @@
     "a",
     "2001 a 2010",
     "Alemão, campeão da Europa com a Grécia em 2004."
+   ],
+   [
+    "Carlo Ancelotti",
+    "m",
+    "",
+    "Italiano, tricampeão da Europa, a última com o Real Madrid."
+   ]
+  ],
+  "Honduras": [
+   [
+    "Luis Fernando Suárez",
+    "c",
+    "2011 a 2014",
+    "Colombiano. Levou Honduras às quartas das Olimpíadas de 2012."
+   ],
+   [
+    "Reinaldo Rueda",
+    "a",
+    "2007 a 2010",
+    "Colombiano. Levou Honduras a 2010 e o Equador a 2014."
+   ],
+   [
+    "Diego Simeone",
+    "m",
+    "",
+    "Argentino, campeão espanhol com o Atlético de Madrid."
+   ]
+  ],
+  "Bosnia and Herzegovina": [
+   [
+    "Safet Sušić",
+    "c",
+    "2009 a 2014",
+    "Eleito o maior jogador da história do Paris Saint-Germain."
+   ],
+   [
+    "Miroslav Blažević",
+    "a",
+    "2008 a 2009",
+    "Terceiro na Copa de 1998 com a Croácia."
+   ],
+   [
+    "Meho Kodro",
+    "a",
+    "2008",
+    "Goleador da Real Sociedad que chegou ao Barcelona."
    ]
   ]
  },
@@ -7466,6 +8632,12 @@
     "c",
     "2016 a 2018",
     "Francês, campeão africano com Zâmbia e com a Costa do Marfim."
+   ],
+   [
+    "Zinedine Zidane",
+    "m",
+    "",
+    "Francês, tricampeão da Champions com o Real Madrid."
    ]
   ],
   "Croatia": [
@@ -7519,7 +8691,7 @@
     "Hernán Darío Gómez",
     "a",
     "1995 a 1998, 2010 a 2011",
-    "Bolillo. Levou o Equador à sua primeira Copa."
+    "Bolillo. Levou a Colômbia e o Equador à Copa. Agora, o Panamá."
    ],
    [
     "Jorge Luis Pinto",
@@ -7753,6 +8925,46 @@
     "2017 a 2018",
     "Zagueiro campeão alemão com o Werder Bremen em 2004."
    ]
+  ],
+  "Panama": [
+   [
+    "Hernán Darío Gómez",
+    "c",
+    "2014 a 2018",
+    "Bolillo. Levou a Colômbia e o Equador à Copa. Agora, o Panamá."
+   ],
+   [
+    "Julio Dely Valdés",
+    "a",
+    "2010 a 2013",
+    "Maior ídolo do futebol panamenho. Vice da Copa Ouro de 2013."
+   ],
+   [
+    "Alexandre Guimarães",
+    "a",
+    "2006 a 2008",
+    "Brasileiro de nascimento. Duas Copas com a Costa Rica."
+   ]
+  ],
+  "Iceland": [
+   [
+    "Lars Lagerbäck",
+    "c",
+    "2012 a 2016",
+    "Sueco. Levou a Islândia às quartas da Eurocopa de 2016."
+   ],
+   [
+    "Heimir Hallgrímsson",
+    "c",
+    "2013 a 2018",
+    "Dentista. Levou a Islândia às quartas da Eurocopa de 2016."
+   ],
+   [
+    "Ólafur Jóhannesson",
+    "a",
+    "2007 a 2011",
+    "Tricampeão islandês com o FH."
+   ]
   ]
  },
  "2022": {
@@ -7793,7 +9005,7 @@
     "Julen Lopetegui",
     "a",
     "2016 a 2018",
-    "Campeão europeu sub-19 e sub-21."
+    "Espanhol, campeão da Liga Europa com o Sevilla em 2020."
    ]
   ],
   "Netherlands": [
@@ -8204,16 +9416,16 @@
     "Francês, terceiro na Copa Africana de 2012 com o Mali."
    ],
    [
-    "Mondher Kebaier",
-    "c",
-    "2019 a 2022",
-    null
-   ],
-   [
     "Jalel Kadri",
     "c",
     "2022",
     null
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, quatro vezes campeão inglês com o Manchester City."
    ]
   ],
   "Saudi Arabia": [
@@ -8238,12 +9450,6 @@
   ],
   "Costa Rica": [
    [
-    "Gustavo Matosas",
-    "c",
-    "2018 a 2019",
-    null
-   ],
-   [
     "Rónald González",
     "c",
     "2019 a 2021",
@@ -8253,7 +9459,13 @@
     "Luis Fernando Suárez",
     "c",
     "2021 a 2022",
-    "Colombiano. Levou o Equador às oitavas em 2006."
+    "Colombiano. Levou Honduras às quartas das Olimpíadas de 2012."
+   ],
+   [
+    "Carlo Ancelotti",
+    "m",
+    "",
+    "Italiano, quatro vezes campeão da Champions."
    ]
   ],
   "Ecuador": [
@@ -8261,19 +9473,19 @@
     "Hernán Darío Gómez",
     "c",
     "1999 a 2004, 2018 a 2019",
-    "Bolillo. Levou o Equador à sua primeira Copa."
-   ],
-   [
-    "Jorge Célico",
-    "c",
-    "2019 a 2020",
-    null
+    "Bolillo. Levou a Colômbia e o Equador à Copa. Agora, o Panamá."
    ],
    [
     "Gustavo Alfaro",
     "c",
     "2020 a 2022",
     "Argentino, campeão da Sul-Americana com o Arsenal de Sarandí."
+   ],
+   [
+    "Zinedine Zidane",
+    "m",
+    "",
+    "Francês, tricampeão da Champions com o Real Madrid."
    ]
   ],
   "Ghana": [
@@ -8334,6 +9546,66 @@
     "c",
     "2021 a 2022",
     "Piksi. Craque de 1990 e campeão japonês com o Nagoya."
+   ]
+  ],
+  "Canada": [
+   [
+    "John Herdman",
+    "c",
+    "2018 a 2022",
+    "Inglês. Duas medalhas olímpicas com a seleção feminina."
+   ],
+   [
+    "Benito Floro",
+    "a",
+    "2013 a 2016",
+    "Espanhol. Levou o pequeno Albacete à elite e treinou o Real Madrid."
+   ],
+   [
+    "Thomas Tuchel",
+    "m",
+    "",
+    "Alemão, campeão da Champions com o Chelsea em 2021."
+   ]
+  ],
+  "Qatar": [
+   [
+    "Félix Sánchez",
+    "c",
+    "2017 a 2022",
+    "Espanhol, campeão da Ásia com o Catar em 2019."
+   ],
+   [
+    "Jorge Fossati",
+    "a",
+    "2016 a 2017",
+    "Campeão da Recopa e da Sul-Americana com a LDU em 2009."
+   ],
+   [
+    "José Daniel Carreño",
+    "a",
+    "2015 a 2016",
+    "Uruguaio, campeão saudita com o Al-Nassr em 2014."
+   ]
+  ],
+  "Wales": [
+   [
+    "Ryan Giggs",
+    "c",
+    "2018 a 2020",
+    "Treze vezes campeão inglês com o Manchester United."
+   ],
+   [
+    "Rob Page",
+    "c",
+    "2020 a 2022",
+    "Levou Gales às oitavas da Eurocopa de 2020."
+   ],
+   [
+    "Chris Coleman",
+    "a",
+    "2012 a 2017",
+    "Semifinalista da Eurocopa de 2016."
    ]
   ]
  },
@@ -8755,7 +10027,7 @@
     "Carlos Queiroz",
     "a",
     "2019 a 2020",
-    "Português. Levou o Irã a duas Copas seguidas."
+    "Português. Quatro Copas como técnico."
    ]
   ],
   "Paraguay": [
@@ -8783,7 +10055,7 @@
     "Graham Arnold",
     "c",
     "2006 a 2007, 2018 a 2024",
-    "Levou a Austrália às oitavas em 2022."
+    "Australiano. Levou a Austrália às oitavas em 2022."
    ],
    [
     "Tony Popovic",
@@ -8815,7 +10087,7 @@
     "Carlos Queiroz",
     "a",
     "2011 a 2019, 2022",
-    "Português. Levou o Irã a duas Copas seguidas."
+    "Português. Quatro Copas como técnico."
    ]
   ],
   "Tunisia": [
@@ -8921,7 +10193,7 @@
     "Carlos Queiroz",
     "c",
     "2026",
-    "Português. Levou o Irã a duas Copas seguidas."
+    "Português. Quatro Copas como técnico."
    ]
   ],
   "Egypt": [
@@ -8941,7 +10213,7 @@
     "Carlos Queiroz",
     "a",
     "2021 a 2022",
-    "Português. Levou o Irã a duas Copas seguidas."
+    "Português. Quatro Copas como técnico."
    ]
   ],
   "Norway": [
@@ -9022,6 +10294,286 @@
     "a",
     "2020 a 2022",
     "Francês, auxiliar de Renard em dois títulos africanos."
+   ]
+  ],
+  "Turkey": [
+   [
+    "Stefan Kuntz",
+    "c",
+    "2021 a 2023",
+    "Alemão, bicampeão europeu sub-21."
+   ],
+   [
+    "Vincenzo Montella",
+    "c",
+    "2023 a 2026",
+    "Italiano. Levou a Turquia às quartas da Eurocopa de 2024."
+   ],
+   [
+    "Şenol Güneş",
+    "a",
+    "2000 a 2004, 2019 a 2021",
+    "Ex-goleiro. Vice turco com o Trabzonspor."
+   ]
+  ],
+  "Canada": [
+   [
+    "John Herdman",
+    "c",
+    "2018 a 2023",
+    "Inglês. Levou o Canadá à Copa depois de 36 anos."
+   ],
+   [
+    "Mauro Biello",
+    "c",
+    "2023 a 2024",
+    "Ídolo do Montreal como jogador."
+   ],
+   [
+    "Jesse Marsch",
+    "c",
+    "2024 a 2026",
+    "Americano. Quarto lugar com o Canadá na Copa América de 2024."
+   ]
+  ],
+  "New Zealand": [
+   [
+    "Darren Bazeley",
+    "c",
+    "2023 a 2026",
+    "Inglês. Campeão da Oceania em 2024."
+   ],
+   [
+    "Danny Hay",
+    "a",
+    "2019 a 2022",
+    "Ex-capitão da Nova Zelândia. Jogou no Leeds."
+   ],
+   [
+    "Anthony Hudson",
+    "a",
+    "2014 a 2017",
+    "Campeão da Oceania em 2016. Filho do craque Alan Hudson."
+   ]
+  ],
+  "Iraq": [
+   [
+    "Jesús Casas",
+    "c",
+    "2022 a 2025",
+    "Espanhol, campeão da Copa do Golfo de 2023."
+   ],
+   [
+    "Graham Arnold",
+    "c",
+    "2025 a 2026",
+    "Australiano. Levou a Austrália às oitavas em 2022."
+   ],
+   [
+    "Srečko Katanec",
+    "a",
+    "2018 a 2021",
+    "Esloveno. Levou a Eslovênia a uma Eurocopa e a uma Copa."
+   ]
+  ],
+  "Haiti": [
+   [
+    "Jean-Jacques Pierre",
+    "c",
+    "2021 a 2023",
+    "Zagueiro do Haiti que fez carreira na França."
+   ],
+   [
+    "Gabriel Calderón",
+    "c",
+    "2023 a 2024",
+    "Argentino, vice do mundo em 1990 como jogador."
+   ],
+   [
+    "Sébastien Migné",
+    "c",
+    "2024 a 2026",
+    "Francês, auxiliar de Camarões na Copa de 2022."
+   ]
+  ],
+  "Bosnia and Herzegovina": [
+   [
+    "Savo Milošević",
+    "c",
+    "2023 a 2024",
+    "Artilheiro da Eurocopa de 2000."
+   ],
+   [
+    "Sergej Barbarez",
+    "c",
+    "2024 a 2026",
+    "Artilheiro do Campeonato Alemão em 2001 pelo Hamburgo."
+   ],
+   [
+    "Pep Guardiola",
+    "m",
+    "",
+    "Espanhol, três Champions e uma prateleira de ligas."
+   ]
+  ],
+  "Panama": [
+   [
+    "Thomas Christiansen",
+    "c",
+    "2020 a 2026",
+    "Espanhol. Levou o Panamá à final da Copa Ouro e às quartas da Copa América."
+   ],
+   [
+    "Américo Gallego",
+    "a",
+    "2019 a 2020",
+    "Argentino, campeão do mundo em 1978."
+   ],
+   [
+    "Hernán Darío Gómez",
+    "a",
+    "2014 a 2018",
+    "Bolillo. Levou a Colômbia e o Equador à Copa. Agora, o Panamá."
+   ]
+  ],
+  "Qatar": [
+   [
+    "Carlos Queiroz",
+    "c",
+    "2023",
+    "Português. Quatro Copas como técnico."
+   ],
+   [
+    "Tintín Márquez",
+    "c",
+    "2023 a 2024",
+    "Espanhol, campeão da Ásia com o Catar em 2024."
+   ],
+   [
+    "Julen Lopetegui",
+    "c",
+    "2025 a 2026",
+    "Espanhol, campeão da Liga Europa com o Sevilla em 2020."
+   ]
+  ],
+  "DR Congo": [
+   [
+    "Sébastien Desabre",
+    "c",
+    "2022 a 2026",
+    "Francês. Semifinalista da Copa Africana de 2023."
+   ],
+   [
+    "Héctor Cúper",
+    "a",
+    "2021 a 2022",
+    "Argentino. Levou o Egito à Copa de 2018."
+   ],
+   [
+    "Florent Ibengé",
+    "a",
+    "2014 a 2019",
+    "Terceiro na Copa Africana de 2015."
+   ]
+  ],
+  "Uzbekistan": [
+   [
+    "Srečko Katanec",
+    "c",
+    "2021 a 2025",
+    "Esloveno. Levou a Eslovênia a uma Eurocopa e a uma Copa."
+   ],
+   [
+    "Timur Kapadze",
+    "c",
+    "2025",
+    "Ex-capitão. Levou o Uzbequistão às Olimpíadas de 2024."
+   ],
+   [
+    "Fabio Cannavaro",
+    "c",
+    "2025 a 2026",
+    "Italiano, capitão do título de 2006 e Bola de Ouro."
+   ]
+  ],
+  "Curaçao": [
+   [
+    "Remko Bicentini",
+    "c",
+    "2022 a 2023",
+    "Campeão do Caribe com Curaçao em 2017."
+   ],
+   [
+    "Dean Gorré",
+    "c",
+    "2023",
+    "Holandês, formado como meia no Feyenoord."
+   ],
+   [
+    "Dick Advocaat",
+    "c",
+    "2024 a 2026",
+    "Holandês, o Pequeno General. Mais de 40 anos de banco."
+   ]
+  ],
+  "Jordan": [
+   [
+    "Adnan Hamad",
+    "c",
+    "2021 a 2023",
+    "Iraquiano. Levou a Jordânia às quartas da Ásia em 2011."
+   ],
+   [
+    "Hussein Ammouta",
+    "c",
+    "2023 a 2024",
+    "Marroquino, vice da Ásia com a Jordânia em 2023."
+   ],
+   [
+    "Jamal Sellami",
+    "c",
+    "2024 a 2026",
+    "Marroquino, campeão africano de nações e marroquino com o Raja."
+   ]
+  ],
+  "Czech Republic": [
+   [
+    "Jaroslav Šilhavý",
+    "c",
+    "2018 a 2023",
+    "Quartas da Eurocopa de 2020."
+   ],
+   [
+    "Ivan Hašek",
+    "c",
+    "2024 a 2025",
+    "Capitão da Tchecoslováquia na Copa de 1990."
+   ],
+   [
+    "Miroslav Koubek",
+    "c",
+    "2025 a 2026",
+    "Campeão tcheco com o Viktoria Plzeň em 2015."
+   ]
+  ],
+  "Cape Verde": [
+   [
+    "Bubista",
+    "c",
+    "2020 a 2026",
+    "Levou Cabo Verde às quartas da Copa Africana de 2023."
+   ],
+   [
+    "Rui Águas",
+    "a",
+    "2014 a 2019",
+    "Português, goleador do Benfica e do Porto."
+   ],
+   [
+    "Lúcio Antunes",
+    "a",
+    "2010 a 2013",
+    "Controlador de voo. Levou Cabo Verde às quartas africanas de 2013."
    ]
   ]
  }
