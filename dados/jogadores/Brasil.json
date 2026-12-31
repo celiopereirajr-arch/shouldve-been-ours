@@ -441,7 +441,7 @@
 {"id":50082,"nome":"Jorginho Putinatti","nasc":1959,"linha":"M","posicao":"MO","forca":84},
 {"id":50083,"nome":"Marinho do Bangu","nasc":1957,"linha":"A","posicao":"PD","forca":84},
 {"id":50084,"nome":"Assis","nasc":1952,"linha":"A","posicao":"SA","forca":84,"pe":"esquerdo"},
-{"id":50085,"nome":"Washington Casal 20","nasc":1960,"linha":"A","posicao":"CA","forca":84},
+{"id":50085,"nome":"Washington Casal 20","nasc":1960,"linha":"A","posicao":"CA","forca":84,"pe":"direito"},
 {"id":50086,"nome":"Luís Carlos Winck","nasc":1963,"linha":"D","posicao":"LD","forca":83,"notas":{"1998":74,"2002":67},"pe":"direito"},
 {"id":50087,"nome":"Geovani","nasc":1964,"linha":"M","posicao":"MC","forca":86,"pe":"direito"},
 {"id":50088,"nome":"Edmar","nasc":1960,"linha":"A","posicao":"CA","forca":83},

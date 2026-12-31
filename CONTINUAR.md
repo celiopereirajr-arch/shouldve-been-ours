@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.3** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.3.1** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -59,7 +59,6 @@ Em `ferramentas/treinadores/`:
 
 ## O que falta
 
-- Pé bom do Washington (Casal 20, id 50085): nenhuma fonte informa. Fica sem o campo até aparecer uma.
 - As 13 línguas de 11.2 foram conferidas por amostra, não por quem fala a língua.
 
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
