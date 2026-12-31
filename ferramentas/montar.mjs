@@ -90,10 +90,10 @@ for(const f of fs.readdirSync(R+'dados/idiomas').filter(f=>f.endsWith('.json')&&
 avisos.slice(0,20).forEach(a=>console.warn('aviso:',a));
 if(erros.length){console.error(`\n${erros.length} erro(s). O site não foi alterado.\n- `+erros.join('\n- '));process.exit(1)}
 
-// ---------- técnicos: dados/treinadores/. opcoes.json (quem pode ser escolhido em cada Copa), reais.json (quem dirigiu de verdade), fim.json (último ano no banco) e textos-en.json (os textos em inglês)
-const TEC={t:[],e:[],l:{},r:le('treinadores/reais.json'),f:le('treinadores/fim.json')};
-{const O=le('treinadores/opcoes.json'),E=le('treinadores/textos-en.json'),k=new Map();for(const c of COPAS){const y=c[0],o=TEC.l[y]={};for(const[s]of c[3]){const l=O[y]?.[s];if(!l||l.length<3){mal(`treinadores/opcoes.json: ${s} em ${y} precisa de pelo menos 3 técnicos`);continue}if(!TEC.r[y]?.[s]?.length)mal(`treinadores/reais.json: falta o técnico de ${s} em ${y}`);
-  o[s]=l.map(q=>{if(!q.nome||!q.texto||/[<>]/.test(q.nome+q.texto))mal(`treinadores/opcoes.json: ${s} em ${y}, ${q.nome}: falta o nome ou o texto`);if(!(TEC.f[q.nome]>=y))mal(`treinadores/fim.json: ${q.nome} aparece em ${y}, depois do último ano dele`);if(!k.has(q.texto)){if(!E[q.texto])avisos.push(`treinadores/textos-en.json: falta traduzir "${q.texto}"`);k.set(q.texto,TEC.t.length);TEC.t.push(q.texto);TEC.e.push(E[q.texto]||'')}return[q.nome,q.periodo||'',k.get(q.texto)]})}}}
+// ---------- técnicos: dados/treinadores/. opcoes.json (quem pode ser escolhido em cada Copa), reais.json (quem dirigiu de verdade), fim.json (último ano no banco) e textos-<língua>.json (as traduções; a língua que ainda não tem usa o inglês)
+const TL=fs.readdirSync(R+'dados/treinadores').map(f=>/^textos-(\w\w)\.json$/.exec(f)?.[1]).filter(Boolean),TEC={t:[],x:Object.fromEntries(TL.map(g=>[g,[]])),l:{},r:le('treinadores/reais.json'),f:le('treinadores/fim.json')};
+{const O=le('treinadores/opcoes.json'),E=Object.fromEntries(TL.map(g=>[g,le(`treinadores/textos-${g}.json`)])),k=new Map();if(!E.en)mal('treinadores: falta textos-en.json');for(const c of COPAS){const y=c[0],o=TEC.l[y]={};for(const[s]of c[3]){const l=O[y]?.[s];if(!l||l.length<3){mal(`treinadores/opcoes.json: ${s} em ${y} precisa de pelo menos 3 técnicos`);continue}if(!TEC.r[y]?.[s]?.length)mal(`treinadores/reais.json: falta o técnico de ${s} em ${y}`);
+  o[s]=l.map(q=>{if(!q.nome||!q.texto||/[<>]/.test(q.nome+q.texto))mal(`treinadores/opcoes.json: ${s} em ${y}, ${q.nome}: falta o nome ou o texto`);if(!(TEC.f[q.nome]>=y))mal(`treinadores/fim.json: ${q.nome} aparece em ${y}, depois do último ano dele`);if(!k.has(q.texto)){k.set(q.texto,TEC.t.length);TEC.t.push(q.texto);for(const g of TL){if(!E[g][q.texto])avisos.push(`treinadores/textos-${g}.json: falta traduzir "${q.texto}"`);TEC.x[g].push(E[g][q.texto]||'')}}return[q.nome,q.periodo||'',k.get(q.texto)]})}}}
 
 // ---------- dados.js compacto, o que o jogo lê
 const j=JSON.stringify,cj=(n,v)=>`const ${n}=${j(v)};\n`;

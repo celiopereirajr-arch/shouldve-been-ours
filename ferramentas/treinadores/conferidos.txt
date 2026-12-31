@@ -8,3 +8,10 @@ Rodada 2: Argentina, Chile, Uruguai (RSSSF), Alemanha (parte), Brasil, Portugal,
 Rodada 3: Escócia, Bélgica, Polônia, Japão, Iugoslávia, Áustria (parte) e Eurocopas. Falta: Hungria, Suécia, Dinamarca, EUA e carreira de jogador.
 
 Último ano no banco (fim.txt): levantado de conhecimento geral, ainda sem fonte para cada nome.
+
+31/12, terceira conferência:
+- Ano em que cada um parou: fim.txt traz a fonte de cada nome (Transfermarkt, RSSSF, Wikipedia, imprensa). sem_fonte.txt lista os 12 que ainda estão só pelo que é sabido.
+- Títulos nacionais: 130 dos 198 textos comparados com o campeão e o técnico de cada temporada (Transfermarkt). Corrigido: Kasperczak, bicampeão e não tri com o Wisła.
+- Carreira de jogador: textos que citam Copas comparados com os convocados e gols reais do próprio jogo. Nenhum erro.
+- Eurocopas: finalistas e semifinalistas comparados com a lista de todas as edições. Nenhum erro.
+Falta: 68 textos de título que não estão nessa base, os 12 anos sem fonte e as línguas it de nl pl cs hu ro ru ar ja zh hi id (arquivos xx1.txt, xx2.txt e xx70.txt, na ordem de textos_pt.txt).

@@ -1,215 +1,461 @@
-# nome|último ano no banco (ou da morte). Só quem foi além da última Copa em que já aparece. Levantado de conhecimento geral: conferir com fonte
-Herbert Chapman|1933
-Josef Uridil|1954
-Jack Butler|1955
-Jimmy Hogan|1950
-Bob Jackson|1955
-György Orth|1961
-Tom Whittaker|1956
-Arthur Rowe|1962
-Bill Gormlie|1959
-Gündüz Kılıç|1972
-Helmut Kronsbein|1976
-Lajos Czeizler|1964
-Richard Schneider|1961
-Sandro Puppo|1962
-Andy Beattie|1967
-Edi Frühwirth|1967
-Flávio Costa|1965
-George Raynor|1968
-Jimmy Murphy|1964
-Luis Carniglia|1970
-Manuel Fleitas Solich|1971
-Matt Busby|1971
-Peter Doherty|1962
-Stan Cullis|1969
-Ted Drake|1961
-Zezé Moreira|1978
-Adolfo Pedernera|1977
-Gabriel Ochoa Uribe|1991
-Zlatko Čajkovski|1982
-Boris Arkadyev|1969
-Albert Batteux|1980
-Bill Nicholson|1974
-Béla Guttmann|1974
-Fernando Riera|1982
-Ignacio Trelles|1990
-Juan Carlos Lorenzo|1986
-Max Merkel|1982
-Nereo Rocco|1977
-Osvaldo Zubeldía|1981
-Otto Glória|1982
-Didi|1986
-Gavriil Kachalin|1974
-Jaroslav Vejvoda|1980
-Mikhail Yakushin|1974
-Emmanuel Scheffer|1978
-Aymoré Moreira|1978
-Blagoje Vidinić|1978
-Edmondo Fabbri|1978
-František Fadrhonc|1981
-Georg Keßler|1990
-Helenio Herrera|1981
-Juan Hohberg|1978
-Rudi Gutendorf|2002
-Rale Rasic|1986
-Bob Houghton|2010
-Frank O'Farrell|1982
-Helmut Senekowitsch|1986
-Hennes Weisweiler|1983
-Kazimierz Górski|1982
-Lajos Baróti|1982
-Bob Paisley|1983
-Brian Clough|1993
-John Adshead|1998
-Osvaldo Brandão|1986
-Ammo Baba|1994
-Billy Bingham|1993
-Evaristo de Macedo|2006
-György Mezey|2010
-Jacek Gmoch|1998
-Udo Lattek|2000
-Valeri Lobanovsky|2001
-Bobby Robson|2004
-Carlos Alberto Silva|2002
-Eduard Malofeev|2006
-Jozef Vengloš|2002
-Konstantin Beskov|1995
-Mahmoud El-Gohary|2007
-Mike Smith|1995
-Mircea Lucescu|2025
-Sebastião Lazaroni|2014
-Bob Gansler|2006
-Candinho|2002
-Clemens Westerhof|1998
-César Luis Menotti|2006
-Dušan Bajević|2010
-Kim Ho|2008
-Olle Nordin|2006
-Valery Nepomnyashchy|2014
-Walter Meeuws|1998
-Telê Santana|1996
-Anghel Iordănescu|2016
-Cha Bum-kun|2010
-Carlos Bilardo|2003
-Clive Barker|2014
-Cornel Dinu|2002
-Dimitar Penev|2010
-Egil Olsen|2013
-Graham Taylor|2003
-Josef Hickersberger|2012
-Nelo Vingada|2017
-Nils Johan Semb|2003
-Park Jong-hwan|2010
-Paulo César Carpegiani|2019
-Paulo Roberto Falcão|2016
-Sepp Piontek|2002
-Terry Venables|2002
-Tomislav Ivić|2002
-Xabier Azkargorta|2014
-Anatoliy Byshovets|2009
-Artur Jorge|2014
-Brian Kerr|2011
-Bruno Metsu|2012
-Daniel Passarella|2012
-Eckhard Krautzun|2006
-Emerson Leão|2012
-Ever Hugo Almeida|2014
-Fatih Terim|2024
-Gérard Houllier|2011
-Jomo Sono|2018
-Luis Cubilla|2010
-Manuel Lapuente|2010
-Mick McCarthy|2023
-Milan Máčala|2010
-Mustafa Denizli|2022
-Nasser Al-Johar|2011
-Oleg Romantsev|2006
-Pierre Lechantre|2018
-Robert Waseige|2006
-Slobodan Santrač|2010
-Vanderlei Luxemburgo|2023
-Víctor Púa|2010
-Winfried Schäfer|2018
-Zdenko Verdenik|2014
-Branko Ivanković|9999
-Carlos Bianchi|2013
-Enrique Meza|2018
-Francisco Maturana|2010
-Frank Farina|2014
-Henri Michel|2012
-Jo Bonfrère|2010
-Marcos Paquetá|2018
-Oleg Blokhin|2013
-Philippe Troussier|2024
-Rafa Benítez|9999
-Renê Simões|2014
-Roger Lemerre|2018
-Rolf Fringer|2010
-Zlatko Kranjčar|2018
-Aníbal Ruiz|2014
-Arie Haan|2014
-Augustine Eguavoen|2024
-Berti Vogts|2014
-Claude Le Roy|2021
-Joel Santana|2014
-José Mourinho|9999
-Marco van Basten|2014
-Matjaž Kek|9999
-Otto Pfister|2018
-Radomir Antić|2014
-Sven-Göran Eriksson|2019
-Zico|2014
-Alberto Zaccheroni|2018
-Avram Grant|2025
-Cesare Prandelli|2020
-Choi Kang-hee|2023
-Diego Maradona|2020
-Diego Simeone|9999
-Guus Hiddink|2021
-Igor Štimac|9999
-Mano Menezes|9999
-Marcello Lippi|2019
-Hong Myung-bo|9999
-Pim Verbeek|2018
-Ricardo La Volpe|2018
-Roberto Donadoni|2018
-Safet Sušić|2018
-Slaven Bilić|9999
-Steve McClaren|9999
-Víctor Manuel Vucetich|9999
-Alexandre Guimarães|9999
-Bob Bradley|9999
-Erik Hamrén|2023
-Gernot Rohr|9999
-Heimir Hallgrímsson|9999
-Jorge Luis Pinto|2022
-José Pékerman|2023
-Leonid Slutsky|9999
-Ricardo Gareca|9999
-Stanislav Cherchesov|9999
-Shin Tae-yong|9999
-Thomas Frank|9999
-Waldemar Fornalik|9999
-Óscar Ramírez|9999
-Ange Postecoglou|9999
-Chris Coleman|9999
-Czesław Michniewicz|9999
-Diego Aguirre|9999
-Dragan Stojković|9999
-Gerardo Martino|9999
-James Kwesi Appiah|9999
-Jerzy Brzęczek|9999
-Jorge Fossati|9999
-Juan Antonio Pizzi|9999
-Juan Carlos Osorio|9999
-Jürgen Klopp|9999
-Kasper Hjulmand|9999
-Luis Fernando Suárez|9999
-Miguel Herrera|9999
-Mladen Krstajić|9999
-Paulo Sousa|9999
-Rigobert Song|9999
-Rob Page|9999
-Rónald González|9999
-Tite|9999
+# nome|último ano no banco|fonte. 9999 = ainda na ativa. Quem não está aqui para no último ano que aparece em listas.txt ou nas Copas
+Adam Nawałka|2013|Transfermarkt
+Adolfo Pedernera|1965|RSSSF
+Afshin Ghotbi|2020|Transfermarkt
+Aimé Jacquet|1991|Transfermarkt
+Akira Nishino|2015|Transfermarkt
+Alain Giresse|2000|Transfermarkt
+Albert Batteux|1979|Transfermarkt
+Alberto Zaccheroni|2019|sem fonte
+Alejandro Sabella|2011|Transfermarkt
+Alex Ferguson|2013|Transfermarkt
+Alex McLeish|2015|Transfermarkt
+Alexandre Guimarães|2013|Transfermarkt
+Alfio Basile|2010|Transfermarkt
+Alfredo Foni|1976|Transfermarkt
+Alfréd Schaffer|1942|Transfermarkt
+Alketas Panagoulias|1999|Transfermarkt
+Amadeo García|1933|Transfermarkt
+Américo Gallego|2013|Transfermarkt
+Anatoliy Byshovets|2007|Transfermarkt
+Andy Beattie|1965|Transfermarkt
+Ange Postecoglou|9999|Transfermarkt
+Anghel Iordănescu|2016|RSSSF
+Ante Čačić|2022|Transfermarkt
+Anthony Hudson|2018|Transfermarkt
+Antonis Georgiadis|1988|Transfermarkt
+Aníbal Ruiz|2007|Transfermarkt
+Arie Haan|2015|Transfermarkt
+Arrigo Sacchi|1997|Transfermarkt
+Arthur Rowe|1954|Transfermarkt
+Augustine Eguavoen|2025|Vanguard
+Augusto Rangone|1933|Transfermarkt
+Avram Grant|2024|Planet Football
+Azeglio Vicini|1993|Transfermarkt
+Benito Floro|2003|Transfermarkt
+Bert van Marwijk|2008|Transfermarkt
+Berti Vogts|2014|RSSSF
+Bill Gormlie|1959|Wikipedia, técnicos do Anderlecht
+Bill Nicholson|1974|Transfermarkt
+Billy Bingham|1993|RSSSF
+Blagoje Vidinić|1979|RSSSF
+Bo Johansson|2005|Transfermarkt
+Bob Bradley|9999|Transfermarkt
+Bob Gansler|2005|Transfermarkt
+Bob Houghton|2011|Wikipedia
+Bob Jackson|1952|Transfermarkt
+Bob Paisley|1983|Transfermarkt
+Bobby Robson|2004|The Analyst
+Boris Arkadyev|1965|Transfermarkt
+Branko Elsner|1976|Transfermarkt
+Branko Ivanković|9999|VnExpress
+Brian Clough|1993|Transfermarkt
+Brian Kerr|2011|Irish Times
+Bruce Arena|2025|Transfermarkt
+Bruno Metsu|2011|RSSSF
+Béla Guttmann|1973|Transfermarkt
+Candinho|1996|Transfermarkt
+Carlo Ancelotti|2025|Transfermarkt
+Carlo Carcano|1949|Transfermarkt
+Carlos Alberto Parreira|2002|Transfermarkt
+Carlos Alberto Silva|2003|Transfermarkt
+Carlos Bianchi|2014|Transfermarkt
+Carlos Bilardo|2004|Transfermarkt
+Carlos Queiroz|2004|Transfermarkt
+Cesare Maldini|1975|Transfermarkt
+Cesare Prandelli|2019|Transfermarkt
+Cha Bum-kun|2010|Wikipedia
+Choi Kang-hee|2024|Transfermarkt
+Chris Coleman|9999|Transfermarkt
+Chris Hughton|2021|Transfermarkt
+Clarence Seedorf|2018|Transfermarkt
+Claude Le Roy|2021|RSSSF
+Claudio Borghi|2010|Transfermarkt
+Clemens Westerhof|1985|Transfermarkt
+Constantin Teașcă|1971|Transfermarkt
+Craig Brown|2012|Transfermarkt
+Czesław Michniewicz|9999|Transfermarkt
+César Luis Menotti|2008|Transfermarkt
+Daniel Garnero|2012|Transfermarkt
+Daniel Jeandupeux|2009|Transfermarkt
+Daniel Passarella|2007|Transfermarkt
+Danny Blanchflower|1979|Transfermarkt
+Dean Gorré|2011|Transfermarkt
+Dick Advocaat|2023|Transfermarkt
+Didi|1990|Wikipedia
+Didier Deschamps|2012|Transfermarkt
+Diego Aguirre|9999|Transfermarkt
+Diego Alonso|2020|Transfermarkt
+Diego Cocca|2023|Transfermarkt
+Diego Maradona|2020|Transfermarkt
+Diego Simeone|9999|Transfermarkt
+Dino Zoff|2005|Transfermarkt
+Djamel Belmadi|2026|Transfermarkt
+Domenico Tedesco|2022|Transfermarkt
+Don Revie|1974|Transfermarkt
+Dorival Júnior|2025|Transfermarkt
+Dragan Stojković|9999|sem fonte
+Dušan Bajević|2010|Transfermarkt
+Eckhard Krautzun|2000|Transfermarkt
+Edgardo Bauza|2015|Transfermarkt
+Edmondo Fabbri|1976|Transfermarkt
+Eduard Malofeev|1997|Transfermarkt
+Egil Olsen|2013|RSSSF
+Emerich Jenei|1995|Transfermarkt
+Emerson Leão|2011|Transfermarkt
+Enrique Fernández|1954|Transfermarkt
+Enrique Meza|2019|Transfermarkt
+Erich Ribbeck|1995|Transfermarkt
+Erik Hamrén|2020|RSSSF
+Ernst Happel|1991|Transfermarkt
+Ettore Trevisan|1948|Transfermarkt
+Evaristo de Macedo|2005|Transfermarkt
+Ever Hugo Almeida|2006|RSSSF
+Fabio Cannavaro|2024|Transfermarkt
+Fabio Capello|2017|Transfermarkt
+Fatih Terim|2024|Transfermarkt
+Felix Latzke|1988|Transfermarkt
+Ferenc Csanádi|1973|Transfermarkt
+Ferenc Kovács|1992|Transfermarkt
+Fernando Diniz|2025|Transfermarkt
+Fernando Hierro|2017|Transfermarkt
+Fernando Riera|1972|Wikipedia, técnicos do Boca
+Fernando Santos|2010|Transfermarkt
+Ferruccio Valcareggi|1985|Transfermarkt
+Flávio Costa|1963|Lance
+Francesco Scoglio|2001|Transfermarkt
+Francisco Maturana|2009|RSSSF
+Franciszek Smuda|2017|Transfermarkt
+Franco Andreoli|1951|Transfermarkt
+Franco Foda|2017|Transfermarkt
+Frank Farina|2014|Transfermarkt
+Frank O'Farrell|1972|Transfermarkt
+Frank de Boer|2019|Transfermarkt
+František Fadrhonc|1970|Transfermarkt
+Franz Beckenbauer|1994|Transfermarkt
+Fulvio Bernardini|1971|Transfermarkt
+Félix Sánchez|2026|Transfermarkt
+Gabriel Calderón|2014|Transfermarkt
+Gabriel Ochoa Uribe|1991|Wikipedia
+Gareth Southgate|2009|Transfermarkt
+Gavriil Kachalin|1974|Transfermarkt
+Georg Buschner|1969|Transfermarkt
+George Allison|1947|Transfermarkt
+George Knobel|1982|Transfermarkt
+George Raynor|1955|Transfermarkt
+Georges Leekens|2016|Transfermarkt
+Georgios Donis|2020|Transfermarkt
+Gerard van der Lem|2001|Transfermarkt
+Gerardo Martino|9999|RSSSF
+Gernot Rohr|9999|RSSSF
+Gilbert Gress|2007|Transfermarkt
+Giovanni Ferrari|1950|Transfermarkt
+Giovanni Trapattoni|2008|Transfermarkt
+Giuseppe Viani|1958|Transfermarkt
+Glenn Hoddle|2006|Transfermarkt
+Goran Stevanović|2013|Transfermarkt
+Gordon Strachan|2010|Transfermarkt
+Graham Arnold|2018|Transfermarkt
+Graham Potter|2025|Transfermarkt
+Graham Taylor|2003|Transfermarkt
+Gregg Berhalter|2025|Transfermarkt
+Guillermo Barros Schelotto|2025|Transfermarkt
+Guillermo Stábile|1938|Transfermarkt
+Gustavo Alfaro|2019|Transfermarkt
+Gustavo De Simone|1991|Transfermarkt
+Guus Hiddink|2021|RSSSF
+Guy Thys|1976|Transfermarkt
+György Mezey|2011|Transfermarkt
+György Orth|1936|Transfermarkt
+Gérard Houllier|2011|Transfermarkt
+Gündüz Kılıç|1967|Wikipedia, técnicos do Galatasaray
+Hajime Moriyasu|2016|Transfermarkt
+Hans Schmidt|1957|Transfermarkt
+Hansi Flick|2025|Transfermarkt
+Heimir Hallgrímsson|9999|Newswav
+Heinrich Müller|1970|Transfermarkt
+Helenio Herrera|1981|Transfermarkt
+Helmut Kronsbein|1980|Transfermarkt
+Helmut Schneider|1965|Transfermarkt
+Helmut Schön|1954|Transfermarkt
+Helmut Senekowitsch|1990|Transfermarkt
+Hennes Weisweiler|1983|Transfermarkt
+Henri Guérin|1961|Transfermarkt
+Henri Michel|2012|RSSSF
+Henryk Kasperczak|2017|RSSSF
+Herbert Chapman|1933|Transfermarkt
+Herbert Prohaska|1992|Transfermarkt
+Herbert Widmayer|1963|Transfermarkt
+Hervé Renard|2014|Transfermarkt
+Holger Osieck|2007|Transfermarkt
+Hong Myung-bo|9999|beIN
+Hristo Bonev|1993|Transfermarkt
+Hugo Broos|2019|Transfermarkt
+Hugo Sánchez|2013|Transfermarkt
+Hussein Ammouta|2015|Transfermarkt
+Héctor Cúper|2012|Transfermarkt
+Ignacio Trelles|1991|RSSSF
+Igor Štimac|9999|Wikipedia
+Ilija Petković|2013|Transfermarkt
+Ivan Hašek|2007|Transfermarkt
+Ivica Osim|2005|Transfermarkt
+Iñaki Sáez|1996|Transfermarkt
+Jacek Gmoch|2003|Transfermarkt
+Jacinto Quincoces|1959|Transfermarkt
+Jack Charlton|1985|Transfermarkt
+Jacques Santini|2006|Transfermarkt
+Jaime Lozano|2023|Transfermarkt
+James Kwesi Appiah|9999|Pulse
+Janne Andersson|2015|Transfermarkt
+Janusz Wójcik|2008|Transfermarkt
+Jaroslav Šilhavý|2017|Transfermarkt
+Javier Aguirre|2024|Transfermarkt
+Javier Clemente|2012|Transfermarkt
+Jean Vincent|1984|Transfermarkt
+Jean-Michel Cavalli|2010|Transfermarkt
+Jerzy Brzęczek|9999|Transfermarkt
+Jerzy Engel|1986|Transfermarkt
+Jesse Marsch|2022|Transfermarkt
+Jimmy Hogan|1939|Transfermarkt
+Jimmy Murphy|1958|Transfermarkt
+Jo Bonfrère|2011|Transfermarkt
+Joachim Löw|2002|Transfermarkt
+Jock Stein|1967|Transfermarkt
+Joel Santana|2014|Transfermarkt
+Johan Cruyff|1995|Transfermarkt
+John Adshead|2006|Transfermarkt
+John Herdman|2023|Transfermarkt
+Johnny Giles|1985|Transfermarkt
+Jon Dahl Tomasson|2023|Transfermarkt
+Jorge Fossati|9999|sem fonte
+Jorge Luis Pinto|2021|RSSSF
+Jorge Sampaoli|2025|Transfermarkt
+Jorge Solari|1997|Transfermarkt
+Josef Argauer|1975|Transfermarkt
+Josef Hickersberger|2005|Transfermarkt
+Josef Uridil|1957|Transfermarkt
+José Antonio Camacho|2010|Transfermarkt
+José Manuel de la Torre|2025|Transfermarkt
+José Mourinho|9999|Transfermarkt
+José Pékerman|2022|RSSSF
+José Santamaría|1977|Transfermarkt
+José Villalonga|1961|Transfermarkt
+Jozef Chovanec|2014|Transfermarkt
+Jozef Vengloš|2002|Transfermarkt
+Juan Antonio Pizzi|9999|La Tercera
+Juan Carlos Lorenzo|1987|Wikipedia, técnicos do Boca
+Juan Carlos Osorio|9999|Transfermarkt
+Julen Lopetegui|2023|Transfermarkt
+Julian Nagelsmann|2022|Transfermarkt
+Jupp Derwall|1987|Transfermarkt
+Just Fontaine|1976|Transfermarkt
+Ján Kocian|2019|Transfermarkt
+József Nagy|1934|Transfermarkt
+Jürgen Klopp|9999|Transfermarkt
+Karel Brückner|1997|Transfermarkt
+Karl Rappan|1967|Transfermarkt
+Karl Stotz|1977|Transfermarkt
+Karl-Heinz Heddergott|1980|Transfermarkt
+Kasper Hjulmand|9999|Transfermarkt
+Kazimierz Górski|1978|Panathinaikos
+Kevin Keegan|2008|Transfermarkt
+Kjetil Knutsen|2025|Transfermarkt
+Konstantin Beskov|1994|Transfermarkt
+Kálmán Mészöly|1994|Transfermarkt
+Károly Lakat|1973|Transfermarkt
+Lajos Baróti|1979|Transfermarkt
+Lajos Czeizler|1952|Transfermarkt
+Laurent Blanc|2023|Transfermarkt
+Leo Beenhakker|2004|Transfermarkt
+Leonid Buryak|1997|Transfermarkt
+Leonid Slutsky|9999|sem fonte
+Leopold Šťastný|1968|Transfermarkt
+Ljubiša Tumbaković|2009|Transfermarkt
+Lothar Osiander|2000|Transfermarkt
+Louis van Gaal|2016|Transfermarkt
+Luis Aragonés|2009|Transfermarkt
+Luis Carniglia|1979|Transfermarkt
+Luis Enrique|2026|Transfermarkt
+Luis Fernando Suárez|9999|El Colombiano
+Luis Pasarín|1958|Transfermarkt
+Luis de la Fuente|2011|Transfermarkt
+Luiz Felipe Scolari|2023|Transfermarkt
+Mahmoud El-Gohary|2007|RSSSF
+Mano Menezes|9999|Transfermarkt
+Manuel Lapuente|2013|Transfermarkt
+Marc Wilmots|2003|Transfermarkt
+Marcello Lippi|2019|sem fonte
+Marcelo Bielsa|2021|Transfermarkt
+Marco van Basten|2014|Transfermarkt
+Marcos Paquetá|2015|Transfermarkt
+Matjaž Kek|9999|sem fonte
+Matt Busby|1971|Transfermarkt
+Mauricio Pochettino|2024|Transfermarkt
+Mauro Biello|2017|Transfermarkt
+Max Merkel|1982|Transfermarkt
+Meho Kodro|2022|Transfermarkt
+Mick McCarthy|2021|Transfermarkt
+Miguel Herrera|9999|Transfermarkt
+Miguel Muñoz|1981|Transfermarkt
+Mikhail Yakushin|1960|Transfermarkt
+Milan Máčala|2018|Wikipedia
+Miljan Miljanić|1977|Transfermarkt
+Miloš Milutinović|1987|Transfermarkt
+Mircea Lucescu|2022|Transfermarkt
+Mirko Jozić|1999|Transfermarkt
+Miroslav Blažević|2013|Transfermarkt
+Miroslav Koubek|2025|Transfermarkt
+Morten Olsen|1998|Transfermarkt
+Murat Yakin|2021|Transfermarkt
+Mustafa Denizli|2021|Transfermarkt
+Myron Markevych|2024|Transfermarkt
+Nasser Al-Johar|2011|RSSSF
+Nelo Vingada|2016|Transfermarkt
+Nereo Rocco|1977|Transfermarkt
+Nikita Simonyan|1981|Transfermarkt
+Niko Kovač|2025|Transfermarkt
+Oleg Blokhin|2013|Transfermarkt
+Oleg Romantsev|2004|Transfermarkt
+Oliver Glasner|2025|Transfermarkt
+Olle Nordin|2001|Transfermarkt
+Osvaldo Brandão|1977|Wikipedia
+Osvaldo Zubeldía|1981|RSSSF
+Ottmar Hitzfeld|2008|Transfermarkt
+Otto Barić|1995|Transfermarkt
+Otto Glória|1967|Transfermarkt
+Otto Pfister|2018|RSSSF
+Otto Rehhagel|2012|Transfermarkt
+Park Jong-hwan|2014|Wikipedia
+Patrice Beaumelle|2025|Transfermarkt
+Paul Le Guen|2022|Transfermarkt
+Paul Van Himst|1985|Transfermarkt
+Paulo Bento|2009|Transfermarkt
+Paulo César Carpegiani|2018|sem fonte
+Paulo Roberto Falcão|2016|sem fonte
+Paulo Sousa|9999|Transfermarkt
+Pavel Sadyrin|2000|Transfermarkt
+Paweł Janas|2012|Transfermarkt
+Pep Guardiola|2025|Transfermarkt
+Peter Doherty|1962|Wikipedia
+Peter Farmer|1934|Transfermarkt
+Philippe Troussier|2024|AFC
+Pierre Pibarot|1967|Transfermarkt
+Pim Verbeek|2019|sem fonte
+Prvoslav Mihajlović|1967|Transfermarkt
+Rachid Mekhloufi|1969|Transfermarkt
+Radomir Antić|2013|Transfermarkt
+Rafa Benítez|9999|Transfermarkt
+Ralf Rangnick|2022|Transfermarkt
+Raymond Domenech|1993|Transfermarkt
+Raymond Goethals|1993|Transfermarkt
+Reinaldo Rueda|2017|Transfermarkt
+René Hauss|1989|Transfermarkt
+Renê Simões|2011|Transfermarkt
+Ricardo Gareca|9999|sem fonte
+Ricardo La Volpe|2019|Transfermarkt
+Richard Schneider|1970|Transfermarkt
+Ricki Herbert|2012|Transfermarkt
+Rigobert Song|9999|SuperSport
+Rinus Michels|1983|Transfermarkt
+Rob Page|9999|Transfermarkt
+Robert Moreno|2025|Transfermarkt
+Robert Nouzaret|2004|Transfermarkt
+Robert Waseige|2005|Transfermarkt
+Roberto Donadoni|2019|Transfermarkt
+Roberto Mancini|2018|Transfermarkt
+Roberto Martínez|2015|Transfermarkt
+Roger Lemerre|2018|L'Équipe
+Rolf Fringer|2010|Transfermarkt
+Ron Greenwood|1974|Transfermarkt
+Ronald Koeman|2021|Transfermarkt
+Roque Máspoli|1969|Transfermarkt
+Roy Hodgson|2023|Transfermarkt
+Rudi Garcia|2021|Transfermarkt
+Rudi Gutendorf|2003|UEFA
+Rudolf Illovszky|1995|Transfermarkt
+Rudolf Vytlačil|1968|Transfermarkt
+Rui Vitória|2025|Transfermarkt
+Rui Águas|2000|Transfermarkt
+Ryan Giggs|2014|Transfermarkt
+Sabri Lamouchi|2023|Transfermarkt
+Safet Sušić|2017|Transfermarkt
+Sam Allardyce|2023|Transfermarkt
+Sami Trabelsi|2022|Transfermarkt
+Sandro Puppo|1967|Transfermarkt
+Sebastián Beccacece|2024|Transfermarkt
+Sebastião Lazaroni|2016|Transfermarkt
+Sepp Piontek|1979|Transfermarkt
+Sergio Batista|2019|Transfermarkt
+Sergio Markarián|2008|Transfermarkt
+Shin Tae-yong|9999|Wikipedia
+Shu Kamo|2000|Transfermarkt
+Slaven Bilić|9999|Flashscore
+Slavoljub Muslin|2013|Transfermarkt
+Slobodan Santrač|2009|Transfermarkt
+Stan Cullis|1964|Transfermarkt
+Stanislav Cherchesov|9999|Transfermarkt
+Stefan Kuntz|2003|Transfermarkt
+Steve Clarke|2019|Transfermarkt
+Steve McClaren|9999|sem fonte
+Steve Sampson|2005|Transfermarkt
+Stuart Baxter|2025|Transfermarkt
+Ståle Solbakken|2018|Transfermarkt
+Sunday Oliseh|2017|Transfermarkt
+Sven-Göran Eriksson|2019|sem fonte
+Sébastien Desabre|2022|Transfermarkt
+Takeshi Okada|2013|Transfermarkt
+Ted Drake|1961|Transfermarkt
+Telê Santana|1994|RSSSF
+Terry Neill|1983|Transfermarkt
+Terry Venables|2001|Transfermarkt
+Thijs Libregts|2002|Transfermarkt
+Thomas Christiansen|2020|Transfermarkt
+Thomas Frank|9999|Transfermarkt
+Thomas Tuchel|2024|Transfermarkt
+Tintín Márquez|2026|Transfermarkt
+Tite|9999|Transfermarkt
+Todor Veselinović|1997|Transfermarkt
+Tom Whittaker|1956|Transfermarkt
+Tomislav Ivić|2001|Transfermarkt
+Tommy Docherty|1979|Transfermarkt
+Tommy Svensson|2001|Transfermarkt
+Toni Conceição|2010|Transfermarkt
+Tony Popovic|2024|Transfermarkt
+Tord Grip|1989|Transfermarkt
+Udo Lattek|2000|Transfermarkt
+Uli Stielike|2019|Transfermarkt
+Vahid Halilhodžić|2019|Transfermarkt
+Valeri Lobanovsky|2001|RSSSF
+Valery Nepomnyashchy|2018|BeSoccer
+Vanderlei Luxemburgo|2023|Wikipedia
+Vicente Miera|1995|Transfermarkt
+Vicente del Bosque|2003|Transfermarkt
+Vincenzo Montella|2023|Transfermarkt
+Vladimir Petković|2013|Transfermarkt
+Vladimír Weiss|2025|Transfermarkt
+Vlatko Marković|1989|Transfermarkt
+Volker Finke|2011|Transfermarkt
+Vujadin Boškov|1999|Transfermarkt
+Václav Ježek|1986|Transfermarkt
+Víctor Manuel Vucetich|9999|Transfermarkt
+Waldemar Fornalik|9999|Transfermarkt
+Walid Regragui|2020|Transfermarkt
+Walter Meeuws|2001|Transfermarkt
+Walter Nausch|1956|Transfermarkt
+Werner Olk|1984|Transfermarkt
+Wilfried Van Moer|1988|Transfermarkt
+Winfried Schäfer|2021|Transfermarkt
+Xabier Azkargorta|2014|Montevideo Portal
+Zdenko Verdenik|2012|Transfermarkt
+Zezé Moreira|1976|RSSSF, Libertadores
+Zico|2008|Transfermarkt
+Zinedine Zidane|2021|Transfermarkt
+Zlatko Dalić|2010|Transfermarkt
+Zlatko Kranjčar|2015|Transfermarkt
+Zlatko Čajkovski|1979|Transfermarkt
+Árpád Weisz|1938|Transfermarkt
+Åge Hareide|2022|Transfermarkt
+Óscar Tabárez|2003|Transfermarkt
+Şenol Güneş|2023|Transfermarkt
+Ștefan Kovács|1987|Transfermarkt
+Georg Keßler|1997|Transfermarkt

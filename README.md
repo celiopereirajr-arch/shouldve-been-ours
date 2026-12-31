@@ -14,7 +14,7 @@ Os outros jogos mantêm os resultados reais. Os seus, quem decide é você.
 | `dados/jogadores/` | Um arquivo por país, com todos os jogadores. |
 | `dados/copas/` | Um arquivo por Copa: seleções, convocados, grupos, jogos e gols reais. |
 | `dados/escalacoes/` | Um arquivo por Copa: quem começou cada jogo real, em que esquema e em que lugar. Os adversários entram assim. |
-| `dados/treinadores/` | Os técnicos: `opcoes.json` (quem pode ser escolhido em cada Copa), `reais.json` (quem dirigiu cada seleção), `fim.json` (último ano de cada um no banco) e `textos-en.json`. |
+| `dados/treinadores/` | Os técnicos: `opcoes.json` (quem pode ser escolhido em cada Copa), `reais.json` (quem dirigiu cada seleção), `fim.json` (último ano de cada um no banco) e `textos-<língua>.json` (as traduções). |
 | `dados/anos.json` | O que muda em cada Copa: cor, trocas, esquema, nota, curiosidade e evolução tática. |
 | `dados/esquemas.json` | Os esquemas e quanto cada posição rende em cada função. |
 | `dados/paises.json` | Nome em português e cores de cada seleção. |
