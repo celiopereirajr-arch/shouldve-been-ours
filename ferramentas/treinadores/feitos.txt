@@ -396,3 +396,256 @@ Diego Alonso|2019|Campeão da Concacaf com o Pachuca e com o Monterrey.
 Fernando Marcos|1959|Ex-jogador, ex-árbitro e jornalista. Venceu a Inglaterra em 1959.
 Rafael Garza Gutiérrez|1933|Récord. Fundador e zagueiro do América.
 Constant Vanden Stock|1970|Presidente do Anderlecht. Montou a base da Bélgica de 1970.
+Heinrich Müller|1933|Joga e treina: ex-jogador da seleção suíça.
+Karl Rappan|1934|Austríaco. Inventou o ferrolho, com um homem sobrando atrás.
+Karl Rappan|1938|Austríaco, pai do ferrolho. Eliminou a Alemanha na Copa de 1938.
+Karl Rappan|1954|Austríaco, pai do ferrolho. Levou a Suíça às quartas em 1938 e 1954.
+Alfredo Foni|1954|Italiano, campeão do mundo como jogador em 1938 e bicampeão italiano com a Inter.
+Uli Stielike|1982|Vice do mundo em 1982 como jogador e ídolo do Real Madrid.
+Uli Stielike|2015|Alemão, vice da Copa da Ásia de 2015 com a Coreia.
+Daniel Jeandupeux|1981|Campeão suíço com o Zürich em 1981.
+Roy Hodgson|1985|Inglês, campeão sueco com o Halmstad e com o Malmö.
+Roy Hodgson|1994|Inglês, levou a Suíça à Copa depois de 28 anos.
+Rolf Fringer|1993|Austríaco, campeão suíço com o Aarau em 1993.
+Gilbert Gress|1988|Francês, bicampeão suíço com o Neuchâtel Xamax.
+Köbi Kuhn|1966|Jogou a Copa de 1966. Ídolo do Zürich.
+Köbi Kuhn|2006|Levou a Suíça às oitavas de 2006 sem sofrer gol.
+Ottmar Hitzfeld|2001|Alemão, campeão da Europa com o Dortmund e com o Bayern.
+Ottmar Hitzfeld|2010|Alemão. Venceu a Espanha, futura campeã, na Copa de 2010.
+Vladimir Petković|2013|Bósnio, campeão da Copa da Itália com a Lazio em 2013.
+Vladimir Petković|2021|Tirou a França da Eurocopa de 2020.
+Murat Yakin|2013|Bicampeão suíço com o Basel.
+Murat Yakin|2024|Tirou a Itália da Eurocopa de 2024.
+Thomas Cahill|1916|Comandou o primeiro jogo oficial dos Estados Unidos, em 1916.
+George Burford|1928|Dirigiu os Estados Unidos nas Olimpíadas de 1924 e 1928.
+Robert Millar|1929|Escocês, artilheiro nos campeonatos americanos dos anos 20.
+Robert Millar|1930|Semifinalista da Copa de 1930.
+David Gould|1933|Escocês, professor de futebol na Filadélfia.
+Walter Giesler|1949|Classificou os Estados Unidos para a Copa de 1950.
+William Jeffrey|1949|Escocês. Ficou anos sem perder com a universidade de Penn State.
+Lothar Osiander|1988|Alemão de nascimento, garçom em San Francisco e técnico da seleção.
+Bob Gansler|1989|Levou os Estados Unidos à Copa depois de 40 anos.
+Alkis Panagoulias|1980|Grego. Levou a Grécia à sua primeira Eurocopa.
+Steve Sampson|1995|Levou os Estados Unidos à semifinal da Copa América de 1995.
+Bruce Arena|1997|Bicampeão da liga americana com o DC United.
+Bruce Arena|2002|Levou os Estados Unidos às quartas em 2002.
+Bruce Arena|2017|Cinco ligas americanas. Levou os Estados Unidos às quartas em 2002.
+Bob Bradley|1998|Campeão da liga americana com o Chicago Fire em 1998.
+Bob Bradley|2009|Vice da Copa das Confederações de 2009, depois de vencer a Espanha.
+Jürgen Klinsmann|2014|Alemão. Campeão da Copa Ouro de 2013 e oitavas na Copa de 2014.
+Gregg Berhalter|2002|Zagueiro dos Estados Unidos na Copa de 2002.
+Gregg Berhalter|2021|Campeão da Copa Ouro e da Liga das Nações em 2021.
+Mauricio Pochettino|2019|Argentino, finalista da Champions com o Tottenham em 2019.
+Lee Yoo-hyung|1948|Um dos pioneiros do futebol coreano.
+Kim Yong-sik|1936|Jogou as Olimpíadas de Berlim, em 1936.
+Park Jong-hwan|1983|Semifinalista do Mundial sub-20 de 1983.
+Kim Jung-nam|1985|Classificou a Coreia para a Copa depois de 32 anos.
+Kim Jung-nam|1986|Levou a Coreia à Copa de 1986.
+Lee Hoe-taik|1988|Um dos maiores atacantes da história da Coreia.
+Lee Hoe-taik|1990|Levou a Coreia à Copa de 1990.
+Kim Ho|1966|Zagueiro da seleção nos anos 60 e 70.
+Kim Ho|1994|Empatou com a Espanha na Copa de 1994.
+Anatoliy Byshovets|1988|Soviético, ouro olímpico em 1988.
+Cha Bum-kun|1988|O maior jogador da Ásia. Duas Copas da UEFA na Alemanha.
+Huh Jung-moo|1997|Marcou o Maradona na Copa de 1986.
+Huh Jung-moo|2010|Levou a Coreia às oitavas da Copa de 2010.
+Humberto Coelho|2000|Português, semifinalista da Eurocopa de 2000.
+Jo Bonfrère|1996|Holandês, ouro olímpico com a Nigéria em 1996.
+Pim Verbeek|2005|Holandês, foi auxiliar de Hiddink na Copa de 2002.
+Cho Kwang-rae|2010|Campeão coreano com o Anyang.
+Choi Kang-hee|2011|Bicampeão coreano e campeão da Ásia com o Jeonbuk.
+Hong Myung-bo|2012|Capitão da semifinal de 2002. Bronze olímpico em 2012.
+Hong Myung-bo|2023|Capitão da semifinal de 2002. Bicampeão coreano com o Ulsan.
+Shin Tae-yong|2010|Campeão da Ásia com o Seongnam em 2010.
+Paulo Bento|2012|Português, semifinalista da Eurocopa de 2012.
+Dick Advocaat|2010|Campeão da Copa da UEFA com o Zenit em 2008.
+Milorad Arsenijević|1948|Jogou a Copa de 1930. Prata olímpica em 1948 como técnico.
+Aleksandar Tirnanić|1952|Fez gol no Brasil na Copa de 1930. Foi da comissão da prata olímpica de 1952.
+Aleksandar Tirnanić|1956|Levou a Iugoslávia às quartas em 1954 e à prata olímpica de 1956.
+Ljubomir Lovrić|1960|Ex-goleiro. Comandou o ouro olímpico de 1960.
+Rajko Mitić|1968|Vice da Eurocopa de 1968. Primeira estrela do Estrela Vermelha.
+Vujadin Boškov|1966|Campeão iugoslavo com o Vojvodina em 1966.
+Miljan Miljanić|1973|Quatro vezes campeão iugoslavo com o Estrela Vermelha.
+Miljan Miljanić|1976|Bicampeão espanhol com o Real Madrid.
+Tomislav Ivić|1973|Campeão iugoslavo com o Hajduk em 1974.
+Tomislav Ivić|1988|Campeão em seis países. Ganhou o Mundial com o Porto em 1987.
+Todor Veselinović|1982|Goleador histórico do Vojvodina.
+Miloš Milutinović|1958|Craque do Partizan nos anos 50, irmão do Bora.
+Ivica Osim|1985|Levou o Željezničar à semifinal da Copa da UEFA.
+Ivica Osim|1990|Levou a Iugoslávia às quartas em 1990, com dez contra a Argentina.
+Ivica Osim|2005|Bósnio, ganhou a Copa da Liga do Japão com o JEF United.
+Slobodan Santrač|1980|Maior artilheiro da história do Campeonato Iugoslavo.
+Józef Kałuża|1936|Craque do Cracovia. Quarto lugar nas Olimpíadas de 1936.
+Kazimierz Górski|1973|Ouro olímpico em 1972. Eliminou a Inglaterra em Wembley.
+Kazimierz Górski|1974|Terceiro lugar na Copa de 1974 e ouro olímpico em 1972.
+Jacek Gmoch|1974|Engenheiro. Foi auxiliar de Górski em 1974.
+Jacek Gmoch|1978|Engenheiro. Levou a Polônia ao quinto lugar em 1978.
+Ryszard Kulesza|1979|Formador de treinadores.
+Antoni Piechniczek|1981|Classificou a Polônia sem perder ponto.
+Antoni Piechniczek|1982|Terceiro lugar na Copa de 1982.
+Janusz Wójcik|1992|Prata olímpica em Barcelona.
+Jerzy Engel|2000|Campeão polonês com o Polonia Varsóvia.
+Jerzy Engel|2002|Levou a Polônia à Copa depois de 16 anos.
+Paweł Janas|1996|Terceiro na Copa de 1982 como jogador. Bicampeão com o Legia.
+Franciszek Smuda|1998|Bicampeão com o Widzew e campeão com o Wisła Cracóvia.
+Waldemar Fornalik|2012|Vice polonês com o Ruch Chorzów.
+Waldemar Fornalik|2019|Campeão polonês com o Piast Gliwice em 2019.
+Adam Nawałka|1978|Jogou a Copa de 1978 pela Polônia.
+Adam Nawałka|2016|Levou a Polônia às quartas da Eurocopa de 2016.
+Jerzy Brzęczek|1992|Capitão da prata olímpica de 1992.
+Paulo Sousa|2015|Português, bicampeão da Europa como jogador.
+Czesław Michniewicz|2021|Campeão polonês com o Legia em 2021.
+Andy Beattie|1953|Treinou o Huddersfield, terceiro no Inglês de 1954. Trabalha sem contrato fixo.
+Matt Busby|1957|Montou o Manchester United dos Busby Babes.
+Bobby Brown|1967|Ganhou da Inglaterra, campeã do mundo, em Wembley.
+Tommy Docherty|1971|Montou o Chelsea jovem dos anos 60.
+Willie Ormond|1973|Fez do pequeno St Johnstone um time de Europa.
+Willie Ormond|1974|Saiu invicto da Copa de 1974.
+Ally MacLeod|1976|Campeão da Copa da Liga com o Aberdeen em 1976. Promete a taça.
+Jock Stein|1967|Primeiro técnico britânico campeão da Europa, com o Celtic em 1967.
+Alex Ferguson|1983|Ganhou a Recopa com o Aberdeen, contra o Real Madrid, em 1983.
+Andy Roxburgh|1982|Campeão europeu sub-18 com a Escócia em 1982.
+Andy Roxburgh|1992|Levou a Escócia à sua primeira Eurocopa.
+Craig Brown|1996|Classificou a Escócia para a Eurocopa de 1996.
+Gordon Strachan|2008|Tricampeão escocês com o Celtic.
+Alex McLeish|2003|Ganhou os três títulos da Escócia com o Rangers em 2003.
+Steve Clarke|2019|Levou o Kilmarnock ao terceiro lugar no Escocês.
+Steve Clarke|2024|Classificou a Escócia para duas Eurocopas seguidas.
+José Maria Antunes|1961|Médico e ex-jogador da Académica.
+Otto Glória|1965|Brasileiro, multicampeão com o Benfica.
+Otto Glória|1966|Brasileiro. Levou Portugal ao terceiro lugar em 1966.
+Fernando Peyroteo|1949|Goleador dos Cinco Violinos do Sporting.
+Fernando Cabrita|1984|Semifinalista da Eurocopa de 1984.
+José Torres|1985|O Bom Gigante de 1966. Pediu que o deixassem sonhar.
+Artur Jorge|1987|Campeão da Europa com o Porto em 1987.
+António Oliveira|1998|Bicampeão português com o Porto.
+Carlos Queiroz|1991|Bicampeão mundial sub-20 com Portugal.
+Carlos Queiroz|2014|Português. Bicampeão mundial sub-20 e técnico do Irã em Copas.
+Paulo Bento|2008|Ganhou duas Taças de Portugal com o Sporting.
+Fernando Santos|2014|Levou a Grécia às oitavas da Copa de 2014.
+Fernando Santos|2016|Campeão da Europa em 2016.
+Hugo Meisl|1932|O pai do Wunderteam, que ficou 14 jogos sem perder.
+Walter Nausch|1932|Capitão do Wunderteam dos anos 30.
+Walter Nausch|1954|Terceiro lugar na Copa de 1954.
+Karl Geyer|1931|Jogou na seleção austríaca dos anos 20 e auxiliou Meisl.
+Leopold Šťastný|1974|Eslovaco que rejuvenesceu a seleção austríaca.
+Helmut Senekowitsch|1977|Levou a Áustria à Copa depois de 20 anos.
+Helmut Senekowitsch|1978|Ganhou da Alemanha em Córdoba, em 1978.
+Karl Stotz|1954|Zagueiro do terceiro lugar em 1954.
+Felix Latzke|1981|Dividiu a seleção com Georg Schmidt.
+Branko Elsner|1977|Esloveno, professor de treinadores em Liubliana.
+Josef Hickersberger|1978|Jogou a Copa de 1978 pela Áustria.
+Ernst Happel|1983|Campeão da Europa com o Feyenoord e com o Hamburgo.
+Herbert Prohaska|1992|Craque dos anos 80. Bicampeão austríaco como técnico do Austria Viena.
+Franco Foda|2011|Alemão, campeão austríaco com o Sturm Graz.
+Ralf Rangnick|2011|Alemão, o professor da pressão alta.
+Ralf Rangnick|2024|Alemão. Ganhou o grupo da França e da Holanda na Eurocopa de 2024.
+Branko Žutić|1981|Iugoslavo. Classificou Camarões para a primeira Copa.
+Jean Vincent|1980|Francês, terceiro na Copa de 1958 e campeão com o Nantes.
+Claude Le Roy|1988|Francês, campeão africano com Camarões em 1988.
+Valery Nepomnyashchy|1989|Soviético. Dá palestra por meio de intérprete.
+Valery Nepomnyashchy|1990|Soviético. Levou Camarões às quartas em 1990.
+Henri Michel|1986|Francês, ouro olímpico em 1984 e terceiro na Copa de 1986.
+Pierre Lechantre|2000|Francês, campeão africano em 2000.
+Jean Manga-Onguéné|1980|Bola de Ouro africano em 1980.
+Winfried Schäfer|1993|Alemão. Levou o Karlsruhe à semifinal da Copa da UEFA.
+Winfried Schäfer|2002|Alemão, campeão africano em 2002.
+Arie Haan|1978|Holandês, vice em duas Copas como jogador.
+Otto Pfister|2008|Alemão, vice da Copa Africana de 2008.
+Paul Le Guen|2005|Francês, tricampeão com o Lyon.
+Volker Finke|2009|Alemão que ficou 16 anos no Freiburg.
+Hugo Broos|2017|Belga, campeão africano com Camarões em 2017.
+Clarence Seedorf|2007|Campeão da Champions por três clubes diferentes.
+Toni Conceição|2021|Português, terceiro na Copa Africana de 2021.
+Rigobert Song|2010|Zagueiro de quatro Copas e bicampeão africano.
+Costel Rădulescu|1929|Foi goleiro, árbitro e dirigente antes de escalar a seleção.
+Costel Rădulescu|1933|Escala a Romênia desde a primeira Copa.
+Josef Uridil|1922|Austríaco, o Tanque do Rapid Viena.
+Peter Farmer|1928|Escocês que rodou a Europa. Dirigiu a França em 1928.
+Alexandru Săvulescu|1937|Ex-jogador do Venus Bucareste.
+Mircea Lucescu|1970|Capitão da Romênia na Copa de 1970.
+Mircea Lucescu|1984|Classificou a Romênia para a Eurocopa de 1984.
+Emerich Jenei|1986|Campeão da Europa com o Steaua em 1986.
+Emerich Jenei|1990|Levou a Romênia à Copa de 1990. Campeão da Europa com o Steaua.
+Cornel Dinu|1992|Símbolo do Dinamo Bucareste, jogador da Copa de 1970.
+Anghel Iordănescu|1989|Finalista da Copa dos Campeões com o Steaua em 1989.
+Anghel Iordănescu|1994|Levou a Romênia às quartas em 1994.
+Hans Ooft|1992|Holandês, campeão asiático de 1992.
+Shu Kamo|1995|Trouxe a marcação por zona e pressão para a seleção.
+Takeshi Okada|1997|Assumiu no meio das Eliminatórias e levou o Japão à primeira Copa.
+Takeshi Okada|2004|Bicampeão japonês com o Yokohama Marinos.
+Takeshi Okada|2010|Levou o Japão às oitavas da Copa de 2010.
+Philippe Troussier|1997|Francês. O Feiticeiro Branco do futebol africano.
+Philippe Troussier|2000|Francês, campeão asiático com o Japão em 2000.
+Philippe Troussier|2002|Francês. Levou o Japão às oitavas em 2002.
+Zico|2004|O Galinho. Campeão asiático com o Japão em 2004.
+Alberto Zaccheroni|2011|Italiano, campeão asiático com o Japão em 2011.
+Vahid Halilhodžić|2014|Bósnio. Levou a Argélia às oitavas em 2014.
+Akira Nishino|2008|Ganhou do Brasil nas Olimpíadas de 1996 e a Ásia com o Gamba Osaka.
+Hajime Moriyasu|2015|Tricampeão japonês com o Sanfrecce Hiroshima.
+Hajime Moriyasu|2022|Ganhou da Alemanha e da Espanha na mesma Copa, em 2022.
+José Faria|1985|Brasileiro, campeão africano com o FAR Rabat em 1985.
+José Faria|1986|Brasileiro. Levou Marrocos às oitavas em 1986.
+Abdellah Blinda|1993|Classificou Marrocos para a Copa de 1994.
+Werner Olk|1969|Alemão, capitão do Bayern nos anos 60.
+Badou Ezzaki|2004|Goleiro da Copa de 1986. Vice africano como técnico em 2004.
+Henri Michel|1998|Francês, ouro olímpico em 1984. Três Copas como técnico.
+Hervé Renard|2015|Francês, campeão africano com Zâmbia e com a Costa do Marfim.
+Hervé Renard|2022|Francês. Ganhou da Argentina com a Arábia Saudita em 2022.
+Walid Regragui|2021|Campeão da África com o Wydad em 2022.
+Walid Regragui|2023|Semifinalista da Copa de 2022, o primeiro africano a chegar lá.
+Mohamed Ouahbi|2025|Campeão mundial sub-20 com Marrocos em 2025.
+Miroslav Blažević|1982|O técnico dos técnicos. Campeão iugoslavo com o Dinamo Zagreb em 1982.
+Miroslav Blažević|1998|O técnico dos técnicos. Terceiro lugar na Copa de 1998.
+Vlatko Marković|1970|Zagueiro do Dinamo Zagreb campeão da Copa das Feiras.
+Otto Barić|1995|Tricampeão austríaco e finalista europeu com o Salzburg.
+Zlatko Kranjčar|2003|Bicampeão croata com o Dinamo e o NK Zagreb.
+Slaven Bilić|2008|Terceiro em 1998 como jogador. Tirou a Inglaterra da Euro de 2008.
+Igor Štimac|1998|Zagueiro do terceiro lugar em 1998.
+Niko Kovač|2012|Capitão da Croácia em duas Copas.
+Ante Čačić|2012|Campeão croata com o Dinamo Zagreb.
+Zlatko Dalić|2016|Finalista da Champions da Ásia com o Al-Ain.
+Zlatko Dalić|2018|Vice do mundo em 2018.
+Zlatko Dalić|2022|Vice do mundo em 2018 e terceiro em 2022.
+Sepp Piontek|1984|Alemão. Levou a Dinamarca à semifinal da Eurocopa de 1984.
+Sepp Piontek|1986|Alemão, criador da Dinamáquina.
+Kurt Nielsen|1976|Conhecido como Nikkelaj.
+Richard Møller Nielsen|1992|Campeão da Europa em 1992, chamado de última hora.
+Bo Johansson|1994|Sueco, campeão dinamarquês com o Silkeborg em 1994.
+Bo Johansson|1998|Sueco. Levou a Dinamarca às quartas em 1998.
+Morten Olsen|1998|Capitão da Dinamáquina. Campeão holandês com o Ajax em 1998.
+Morten Olsen|2002|Capitão da Dinamáquina. Tirou a França da Copa de 2002.
+Åge Hareide|2009|Norueguês, campeão nos três países escandinavos.
+Kasper Hjulmand|2012|Campeão dinamarquês com o Nordsjælland em 2012.
+Kasper Hjulmand|2021|Semifinalista da Eurocopa de 2020.
+Adolfo Pedernera|1953|Argentino, cérebro da Máquina do River e do Ballet Azul do Millonarios.
+Adolfo Pedernera|1961|Argentino. Classificou a Colômbia para a sua primeira Copa.
+Efraín Sánchez|1975|Caimán. Goleiro de 1962 e vice da Copa América de 1975.
+Francisco Maturana|1989|Dentista. Campeão da Libertadores com o Atlético Nacional.
+Francisco Maturana|1993|Dentista. Fez 5 a 0 na Argentina em Buenos Aires.
+Luis Augusto García|1988|Bicampeão colombiano com o Millonarios.
+Hernán Darío Gómez|1994|Bolillo. Foi o auxiliar de Maturana em duas Copas.
+Hernán Darío Gómez|2002|Bolillo. Levou o Equador à sua primeira Copa.
+Jorge Luis Pinto|2006|Estudioso. Campeão na Colômbia, no Peru e na Costa Rica.
+Reinaldo Rueda|2005|Professor. Quase levou a Colômbia à Copa de 2006.
+José Pekerman|2006|Argentino, tricampeão mundial sub-20.
+José Pekerman|2014|Argentino. Levou a Colômbia às quartas em 2014.
+Carlos Queiroz|2018|Português. Levou o Irã a duas Copas seguidas.
+Reinaldo Rueda|2016|Professor. Campeão da Libertadores com o Atlético Nacional em 2016.
+Néstor Lorenzo|2024|Argentino, vice da Copa América de 2024.
+José Durand Laguna|1921|Argentino que trabalha no Paraguai desde 1921.
+Manuel Fleitas Solich|1949|O Bruxo. Vice da Copa América de 1949.
+Manuel Fleitas Solich|1955|O Bruxo. Campeão da Copa América de 1953 e tri carioca com o Flamengo.
+Aurelio González|1957|Fez 5 a 0 no Uruguai e classificou o Paraguai.
+Aurelio González|1930|Atacante do Paraguai na Copa de 1930.
+Cayetano Ré|1965|Artilheiro do Campeonato Espanhol pelo Barcelona em 1965.
+Paulo César Carpegiani|1981|Brasileiro, campeão da Libertadores e do mundo com o Flamengo.
+Ever Hugo Almeida|1990|Goleiro bicampeão da Libertadores com o Olimpia.
+Sergio Markarián|2001|Uruguaio. Levou o Paraguai à Copa de 2002.
+Cesare Maldini|1998|Italiano. Levou a Itália às quartas em 1998. Pai do Paolo.
+Aníbal Ruiz|2005|Maño. Uruguaio, levou o Paraguai à Copa de 2006.
+Gerardo Martino|2006|Argentino, quatro vezes campeão paraguaio.
+Gustavo Alfaro|2022|Argentino. Levou o Equador à Copa de 2022.
+Daniel Garnero|2022|Argentino, multicampeão paraguaio com o Olimpia.
+Guillermo Barros Schelotto|2018|Argentino, bicampeão com o Boca.
+Anatoliy Byshovets|1992|Soviético, ouro olímpico em 1988.

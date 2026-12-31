@@ -9,6 +9,14 @@ for t in L:
     for y in G:
         if t not in G[y] or y=='1970':continue
         c=[[n,k,per(t,n,int(y)),texto(n,int(y),t)] for n,k in cand(t,int(y))]
+        reais=[n.split()[-1].lower() for n in R[y][t]]
+        ok=[q for q in c if q[3] or q[0].split()[-1].lower() in reais]
+        if len(ok)>=3:c=ok
+        else:
+            tem=[q[0] for q in ok]
+            for n,z in GR.get((t,y),[]):
+                if len(ok)<3 and n not in tem and n not in [q[0] for q in c]:ok.append([n,'m','',z]);c.append([n,'m','',z])
+            if len(ok)>=3:c=ok
         P.setdefault(y,{})[t]=c
         if len(c)>=3 and all(x[3] for x in c):done+=1
         else:pend.append((y,t,[x[0] for x in c if not x[3]],len(c)))

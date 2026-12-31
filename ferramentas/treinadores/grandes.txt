@@ -57,3 +57,55 @@ Italy|1954|Alfredo Foni|Campeão do mundo como jogador em 1938. Bicampeão itali
 Italy|1986|Giovanni Trapattoni|Seis títulos italianos e uma Copa dos Campeões com a Juventus.
 Italy|1990|Arrigo Sacchi|Bicampeão da Europa com o Milan.
 Hungary|1954|Márton Bukovi|Campeão húngaro com o MTK. Inventou o centroavante recuado.
+Scotland|1954|Matt Busby|Campeão inglês com o Manchester United em 1952.
+Scotland|1954|Bill Struth|Dezoito títulos escoceses com o Rangers.
+Scotland|1974|Jock Stein|Campeão da Europa e nove vezes seguidas da Escócia com o Celtic.
+Scotland|1978|Jock Stein|Campeão da Europa e nove vezes seguidas da Escócia com o Celtic.
+Scotland|1982|Alex Ferguson|Campeão escocês com o Aberdeen em 1980 e da copa em 1982.
+Scotland|1990|Alex Ferguson|Campeão da Copa da Inglaterra com o Manchester United em 1990.
+Scotland|1998|Alex Ferguson|Quatro vezes campeão inglês com o Manchester United.
+Scotland|1998|Walter Smith|Sete vezes campeão escocês com o Rangers.
+Portugal|2010|José Mourinho|Campeão da Europa com o Porto e com a Inter.
+Portugal|2014|José Mourinho|Campeão da Europa com o Porto e com a Inter.
+Portugal|2018|José Mourinho|Campeão da Liga Europa com o Manchester United em 2017.
+Portugal|2018|Leonardo Jardim|Campeão francês com o Monaco de Mbappé em 2017.
+Portugal|2022|Jorge Jesus|Campeão da Libertadores com o Flamengo em 2019.
+Portugal|2022|José Mourinho|Campeão da Conference League com a Roma em 2022.
+Portugal|2026|Rúben Amorim|Tirou o Sporting de 19 anos sem título.
+Portugal|2026|José Mourinho|Campeão de todas as taças europeias.
+Denmark|2010|Richard Møller Nielsen|Campeão da Europa em 1992.
+Austria|1934|Jimmy Hogan|O professor inglês que ajudou a criar o Wunderteam.
+Austria|1978|Ernst Happel|Campeão da Europa com o Feyenoord em 1970.
+Austria|1978|Max Merkel|Campeão na Alemanha e na Espanha. Linha-dura.
+Austria|1990|Ernst Happel|Campeão da Europa com o Feyenoord e com o Hamburgo.
+United States|2022|Bruce Arena|Cinco ligas americanas. Levou os Estados Unidos às quartas em 2002.
+United States|2022|Jesse Marsch|Bicampeão austríaco com o Salzburg.
+United States|2026|Jesse Marsch|Bicampeão austríaco com o Salzburg.
+Croatia|2022|Slaven Bilić|Terceiro em 1998 como jogador. Tirou a Inglaterra da Euro de 2008.
+Croatia|2022|Niko Kovač|Campeão alemão com o Bayern em 2019.
+Croatia|2026|Niko Kovač|Campeão alemão com o Bayern em 2019.
+Croatia|2026|Slaven Bilić|Dirigiu a Croácia em duas Eurocopas.
+Morocco|2018|Badou Ezzaki|Goleiro da Copa de 1986. Vice africano como técnico em 2004.
+Portugal|1986|Artur Jorge|Bicampeão português com o Porto em 1985 e 1986.
+Austria|1934|Edi Bauer|Campeão austríaco com o Rapid Viena.
+Austria|2026|Oliver Glasner|Campeão da Liga Europa com o Frankfurt em 2022.
+Austria|2026|Adi Hütter|Campeão austríaco com o Salzburg e suíço com o Young Boys.
+Denmark|2018|Thomas Frank|Trabalha com dados no Brentford.
+Denmark|2018|Ståle Solbakken|Norueguês, muitas vezes campeão com o Copenhague.
+Romania|1990|Anghel Iordănescu|Finalista da Copa dos Campeões com o Steaua em 1989.
+Switzerland|2014|Murat Yakin|Bicampeão suíço com o Basel.
+Switzerland|2010|Christian Gross|Multicampeão suíço com o Basel.
+Switzerland|2006|Christian Gross|Tricampeão suíço com o Basel.
+Uruguay|1974|Roque Máspoli|Goleiro de 1950. Campeão da Libertadores e do mundo com o Peñarol em 1966.
+Uruguay|1974|Washington Etchamendi|Campeão da Libertadores com o Nacional em 1971.
+Sweden|1978|Bob Houghton|Inglês, tricampeão sueco com o Malmö.
+Sweden|1958|Rudolf Kock|Comandou a comissão do ouro olímpico de 1948.
+Colombia|1962|Gabriel Ochoa Uribe|Multicampeão colombiano com o Millonarios.
+Belgium|2002|Hugo Broos|Campeão belga com o Club Brugge.
+Paraguay|1998|Luis Cubilla|Uruguaio, bicampeão da Libertadores com o Olimpia.
+Paraguay|1986|Luis Cubilla|Uruguaio, campeão da Libertadores e do mundo com o Olimpia em 1979.
+Argentina|1958|José María Minella|Multicampeão argentino com o River.
+Argentina|1958|Victorio Spinetto|Símbolo do Vélez, o time da garra.
+Brazil|1930|Ramón Platero|Uruguaio, campeão carioca com o Fluminense e com o Vasco.
+France|1954|Albert Batteux|Bicampeão francês com o Reims.
+Italy|1950|Alfredo Foni|Campeão do mundo como jogador em 1938.

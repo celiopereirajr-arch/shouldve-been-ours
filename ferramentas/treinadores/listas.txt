@@ -377,3 +377,272 @@ Erik Hamrén|2009|2016
 Janne Andersson|2016|2023
 Jon Dahl Tomasson|2024|2025
 Graham Potter|2025|2026
+#Switzerland
+Jimmy Hogan|1924|1924
+Heinrich Müller|1934|1934
+Karl Rappan|1937|1938
+Karl Rappan|1942|1949
+Franco Andreoli|1950|1950
+Karl Rappan|1953|1954
+Jacques Spagnoli|1955|1958
+Willibald Hahn|1958|1959
+Karl Rappan|1960|1963
+Alfredo Foni|1964|1967
+Uli Stielike|1989|1991
+Paul Wolfisberg|1981|1985
+Daniel Jeandupeux|1986|1989
+Roy Hodgson|1992|1995
+Rolf Fringer|1996|1997
+Gilbert Gress|1998|1999
+Enzo Trossero|2000|2001
+Köbi Kuhn|2001|2008
+Ottmar Hitzfeld|2008|2014
+Vladimir Petković|2014|2021
+Murat Yakin|2021|2026
+#United States
+Thomas Cahill|1916|1916
+George Burford|1924|1928
+Robert Millar|1930|1930
+David Gould|1934|1934
+Andrew Brown|1947|1947
+Walter Giesler|1948|1949
+William Jeffrey|1950|1950
+Lothar Osiander|1986|1988
+Bob Gansler|1989|1991
+Alkis Panagoulias|1983|1985
+Bora Milutinović|1991|1995
+Steve Sampson|1995|1998
+Bruce Arena|1998|2006
+Bob Bradley|2007|2011
+Jürgen Klinsmann|2011|2016
+Bruce Arena|2017|2017
+Gregg Berhalter|2018|2024
+Mauricio Pochettino|2024|2026
+#South Korea
+Lee Yoo-hyung|1948|1949
+Kim Yong-sik|1953|1954
+Choi Eun-taek|1982|1983
+Park Jong-hwan|1983|1984
+Moon Jung-sik|1984|1985
+Kim Jung-nam|1980|1982
+Kim Jung-nam|1985|1986
+Park Jong-hwan|1986|1988
+Lee Hoe-taik|1988|1990
+Ko Jae-wook|1991|1991
+Kim Ho|1992|1994
+Anatoliy Byshovets|1994|1995
+Park Jong-hwan|1996|1997
+Cha Bum-kun|1997|1998
+Huh Jung-moo|1998|2000
+Guus Hiddink|2001|2002
+Humberto Coelho|2003|2004
+Jo Bonfrère|2004|2005
+Dick Advocaat|2005|2006
+Pim Verbeek|2006|2007
+Huh Jung-moo|2008|2010
+Cho Kwang-rae|2010|2011
+Choi Kang-hee|2011|2013
+Hong Myung-bo|2013|2014
+Uli Stielike|2014|2017
+Shin Tae-yong|2017|2018
+Paulo Bento|2018|2022
+Jürgen Klinsmann|2023|2024
+Hong Myung-bo|2024|2026
+#Yugoslavia
+Dušan Zinaja|1924|1925
+Ante Pandaković|1926|1930
+Boško Simonović|1930|1930
+Milorad Arsenijević|1946|1952
+Svetozar Popović|1939|1941
+Aleksandar Tirnanić|1953|1960
+Leo Lemešić|1952|1954
+Ljubomir Lovrić|1961|1962
+Prvoslav Mihajlović|1961|1962
+Dragomir Nikolić|1959|1961
+Rajko Mitić|1967|1970
+Vujadin Boškov|1971|1973
+Miljan Miljanić|1973|1974
+Tomislav Ivić|1973|1974
+Ante Mladinić|1978|1978
+Miljan Miljanić|1979|1982
+Todor Veselinović|1982|1984
+Miloš Milutinović|1984|1985
+Ivica Osim|1986|1992
+Slobodan Santrač|1994|1998
+#Poland
+Józef Kałuża|1932|1939
+Ryszard Koncewicz|1968|1970
+Michał Matyas|1966|1967
+Kazimierz Górski|1971|1976
+Jacek Gmoch|1976|1978
+Ryszard Kulesza|1978|1980
+Antoni Piechniczek|1981|1986
+Janusz Wójcik|1997|1999
+Antoni Piechniczek|1996|1997
+Jerzy Engel|2000|2002
+Zbigniew Boniek|2002|2002
+Paweł Janas|2003|2006
+Franciszek Smuda|2009|2012
+Waldemar Fornalik|2012|2013
+Adam Nawałka|2013|2018
+Jerzy Brzęczek|2018|2021
+Paulo Sousa|2021|2021
+Czesław Michniewicz|2022|2022
+#Scotland
+Andy Beattie|1954|1954
+Matt Busby|1958|1958
+Dawson Walker|1958|1958
+Bobby Brown|1967|1971
+Tommy Docherty|1971|1972
+Willie Ormond|1973|1977
+Ally MacLeod|1977|1978
+Jock Stein|1978|1985
+Alex Ferguson|1985|1986
+Andy Roxburgh|1986|1993
+Craig Brown|1993|2002
+Gordon Strachan|2013|2017
+Alex McLeish|2018|2019
+Steve Clarke|2019|2026
+#Portugal
+José Maria Antunes|1962|1964
+Otto Glória|1964|1966
+Fernando Peyroteo|1961|1961
+Otto Glória|1982|1983
+Fernando Cabrita|1983|1984
+José Torres|1984|1986
+Artur Jorge|1996|1997
+Humberto Coelho|1997|2000
+António Oliveira|2000|2002
+Agostinho Oliveira|2002|2003
+Luiz Felipe Scolari|2003|2008
+Carlos Queiroz|2008|2010
+Paulo Bento|2010|2014
+Fernando Santos|2014|2022
+Roberto Martínez|2023|2026
+#Austria
+Hugo Meisl|1919|1937
+Heinrich Retschury|1914|1919
+Edi Bauer|1945|1948
+Walter Nausch|1948|1954
+Karl Geyer|1955|1956
+Karl Argauer|1956|1958
+Leopold Šťastný|1968|1975
+Helmut Senekowitsch|1976|1978
+Karl Stotz|1978|1981
+Georg Schmidt|1982|1982
+Felix Latzke|1982|1982
+Branko Elsner|1985|1987
+Josef Hickersberger|1988|1990
+Alfred Riedl|1990|1991
+Ernst Happel|1992|1992
+Herbert Prohaska|1993|1999
+Franco Foda|2018|2022
+Ralf Rangnick|2022|2026
+#Cameroon
+Branko Žutić|1980|1982
+Jean Vincent|1982|1982
+Claude Le Roy|1985|1988
+Valery Nepomnyashchy|1988|1990
+Philippe Redon|1990|1993
+Henri Michel|1994|1994
+Jean Manga-Onguéné|1997|1998
+Claude Le Roy|1998|1998
+Pierre Lechantre|1998|2001
+Winfried Schäfer|2001|2004
+Arie Haan|2006|2007
+Otto Pfister|2007|2009
+Paul Le Guen|2009|2010
+Javier Clemente|2010|2011
+Volker Finke|2013|2015
+Hugo Broos|2016|2017
+Clarence Seedorf|2018|2019
+Toni Conceição|2019|2022
+Rigobert Song|2022|2024
+#Romania
+Teofil Moraru|1924|1928
+Costel Rădulescu|1928|1934
+Josef Uridil|1934|1934
+Costel Rădulescu|1935|1938
+Alexandru Săvulescu|1938|1938
+Peter Farmer|1934|1935
+Mircea Lucescu|1981|1986
+Emerich Jenei|1986|1990
+Mircea Rădulescu|1990|1992
+Cornel Dinu|1992|1993
+Anghel Iordănescu|1993|1998
+#Japan
+Hans Ooft|1992|1993
+Paulo Roberto Falcão|1994|1994
+Shu Kamo|1994|1997
+Takeshi Okada|1997|1998
+Philippe Troussier|1998|2002
+Zico|2002|2006
+Ivica Osim|2006|2007
+Takeshi Okada|2007|2010
+Alberto Zaccheroni|2010|2014
+Javier Aguirre|2014|2015
+Vahid Halilhodžić|2015|2018
+Akira Nishino|2018|2018
+Hajime Moriyasu|2018|2026
+#Morocco
+Just Fontaine|1979|1980
+José Faria|1983|1988
+Werner Olk|1990|1992
+Abdellah Blinda|1993|1994
+Henri Michel|1995|2000
+Badou Ezzaki|2014|2016
+Hervé Renard|2016|2019
+Vahid Halilhodžić|2019|2022
+Walid Regragui|2022|2026
+Mohamed Ouahbi|2026|2026
+#Croatia
+Vlatko Marković|1993|1994
+Tomislav Ivić|1994|1994
+Miroslav Blažević|1994|2000
+Mirko Jozić|2000|2002
+Otto Barić|2002|2004
+Zlatko Kranjčar|2004|2006
+Slaven Bilić|2006|2012
+Igor Štimac|2012|2013
+Niko Kovač|2013|2015
+Ante Čačić|2015|2017
+Zlatko Dalić|2017|2026
+#Denmark
+Kurt Nielsen|1976|1979
+Sepp Piontek|1979|1990
+Richard Møller Nielsen|1990|1996
+Bo Johansson|1996|2000
+Morten Olsen|2000|2015
+Åge Hareide|2015|2020
+Kasper Hjulmand|2020|2024
+#Colombia
+Pedro López|1957|1957
+Adolfo Pedernera|1961|1962
+Carlos Bilardo|1980|1981
+Efraín Sánchez|1984|1984
+Francisco Maturana|1987|1990
+Luis Augusto García|1990|1991
+Francisco Maturana|1993|1994
+Hernán Darío Gómez|1995|1998
+Jorge Luis Pinto|2006|2008
+Reinaldo Rueda|2004|2006
+Hernán Darío Gómez|2010|2011
+José Pekerman|2012|2018
+Carlos Queiroz|2019|2020
+Reinaldo Rueda|2021|2022
+Néstor Lorenzo|2022|2026
+#Paraguay
+José Durand Laguna|1921|1930
+Manuel Fleitas Solich|1945|1950
+Manuel Fleitas Solich|1953|1953
+Aurelio González|1957|1958
+Cayetano Ré|1985|1986
+Paulo César Carpegiani|1996|1998
+Ever Hugo Almeida|1999|1999
+Sergio Markarián|1999|2001
+Cesare Maldini|2002|2002
+Aníbal Ruiz|2002|2006
+Gerardo Martino|2007|2011
+Guillermo Barros Schelotto|2021|2023
+Daniel Garnero|2023|2024
+Gustavo Alfaro|2024|2026
