@@ -1,0 +1,752 @@
+[formas]
+n
+[paises]
+Jerman|Angola|Argentina|Aljazair|Arab Saudi|Australia|Bolivia|Brasil|Bulgaria|Belgia|Tanjung Verde|Kamerun|Kanada|Qatar|Cile|Tiongkok|Kolombia|Kongo|Korea Selatan|Korea Utara|Kosta Rika|Pantai Gading|Kroasia|Curaçao|Denmark|Mesir|El Salvador|Ekuador|Skotlandia|Slovakia|Slovenia|Spanyol|Amerika Serikat|Prancis|Wales|Ghana|Yunani|Haiti|Belanda|Honduras|Hongaria|Inggris|Irak|Irlandia|Iran|Islandia|Italia|Yugoslavia|Jamaika|Jepang|Yordania|Kuwait|Mali|Maroko|Meksiko|Nigeria|Norwegia|Selandia Baru|Panama|Paraguay|Peru|Polandia|Portugal|Rumania|Rusia|Senegal|Swedia|Swiss|Serbia|Cekoslowakia|Togo|Trinidad dan Tobago|Tunisia|Turki|Ukraina|Uni Soviet|Uruguay|Uzbekistan|Zambia|Afrika Selatan|Austria
+[nac]
+orang Jerman|orang Amerika|orang Argentina|orang Australia|orang Austria|orang Belgia|orang Brasil|orang Bosnia|orang Kolombia|orang Kroasia|orang Denmark|orang Skotlandia|orang Slovakia|orang Slovenia|orang Spanyol|orang Prancis|orang Wales|orang Yunani|orang Belanda|orang Hongaria|orang Inggris|orang Iran|orang Irak|orang Irlandia|orang Israel|orang Italia|orang Yugoslavia|orang Maroko|orang Nigeria|orang Norwegia|orang Paraguay|orang Polandia|orang Portugal|orang Rumania|orang Soviet|orang Swedia|orang Serbia|orang Ceko|orang Cekoslowakia|orang Uruguay
+[tit]
+juara|juara Afrika|juara Afrika U-20|juara British Home Championship|juara Rio|juara Liga Champions|juara Piala Champions CONCACAF|juara Copa América|juara Copa América Centenario|juara Piala Liga|juara Piala UEFA|juara Eropa|juara Eropa dan dunia|juara Libertadores|juara Liga Europa|juara Oseania|juara Piala Winners|juara Copa Sudamericana|juara Piala Super Eropa|juara liga Amerika Serikat|juara Asia|juara Karibia|juara dunia|juara Eropa U-18|juara Eropa U-21|juara dunia U-17|juara dunia U-20|juara Pan-Amerika|juara São Paulo|juara Amerika Selatan|juara {}
+[vice]
+runner-up|runner-up {}|runner-up Afrika|runner-up Copa América|runner-up Eropa|runner-up Libertadores|runner-up Asia|runner-up dunia|runner-up Eropa U-21|runner-up dunia U-20
+[comp]
+di Piala Dunia {}|di Piala Eropa {}|di Copa América {}|di Piala Afrika {}|di Piala Asia {}|di Piala Emas {}|di Piala Konfederasi {}|di Kejuaraan Amerika Selatan {}|di Olimpiade {}|di Piala Teluk {}
+[regra]
+campeão da Europa com {c} e {p}=juara Eropa bersama {1} dan bersama {2}
+campeão em {p} com {c} e {p}=juara di {1} bersama {2} dan di {3}
+n2=dua kali {}
+n3=tiga kali {}
+n4=empat kali {}
+n5=lima kali {}
+n6=enam kali {}
+n8=delapan kali {}
+n9=sembilan kali {}
+nn=# kali {}
+W1=bersama {1}
+W2=bersama {1} dan {2}
+T1=pada {1}
+T2=pada {1} dan {2}
+T3=pada {1}, {2}, dan {3}
+A=setelah {1} tahun
+V=melawan {1}
+e= dan 
+de={0} era {1}
+ce= dan 
+cv=, 
+E foi=dan itu terjadi
+[apel]
+Sang Penyihir|Si Jago Kecil|Sang Jenius|Sang Kaisar|Der Kaiser|Sang Maestro|Pangeran dari Parc|Raja Midas|Sang Guntur|si Jenderal Kecil|sang Profesor|Tank dari Rapid Wien|Raksasa Baik Hati|Bison Pirang|Penyihir dari Inter Raya
+[cid]
+di Budapest|di Wembley|di San Francisco|di Melbourne|di Tokyo|di Roma|di La Paz|di Buenos Aires|di Montevideo|di Warsawa|di Breslau|di Barcelona|di Moskow|di Seoul|di Sydney|di Leipzig|di Ljubljana
+[nuc]
+pengacara
+kini {1}
+sebelumnya, runner-up dunia
+=
+=
+=
+=
+bintang, pemilik
+dokter gigi
+dokter
+=
+insinyur
+ahli sepak bola
+ahli sepak bola, melatih bola mati lebih baik dari siapa pun
+bermain, mewasiti, dan melatih
+wartawan
+=
+=
+=
+dokter
+=
+=
+=
+guru
+=
+@26
+baru saja menjuarai Piala Internasional dengan menggilas {1}
+baru saja menjadi juara Jerman dengan tim muda yang hanya tahu menyerang
+baru saja menjadi juara Jerman bersama {1}, di luar segala dugaan
+kelahiran Jerman, pelayan restoran {1i}
+orang Jerman yang mengabdikan karier untuk Afrika
+orang Jerman yang {1} tahun berada di {2}
+orang Jerman yang pernah melatih di hampir semua benua
+orang Jerman yang pernah bekerja di empat benua
+sebelum dia, susunan pemain dipilih oleh sebuah komisi
+belajar dari {1}, yang pernah dibantunya
+orang Argentina yang berkarier di Eropa
+orang Argentina yang bekerja di {1} sejak {2}
+arsitek yang tak pernah berpraktik
+pencetak gol terbanyak
+pencetak gol terbanyak {1} dan empat kali juara Copa América
+pencetak gol terbanyak liga Jerman {1} bersama {2}
+pencetak gol terbanyak liga Spanyol bersama {1}
+pencetak gol terbanyak di liga Amerika Serikat era {1}-an
+memimpin selama {1} memulihkan diri dari Munich
+datang pada tahun gelar Piala Asia
+datang di tengah Piala Afrika {1}
+datang di tengah kualifikasi dan membawa {1} ke Piala Dunia pertama
+penyerang, dua kali juara Jerman era {1}-an
+penyerang juara dunia
+orang Austria yang keras, juara Jerman bersama {1} {2}
+@51
+pencetak gol indah itu
+arsitek {1}-{2} atas {3} {4i}
+asisten {1}
+asisten {1} dalam dua gelar Afrika
+asisten {1} sepanjang kualifikasi
+asisten {1} dalam tiga gelar Afrika
+asisten {1}, {2}
+asisten {1}
+asisten pada kampanye {1}
+dua kali juara Austria sebagai pelatih {1}
+dua kali juara Brasil bersama {1}, juara
+dua kali juara Rio sebagai pelatih {1}
+dua kali juara bersama {1}, yang tak pernah juara sejak {2}
+dua kali juara Eropa sebagai pemain
+dua kali juara dunia sebagai pemain
+peraih Bola Emas
+Pemain Terbaik Afrika
+kelahiran Brasil
+orang Brasil yang ada di bangku cadangan saat keajaiban {1}
+tangan kanan {1} di {2}
+perunggu di Olimpiade {1}, medali pertama sepak bola Bulgaria
+perunggu Olimpiade
+perunggu Olimpiade {1i}
+perunggu Olimpiade {1} sebagai pemain
+perunggu Olimpiade {1}, setelah menyingkirkan {2} di depan {3}
+@76
+juara liga dan piala
+juara liga dan piala bersama {1} pada {2}, dan Piala Winners
+juara liga dan piala pada tahun yang sama
+juara Afrika sebagai pemain
+juara Afrika sebagai pemain dan sebagai pelatih
+juara Afrika sebagai pelatih
+juara liga dan piala Jerman
+juara Argentina bersama {1} {2}, yang bermain seindah musik
+juara Australia bersama Central Coast dan {1}
+juara Belgia bersama {1} yang tak kalah dalam {2} laga
+juara Rio bersama empat klub besar kota itu
+juara Cile bersama Universidad de Chile
+juara Cile bersama {1}, yang tak kalah dalam {2} laga
+juara Cile bersama {1}, {2}
+juara Cile pada {1} bersama Ballet Azul Universidad de Chile
+juara Cile tanpa kalah
+juara bersama {1} pada {2} dan juara piala
+juara Liga Champions dan juara Inggris
+juara Liga Champions bersama tiga klub berbeda
+juara Copa América {1} dan Libertadores
+juara Copa América {1}, di {2}
+juara Copa América dan Piala Konfederasi
+juara Piala Emas {1} dan babak 16 besar
+juara Piala Emas dan Nations League
+juara Piala {1}
+@101
+juara Piala {1} {2} sebagai pemain {3}
+juara Eropa bersama {1} dan juara liga di tiga negara
+juara Eropa pada {1} dan juara Piala Konfederasi
+juara Eropa pada {1} dan juara Afrika
+juara Eropa pada {1}, dipanggil di saat terakhir
+juara Eropa pada {1}, dengan cungkilan {2}
+juara Eropa pada {1}, dengan tujuh kemenangan dalam tujuh laga
+juara Eropa pada {1}, gelar pertama {2} dalam tiga puluh tahun
+juara Eropa bersama timnas pada {1} dan bersama {2}
+juara Eropa bersama dua klub berbeda
+juara Libertadores bersama {1} dan juara Piala {2}
+juara Libertadores dan dunia
+juara Piala Winners bersama {1} dan juara Belgia
+juara Recopa dan Copa Sudamericana
+juara Piala Winners dan Piala Super
+juara Copa Sudamericana bersama Universidad de Chile
+juara Asia bersama Arab Saudi
+juara segalanya
+juara Mundialito dan juara dunia
+juara dunia sebagai kapten dan sebagai pelatih
+juara dunia sebagai pemain
+juara dunia pada {1} dan juara Piala Konfederasi
+juara dunia pada {1} dan juara Eropa
+juara dunia pada {1} dan juara Olimpiade
+juara dunia pada {1}, dengan skor {2}-{3} di perjalanan
+@126
+juara dunia pada {1}, dengan tujuh kemenangan dalam tujuh laga
+juara dunia pada {1}, di usia {2} tahun
+juara dunia pada {1}, setelah menunggu {2} tahun
+juara dunia pada {1}, di {2}
+juara dunia pada {1}, meski kehilangan {2} di laga kedua
+juara dunia pada {1}, dalam Keajaiban Bern
+juara dunia pada {1}, mengalahkan {2}, {3}, {4}, dan {5}
+juara di banyak negara
+juara di banyak negara, termasuk {1}
+juara di {1}
+juara di {1} dan {2}, bersama empat klub raksasa
+juara di {1}, {2}, dan {3}
+juara Eropa U-16 dan U-18
+juara Eropa U-19 dan U-21
+juara Eropa U-21 sebagai pelatih
+juara liga dan piala Prancis
+juara Inggris bersama klub kecil {1}
+juara Inggris bersama {1} dengan gaya "push and run"
+juara Inggris bersama {1} pada {2} dan juara Piala {3}
+juara Italia bersama {1} dengan trio {2}
+juara dunia U-17 dan U-20 pada tahun yang sama
+juara di tiga negara Skandinavia
+juara Amerika Selatan pada {1} bersama {2}, saat masih pemain
+kapten
+kapten Danish Dynamite
+@151
+kapten di Piala Eropa {1}
+kapten peraih perak Olimpiade {1}
+kapten timnas
+kapten di semifinal {1}
+kapten {1} saat gelar ganda dan
+kapten {1} era {2}-an
+kapten {1}
+kapten {1} di dua Piala Dunia
+kapten {1}
+kapten Wunderteam era {1}-an
+kapten saat gelar dunia keempat
+kapten juara {1}
+kapten juara {1} dan peraih Bola Emas
+lima Piala Dunia bersama lima timnas berbeda
+lima gelar liga Amerika Serikat
+lima gelar
+lima kali juara Liga Champions sebagai pelatih
+lima kali juara Meksiko, bersama tiga klub
+lima kali juara Soviet bersama {1}, tim para letnan
+meloloskan tim ke Piala Eropa {1} dengan memenangi semua laga
+membawa negaranya ke Piala Dunia pertama dalam sejarah, melewati {1} dan {2}
+meloloskan Arab Saudi ke Piala Dunia {1}
+meloloskan Arab Saudi tanpa kalah
+meloloskan {1}
+meloloskan {1} dengan mudah
+@176
+meloloskan {1} dengan nyaman
+meloloskan {1} setelah {2} tahun, dengan delapan kemenangan dalam delapan laga
+meloloskan {1} setelah {2} tahun, dalam laga itu
+meloloskan {1} {2i}
+meloloskan {1} ke Piala Dunia
+meloloskan {1} ke Piala Afrika
+meloloskan {1} ke Piala Dunia {2}
+meloloskan {1} ke Piala Eropa {2}
+meloloskan {1} ke Piala Eropa tanpa kalah sekali pun
+meloloskan {1} ke Piala Dunia pertama
+meloloskan {1} ke Piala Dunia pertama dalam {2} tahun
+meloloskan {1} ke dua Piala Dunia
+meloloskan {1} ke dua Piala Eropa beruntun
+meloloskan {1} ke Piala Dunia {2}
+meloloskan {1} ke Piala Dunia {2} dengan nyaman
+meloloskan {1} ke Piala Dunia {2} tanpa kalah
+meloloskan {1} tanpa kehilangan poin
+kolektor gelar di {1}, bersama {2} dan {3}, dan di {4}
+memimpin klub kecil {1} dan jago menemukan pemain bagus yang murah
+memimpin {1} U-21
+memimpin komisi peraih emas Olimpiade {1}
+memimpin tim peraih emas Olimpiade {1}
+memimpin laga resmi pertama {1}
+memimpin {1} di kualifikasi {2}
+memimpin kualifikasi sampai jantungnya memaksanya berhenti
+@201
+memimpin Arab Saudi di kualifikasi
+mengenal rumah ini lebih dari siapa pun
+mengenal setiap pemain di skuad
+dikenal sebagai {1}
+dikenal di sepak bola Saudi sejak di {1}
+meraih Piala Dunia pertama {1}
+petugas pemandu lalu lintas udara
+memanggil {1} untuk pertama kalinya
+bintang
+bintang {1}
+bintang {1} dan {2}
+bintang {1} era {2}-an, saudara {3}
+bintang {1}, juara Belgia
+bintang {1}
+bintang kuartet ajaib {1}
+bintang era {1}-an
+bintang era {1}-an, dua kali runner-up Copa América
+bintang Yugoslavia
+pencipta Danish Dynamite
+menciptakan {1}
+otak {1}
+menyingkirkan {1} milik Eusébio dari Piala Dunia dengan bola di kaki
+penemu bakat: dialah yang mengorbitkan {1} di timnas
+penemu {1}
+mengembalikan {1} ke Piala Dunia
+@226
+sepuluh tahun memilih timnas
+delapan belas gelar Skotlandia
+delapan belas kemenangan dalam {1} laga
+memimpin timnas di Kejuaraan Amerika Selatan tambahan {1}
+memimpin tim U-23
+memimpin {1}
+memimpin {1} di empat Piala Dunia
+memimpin {1} di Olimpiade {2} dan {3}
+memimpin {1} di akhir era {2}-an
+tak perlu diperkenalkan lagi
+berbagi bangku pelatih
+berbagi tugas di timnas
+anggota skuad juara Olimpiade {1}
+dua gol ke gawang {1} di laga pembuka
+dua gelar Eropa, bersama {1} dan {2}
+juara Copa América {1}
+pemilik kalimat-kalimat terbaik di sepak bola
+lima gelar
+empat Piala Dunia sebagai pemain
+dua Piala Dunia
+dua Piala UEFA di {1}
+dua medali Olimpiade bersama timnas putri
+dua kali peraih Bola Emas
+mengajar para pelatih lain
+berceramah lewat penerjemah
+@251
+terpilih sebagai pemain terbaik sepanjang sejarah {1}
+menyingkirkan {1}
+menyingkirkan {1} dan {2} untuk sampai ke Piala Dunia
+menyingkirkan {1} {2i}
+menyingkirkan {1} di laga penentuan, {2}-{3}
+pada {1} meraih kemenangan pertama {2} di Piala Dunia
+pada {1} menjadikan {2} timnas pertama dari luar kepulauan Britania yang mengalahkan {3}
+memilih susunan {1} sejak Piala Dunia pertama
+orang Skotlandia yang bermain di {1} era {2}-an
+orang Skotlandia yang berkeliling Eropa
+memilih timnas Prancis sejak era {1}-an
+orang Slovakia yang meremajakan timnas Austria
+orang Spanyol berkumis tebal
+hadir di empat Piala Dunia beruntun
+mantan penyerang timnas Nigeria
+mantan asisten {1} di {2} dan {3}
+mantan kapten
+mantan kapten timnas
+mantan kapten timnas {1}
+mantan kapten {1}
+mantan kapten {1} dan {2}
+mantan kiper
+mantan kiper timnas Inggris
+mantan pemain
+mantan pemain timnas, tinggal di {1}
+@276
+mantan pemain {1}
+mantan pemain, mantan wasit, dan wartawan
+mantan gelandang timnas dan {1} saat juara
+mantan pemain sayap {1}
+mantan guru sekolah
+mantan pelatih {1}
+bicara soal overlapping dan pemain serbabisa
+hanya kurang tiket ke Piala Dunia
+terkenal dengan penjagaan zona
+membuat keajaiban bersama klub kecil di {1}
+berkarier di {1}
+mencetak lima gol dalam satu laga untuk {1}
+menjadikan {1} tim yang bermain indah
+menjadikan {1} sebagai {2}
+membawa klub kecil {1} ke Eropa
+mencetak gol ke gawang {1}
+mengukir sejarah di {1}
+mengukir sejarah di {1} dan {2}
+mencetak kedua gol {1} di semifinal {2}
+sukses bersama {1} sebelum sampai ke timnas
+mencetak tiga gol di Piala Dunia {1}, sebagai pemain
+membuat {1} menyerang tanpa takut
+membawa {1} menang atas {2} {3i}
+menang {1}-{2} atas {3}
+menang {1}-{2} atas {3} {4i}
+@301
+bertahun-tahun tak kalah bersama universitas {1}
+gagal ke Piala Dunia {1} hanya karena selisih gol
+putra bintang {1}
+finalis Liga Champions
+finalis Liga Champions Asia
+finalis Piala UEFA
+finalis Piala Champions
+finalis Piala Champions {1} bersama {2}
+pernah menjadi asisten {1}
+pernah menjadi kepala polisi Budapest
+anggota staf peraih perak Olimpiade {1}
+pernah menjadi pencetak gol andalan {1}
+pernah menjadi kiper, wasit, dan pengurus sebelum memilih timnas
+menjadi asisten {1} di dua Piala Dunia
+salah satu bintang besar Eropa era {1}-an, bersama {2}
+pernah menjadi wasit internasional dan menulis tentang sepak bola
+{1} tahun sebagai bek sayap {2}
+dibina sebagai gelandang di {1}
+pembina pemain di sepak bola Peru
+pembina pemain muda
+pembina pelatih
+pembina beberapa generasi di sepak bola Yunani
+orang Prancis yang berkeliling klub-klub di selatan {1}
+pendiri dan bek {1}
+menjuarai Copa América {1} sebagai pelatih
+@326
+menjuarai Copa América {1} dan Piala Konfederasi {2}
+menjuarai Copa América {1} dan Piala Konfederasi {2}
+menjuarai Piala Internasional {1}, menggilas {2} {3i}
+menjuarai Copa Río Branco {1} {2i}, melawan juara dunia
+menjuarai Piala Liga {1}
+menjuarai Piala Bangsa-Bangsa {1} dengan mengalahkan {2}
+menjuarai Piala {1}
+menjuarai Piala {1} bersama klub kecil {2}
+menjuarai Libertadores
+menjuarai Piala Winners
+juara sebagai pemain dan sebagai pelatih
+mengalahkan {1}
+mengalahkan {1} dua kali untuk sampai ke Piala Dunia
+mengalahkan {1} dan {2} di Piala Dunia yang sama
+mengalahkan {1} {2i} untuk sampai ke Piala Dunia
+mengalahkan {1} di edisi {2}
+mengalahkan {1} di Olimpiade {2} dan menjuarai Liga Champions Asia
+mengalahkan {1} {2}-{3}
+mengalahkan juara dunia {1} {2i}
+menjuarai Piala Interkontinental
+menjuarai Pan-Amerika {1} dengan tim yang semuanya gaúcho
+memuncaki grup {1}
+memuncaki grup {1} dan {2}
+memenangi enam gelar {1}
+memenangi tiga gelar {1}
+@351
+memenangi segalanya
+memenangi {1} dari {2} laga persahabatan bersama timnas
+pencetak gol {1}
+pencetak gol {1} dan {2}
+pencetak gol {1} yang sampai ke {2}
+pencetak gol bersejarah {1}
+pencetak gol yang berkeliling Eropa
+kiper
+kiper yang dua kali juara Libertadores
+kiper juara Olimpiade
+kiper di empat Piala Dunia
+kiper {1}
+kiper {1}
+kiper legendaris {1}
+kiper legendaris, juara Amerika Selatan
+menggilas {1} {2}-{3} {4i}
+menggilas {1} {2}-{3} di kualifikasi
+suka tim yang bermain indah
+pahlawan Copa América {1} sebagai pemain
+orang Hongaria yang membantu {1} meraih perunggu Olimpiade {2}
+orang Hongaria yang keliling dunia dan juara di mana pun
+orang Inggris dari {1}
+orang Inggris yang ikut membangun Wunderteam {1}
+orang Inggris yang mengajarkan umpan pendek ke Eropa Tengah
+orang Inggris yang menjadikan {1} tim terbaik {2}
+@376
+menciptakan formasi WM
+menciptakan penyerang tengah yang turun ke belakang
+menciptakan sistem gerendel, dengan satu orang bebas di belakang
+saudara {1}
+orang Italia yang menyiapkan tim untuk kualifikasi
+orang Italia yang pernah bekerja di {1}
+kelahiran Yugoslavia
+bermain dan melatih: mantan pemain timnas Swiss
+memakai sepak bola meja untuk menjelaskan taktik
+pemain timnas Brasil yang pertama
+bermain di Piala Dunia {1}
+bermain di Piala Dunia {1} untuk {2}
+bermain di Olimpiade Berlin
+bermain di {1}
+bermain di {1} dan bahkan di timnas Italia
+bermain di {1} dan {2}, dua klub Budapest
+bermain untuk {1} dan di dua Olimpiade
+bermain untuk timnas Austria era {1}-an dan membantu {2}
+bermain untuk tiga timnas
+bermain di tiga Piala Dunia untuk {1}
+bermain {1} kali untuk {2}
+wartawan dan perintis sepak bola Swedia
+pernah memimpin timnas
+pernah memimpin timnas di dua Piala Dunia
+pernah menjadi kiper dan wasit
+@401
+sudah membawa tiga timnas ke Piala Dunia
+pernah melatih {1}
+mengorbitkan {1} di timnas
+meninggalkan {1} pada {2} untuk bermain bagi {3} merdeka
+bek sayap ngotot {1} dan timnas di dua Piala Dunia
+bek sayap runner-up dunia
+legenda {1}: juara Asia pada {2} dan tiga kali juara Piala Teluk
+membawa negaranya kembali
+membawa negaranya kembali ke Piala Dunia setelah absen {1} tahun
+membawa klub kecil {1} ke divisi utama
+membawa tim melewati kualifikasi tanpa kalah
+membawa tiga timnas berbeda ke babak 16 besar di tiga Piala Dunia beruntun
+membawa {1} dari divisi empat ke runner-up Inggris
+membawa {1} dari divisi empat ke Liga Europa
+membawa {1} dari divisi dua ke Liga Champions
+membawa {1} ke Liga Champions dan {2} ke Piala Dunia {3}
+membawa {1} ke fase grup Liga Champions
+membawa {1} ke semifinal Piala UEFA
+membawa {1}, dari Arktik, ke semifinal Liga Europa
+membawa {1} ke lima turnamen beruntun
+membawa {1} ke dua Piala Dunia beruntun
+membawa {1} ke satu Piala Eropa dan satu Piala Dunia
+membawa {1} ke Piala Dunia {2} dan {3} ke Piala Dunia {4}
+membawa {1} ke peringkat kelima
+membawa {1} ke Olimpiade {2}
+@426
+membawa {1} kembali ke Piala Dunia
+membawa {1} dan {2} ke Piala Dunia
+membawa {1} ke Piala Dunia
+membawa {1} ke Piala Dunia {2}
+membawa {1} ke Piala Dunia {2} dan perunggu Olimpiade
+membawa {1} ke Piala Dunia setelah {2} laga
+membawa {1} ke Piala Dunia dan Fulham ke final Eropa
+membawa {1} ke Piala Eropa {2}
+membawa {1} ke final Piala Emas dan perempat final Copa América
+membawa {1} ke final Kejuaraan Amerika Selatan {2}, {3i}
+membawa {1} ke final Olimpiade {2}
+membawa {1} ke Piala Dunia pertama
+membawa {1} ke Piala Eropa pertama
+membawa {1} ke babak playoff {2}
+membawa {1} ke semifinal
+membawa {1} ke Olimpiade {2}
+membawa {1} ke babak 16 besar
+membawa {1} ke babak 16 besar Piala Dunia {2}, selalu menyerang
+membawa {1} ke babak 16 besar {2} tanpa kebobolan
+membawa {1} ke perempat final
+membawa {1} ke perempat final Piala Afrika {2}
+membawa {1} ke perempat final di dua Piala Dunia
+membawa {1} ke perempat final pada {2} dan perak Olimpiade {3}
+membawa {1} ke perempat final pada {2}, dengan sepuluh pemain
+membawa {1} ke perempat final Piala Asia
+@451
+pencetak gol terbanyak sepanjang sejarah timnas Mesir
+pencetak gol terbanyak sepanjang sejarah liga Yugoslavia
+bintang terbesar Bulgaria sebelum {1}
+idola terbesar sepak bola Panama
+lebih dari seratus gol untuk timnas
+lebih dari seratus laga sebagai pelatih dan kemenangan pertama Meksiko di Piala Dunia
+lebih dari {1} tahun di bangku pelatih
+bertahan rapi dan jarang kebobolan
+menjaga {1}
+juara Maroko
+tukang pijat dan pelatih {1}
+gelandang {1} juara Piala Winners
+separuh timnas berlatih dengannya
+metodis bahkan saat melatih bek sayap
+tentara karier
+membangun fondasi {1} {2}
+membangun tim {1}, yang memukau dunia dan kalah dari {2}
+membangun {1}
+membangun {1} muda era {2}-an
+membangun {1} yang berkuasa di {2}
+berkali-kali juara
+berkali-kali juara Aljazair
+berkali-kali juara Argentina
+berkali-kali juara Kolombia
+berkali-kali juara bersama {1}, {2}
+@476
+berkali-kali juara Paraguay
+berkali-kali juara bersama {1}
+berkali-kali juara Soviet
+dokter dan mantan pemain {1}
+dokter dan guru
+lahir di Budapest dan bagian dari minoritas Hongaria di {2}
+tak ada orang lain yang punya dua gelar
+tak ada yang punya lebih banyak
+sembilan kali beruntun juara Bulgaria bersama {1}
+sembilan kemenangan dalam {1} laga
+belum pernah ada pelatih semuda ini di Piala Dunia
+tak kalah dalam empat laga bersama timnas
+Penyihir Putih sepak bola Afrika
+Raja Sepak Bola
+penyihir {1}
+tokoh Keajaiban Bern: juara dunia
+pemain Belgia terbaik abad ini, empat kali Sepatu Emas
+pemain terbaik Asia
+pemain Meksiko terbaik sepanjang sejarah
+pelatih tersukses negeri ini: tiga kali juara
+idola terbesar sepak bola Meksiko era {1}-an
+bapak Total Football
+bapak Wunderteam, yang tak kalah dalam {1} laga
+bapak sepak bola Mesir
+bapak tiki-taka di timnas
+@501
+orang pertama yang juara sebagai pemain dan pelatih
+pelatih pertama dalam sejarah timnas Meksiko
+pelatih pertama timnas
+guru asal Inggris yang ikut membangun Wunderteam
+guru asal Inggris yang ikut membangun Wunderteam {1}
+orang Saudi yang selalu dipanggil saat kursi pelatih kosong
+pelatihnya para pelatih
+delapan kemenangan dalam delapan laga kualifikasi Piala Eropa
+sebelas tahun memimpin tim U-21
+emas Pan-Amerika {1} bersama tim muda {2}
+emas Olimpiade
+emas Olimpiade {1i}
+bapak akademi sepak bola Prancis
+ayah {1}
+bapak Total Football
+bapak sistem gerendel
+melewati kualifikasi dengan hanya kebobolan satu gol
+lolos dari Grup Neraka
+{1} tahun di {2}
+minta dibiarkan bermimpi
+lima kali juara bersama {1}, {2}
+pemain sayap {1} saat juara Amerika Selatan
+orang Portugal kelahiran Mozambik
+perak Olimpiade
+perak Olimpiade {1i}
+@526
+perak Olimpiade {1} sebagai pelatih
+pelatih fisik saat gelar ketiga
+presiden {1}
+presiden {1}, lima kali juara Italia
+juara Eropa pertama bersama klub Belanda, {1}
+juara Eropa pertama, pada {1},
+orang Cile pertama yang bermain di Eropa
+orang Kongo pertama yang bersinar di {1}, bersama {2}
+pelatih Britania pertama yang juara Eropa
+pelatih pertama dalam sejarah timnas Kuba
+pelatih pertama timnas
+guru sepak bola di Philadelphia
+guru para pelatih
+guru para pelatih {1i}
+guru para pelatih di {1}
+menjanjikan piala
+berjanji {1} akan menjadi juara dunia
+membawa {1} ke peringkat dua FIFA
+perempat final
+perempat final di Olimpiade {1} dan tiket Piala Dunia bagi negaranya
+peringkat keempat
+peringkat keempat di dua Piala Dunia
+peringkat keempat di Piala Dunia {1}, prestasi terbaik negaranya
+peringkat keempat di Piala Dunia {1}, yang terbaik bagi {2}
+peringkat keempat di Piala Dunia {1}, dengan tulang punggung {2}
+@551
+peringkat keempat di Piala Dunia {1}, setelah menyingkirkan {2}
+empat Piala Dunia bersama empat timnas, dan {1} yang kelima
+empat Piala Dunia sebagai pelatih
+empat gelar liga beruntun bersama {1} di awal dekade
+peringkat kelima
+raja Roma sebagai pemain
+cadangan {1} di Piala Dunia {2}
+berkeliling Eropa
+berkeliling seluruh Teluk
+tak terkalahkan di Piala Dunia {1}
+menjaga tim saat bosnya masuk rumah sakit
+enam gelar Italia dan satu Piala Champions
+semifinal Piala Eropa {1}, kalah lewat undian koin dari {2}
+semifinalis
+semifinalis Liga Champions
+semifinalis di Piala Dunia {1}, orang Afrika pertama yang sampai ke sana
+semifinalis di Piala Eropa {1}, di kandang sendiri
+semifinalis Piala Dunia U-20 {1}
+orang Soviet yang membantu meloloskan {1}
+membawa {1} dari divisi empat ke Serie A
+membawa {1} ke Premier League
+simbol {1}
+simbol {1}, pemain di Piala Dunia {2}
+simbol {1}, tim yang penuh semangat juang
+baru terhenti oleh {1}
+@576
+hanya memikirkan serangan
+hanya kebobolan lima gol di kualifikasi
+juga mewasiti pertandingan
+juga melatih bola basket
+juga wartawan
+juga musisi
+bertugas mengulang prestasi tim runner-up dunia
+berusia {1} tahun
+peringkat ketiga
+peringkat ketiga pada {1} sebagai pemain
+peringkat ketiga
+peringkat ketiga di Piala Dunia {1} sebagai pemain
+peringkat ketiga di Piala Dunia {1}, yang terbaik dalam sejarah {2}
+peringkat ketiga di Piala Dunia {1}, dengan {2} sebagai pencetak gol terbanyak
+peringkat ketiga di Piala Dunia {1}, di kandang sendiri
+menempati peringkat ketiga di Piala Konfederasi {1}
+mengangkat Grêmio dari Série B
+mengakhiri puasa gelar {1} pada {2}, setelah hampir {3} tahun
+mengangkat {1} dari divisi dua dan menjadikannya juara Inggris
+menyingkirkan {1}
+menyingkirkan {1} dari Piala Dunia
+menyingkirkan {1} dari Piala Dunia di {2}
+mengakhiri {2} tahun {1} tanpa Piala Dunia
+semua orang hanya ingat {1}
+bekerja dengan data di {1}
+@601
+bekerja tanpa kontrak tetap
+menjadikan {1} tim Piala UEFA
+menjadikan {1} kekuatan besar
+didatangkan untuk mengajarkan formasi WM kepada orang Prancis
+pelatih klub-klub kecil di pesisir
+pernah melatih {1}
+melatih {1} selama delapan tahun
+melatih {1}, peringkat ketiga di Inggris pada {2}
+tiga belas gol dalam satu Piala Dunia
+tiga kali juara Austria dan finalis Eropa
+tiga kali juara Copa América era {1}-an
+tiga kali juara Eropa, yang terakhir
+membawa penjagaan zona dan pressing ke timnas
+tiga Liga Champions dan serak gelar liga
+tiga Piala Dunia sebagai pelatih
+tiga tahun menjabat dan {1} laga, banyak di antaranya melawan tim Eropa yang lebih kuat
+tiga kali peraih Bola Emas
+tiga kali peraih Bola Emas dan pahlawan Piala Eropa {1}
+tiga kali Sepatu Emas
+tiga kali juara Meksiko, dua bersama {1} dan satu
+semuanya sekaligus
+pelatih timnas
+pelatih tim U-21
+pelatih {1}
+pelatih {1} di Piala Dunia
+@626
+pelatih bertangan besi
+salah satu penyerang besar Hongaria awal abad, bersama {1}
+salah satu penyerang terbaik dalam sejarah {1}
+salah satu bapak libero di {1}
+salah satu perintis sepak bola Korea
+salah satu pemikir paling dihormati di Eropa
+orang Uruguay dari Colonia, mantan pemain {2}
+orang Uruguay yang memimpin di awal kampanye
+datang dan pergi: sudah membawa {1} ke dua Piala Dunia
+berangkat menggantikan {1}, yang tak mendapat cuti kerja
+berasal dari timnas junior
+menang
+memenangi enam laga kualifikasi
+memenangi empat dari tujuh laga
+mengalahkan {1}
+mengalahkan {1} {2}-{3} di Copa Roca {4}
+mengalahkan {1}, calon juara
+runner-up Afrika sebagai pelatih
+runner-up Afrika pada {1} tanpa kebobolan dan tanpa kalah di waktu normal
+runner-up Copa América {1}, pada debut {2}
+runner-up Piala Konfederasi {1}, setelah mengalahkan {2}
+runner-up Piala Eropa {1}, lewat gol emas
+runner-up Eropa pada {1}, bersama {2}
+perak Pan-Amerika {1}, dengan tim gaúcho
+runner-up dunia pada {1} sebagai pemain
+@651
+runner-up dunia pada {1}, dengan tim yang empat tahun tak kalah
+runner-up dunia pada {1}, lewat adu penalti
+runner-up di dua Piala Dunia sebagai pemain
+runner-up di dua Piala Eropa beruntun
+tinggal di {1} sejak {2}
+kembali dari {1} untuk memimpin timnas
+kembali untuk satu laga
+bek juara Jerman
+bek juara dunia
+bek juara Amerika Selatan bersama {1}
+bek tengah {1}
+bek di Piala Dunia {1}
+bek timnas di Piala Dunia {1}, salah satu yang terbaik di dunia
+bek timnas era {1}-an
+bek timnas era {1}-an dan {2}-an
+bek di empat Piala Dunia
+bek {1} juara Belgia dan bek timnas
+bek {1} juara Piala Fairs
+bek {1} yang berkali-kali juara
+bek {1}
+bek {1} yang berkarier di {2}
+bek tim peringkat ketiga
+{1} {2}
+{1}, dua kali juara Eropa
+{1}, bintang {2}
+@676
+{1}, bek di Piala Dunia {2} dan {3}
+{1} laga untuk timnas sebagai pemain
+=
+melatih {1}
+juga ketua federasi
+idola {1}
+idola {1} sebagai pemain
+idola {1}, juara sebagai pemain dan sebagai pelatih
+idola seluruh negeri
+idola dan pelatih {1}

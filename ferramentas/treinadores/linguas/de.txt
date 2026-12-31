@@ -1,0 +1,755 @@
+[formas]
+n
+[paises]
+Deutschland|Angola|Argentinien|Algerien|Saudi-Arabien|Australien|Bolivien|Brasilien|Bulgarien|Belgien|Kap Verde|Kamerun|Kanada|Katar|Chile|China|Kolumbien|Kongo|Südkorea|Nordkorea|Costa Rica|die Elfenbeinküste|Kroatien|Curaçao|Dänemark|Ägypten|El Salvador|Ecuador|Schottland|die Slowakei|Slowenien|Spanien|die USA|Frankreich|Wales|Ghana|Griechenland|Haiti|die Niederlande|Honduras|Ungarn|England|der Irak|Irland|der Iran|Island|Italien|Jugoslawien|Jamaika|Japan|Jordanien|Kuwait|Mali|Marokko|Mexiko|Nigeria|Norwegen|Neuseeland|Panama|Paraguay|Peru|Polen|Portugal|Rumänien|Russland|der Senegal|Schweden|die Schweiz|Serbien|die Tschechoslowakei|Togo|Trinidad und Tobago|Tunesien|die Türkei|die Ukraine|die Sowjetunion|Uruguay|Usbekistan|Sambia|Südafrika|Österreich
+[nac]
+Deutscher|US-Amerikaner|Argentinier|Australier|Österreicher|Belgier|Brasilianer|Bosnier|Kolumbianer|Kroate|Däne|Schotte|Slowake|Slowene|Spanier|Franzose|Waliser|Grieche|Niederländer|Ungar|Engländer|Iraner|Iraker|Ire|Israeli|Italiener|Jugoslawe|Marokkaner|Nigerianer|Norweger|Paraguayer|Pole|Portugiese|Rumäne|Sowjetbürger|Schwede|Serbe|Tscheche|Tschechoslowake|Uruguayer
+[tit]
+Meister|Afrikameister|U20-Afrikameister|Sieger der British Home Championship|Meister von Rio|Champions-League-Sieger|CONCACAF-Champions-Cup-Sieger|Copa-América-Sieger|Sieger der Copa América Centenario|Ligapokalsieger|UEFA-Pokal-Sieger|Europameister|Europa- und Weltmeister|Libertadores-Sieger|Europa-League-Sieger|Ozeanienmeister|Europapokalsieger der Pokalsieger|Copa-Sudamericana-Sieger|Sieger des UEFA-Supercups|Meister der US-Liga|Asienmeister|Karibikmeister|Weltmeister|U18-Europameister|U21-Europameister|U17-Weltmeister|U20-Weltmeister|Panamerikameister|Meister von São Paulo|Südamerikameister|Meister {i}
+[vice]
+Vizemeister|Vizemeister {i}|Vize-Afrikameister|Copa-América-Finalist|Zweiter in Europa|Libertadores-Finalist|Zweiter in Asien|Vizeweltmeister|U21-Vizeeuropameister|U20-Vizeweltmeister
+[comp]
+bei der WM {}|bei der EM {}|bei der Copa América {}|beim Afrika-Cup {}|beim Asien-Cup {}|beim Gold Cup {}|beim Konföderationen-Pokal {}|bei der Südamerikameisterschaft {}|bei Olympia {}|beim Golfpokal {}
+[regra]
+campeão da Europa com {c} e {p}=Europapokalsieger mit {1} und Europameister mit {2d}
+campeão em {p} com {c} e {p}=Meister {1i} mit {2} und {3i}
+n2=zweimal {}
+n3=dreimal {}
+n4=viermal {}
+n5=fünfmal {}
+n6=sechsmal {}
+n8=achtmal {}
+n9=neunmal {}
+nn=#-mal {}
+W1=mit {1d}
+W2=mit {1d} und {2d}
+T1={1}
+T2={1} und {2}
+T3={1}, {2} und {3}
+A=nach {1} Jahren
+V=gegen {1a}
+e= und 
+de={0} von {1}
+ce= und 
+cv=, 
+v@=Zweiter
+1@=Sieger
+cE=Europapokalsieger
+E foi=und so kam es
+[apel]
+Der Hexenmeister|Der kleine Hahn|Das Genie|Der Imperator|Der Kaiser|Der Maestro|Der Prinz des Parks|König Midas|Der Donner|der Kleine General|der Professor|der Panzer von Rapid Wien|Der gute Riese|Der blonde Bison|Der Magier des großen Inter
+[cid]
+in Budapest|in Wembley|in San Francisco|in Melbourne|in Tokio|in Rom|in La Paz|in Buenos Aires|in Montevideo|in Warschau|in Breslau|in Barcelona|in Moskau|in Seoul|in Sydney|in Leipzig|in Ljubljana
+[nuc]
+Rechtsanwalt
+nun {1}
+zuvor Vizeweltmeister
+=
+=
+=
+=
+Starspieler, Besitzer
+Zahnarzt
+Doktor
+=
+Ingenieur
+Fußballgelehrter
+Fußballgelehrter, übt Standards wie kein anderer
+spielt, pfeift und trainiert
+Journalist
+=
+=
+=
+Arzt
+=
+=
+=
+Lehrer
+=
+@26
+hat gerade den Europapokal der Nationalmannschaften mit einem Kantersieg gegen {1a} gewonnen
+ist gerade deutscher Meister geworden, mit einer jungen Elf, die nur angreifen kann
+ist gerade mit {1} deutscher Meister geworden, gegen alle Erwartungen
+gebürtiger Deutscher, Kellner {1i}
+Deutscher, der seine Laufbahn Afrika gewidmet hat
+Deutscher, der {1} Jahre bei {2} blieb
+Deutscher, der auf fast allen Kontinenten trainiert hat
+Deutscher, der auf vier Kontinenten gearbeitet hat
+vor ihm stellte eine Kommission die Elf auf
+lernte bei {1}, dessen Assistent er war
+Argentinier, der in Europa Karriere machte
+Argentinier, der seit {2} {1i} arbeitet
+Architekt, der nie in dem Beruf gearbeitet hat
+Torschützenkönig
+Torschützenkönig von {1} und viermal Copa-América-Sieger
+Torschützenkönig der Bundesliga {1} mit {2}
+Torschützenkönig in Spanien mit {1}
+Torschützenkönig in den US-Ligen der {1}er Jahre
+übernimmt, während sich {1} von München erholt
+kam im Jahr des Asien-Cup-Titels
+übernahm mitten im Afrika-Cup {1}
+übernahm mitten in der Qualifikation und führte {1a} zur ersten WM
+Stürmer, zweimal deutscher Meister in den {1}er Jahren
+Stürmer und Weltmeister
+strenger Österreicher, deutscher Meister mit {1} {2}
+@51
+Schütze jenes Traumtores
+Vater des {1}:{2} gegen {3a} {4i}
+Assistent von {1}
+Assistent von {1} bei zwei Afrikatiteln
+Assistent von {1} in der gesamten Qualifikation
+Assistent von {1} bei allen drei Afrikatiteln
+Assistent von {1}, {2}
+Assistent bei {1d}
+Assistent bei der Kampagne {1}
+zweimal österreichischer Meister als Trainer von {1}
+zweimal brasilianischer Meister mit {1}, Meister
+zweimal Meister von Rio als Trainer von {1}
+zweimal Meister mit {1}, das seit {2} nicht mehr gewonnen hatte
+zweimal Europameister als Spieler
+zweimal Weltmeister als Spieler
+Gewinner des Ballon d'Or
+Afrikas Fußballer des Jahres
+gebürtiger Brasilianer
+Brasilianer, der beim Wunder von {1} auf der Bank saß
+rechte Hand von {1} bei {2}
+Bronze bei Olympia {1}, die erste Medaille des bulgarischen Fußballs
+Olympiabronze
+Olympiabronze {1i}
+Olympiabronze {1} als Spieler
+Olympiabronze {1}, nachdem er {2a} vor den Augen von {3} ausgeschaltet hatte
+@76
+Meisterschaft und Pokal
+Meisterschaft und Pokal mit {1} {2} und der Europapokal der Pokalsieger
+Meisterschaft und Pokal im selben Jahr
+Afrikameister als Spieler
+Afrikameister als Spieler und als Trainer
+Afrikameister als Trainer
+deutscher Meister und Pokalsieger
+argentinischer Meister mit {1} {2}, das wie nach Noten spielte
+australischer Meister mit Central Coast und {1}
+belgischer Meister mit {1}, das {2} Spiele ungeschlagen blieb
+Meister von Rio mit allen vier großen Klubs der Stadt
+chilenischer Meister mit Universidad de Chile
+chilenischer Meister mit {1}, das {2} Spiele ungeschlagen blieb
+chilenischer Meister mit {1}, {2}
+chilenischer Meister {1} mit dem Ballet Azul von Universidad de Chile
+ungeschlagener chilenischer Meister
+Meister mit {1} {2} und Pokalsieger
+Champions-League-Sieger und englischer Meister
+Champions-League-Sieger mit drei verschiedenen Klubs
+Copa-América-Sieger {1} und Libertadores-Sieger
+Copa-América-Sieger {1}, im {2}
+Sieger der Copa América und des Konföderationen-Pokals
+Gold-Cup-Sieger {1} und Achtelfinalist
+Sieger des Gold Cups und der Nations League
+Pokalsieger {1i}
+@101
+Pokalsieger {1i} {2} als Spieler von {3}
+Europapokalsieger mit {1} und Landesmeister in drei Ländern
+Europameister {1} und Sieger des Konföderationen-Pokals
+Europameister {1} und Afrikameister
+Europameister {1}, in letzter Minute berufen
+Europameister {1}, mit dem Lupfer von {2}
+Europameister {1}, mit sieben Siegen in sieben Spielen
+Europameister {1}, der erste Titel für {2a} seit dreißig Jahren
+Europameister mit der Nationalelf {1} und mit {2}
+Europapokalsieger mit zwei verschiedenen Klubs
+Libertadores-Sieger mit {1} und Pokalsieger {2i}
+Libertadores- und Weltpokalsieger
+Europapokalsieger der Pokalsieger mit {1} und belgischer Meister
+Sieger der Recopa und der Copa Sudamericana
+Sieger im Europapokal der Pokalsieger und im Supercup
+Copa-Sudamericana-Sieger mit Universidad de Chile
+Asienmeister mit den Saudis
+Gewinner von allem
+Sieger des Mundialito und Weltpokalsieger
+Weltmeister als Kapitän und als Trainer
+Weltmeister als Spieler
+Weltmeister {1} und Sieger des Konföderationen-Pokals
+Weltmeister {1} und Europameister
+Weltmeister {1} und Olympiasieger
+Weltmeister {1}, mit einem {2}:{3} auf dem Weg
+@126
+Weltmeister {1}, mit sieben Siegen in sieben Spielen
+Weltmeister {1}, mit {2} Jahren
+Weltmeister {1}, nach {2} Jahren Warten
+Weltmeister {1}, im {2}
+Weltmeister {1}, obwohl er {2} im zweiten Spiel verlor
+Weltmeister {1}, beim Wunder von Bern
+Weltmeister {1}, mit Siegen gegen {2a}, {3a}, {4a} und {5a}
+Meister in mehreren Ländern
+Meister in mehreren Ländern, auch {1i}
+Meister {1i}
+Meister {1i} und {2i}, mit vier Großklubs
+Meister {1i}, {2i} und {3i}
+U16- und U18-Europameister
+U19- und U21-Europameister
+U21-Europameister als Trainer
+französischer Meister und Pokalsieger
+englischer Meister mit dem kleinen {1}
+englischer Meister mit {1} und dem „Push and run“
+englischer Meister mit {1} {2} und Pokalsieger {3i}
+italienischer Meister mit {1} und dem Trio {2}
+U17- und U20-Weltmeister im selben Jahr
+Meister in allen drei skandinavischen Ländern
+Südamerikameister {1} mit {2d}, noch als Spieler
+Kapitän
+Kapitän von Danish Dynamite
+@151
+Kapitän bei der EM {1}
+Kapitän der Olympiasilber-Elf {1}
+Kapitän der Nationalelf
+Kapitän im Halbfinale {1}
+Kapitän von {1} beim Double und
+Kapitän von {1} in den {2}er Jahren
+Kapitän von {1d}
+Kapitän von {1d} bei zwei Weltmeisterschaften
+Kapitän von {1}
+Kapitän des Wunderteams der {1}er Jahre
+Kapitän beim vierten WM-Titel
+Kapitän beim Titel {1}
+Kapitän beim Titel {1} und Gewinner des Ballon d'Or
+fünf Weltmeisterschaften mit fünf verschiedenen Nationalteams
+fünf US-Meisterschaften
+fünf Titel
+fünfmal Champions-League-Sieger als Trainer
+fünfmal mexikanischer Meister, mit drei Klubs
+fünfmal sowjetischer Meister mit {1}, der Mannschaft der Leutnants
+führte die Elf mit lauter Siegen zur EM {1}
+führte das Land zur ersten WM seiner Geschichte, vorbei an {1d} und {2d}
+führte die Saudis zur WM {1}
+qualifizierte die Saudis ungeschlagen
+qualifizierte {1a}
+qualifizierte {1a} mühelos
+@176
+qualifizierte {1a} souverän
+qualifizierte {1a} nach {2} Jahren, mit acht Siegen in acht Spielen
+qualifizierte {1a} nach {2} Jahren, in jenem Spiel
+qualifizierte {1a} {2i}
+qualifizierte {1a} für die WM
+qualifizierte {1a} für den Afrika-Cup
+qualifizierte {1a} für die WM {2}
+qualifizierte {1a} für die EM {2}
+qualifizierte {1a} ungeschlagen für die EM
+qualifizierte {1a} für die erste WM
+qualifizierte {1a} für die erste WM seit {2} Jahren
+qualifizierte {1a} für zwei Weltmeisterschaften
+qualifizierte {1a} für zwei Europameisterschaften in Folge
+qualifizierte {1a} für {2}
+qualifizierte {1a} souverän für {2}
+qualifizierte {1a} ungeschlagen für {2}
+qualifizierte {1a} ohne Punktverlust
+Titelsammler {1i}, mit {2} und {3}, und {4i}
+trainiert das kleine {1} und lebt davon, gute und billige Spieler zu entdecken
+trainiert die U21 von {1d}
+leitete die Kommission beim Olympiagold {1}
+führte die Elf zum Olympiagold {1}
+leitete das erste offizielle Spiel von {1d}
+führte {1a} durch die Qualifikation {2}
+leitete die Qualifikation, bis sein Herz ihn zum Aufhören zwang
+@201
+führte die Saudis durch die Qualifikation
+kennt das Haus wie kaum ein anderer
+kennt jeden Spieler im Kader
+bekannt als {1}
+im saudischen Fußball seit {1} bekannt
+schaffte die erste WM-Teilnahme von {1d}
+Fluglotse
+berief {1} zum ersten Mal
+Starspieler
+Starspieler von {1}
+Starspieler von {1} und {2}
+Starspieler von {1} in den {2}er Jahren, Bruder von {3}
+Starspieler von {1}, belgischer Meister
+Starspieler von {1}
+Star des magischen Vierecks von {1}
+Star der {1}er Jahre
+Star der {1}er Jahre, zweimal Copa-América-Finalist
+jugoslawischer Star
+Schöpfer von Danish Dynamite
+schuf das {1}
+Kopf von {1}
+hielt {1a} mit Eusébio von der WM fern, mit dem Ball am Fuß
+Talententdecker: Er war es, der {1} in die Nationalelf holte
+Entdecker von {1}
+führte {1a} zurück zur WM
+@226
+stellt seit zehn Jahren die Nationalelf auf
+achtzehn schottische Titel
+achtzehn Siege in {1} Spielen
+betreute die Nationalelf bei der zusätzlichen Südamerikameisterschaft {1}
+betreute die U23
+betreute {1a}
+betreute {1a} bei vier Weltmeisterschaften
+betreute {1a} bei Olympia {2} und {3}
+betreute {1a} Ende der {2}er Jahre
+braucht keine Vorstellung
+teilt sich die Bank
+teilte sich die Nationalelf
+gehörte zum Olympiasieger-Kader {1}
+zwei Tore gegen {1a} im Eröffnungsspiel
+zwei Europapokale, mit {1} und {2}
+Copa-América-Sieger {1}
+hat die besten Sprüche des Fußballs
+fünf Titel
+vier Weltmeisterschaften als Spieler
+zwei Weltmeisterschaften
+zwei UEFA-Pokale {1i}
+zwei Olympiamedaillen mit den Frauen
+zweimal Gewinner des Ballon d'Or
+unterrichtet die anderen Trainer
+hält Vorträge mit Dolmetscher
+@251
+zum größten Spieler der Geschichte von {1} gewählt
+eliminierte {1a}
+eliminierte {1a} und {2a} auf dem Weg zur WM
+eliminierte {1a} {2i}
+eliminierte {1a} im Entscheidungsspiel mit {2}:{3}
+holte {1} den ersten WM-Sieg von {2d}
+machte {2a} {1} zur ersten Elf von außerhalb der Inseln, die {3a} schlug
+stellt {1a} seit der ersten WM auf
+Schotte, der in den {2}er Jahren {1i} spielte
+Schotte, der durch Europa zog
+stellt die französische Elf seit den {1}er Jahren auf
+Slowake, der die österreichische Elf verjüngte
+Spanier mit dem großen Schnurrbart
+war bei vier Weltmeisterschaften in Folge dabei
+ehemaliger nigerianischer Nationalstürmer
+ehemaliger Assistent von {1} bei {2} und {3}
+ehemaliger Kapitän
+ehemaliger Kapitän der Nationalelf
+ehemaliger Kapitän der Nationalelf von {1d}
+ehemaliger Kapitän von {1d}
+ehemaliger Kapitän von {1d} und {2}
+ehemaliger Torwart
+ehemaliger englischer Nationaltorwart
+ehemaliger Spieler
+ehemaliger Nationalspieler, lebt {1i}
+@276
+ehemaliger Spieler von {1}
+ehemaliger Spieler, ehemaliger Schiedsrichter und Journalist
+ehemaliger Mittelfeldmann der Nationalelf und des Meisters {1}
+ehemaliger Flügelspieler von {1}
+ehemaliger Schullehrer
+ehemaliger Trainer von {1}
+spricht von Overlapping und Vielseitigkeit
+nur eine WM-Teilnahme fehlte ihm
+berühmt für die Raumdeckung
+vollbringt Wunder mit kleinen Klubs {1i}
+machte bei {1} Karriere
+schoss fünf Tore in einem Spiel für {1a}
+machte aus {1} ein Team, das schön spielt
+machte aus {1d} die {2}
+führte das kleine {1} nach Europa
+traf gegen {1a}
+schrieb bei {1} Geschichte
+schrieb bei {1} und {2} Geschichte
+schoss beide Tore von {1d} im Halbfinale {2}
+hatte Erfolg mit {1}, bevor er zur Nationalelf kam
+schoss drei Tore bei der WM {1}, als Spieler
+ließ {1} ohne Angst angreifen
+führte {1a} zum Sieg gegen {2a} {3i}
+schlug {3a} {1}:{2}
+schlug {3a} {1}:{2} {4i}
+@301
+blieb mit der Universität {1} jahrelang ungeschlagen
+verpasste die WM {1} nur wegen der Tordifferenz
+Sohn des Stars {1}
+Champions-League-Finalist
+Finalist der asiatischen Champions League
+UEFA-Pokal-Finalist
+Finalist im Europapokal der Landesmeister
+Finalist im Europapokal der Landesmeister {1} mit {2}
+war Assistent von {1}
+war Polizeichef von Budapest
+gehörte zum Stab beim Olympiasilber {1}
+war Torjäger von {1}
+war Torwart, Schiedsrichter und Funktionär, bevor er die Nationalelf aufstellte
+war bei zwei Weltmeisterschaften Assistent von {1}
+war in den {1}er Jahren einer der großen Stars Europas, bei {2}
+war internationaler Schiedsrichter und schreibt über Fußball
+{1} Jahre Außenverteidiger bei {2}
+als Mittelfeldspieler bei {1} ausgebildet
+Spielerausbilder im peruanischen Fußball
+Jugendausbilder
+Trainerausbilder
+Ausbilder mehrerer Generationen im griechischen Fußball
+Franzose, der durch die Klubs im Süden von {1d} zog
+Gründer und Verteidiger von {1}
+gewann die Copa América {1} als Trainer
+@326
+gewann die Copa América {1} und den Konföderationen-Pokal {2}
+gewann die Copa América {1} und den Konföderationen-Pokal {2}
+gewann den Europapokal der Nationalmannschaften {1} mit einem Kantersieg gegen {2a} {3i}
+gewann die Copa Río Branco {1} {2i} gegen den Weltmeister
+gewann den Ligapokal {1i}
+gewann den Nations Cup {1} gegen {2a}
+wurde Pokalsieger {1i}
+wurde Pokalsieger {1i} mit dem kleinen {2}
+gewann die Libertadores
+gewann den Europapokal der Pokalsieger
+gewann als Spieler und als Trainer
+schlug {1a}
+schlug {1a} zweimal auf dem Weg zur WM
+schlug {1a} und {2a} bei derselben WM
+schlug {1a} {2i} auf dem Weg zur WM
+schlug {1a} bei der von {2}
+schlug {1a} bei Olympia {2} und gewann die asiatische Champions League
+schlug {1a} {2}:{3}
+schlug Weltmeister {1a} {2i}
+gewann den Weltpokal
+gewann die Panamerikanischen Spiele {1} mit einer reinen Gaúcho-Elf
+gewann die Gruppe von {1d}
+gewann die Gruppe von {1d} und {2d}
+gewann alle sechs Titel {1}
+gewann alle drei Titel {1i}
+@351
+gewann alles
+gewann {1} der {2} Länderspiele unter seiner Leitung
+Torjäger der {1}
+Torjäger von {1} und {2}
+Torjäger von {1}, der zu {2} ging
+Rekordtorjäger von {1}
+Torjäger, der durch ganz Europa zog
+Torwart
+Torwart und zweimal Libertadores-Sieger
+Torwart und Olympiasieger
+Torwart bei vier Weltmeisterschaften
+Torwart von {1}
+Torwart von {1}
+legendärer Torwart von {1}
+legendärer Torwart, Südamerikameister
+schlug {1a} {4i} {2}:{3}
+schlug {1a} in der Qualifikation {2}:{3}
+mag Mannschaften, die schön spielen
+Held der Copa América {1} als Spieler
+Ungar, der {1d} zu Olympiabronze {2} verhalf
+Ungar, der durch die Welt zieht und überall gewinnt
+Engländer von {1}
+Engländer, der das Wunderteam von {1d} mitschuf
+Engländer, der Mitteleuropa das Kurzpassspiel lehrte
+Engländer, der {1} zum besten Team {2i} machte
+@376
+erfand das WM-System
+erfand den zurückhängenden Mittelstürmer
+erfand den Riegel, mit einem freien Mann hinten
+Bruder von {1}
+Italiener, der die Elf auf die Qualifikation vorbereitete
+Italiener, der bei {1} arbeitete
+gebürtiger Jugoslawe
+spielt und trainiert: ehemaliger Schweizer Nationalspieler
+erklärt Taktik mit Tischfußball
+Spieler der ersten brasilianischen Nationalelf
+spielte bei der WM {1}
+spielte bei der WM {1} für {2a}
+spielte bei Olympia in Berlin
+spielte bei {1}
+spielte bei {1} und sogar für Italien
+spielte bei {1} und {2}, zwei Klubs aus Budapest
+spielte für {1a} und bei zwei Olympischen Spielen
+spielte in den {1}er Jahren für Österreich und war Assistent von {2}
+spielte für drei Nationalteams
+spielte drei Weltmeisterschaften für {1a}
+spielte {1}-mal für {2a}
+Journalist und Pionier des schwedischen Fußballs
+betreute die Nationalelf schon
+betreute die Nationalelf schon bei zwei Weltmeisterschaften
+war schon Torwart und Schiedsrichter
+@401
+führte schon drei Nationalteams zur WM
+trainierte schon {1}
+holte {1} in die Nationalelf
+verließ {1a} {2}, um für das freie {3} zu spielen
+kampfstarker Außenverteidiger von {1} und der Nationalelf bei zwei Weltmeisterschaften
+Außenverteidiger und Vizeweltmeister
+Legende von {1d}: Asienmeister {2} und dreimal Golfpokalsieger
+führte das Land zurück zur WM
+führte das Land nach {1} Jahren zurück zur WM
+führte das kleine {1} in die erste Liga
+führte die Elf ungeschlagen durch die Qualifikation
+führte drei verschiedene Teams bei drei Weltmeisterschaften in Folge ins Achtelfinale
+führte {1} aus der vierten Liga zur englischen Vizemeisterschaft
+führte {1} aus der vierten Liga in die Europa League
+führte {1} aus der zweiten Liga in die Champions League
+führte {1} in die Champions League und {2a} zur WM {3}
+führte {1} in die Gruppenphase der Champions League
+führte {1} ins Halbfinale des UEFA-Pokals
+führte {1} vom Polarkreis ins Halbfinale der Europa League
+führte {1a} zu fünf Turnieren in Folge
+führte {1a} zu zwei Weltmeisterschaften in Folge
+führte {1a} zu einer EM und einer WM
+führte {1a} zur WM {2} und {3a} zur WM {4}
+führte {1a} auf den fünften Platz
+führte {1a} zu den Olympischen Spielen {2}
+@426
+führte {1a} zurück zur WM
+führte {1a} und {2a} zur WM
+führte {1a} zur WM
+führte {1a} zur WM {2}
+führte {1a} zur WM {2} und zu Olympiabronze
+führte {1a} nach {2} Spielen zur WM
+führte {1a} zur WM und Fulham in ein Europapokalfinale
+führte {1a} zur EM {2}
+führte {1a} ins Finale des Gold Cups und ins Viertelfinale der Copa América
+führte {1a} ins Finale der Südamerikameisterschaft {2} {3i}
+führte {1a} ins Olympiafinale {2}
+führte {1a} zur ersten WM
+führte {1a} zur ersten EM
+führte {1a} in die Playoffs {2}
+führte {1a} ins Halbfinale
+führte {1a} zu Olympia {2}
+führte {1a} ins Achtelfinale
+führte {1a} ins Achtelfinale der WM {2}, immer im Angriff
+führte {1a} {2} ohne Gegentor ins Achtelfinale
+führte {1a} ins Viertelfinale
+führte {1a} ins Viertelfinale des Afrika-Cups {2}
+führte {1a} bei zwei Weltmeisterschaften ins Viertelfinale
+führte {1a} {2} ins Viertelfinale und {3} zu Olympiasilber
+führte {1a} {2} ins Viertelfinale, zu zehnt
+führte {1a} ins Viertelfinale des Asien-Cups
+@451
+Rekordtorschütze der ägyptischen Nationalelf
+Rekordtorschütze der jugoslawischen Liga
+größter bulgarischer Spieler vor {1}
+größtes Idol des Fußballs in Panama
+über hundert Länderspieltore
+über hundert Spiele im Amt und der erste mexikanische WM-Sieg
+über {1} Jahre auf der Bank
+deckt gut und kassiert wenige Tore
+deckte {1}
+marokkanischer Meister
+Masseur und Trainer von {1}
+Mittelfeldmann von {1}, dem Europapokalsieger der Pokalsieger
+die halbe Nationalelf trainiert bei ihm
+methodisch sogar im Training der Außenverteidiger
+Berufssoldat
+baute das Gerüst von {1d} {2} auf
+baute die Elf von {1} auf, die die Welt verzauberte und an {2d} scheiterte
+baute {1} auf
+baute das junge {1} der {2}er Jahre auf
+baute {1} auf, das {2i} den Ton angibt
+vielfacher Meister
+vielfacher algerischer Meister
+vielfacher argentinischer Meister
+vielfacher kolumbianischer Meister
+vielfacher Meister mit {1}, {2}
+@476
+vielfacher paraguayischer Meister
+vielfacher Meister mit {1}
+vielfacher sowjetischer Meister
+Arzt und ehemaliger Spieler von {1}
+Arzt und Lehrer
+in Budapest geboren, gehört zur ungarischen Minderheit {2i}
+kein anderer hat zwei Titel
+niemand hat mehr
+neunmal in Folge bulgarischer Meister mit {1}
+neun Siege in {1} Spielen
+nie war ein Trainer bei einer WM so jung
+in vier Länderspielen ungeschlagen
+der Weiße Zauberer des afrikanischen Fußballs
+der König des Fußballs
+der Zauberer {1}
+der Mann vom Wunder von Bern: Weltmeister
+der größte belgische Spieler des Jahrhunderts, viermal Goldener Schuh
+der größte Spieler Asiens
+der größte mexikanische Spieler der Geschichte
+der erfolgreichste Trainer des Landes: dreimal Meister
+das größte Idol des mexikanischen Fußballs der {1}er Jahre
+der Vater des Totalen Fußballs
+der Vater des Wunderteams, das {1} Spiele ungeschlagen blieb
+der Vater des ägyptischen Fußballs
+der Vater des Tiki-Taka in der Nationalelf
+@501
+der Erste, der als Spieler und als Trainer gewann
+der erste Trainer der mexikanischen Nationalelf
+der erste Nationaltrainer
+der englische Lehrmeister, der das Wunderteam mitschuf
+der englische Lehrmeister, der das Wunderteam von {1d} mitschuf
+der Saudi, der immer gerufen wird, wenn der Posten frei ist
+der Trainer der Trainer
+acht Siege in acht Spielen der EM-Qualifikation
+elf Jahre Trainer der U21
+Gold bei den Panamerikanischen Spielen {1} mit dem Nachwuchs von {2d}
+Olympiagold
+Olympiagold {1i}
+Vater der französischen Nachwuchsschule
+Vater von {1}
+Vater des Totalen Fußballs
+Vater des Riegels
+überstand die Qualifikation mit nur einem Gegentor
+überstand die Todesgruppe
+war {1} Jahre bei {2}
+bat darum, ihn träumen zu lassen
+fünfmal Meister mit {1}, {2}
+Flügelspieler von {1d}, dem Südamerikameister
+Portugiese, geboren in Mosambik
+Olympiasilber
+Olympiasilber {1i}
+@526
+Olympiasilber {1} als Trainer
+Fitnesstrainer beim dritten Titel
+Präsident von {1}
+Präsident von {1}, fünfmal italienischer Meister
+erster Europapokalsieger mit einem niederländischen Klub, {1}
+erster Europameister, {1},
+erster Chilene, der in Europa spielte
+erster Kongolese, der {1i} glänzte, bei {2}
+erster britischer Trainer, der den Europapokal gewann
+erster Trainer der kubanischen Nationalelf
+erster Nationaltrainer
+Fußballlehrer in Philadelphia
+Trainerausbilder
+Trainerausbilder {1i}
+Trainerausbilder {1i}
+verspricht den Pokal
+versprach, dass {1} Weltmeister wird
+führte {1a} auf Platz zwei der FIFA-Rangliste
+Viertelfinale
+Viertelfinale bei Olympia {1} und das WM-Ticket des Landes
+vierter Platz
+vierter Platz bei zwei Weltmeisterschaften
+vierter Platz bei der WM {1}, das beste Ergebnis des Landes
+vierter Platz bei der WM {1}, der beste für {2a}
+vierter Platz bei der WM {1}, mit dem Gerüst von {2}
+@551
+vierter Platz bei der WM {1}, nach dem Sieg gegen {2a}
+vier Weltmeisterschaften mit vier Teams, und {1} als fünftes
+vier Weltmeisterschaften als Trainer
+vier Meistertitel in Folge mit {1} zu Beginn des Jahrzehnts
+fünfter Platz
+König von Rom als Spieler
+Ersatzmann von {1} bei der WM {2}
+zog durch Europa
+zog durch den ganzen Golf
+blieb bei der WM {1} ungeschlagen
+hielt die Elf zusammen, als der Chef ins Krankenhaus musste
+sechs italienische Titel und ein Europapokal der Landesmeister
+EM-Halbfinale {1}, per Münzwurf gegen {2a} verloren
+Halbfinalist
+Champions-League-Halbfinalist
+Halbfinalist bei der WM {1}, der erste Afrikaner überhaupt
+Halbfinalist bei der EM {1}, im eigenen Land
+Halbfinalist bei der U20-WM {1}
+Sowjetbürger, der {1d} bei der Qualifikation half
+führte {1} aus der vierten Liga in die Serie A
+führte {1} in die Premier League
+Symbolfigur von {1}
+Symbolfigur von {1}, Spieler bei der WM {2}
+Symbolfigur von {1}, der Mannschaft mit Biss
+scheiterte erst an {1d}
+@576
+denkt nur an Angriff
+nur fünf Gegentore in der Qualifikation
+pfeift auch Spiele
+trainiert auch Basketball
+ist auch Journalist
+ist auch Musiker
+soll an die Elf anknüpfen, Vizeweltmeister
+ist {1} Jahre alt
+Dritter
+Dritter {1} als Spieler
+dritter Platz
+dritter Platz bei der WM {1} als Spieler
+dritter Platz bei der WM {1}, der beste in der Geschichte von {2d}
+dritter Platz bei der WM {1}, mit {2} als Torschützenkönig
+dritter Platz bei der WM {1}, im eigenen Land
+wurde Dritter beim Konföderationen-Pokal {1}
+holte Grêmio aus der Série B
+beendete {2} die Titelflaute von {1} nach fast {3} Jahren
+holte {1} aus der zweiten Liga und machte es zum englischen Meister
+eliminierte {1a}
+warf {1a} aus der WM
+warf {1a} in der {2} aus der WM
+beendete {2} Jahre ohne WM für {1a}
+alle erinnern sich nur an {1a}
+arbeitet mit Daten bei {1}
+@601
+arbeitet ohne festen Vertrag
+führte {1} in den UEFA-Pokal
+machte {1a} zur Großmacht
+geholt, um den Franzosen das WM-System beizubringen
+Trainer kleiner Küstenklubs
+trainierte {1}
+trainierte {1} acht Jahre lang
+trainierte {1}, Dritter in England {2}
+dreizehn Tore bei einer einzigen WM
+dreimal österreichischer Meister und Europapokalfinalist
+dreimal Copa-América-Sieger in den {1}er Jahren
+dreimal Europapokalsieger, zuletzt
+brachte Raumdeckung und Pressing in die Nationalelf
+drei Champions-League-Titel und ein Regal voller Meisterschaften
+drei Weltmeisterschaften als Trainer
+drei Jahre im Amt und {1} Spiele, viele davon gegen stärkere Europäer
+dreimal Gewinner des Ballon d'Or
+dreimal Gewinner des Ballon d'Or und Held der EM {1}
+dreimal Goldener Schuh
+dreimal mexikanischer Meister, zweimal mit {1} und einmal
+alles gleichzeitig
+Nationaltrainer
+Trainer der U21
+Trainer von {1}
+Trainer von {1d} bei Weltmeisterschaften
+@626
+strenger Trainer
+einer der großen ungarischen Stürmer des frühen Jahrhunderts, bei {1}
+einer der besten Stürmer in der Geschichte von {1d}
+einer der Väter des Liberos {1i}
+einer der Pioniere des koreanischen Fußballs
+einer der angesehensten Köpfe Europas
+Uruguayer aus Colonia, ehemaliger Spieler von {2}
+Uruguayer, der den Beginn der Kampagne leitete
+kommt und geht: führte {1a} schon zu zwei Weltmeisterschaften
+fährt anstelle von {1}, der bei der Arbeit nicht freibekam
+kommt aus dem Nachwuchs des Verbands
+gewann
+gewann alle sechs Qualifikationsspiele
+gewann vier von sieben Spielen
+schlug {1a}
+schlug {1a} {2}:{3} in der Copa Roca {4}
+schlug den späteren Weltmeister {1a}
+Vize-Afrikameister als Trainer
+Vize-Afrikameister {1}, ohne Gegentor und ohne Niederlage aus dem Spiel heraus
+Copa-América-Finalist {1}, beim Debüt von {2d}
+Finalist beim Konföderationen-Pokal {1}, nach einem Sieg gegen {2a}
+Vizeeuropameister {1}, durch das Golden Goal
+Vizeeuropameister {1} mit {2d}
+Silber bei den Panamerikanischen Spielen {1}, mit einer Gaúcho-Elf
+Vizeweltmeister {1} als Spieler
+@651
+Vizeweltmeister {1}, mit der Elf, die vier Jahre ungeschlagen blieb
+Vizeweltmeister {1}, im Elfmeterschießen
+Zweiter bei zwei Weltmeisterschaften als Spieler
+Zweiter bei zwei Europameisterschaften in Folge
+lebt seit {2} {1i}
+kam von {1} zurück, um die Nationalelf zu übernehmen
+kehrte für ein Spiel zurück
+Verteidiger und deutscher Meister
+Verteidiger und Weltmeister
+Verteidiger und Südamerikameister mit {1d}
+Innenverteidiger von {1}
+Verteidiger bei der WM {1}
+Nationalverteidiger bei der WM {1}, einer der besten der Welt
+Nationalverteidiger in den {1}er Jahren
+Nationalverteidiger in den {1}er und {2}er Jahren
+Verteidiger bei vier Weltmeisterschaften
+Verteidiger von {1}, dem belgischen Meister, und der Nationalelf
+Verteidiger von {1}, dem Messepokalsieger
+Verteidiger des Seriensiegers {1}
+Verteidiger von {1d}
+Verteidiger von {1d}, der {2i} Karriere machte
+Verteidiger der drittplatzierten Elf
+{1} von {2}
+{1}, zweimal Europapokalsieger
+{1}, Star von {2}
+@676
+{1}, Verteidiger bei den Weltmeisterschaften {2} und {3}
+{1} Länderspiele als Spieler
+=
+ist Trainer von {1}
+ist auch Verbandspräsident
+Idol von {1}
+Idol von {1} als Spieler
+Idol von {1}, Meister als Spieler und als Trainer
+Idol des ganzen Landes
+Idol und Trainer von {1}

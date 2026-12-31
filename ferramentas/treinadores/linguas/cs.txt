@@ -1,0 +1,779 @@
+[formas]
+g/i
+[paises]
+Německa/v Německu|Angoly/v Angole|Argentiny/v Argentině|Alžírska/v Alžírsku|Saúdské Arábie/v Saúdské Arábii|Austrálie/v Austrálii|Bolívie/v Bolívii|Brazílie/v Brazílii|Bulharska/v Bulharsku|Belgie/v Belgii|Kapverd/na Kapverdách|Kamerunu/v Kamerunu|Kanady/v Kanadě|Kataru/v Kataru|Chile/v Chile|Číny/v Číně|Kolumbie/v Kolumbii|Konga/v Kongu|Jižní Koreje/v Jižní Koreji|Severní Koreje/v Severní Koreji|Kostariky/v Kostarice|Pobřeží slonoviny/v Pobřeží slonoviny|Chorvatska/v Chorvatsku|Curaçaa/na Curaçau|Dánska/v Dánsku|Egypta/v Egyptě|Salvadoru/v Salvadoru|Ekvádoru/v Ekvádoru|Skotska/ve Skotsku|Slovenska/na Slovensku|Slovinska/ve Slovinsku|Španělska/ve Španělsku|USA/v USA|Francie/ve Francii|Walesu/ve Walesu|Ghany/v Ghaně|Řecka/v Řecku|Haiti/na Haiti|Nizozemska/v Nizozemsku|Hondurasu/v Hondurasu|Maďarska/v Maďarsku|Anglie/v Anglii|Iráku/v Iráku|Irska/v Irsku|Íránu/v Íránu|Islandu/na Islandu|Itálie/v Itálii|Jugoslávie/v Jugoslávii|Jamajky/na Jamajce|Japonska/v Japonsku|Jordánska/v Jordánsku|Kuvajtu/v Kuvajtu|Mali/v Mali|Maroka/v Maroku|Mexika/v Mexiku|Nigérie/v Nigérii|Norska/v Norsku|Nového Zélandu/na Novém Zélandu|Panamy/v Panamě|Paraguaye/v Paraguayi|Peru/v Peru|Polska/v Polsku|Portugalska/v Portugalsku|Rumunska/v Rumunsku|Ruska/v Rusku|Senegalu/v Senegalu|Švédska/ve Švédsku|Švýcarska/ve Švýcarsku|Srbska/v Srbsku|Československa/v Československu|Toga/v Togu|Trinidadu a Tobaga/na Trinidadu a Tobagu|Tuniska/v Tunisku|Turecka/v Turecku|Ukrajiny/na Ukrajině|Sovětského svazu/v Sovětském svazu|Uruguaye/v Uruguayi|Uzbekistánu/v Uzbekistánu|Zambie/v Zambii|JAR/v JAR|Rakouska/v Rakousku
+[nac]
+Němec|Američan|Argentinec|Australan|Rakušan|Belgičan|Brazilec|Bosňan|Kolumbijec|Chorvat|Dán|Skot|Slovák|Slovinec|Španěl|Francouz|Velšan|Řek|Nizozemec|Maďar|Angličan|Íránec|Iráčan|Ir|Izraelec|Ital|Jugoslávec|Maročan|Nigerijec|Nor|Paraguayec|Polák|Portugalec|Rumun|Sovět|Švéd|Srb|Čech|Čechoslovák|Uruguayec
+[tit]
+mistr|mistr Afriky|mistr Afriky do 20 let|vítěz British Home Championship|mistr Ria|vítěz Ligy mistrů|vítěz Poháru mistrů CONCACAF|vítěz Copy América|vítěz Copy América Centenario|vítěz Ligového poháru|vítěz Poháru UEFA|mistr Evropy|mistr Evropy a světa|vítěz Poháru osvoboditelů|vítěz Evropské ligy|mistr Oceánie|vítěz Poháru vítězů pohárů|vítěz Copy Sudamericana|vítěz evropského Superpoháru|mistr americké ligy|mistr Asie|mistr Karibiku|mistr světa|mistr Evropy do 18 let|mistr Evropy do 21 let|mistr světa do 17 let|mistr světa do 20 let|panamerický mistr|mistr São Paula|mistr Jižní Ameriky|mistr {}
+[vice]
+vicemistr|vicemistr {}|vicemistr Afriky|finalista Copy América|vicemistr Evropy|finalista Poháru osvoboditelů|vicemistr Asie|vicemistr světa|vicemistr Evropy do 21 let|vicemistr světa do 20 let
+[comp]
+na MS {}|na Euru {}|na Copě América {}|na Africkém poháru národů {}|na Asijském poháru {}|na Zlatém poháru {}|na Konfederačním poháru {}|na mistrovství Jižní Ameriky {}|na olympijských hrách {}|na Poháru zálivu {}
+[regra]
+campeão da Europa com {c} e {p}=vítěz Poháru mistrů s klubem {1} a mistr Evropy s reprezentací {2}
+campeão em {p} com {c} e {p}=mistr {1} s klubem {2} a mistr {3}
+n2=dvojnásobný {}
+n3=trojnásobný {}
+n4=čtyřnásobný {}
+n5=pětinásobný {}
+n6=šestinásobný {}
+n8=osminásobný {}
+n9=devítinásobný {}
+nn=#násobný {}
+W1=s klubem {1}
+W1p=s reprezentací {1}
+W1n=s {1I}
+W2=s kluby {1} a {2}
+W2p=s reprezentacemi {1} a {2}
+W2n=s {1I} a {2I}
+I_Pelé=Pelém
+I_Garrincha=Garrinchou
+I_Maradona=Maradonou
+I_Gullit=Gullitem
+I_Felix Latzke=Felixem Latzkem
+I_Josef Molzer=Josefem Molzerem
+I_Söderberg=Söderbergem
+I_Georg Schmidt=Georgem Schmidtem
+g_Beckenbauer=Beckenbauera
+g_Renard=Renarda
+g_Shehata=Shehaty
+g_Michels=Michelse
+g_Matt Busby=Matta Busbyho
+g_Van Gaal=Van Gaala
+g_Górski=Górského
+g_Herberger=Herbergera
+g_Klinsmann=Klinsmanna
+g_Valcareggi=Valcareggiho
+g_Maturana=Maturany
+T1=v roce {1}
+T2=v letech {1} a {2}
+T3=v letech {1}, {2} a {3}
+A=po {1} letech
+V=s klubem {1}
+Vp=proti reprezentaci {1}
+e= a 
+de={0} ({1})
+ce= a 
+cv=, 
+v@=druhé místo
+1@=vítěz
+cE=vítěz Poháru mistrů evropských zemí
+E foi=a stalo se
+[apel]
+Čaroděj|Kohoutek|Génius|Imperátor|Kaiser|Maestro|Princ parku|Král Midas|Hrom|Malý generál|Profesor|Tank z Rapidu Vídeň|Dobrý obr|Plavý bizon|Kouzelník velkého Interu
+[cid]
+v Budapešti|ve Wembley|v San Francisku|v Melbourne|v Tokiu|v Římě|v La Pazu|v Buenos Aires|v Montevideu|ve Varšavě|ve Vratislavi|v Barceloně|v Moskvě|v Soulu|v Sydney|v Lipsku|v Lublani
+[nuc]
+právník
+teď reprezentace {1}
+předtím vicemistr světa
+=
+=
+=
+=
+hvězda, majitel
+zubař
+doktor
+=
+inženýr
+znalec fotbalu
+znalec fotbalu, standardky trénuje jako nikdo jiný
+hraje, píská a trénuje
+novinář
+=
+=
+=
+lékař
+=
+=
+=
+učitel
+=
+@26
+právě vyhrál Mezinárodní pohár a rozdrtil tým {1}
+právě se stal mistrem Německa s mladým týmem, který umí jen útočit
+právě se stal mistrem Německa s klubem {1}, proti všem předpokladům
+rodilý Němec, číšník {1i}
+Němec, který zasvětil kariéru Africe
+Němec, který strávil {1} let v klubu {2}
+Němec, který vedl týmy skoro na všech kontinentech
+Němec, který pracoval na čtyřech kontinentech
+před ním sestavu vybírala komise
+učil se od trenéra Suppiciho, jehož byl asistentem
+Argentinec, který udělal kariéru v Evropě
+Argentinec, který od roku {2} pracuje {1i}
+architekt, který tu práci nikdy nedělal
+nejlepší střelec
+nejlepší střelec z roku {1} a čtyřnásobný vítěz Copy América
+nejlepší střelec německé ligy v roce {1} v dresu klubu {2}
+nejlepší střelec španělské ligy v dresu klubu {1}
+nejlepší střelec amerických lig ve {1}. letech
+vede tým, zatímco se Busby zotavuje po Mnichovu
+přišel v roce triumfu na Asijském poháru
+převzal tým během Afrického poháru národů {1}
+převzal tým během kvalifikace a dovedl reprezentaci {1} na první MS
+útočník, dvojnásobný mistr Německa ve {1}. letech
+útočník, mistr světa
+přísný Rakušan, mistr Německa s klubem {1} {2}
+@51
+autor toho nádherného gólu
+strůjce výsledku {1}:{2} s reprezentací {3} {4i}
+asistent trenéra {1g}
+asistent trenéra {1g} při dvou afrických titulech
+asistent trenéra Bundia po celou kvalifikaci
+asistent trenéra {1g} při třech afrických titulech
+asistent trenéra {1g}, přezdívaný {2}
+asistent u reprezentace {1}
+asistent v kampani {1}
+dvojnásobný mistr Rakouska jako trenér klubu {1}
+dvojnásobný mistr Brazílie s klubem {1}, mistr
+dvojnásobný mistr Ria jako trenér klubu {1}
+dvojnásobný mistr s klubem {1}, který nevyhrál od roku {2}
+dvojnásobný mistr Evropy jako hráč
+dvojnásobný mistr světa jako hráč
+držitel Zlatého míče
+nejlepší fotbalista Afriky
+rodilý Brazilec
+Brazilec, který seděl na lavičce při zázraku {1i}
+pravá ruka trenéra {1g} v klubu {2}
+bronz na olympijských hrách {1}, první medaile bulharského fotbalu
+olympijský bronz
+olympijský bronz {1i}
+olympijský bronz v roce {1} jako hráč
+olympijský bronz v roce {1}, po vyřazení týmu {2} před Hitlerovýma očima
+@76
+titul a pohár
+titul a pohár s klubem {1} v roce {2} a k tomu Pohár vítězů pohárů
+titul a pohár v jednom roce
+mistr Afriky jako hráč
+mistr Afriky jako hráč i jako trenér
+mistr Afriky jako trenér
+mistr a vítěz poháru v Německu
+mistr Argentiny s klubem {1} z roku {2}, který hrál jako z not
+mistr Austrálie s kluby Central Coast a {1}
+mistr Belgie s klubem {1}, neporaženým {2} zápasů
+mistr Ria se všemi čtyřmi velkokluby města
+mistr Chile s klubem Universidad de Chile
+mistr Chile s klubem {1}, neporaženým {2} zápasů
+mistr Chile s kluby {1}, {2}
+mistr Chile v roce {1} s týmem Ballet Azul klubu Universidad de Chile
+neporažený mistr Chile
+mistr s klubem {1} v roce {2} a vítěz poháru
+vítěz Ligy mistrů a mistr Anglie
+vítěz Ligy mistrů se třemi různými kluby
+vítěz Copy América {1} a Poháru osvoboditelů
+vítěz Copy América {1}, na stadionu {2}
+vítěz Copy América a Konfederačního poháru
+vítěz Zlatého poháru {1} a osmifinále
+vítěz Zlatého poháru a Ligy národů
+vítěz poháru {1i}
+@101
+vítěz poháru {1i} v roce {2} jako hráč klubu {3}
+vítěz Poháru mistrů s klubem {1} a mistr ve třech zemích
+mistr Evropy v roce {1} a vítěz Konfederačního poháru
+mistr Evropy v roce {1} a mistr Afriky
+mistr Evropy v roce {1}, povolaný na poslední chvíli
+mistr Evropy v roce {1}, s dloubákem Antonína Panenky
+mistr Evropy v roce {1}, se sedmi výhrami v sedmi zápasech
+mistr Evropy v roce {1}, první titul {2} po třiceti letech
+mistr Evropy s reprezentací v roce {1} a s klubem {2}
+vítěz Poháru mistrů se dvěma různými kluby
+vítěz Poháru osvoboditelů s klubem {1} a poháru {2i}
+vítěz Poháru osvoboditelů a Interkontinentálního poháru
+vítěz Poháru vítězů pohárů s klubem {1} a mistr Belgie
+vítěz Recopy a Copy Sudamericana
+vítěz Poháru vítězů pohárů a Superpoháru
+vítěz Copy Sudamericana s klubem Universidad de Chile
+mistr Asie se Saúdy
+vítěz všeho
+vítěz Mundialita a Interkontinentálního poháru
+mistr světa jako kapitán i jako trenér
+mistr světa jako hráč
+mistr světa v roce {1} a vítěz Konfederačního poháru
+mistr světa v roce {1} a mistr Evropy
+mistr světa v roce {1} a olympijský vítěz
+mistr světa v roce {1}, s výsledkem {2}:{3} po cestě
+@126
+mistr světa v roce {1}, se sedmi výhrami v sedmi zápasech
+mistr světa v roce {1}, ve věku {2} let
+mistr světa v roce {1}, po {2} letech čekání
+mistr světa v roce {1}, na stadionu {2}
+mistr světa v roce {1}, i když ve druhém zápase přišel o Pelého
+mistr světa v roce {1}, v Bernském zázraku
+mistr světa v roce {1}, po výhrách nad týmy {2}, {3}, {4} a {5}
+mistr v několika zemích
+mistr v několika zemích, mimo jiné {1i}
+mistr {1i}
+mistr {1i} a {2i}, se čtyřmi velkokluby
+mistr {1i}, {2i} a {3i}
+mistr Evropy do 16 a do 18 let
+mistr Evropy do 19 a do 21 let
+mistr Evropy do 21 let jako trenér
+mistr a vítěz poháru ve Francii
+mistr Anglie s malým klubem {1}
+mistr Anglie s klubem {1} a stylem „push and run“
+mistr Anglie s klubem {1} v roce {2} a vítěz poháru {3i}
+mistr Itálie s klubem {1} a triem {2}
+mistr světa do 17 a do 20 let v jednom roce
+mistr ve všech třech skandinávských zemích
+mistr Jižní Ameriky v roce {1} s reprezentací {2}, ještě jako hráč
+kapitán
+kapitán týmu Danish Dynamite
+@151
+kapitán na Euru {1}
+kapitán týmu s olympijským stříbrem {1}
+kapitán reprezentace
+kapitán v semifinále {1}
+kapitán klubu {1} v sezoně double a
+kapitán klubu {1} v {2}. letech
+kapitán reprezentace {1}
+kapitán reprezentace {1} na dvou MS
+kapitán z roku {1}
+kapitán Wunderteamu {1}. let
+kapitán při čtvrtém titulu mistrů světa
+kapitán mistrů z roku {1}
+kapitán mistrů z roku {1} a držitel Zlatého míče
+pět MS s pěti různými reprezentacemi
+pět amerických titulů
+pět titulů
+pětinásobný vítěz Ligy mistrů jako trenér
+pětinásobný mistr Mexika, se třemi kluby
+pětinásobný sovětský mistr s klubem {1}, týmem poručíků
+dovedl tým na Euro {1} a vyhrál všechny zápasy
+dovedl zemi na první MS v historii, přes týmy {1} a {2}
+dovedl Saúdy na MS {1}
+postoupil se Saúdy bez porážky
+postoupil s reprezentací {1}
+snadno postoupil s reprezentací {1}
+@176
+s přehledem postoupil s reprezentací {1}
+postoupil s reprezentací {1} po {2} letech, s osmi výhrami v osmi zápasech
+postoupil s reprezentací {1} po {2} letech, v tom pověstném zápase
+postoupil s reprezentací {1} {2i}
+dovedl reprezentaci {1} na MS
+dovedl reprezentaci {1} na Africký pohár národů
+dovedl reprezentaci {1} na MS {2}
+dovedl reprezentaci {1} na Euro {2}
+dovedl reprezentaci {1} na Euro bez porážky
+dovedl reprezentaci {1} na první MS
+dovedl reprezentaci {1} na první MS po {2} letech
+dovedl reprezentaci {1} na dvě MS
+dovedl reprezentaci {1} na dvě Eura za sebou
+dovedl reprezentaci {1} na MS {2}
+s přehledem dovedl reprezentaci {1} na MS {2}
+dovedl reprezentaci {1} na MS {2} bez porážky
+postoupil s reprezentací {1} bez ztráty bodu
+sběratel titulů {1i}, s kluby {2} a {3}, a {4i}
+vede malý klub {1} a žije z objevování dobrých a levných hráčů
+vede reprezentaci {1} do 21 let
+vedl komisi při olympijském zlatu {1}
+vedl tým k olympijskému zlatu {1}
+vedl první oficiální zápas reprezentace {1}
+vedl reprezentaci {1} v kvalifikaci {2}
+vedl kvalifikaci, dokud ho srdce nedonutilo přestat
+@201
+vedl Saúdy v kvalifikaci
+zná to tu jako málokdo
+zná každého hráče v týmu
+známý jako {1}
+známý v saúdském fotbale od dob klubu {1}
+vybojoval první MS pro reprezentaci {1}
+řídící letového provozu
+poprvé povolal Pelého
+hvězda
+hvězda klubu {1}
+hvězda klubů {1} a {2}
+hvězda klubu {1} v {2}. letech, bratr trenéra Bory
+hvězda klubu {1}, mistr Belgie
+hvězda roku {1}
+hvězda magického čtverce z roku {1}
+hvězda {1}. let
+hvězda {1}. let, dvojnásobný finalista Copy América
+jugoslávská hvězda
+tvůrce týmu Danish Dynamite
+vytvořil {1}
+mozek klubu {1}
+nepustil Eusébiův tým {1} na MS, s míčem po zemi
+objevitel talentů: právě on přivedl do reprezentace Puskáse
+objevil Dwighta Yorka
+vrátil reprezentaci {1} na MS
+@226
+deset let vybírá reprezentaci
+osmnáct skotských titulů
+osmnáct výher ve {1} zápasech
+vedl reprezentaci na mimořádném mistrovství Jižní Ameriky {1}
+vedl reprezentaci do 23 let
+vedl reprezentaci {1}
+vedl reprezentaci {1} na čtyřech MS
+vedl reprezentaci {1} na olympijských hrách {2} a {3}
+vedl reprezentaci {1} na konci {2}. let
+není třeba ho představovat
+dělí se o lavičku
+dělil se o reprezentaci
+v kádru olympijských vítězů {1}
+dva góly proti týmu {1} v úvodním zápase
+dva evropské tituly, s kluby {1} a {2}
+vítěz Copy América {1}
+autor nejlepších hlášek ve fotbale
+pět titulů
+čtyři MS jako hráč
+dvě MS
+dva Poháry UEFA {1i}
+dvě olympijské medaile s ženskou reprezentací
+dvojnásobný držitel Zlatého míče
+učí ostatní trenéry
+přednáší s tlumočníkem
+@251
+zvolen nejlepším hráčem historie klubu {1}
+vyřadil tým {1}
+vyřadil týmy {1} a {2} na cestě na MS
+vyřadil tým {1} {2i}
+vyřadil tým {1} v rozhodujícím zápase {2}:{3}
+v roce {1} dosáhl první výhry {2} na MS
+v roce {1} udělal z reprezentace {2} první tým mimo britské ostrovy, který porazil výběr {3}
+vybírá sestavu {1} od prvního MS
+Skot, který hrál {1i} ve {2}. letech
+Skot, který procestoval Evropu
+vybírá francouzskou reprezentaci od {1}. let
+Slovák, který omladil rakouskou reprezentaci
+Španěl s velkým knírem
+byl na čtyřech MS za sebou
+bývalý útočník nigerijské reprezentace
+bývalý asistent trenéra {1g} v klubech {2} a {3}
+bývalý kapitán
+bývalý kapitán reprezentace
+bývalý kapitán reprezentace {1}
+bývalý kapitán reprezentace {1}
+bývalý kapitán reprezentace {1} a klubu {2}
+bývalý brankář
+bývalý brankář anglické reprezentace
+bývalý hráč
+bývalý reprezentant, žije {1i}
+@276
+bývalý hráč klubu {1}
+bývalý hráč, bývalý rozhodčí a novinář
+bývalý záložník reprezentace a mistrovského klubu {1}
+bývalé křídlo klubu {1}
+bývalý učitel ve škole
+bývalý trenér klubu {1}
+mluví o overlappingu a všestrannosti
+chyběla mu jen účast na MS
+proslulý zónovou obranou
+dělá zázraky s malými kluby {1i}
+udělal kariéru v klubu {1}
+dal pět gólů v jednom zápase za reprezentaci {1}
+udělal z klubu {1} tým, který hraje krásně
+udělal z reprezentace {1} tým {2}
+dostal malý klub {1} do Evropy
+skóroval proti týmu {1}
+zapsal se do historie klubu {1}
+zapsal se do historie klubů {1} a {2}
+dal oba góly {1} v semifinále {2}
+uspěl s klubem {1}, než přišel k reprezentaci
+dal tři góly na MS {1}, jako hráč
+naučil klub {1} útočit beze strachu
+dovedl reprezentaci {1} k výhře nad týmem {2} {3i}
+porazil tým {3} {1}:{2}
+porazil tým {3} {1}:{2} {4i}
+@301
+roky neporažený s univerzitou {1}
+MS {1} mu uteklo jen o skóre
+syn hvězdy jménem {1}
+finalista Ligy mistrů
+finalista asijské Ligy mistrů
+finalista Poháru UEFA
+finalista Poháru mistrů evropských zemí
+finalista Poháru mistrů evropských zemí {1} s klubem {2}
+byl asistentem trenéra {1g}
+byl policejním šéfem v Budapešti
+v týmu s olympijským stříbrem {1}
+byl kanonýrem klubu {1}
+byl brankářem, rozhodčím a funkcionářem, než začal vybírat reprezentaci
+byl asistentem trenéra {1g} na dvou MS
+jedna z velkých hvězd Evropy {1}. let, v klubu {2}
+byl mezinárodním rozhodčím a píše o fotbale
+{1} let na kraji obrany klubu {2}
+vychován jako záložník v klubu {1}
+vychovává hráče v Peru
+vychovává mládež
+vychovává trenéry
+vychoval několik generací řeckého fotbalu
+Francouz, který prošel kluby na jihu {1}
+zakladatel a obránce klubu {1}
+vyhrál Copu América {1} jako trenér
+@326
+vyhrál Copu América {1} a Konfederační pohár {2}
+vyhrál Copu América {1} a Konfederační pohár {2}
+vyhrál Mezinárodní pohár {1} a rozdrtil tým {2} {3i}
+vyhrál Copu Río Branco {1} {2i}, proti mistrům světa
+vyhrál Ligový pohár {1i}
+vyhrál Pohár národů {1} před týmem {2}
+vyhrál pohár {1i}
+vyhrál pohár {1i} s malým klubem {2}
+vyhrál Pohár osvoboditelů
+vyhrál Pohár vítězů pohárů
+vyhrál jako hráč i jako trenér
+porazil tým {1}
+dvakrát porazil tým {1} na cestě na MS
+porazil týmy {1} a {2} na stejném MS
+porazil tým {1} {2i} na cestě na MS
+porazil tým {1} na MS {2}
+porazil tým {1} na olympijských hrách {2} a vyhrál asijskou Ligu mistrů
+porazil tým {1} {2}:{3}
+porazil tým {1}, mistry světa, {2i}
+vyhrál Interkontinentální pohár
+vyhrál Panamerické hry {1} s týmem samých gaúchů
+vyhrál skupinu s týmem {1}
+vyhrál skupinu s týmy {1} a {2}
+vyhrál všech šest trofejí roku {1}
+vyhrál všechny tři trofeje {1i}
+@351
+vyhrál všechno
+vyhrál {1} z {2} přáteláků s reprezentací
+kanonýr týmu {1}
+kanonýr klubů {1} a {2}
+kanonýr klubu {1}, který došel až do klubu {2}
+nejlepší střelec historie klubu {1}
+kanonýr, který procestoval celou Evropu
+brankář
+brankář, dvojnásobný vítěz Poháru osvoboditelů
+brankář, olympijský vítěz
+brankář na čtyřech MS
+brankář klubu {1}
+brankář z roku {1}
+legendární brankář klubu {1}
+legendární brankář, mistr Jižní Ameriky
+rozdrtil tým {1} {2}:{3} {4i}
+rozdrtil tým {1} {2}:{3} v kvalifikaci
+má rád týmy, které hrají krásně
+hrdina Copy América {1} jako hráč
+Maďar, který pomohl reprezentaci {1} k olympijskému bronzu {2}
+Maďar, který cestuje po světě a všude vyhrává
+Angličan z klubu {1}
+Angličan, který pomohl vytvořit Wunderteam {1}
+Angličan, který naučil střední Evropu krátkou přihrávku
+Angličan, který udělal z klubu {1} nejlepší tým {2}
+@376
+vymyslel systém WM
+vymyslel staženého středního útočníka
+vymyslel závoru, s volným mužem vzadu
+jeho bratr je {1}
+Ital, který připravil tým na kvalifikaci
+Ital, který pracoval v klubu {1}
+rodilý Jugoslávec
+hraje i trénuje: bývalý švýcarský reprezentant
+taktiku vysvětluje na stolním fotbale
+hráč první brazilské reprezentace
+hrál na MS {1}
+hrál na MS {1} za reprezentaci {2}
+hrál na olympijských hrách v Berlíně
+hrál v klubu {1}
+hrál v klubu {1} a dokonce za Itálii
+hrál v klubech {1} a {2}, dvou týmech z Budapešti
+hrál za reprezentaci {1} a na dvou olympiádách
+hrál za Rakousko ve {1}. letech a byl asistentem trenéra Meisla
+hrál za tři reprezentace
+hrál na třech MS za reprezentaci {1}
+hrál {1}krát za reprezentaci {2}
+novinář a průkopník švédského fotbalu
+už vedl reprezentaci
+už vedl reprezentaci na dvou MS
+už byl brankářem i rozhodčím
+@401
+už dovedl na MS tři reprezentace
+už trénoval klub {1}
+uvedl do reprezentace Cruyffa
+opustil v roce {2} tým {1}, aby hrál za svobodný výběr {3}
+bojovný krajní obránce klubu {1} a reprezentace na dvou MS
+krajní obránce, vicemistr světa
+legenda {1}: mistr Asie v roce {2} a trojnásobný vítěz Poháru zálivu
+vrátil zemi na MS
+vrátil zemi na MS po {1} letech
+dovedl malý klub {1} do nejvyšší soutěže
+prošel s týmem kvalifikací bez porážky
+dovedl tři různé reprezentace do osmifinále na třech MS za sebou
+dovedl klub {1} ze čtvrté ligy na druhé místo v Anglii
+dovedl klub {1} ze čtvrté ligy do Evropské ligy
+dovedl klub {1} z druhé ligy do Ligy mistrů
+dovedl klub {1} do Ligy mistrů a reprezentaci {2} na MS {3}
+dovedl klub {1} do skupiny Ligy mistrů
+dovedl klub {1} do semifinále Poháru UEFA
+dovedl klub {1} od polárního kruhu do semifinále Evropské ligy
+dovedl reprezentaci {1} na pět turnajů za sebou
+dovedl reprezentaci {1} na dvě MS za sebou
+dovedl reprezentaci {1} na jedno Euro a jedno MS
+dovedl reprezentaci {1} na MS {2} a tým {3} na MS {4}
+dovedl reprezentaci {1} na páté místo
+dovedl reprezentaci {1} na olympijské hry {2}
+@426
+vrátil reprezentaci {1} na MS
+dovedl reprezentace {1} a {2} na MS
+dovedl reprezentaci {1} na MS
+dovedl reprezentaci {1} na MS {2}
+dovedl reprezentaci {1} na MS {2} a k olympijskému bronzu
+dovedl reprezentaci {1} na MS po {2} zápasech
+dovedl reprezentaci {1} na MS a Fulham do evropského finále
+dovedl reprezentaci {1} na Euro {2}
+dovedl reprezentaci {1} do finále Zlatého poháru a čtvrtfinále Copy América
+dovedl reprezentaci {1} do finále mistrovství Jižní Ameriky {2}, {3i}
+dovedl reprezentaci {1} do olympijského finále {2}
+dovedl reprezentaci {1} na první MS
+dovedl reprezentaci {1} na první Euro
+dovedl reprezentaci {1} do baráže o MS {2}
+dovedl reprezentaci {1} do semifinále
+dovedl reprezentaci {1} na olympijské hry {2}
+dovedl reprezentaci {1} do osmifinále
+dovedl reprezentaci {1} do osmifinále MS {2}, vždy v útoku
+dovedl reprezentaci {1} do osmifinále MS {2} bez inkasovaného gólu
+dovedl reprezentaci {1} do čtvrtfinále
+dovedl reprezentaci {1} do čtvrtfinále Afrického poháru národů {2}
+dovedl reprezentaci {1} do čtvrtfinále na dvou MS
+dovedl reprezentaci {1} do čtvrtfinále v roce {2} a k olympijskému stříbru v roce {3}
+dovedl reprezentaci {1} do čtvrtfinále v roce {2}, v deseti
+dovedl reprezentaci {1} do čtvrtfinále Asijského poháru
+@451
+nejlepší střelec historie egyptské reprezentace
+nejlepší střelec historie jugoslávské ligy
+největší bulharská hvězda před Stoičkovem
+největší idol panamského fotbalu
+přes sto gólů za reprezentaci
+přes sto zápasů ve funkci a první výhra Mexika na MS
+přes {1} let na lavičce
+dobře brání a málo inkasuje
+hlídal Maradonu
+mistr Maroka
+masér a trenér klubu {1}
+záložník klubu {1}, vítěze Poháru vítězů pohárů
+půlka reprezentace trénuje u něj
+metodický i při tréninku krajních obránců
+voják z povolání
+vybudoval základ reprezentace {1} z roku {2}
+vybudoval tým roku {1}, který okouzlil svět a padl s výběrem {2}
+vybudoval {1}
+vybudoval mladý tým {1} {2}. let
+vybudoval klub {1}, který vládne {2i}
+mnohonásobný mistr
+mnohonásobný mistr Alžírska
+mnohonásobný mistr Argentiny
+mnohonásobný mistr Kolumbie
+mnohonásobný mistr s kluby {1}, {2}
+@476
+mnohonásobný mistr Paraguaye
+mnohonásobný mistr s klubem {1}
+mnohonásobný sovětský mistr
+lékař a bývalý hráč klubu {1}
+lékař a učitel
+narozen v Budapešti, patří k maďarské menšině {2i}
+nikdo jiný nemá dva tituly
+nikdo jich nemá víc
+devětkrát za sebou mistr Bulharska s klubem {1}
+devět výher v {1} zápasech
+na MS nikdy nebyl tak mladý trenér
+neprohrál ani jeden ze čtyř zápasů s reprezentací
+Bílý čaroděj afrického fotbalu
+Král fotbalu
+čaroděj {1}
+muž Bernského zázraku: mistr světa
+nejlepší belgický hráč století, čtyřnásobný držitel Zlaté kopačky
+nejlepší hráč Asie
+nejlepší mexický hráč historie
+nejúspěšnější v zemi: trojnásobný mistr
+největší idol mexického fotbalu {1}. let
+otec totálního fotbalu
+otec Wunderteamu, neporaženého {1} zápasů
+otec egyptského fotbalu
+otec tiki-taky v reprezentaci
+@501
+první, kdo vyhrál jako hráč i jako trenér
+první trenér v historii mexické reprezentace
+první trenér reprezentace
+anglický učitel, který pomohl vytvořit Wunderteam
+anglický učitel, který pomohl vytvořit Wunderteam {1}
+Saúd, kterého zavolají vždy, když je místo volné
+trenér trenérů
+osm výher v osmi zápasech kvalifikace na Euro
+jedenáct let u reprezentace do 21 let
+zlato z Panamerických her {1} s mládeží {2}
+olympijské zlato
+olympijské zlato {1i}
+otec francouzské školy výchovy hráčů
+jeho syn je {1}
+otec totálního fotbalu
+otec závory
+prošel kvalifikací s jediným inkasovaným gólem
+prošel skupinou smrti
+{1} let v klubu {2}
+žádal, ať ho nechají snít
+pětinásobný mistr s klubem {1}, {2}
+křídlo reprezentace {1}, mistrů Jižní Ameriky
+Portugalec narozený v Mosambiku
+olympijské stříbro
+olympijské stříbro {1i}
+@526
+olympijské stříbro v roce {1} jako trenér
+kondiční trenér při třetím titulu
+prezident klubu {1}
+prezident klubu {1}, pětinásobného mistra Itálie
+první vítěz Poháru mistrů s nizozemským klubem, {1}
+první mistr Evropy, v roce {1},
+první Chilan, který hrál v Evropě
+první Konžan, který zazářil {1i}, v klubu {2}
+první britský trenér, který vyhrál Pohár mistrů
+první trenér v historii kubánské reprezentace
+první trenér reprezentace
+učitel fotbalu ve Filadelfii
+učitel trenérů
+učitel trenérů {1i}
+učitel trenérů {1i}
+slibuje pohár
+slíbil, že reprezentace {1} bude mistrem světa
+dovedl reprezentaci {1} na druhé místo žebříčku FIFA
+čtvrtfinále
+čtvrtfinále na olympijských hrách {1} a postup země na MS
+čtvrté místo
+čtvrté místo na dvou MS
+čtvrté místo na MS {1}, nejlepší výsledek země
+čtvrté místo na MS {1}, nejlepší výsledek {2}
+čtvrté místo na MS {1}, s oporami klubu {2}
+@551
+čtvrté místo na MS {1}, po vyřazení týmu {2}
+čtyři MS se čtyřmi reprezentacemi, pátá je výběr {1}
+čtyři MS jako trenér
+čtyři tituly za sebou s klubem {1} na začátku desetiletí
+páté místo
+král Říma jako hráč
+náhradník na MS {2}, jedničkou byl {1}
+procestoval Evropu
+objel celý Záliv
+neporažený na MS {1}
+udržel tým, když šéf skončil v nemocnici
+šest italských titulů a jeden Pohár mistrů
+semifinále Eura {1}, prohrané losem mincí s týmem {2}
+semifinalista
+semifinalista Ligy mistrů
+semifinalista MS {1}, první Afričan, který to dokázal
+semifinalista Eura {1}, doma
+semifinalista MS do 20 let {1}
+Sovět, který pomohl k postupu reprezentaci {1}
+dovedl klub {1} ze čtvrté ligy do Serie A
+dovedl klub {1} do Premier League
+symbol klubu {1}
+symbol klubu {1}, hráč z MS {2}
+symbol klubu {1}, týmu bojovníků
+zastavil ho až tým {1}
+@576
+myslí jen na útok
+jen pět inkasovaných gólů v kvalifikaci
+píská i zápasy
+trénuje i basketbal
+je také novinář
+je také hudebník
+má zopakovat úspěch vicemistrů světa
+je mu {1} let
+třetí
+třetí v roce {1} jako hráč
+třetí místo
+třetí místo na MS {1} jako hráč
+třetí místo na MS {1}, nejlepší v historii {2}
+třetí místo na MS {1}, nejlepším střelcem byl {2}
+třetí místo na MS {1}, doma
+skončil třetí na Konfederačním poháru {1}
+vytáhl Grêmio ze Série B
+dal klubu {1} titul v roce {2}, po téměř {3} letech
+vytáhl klub {1} z druhé ligy a udělal z něj mistra Anglie
+vyřadil tým {1}
+vyřadil tým {1} z MS
+vyřadil tým {1} z MS přímo na stadionu {2}
+ukončil {2} let bez MS pro reprezentaci {1}
+všichni si pamatují jen zápas s týmem {1}
+pracuje s daty v klubu {1}
+@601
+pracuje bez stálé smlouvy
+udělal z klubu {1} tým pro Pohár UEFA
+udělal z reprezentace {1} velmoc
+povolán, aby naučil Francouze systém WM
+trenér malých klubů z pobřeží
+trénoval klub {1}
+trénoval klub {1} osm let
+trénoval klub {1}, třetí v Anglii v roce {2}
+třináct gólů na jediném MS
+trojnásobný mistr Rakouska a finalista evropského poháru
+trojnásobný vítěz Copy América ve {1}. letech
+trojnásobný vítěz Poháru mistrů, naposledy
+přinesl do reprezentace zónovou obranu a presink
+tři Ligy mistrů a polička plná titulů
+tři MS jako trenér
+tři roky ve funkci a {1} zápasů, mnoho s lepšími Evropany
+trojnásobný držitel Zlatého míče
+trojnásobný držitel Zlatého míče a hrdina Eura {1}
+trojnásobný držitel Zlaté kopačky
+trojnásobný mistr Mexika, dvakrát s klubem {1} a jednou
+všechno najednou
+trenér reprezentace
+trenér týmu do 21 let
+trenér klubu {1}
+trenér reprezentace {1} na MS
+@626
+přísný trenér
+jeden z velkých maďarských útočníků začátku století, v klubu {1}
+jeden z nejlepších útočníků historie {1}
+jeden z otců libera {1i}
+jeden z průkopníků korejského fotbalu
+jedna z nejváženějších hlav Evropy
+Uruguayec z Colonie, bývalý hráč klubu {2}
+Uruguayec, který vedl začátek kampaně
+odchází a vrací se: už dovedl reprezentaci {1} na dvě MS
+jede místo trenéra Barreaua, který nedostal v práci volno
+vzešel z mládežnických reprezentací
+vyhrál
+vyhrál všech šest zápasů kvalifikace
+vyhrál čtyři ze sedmi zápasů
+porazil tým {1}
+porazil tým {1} {2}:{3} v Copě Roca {4}
+porazil tým {1}, pozdější mistry
+vicemistr Afriky jako trenér
+vicemistr Afriky v roce {1} bez inkasovaného gólu a bez porážky ve hře
+finalista Copy América {1}, při debutu {2}
+finalista Konfederačního poháru {1}, po výhře nad týmem {2}
+finalista Eura {1}, po zlatém gólu
+vicemistr Evropy v roce {1}, s reprezentací {2}
+stříbro z Panamerických her {1}, s týmem gaúchů
+vicemistr světa v roce {1} jako hráč
+@651
+vicemistr světa v roce {1}, s týmem čtyři roky neporaženým
+vicemistr světa v roce {1}, po penaltách
+druhý na dvou MS jako hráč
+druhý na dvou Eurech za sebou
+žije {1i} od roku {2}
+vrátil se z klubu {1}, aby vedl reprezentaci
+vrátil se na jeden zápas
+obránce, mistr Německa
+obránce, mistr světa
+obránce, mistr Jižní Ameriky s reprezentací {1}
+střední obránce klubu {1}
+obránce z MS {1}
+obránce reprezentace na MS {1}, jeden z nejlepších na světě
+obránce reprezentace v {1}. letech
+obránce reprezentace v {1}. a {2}. letech
+obránce na čtyřech MS
+obránce klubu {1}, mistra Belgie, a reprezentace
+obránce klubu {1}, vítěze Veletržního poháru
+obránce klubu {1}, mnohonásobného mistra
+obránce reprezentace {1}
+obránce reprezentace {1}, který udělal kariéru {2i}
+obránce týmu ze třetího místa
+{1} z roku {2}
+{1}, dvojnásobný vítěz Poháru mistrů
+{1}, hvězda klubu {2}
+@676
+{1}, obránce z MS {2} a {3}
+{1} zápasů za reprezentaci jako hráč
+=
+je trenérem klubu {1}
+je také předsedou federace
+idol klubu {1}
+idol klubu {1} jako hráč
+idol klubu {1}, mistr jako hráč i jako trenér
+idol celé země
+idol a trenér klubu {1}

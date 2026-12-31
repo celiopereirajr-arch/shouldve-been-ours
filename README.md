@@ -109,6 +109,7 @@ O jogo é escrito em português e traduzido na hora de aparecer na tela, para 15
 
 - `dados/idiomas/pt.json`: a lista das frases do jogo.
 - `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.
+- `ferramentas/treinadores/linguas/<língua>.txt`: os textos dos técnicos traduzidos em pedaços; `compoe.py <língua>` monta as frases e `junta.py` gera os arquivos.
 
 Para corrigir uma tradução, mude só o texto da direita. As marcas `{1}`, `{2}`, `{n1}`… são os números e os nomes: podem trocar de lugar, mas têm que ficar todas. Onde houver `¦`, são as formas do plural (singular ou dual ¦ poucos ¦ muitos). O `montar.mjs` avisa se faltar uma frase e recusa se faltar uma marca.
 

@@ -1,0 +1,754 @@
+[formas]
+n
+[paises]
+la Germania|l'Angola|l'Argentina|l'Algeria|l'Arabia Saudita|l'Australia|la Bolivia|il Brasile|la Bulgaria|il Belgio|Capo Verde|il Camerun|il Canada|il Qatar|il Cile|la Cina|la Colombia|il Congo|la Corea del Sud|la Corea del Nord|la Costa Rica|la Costa d'Avorio|la Croazia|Curaçao|la Danimarca|l'Egitto|El Salvador|l'Ecuador|la Scozia|la Slovacchia|la Slovenia|la Spagna|gli Stati Uniti|la Francia|il Galles|il Ghana|la Grecia|Haiti|l'Olanda|l'Honduras|l'Ungheria|l'Inghilterra|l'Iraq|l'Irlanda|l'Iran|l'Islanda|l'Italia|la Jugoslavia|la Giamaica|il Giappone|la Giordania|il Kuwait|il Mali|il Marocco|il Messico|la Nigeria|la Norvegia|la Nuova Zelanda|Panama|il Paraguay|il Perù|la Polonia|il Portogallo|la Romania|la Russia|il Senegal|la Svezia|la Svizzera|la Serbia|la Cecoslovacchia|il Togo|Trinidad e Tobago|la Tunisia|la Turchia|l'Ucraina|l'Unione Sovietica|l'Uruguay|l'Uzbekistan|lo Zambia|il Sudafrica|l'Austria
+[nac]
+tedesco|statunitense|argentino|australiano|austriaco|belga|brasiliano|bosniaco|colombiano|croato|danese|scozzese|slovacco|sloveno|spagnolo|francese|gallese|greco|olandese|ungherese|inglese|iraniano|iracheno|irlandese|israeliano|italiano|jugoslavo|marocchino|nigeriano|norvegese|paraguaiano|polacco|portoghese|rumeno|sovietico|svedese|serbo|ceco|cecoslovacco|uruguaiano
+[tit]
+campione|campione d'Africa|campione d'Africa Under 20|vincitore del Torneo Interbritannico|campione di Rio|vincitore della Champions League|vincitore della CONCACAF|vincitore della Copa América|vincitore della Copa América Centenario|vincitore della Coppa di Lega|vincitore della Coppa UEFA|campione d'Europa|campione d'Europa e del mondo|vincitore della Libertadores|vincitore dell'Europa League|campione d'Oceania|vincitore della Coppa delle Coppe|vincitore della Copa Sudamericana|vincitore della Supercoppa europea|campione della lega statunitense|campione d'Asia|campione dei Caraibi|campione del mondo|campione d'Europa Under 18|campione d'Europa Under 21|campione del mondo Under 17|campione del mondo Under 20|campione panamericano|campione paulista|campione sudamericano|campione {s}
+[vice]
+vicecampione|vicecampione {s}|vicecampione d'Africa|finalista della Copa América|vicecampione d'Europa|finalista della Libertadores|vicecampione d'Asia|vicecampione del mondo|vicecampione d'Europa Under 21|vicecampione del mondo Under 20
+[comp]
+ai Mondiali {}|agli Europei {}|alla Copa América {}|alla Coppa d'Africa {}|alla Coppa d'Asia {}|alla Gold Cup {}|alla Confederations Cup {}|al Campeonato Sudamericano {}|alle Olimpiadi {}|alla Coppa del Golfo {}
+[regra]
+campeão da Europa com {c} e {p}=campione d'Europa con {1} e con {2}
+campeão em {p} com {c} e {p}=campione {1i} con {2} e {3i}
+n2=due volte {}
+n3=tre volte {}
+n4=quattro volte {}
+n5=cinque volte {}
+n6=sei volte {}
+n8=otto volte {}
+n9=nove volte {}
+nn=# volte {}
+W1=con {1}
+W2=con {1} e {2}
+T1=nel {1}
+T2=nel {1} e nel {2}
+T3=nel {1}, nel {2} e nel {3}
+A=dopo {1} anni
+V=contro {1}
+e= e 
+de={0} di {1}
+ce= e 
+cv=, 
+v@=secondo
+1@=vincitore
+E foi=e così fu
+[apel]
+Lo Stregone|Il Galletto|Il Genio|L'Imperatore|Il Kaiser|Il Maestro|Il Principe del Parco|Re Mida|Il Tuono|il Piccolo Generale|il Professore|il Carro armato del Rapid Wien|Il Gigante Buono|Il Bisonte Biondo|Il Mago della Grande Inter
+[cid]
+a Budapest|a Wembley|a San Francisco|a Melbourne|a Tokyo|a Roma|a La Paz|a Buenos Aires|a Montevideo|a Varsavia|a Breslavia|a Barcellona|a Mosca|a Seul|a Sydney|a Lipsia|a Lubiana
+[nuc]
+avvocato
+ora {1}
+prima, vicecampione del mondo
+=
+=
+=
+=
+fuoriclasse, proprietario
+dentista
+dottore
+=
+ingegnere
+studioso
+studioso, prepara i calci piazzati come nessuno
+gioca, arbitra e allena
+giornalista
+=
+=
+=
+medico
+=
+=
+=
+professore
+=
+@26
+ha appena vinto la Coppa Internazionale travolgendo {1}
+ha appena vinto il campionato tedesco con una squadra giovane che sa solo attaccare
+ha appena vinto il campionato tedesco con {1}, contro ogni pronostico
+tedesco di nascita, cameriere {1i}
+tedesco che ha dedicato la carriera all'Africa
+tedesco rimasto {1} anni al {2}
+tedesco che ha allenato in quasi tutti i continenti
+tedesco che ha lavorato in quattro continenti
+prima di lui, la formazione la faceva una commissione
+ha imparato da {1}, di cui è stato assistente
+argentino che ha fatto carriera in Europa
+argentino che lavora {1i} dal {2}
+architetto che non ha mai esercitato
+capocannoniere
+capocannoniere del {1} e quattro volte vincitore della Copa América
+capocannoniere del campionato tedesco nel {1} con {2}
+capocannoniere del campionato spagnolo con {1}
+capocannoniere nei campionati americani degli anni {1}
+guida la squadra mentre {1} si riprende da Monaco
+è arrivato nell'anno del titolo in Coppa d'Asia
+è arrivato a Coppa d'Africa {1} in corso
+è arrivato a qualificazioni in corso e ha portato {1} al primo Mondiale
+attaccante due volte campione di Germania negli anni {1}
+attaccante campione del mondo
+austriaco tutto d'un pezzo, campione di Germania con {1} {2}
+@51
+autore di quel gran gol
+autore del {1} a {2} {3d} {4i}
+assistente di {1}
+assistente di {1} in due titoli africani
+assistente di {1} per tutte le qualificazioni
+assistente di {1} nei tre titoli africani
+assistente di {1}, {2}
+assistente {1g}
+assistente nella campagna del {1}
+due volte campione d'Austria da allenatore dell'{1}
+due volte campione del Brasile con {1}, campione
+due volte campione di Rio da allenatore del {1}
+due volte campione con {1}, che non vinceva dal {2}
+due volte campione d'Europa da giocatore
+due volte campione del mondo da giocatore
+Pallone d'Oro
+Pallone d'Oro africano
+brasiliano di nascita
+brasiliano che era in panchina nel miracolo di {1}
+braccio destro di {1} al {2}
+bronzo alle Olimpiadi {1}, la prima medaglia del calcio bulgaro
+bronzo olimpico
+bronzo olimpico {1i}
+bronzo olimpico nel {1} da giocatore
+bronzo olimpico nel {1}, dopo aver eliminato {2} davanti a {3}
+@76
+campionato e coppa
+campionato e coppa con {1} nel {2}, e la Coppa delle Coppe
+campionato e coppa nello stesso anno
+campione d'Africa da giocatore
+campione d'Africa da giocatore e da allenatore
+campione d'Africa da allenatore
+campione di Germania e vincitore della coppa
+campione d'Argentina con l'{1} del {2}, che giocava a memoria
+campione d'Australia con Central Coast e {1}
+campione del Belgio con {1} delle {2} partite senza sconfitte
+campione di Rio con le quattro grandi della città
+campione del Cile con l'Universidad de Chile
+campione del Cile con {1}, rimasto {2} partite senza perdere
+campione del Cile con {1}, {2}
+campione del Cile nel {1} con il Ballet Azul dell'Universidad de Chile
+campione del Cile da imbattuto
+campione con {1} nel {2} e vincitore della coppa
+vincitore della Champions League e campione d'Inghilterra
+vincitore della Champions League con tre club diversi
+vincitore della Copa América {1} e della Libertadores
+vincitore della Copa América {1}, al {2}
+vincitore della Copa América e della Confederations Cup
+vincitore della Gold Cup {1} e ottavi di finale
+vincitore della Gold Cup e della Nations League
+vincitore della coppa nazionale {1i}
+@101
+vincitore della coppa nazionale {1i} nel {2} da giocatore del {3}
+campione d'Europa con {1} e campione nazionale in tre paesi
+campione d'Europa nel {1} e vincitore della Confederations Cup
+campione d'Europa nel {1} e d'Africa
+campione d'Europa nel {1}, chiamato all'ultimo momento
+campione d'Europa nel {1}, con il cucchiaio di {2}
+campione d'Europa nel {1}, con sette vittorie in sette partite
+campione d'Europa nel {1}, il primo titolo {2g} in trent'anni
+campione d'Europa con la nazionale nel {1} e con {2}
+campione d'Europa con due club diversi
+vincitore della Libertadores con {1} e della coppa nazionale {2i}
+vincitore della Libertadores e campione del mondo
+vincitore della Coppa delle Coppe con {1} e campione del Belgio
+vincitore della Recopa e della Copa Sudamericana
+vincitore della Coppa delle Coppe e della Supercoppa europea
+vincitore della Copa Sudamericana con l'Universidad de Chile
+campione d'Asia con i sauditi
+vincitore di tutto
+vincitore del Mundialito e campione del mondo
+campione del mondo da capitano e da allenatore
+campione del mondo da giocatore
+campione del mondo nel {1} e vincitore della Confederations Cup
+campione del mondo nel {1} e d'Europa
+campione del mondo nel {1} e olimpico
+campione del mondo nel {1}, con un {2} a {3} lungo la strada
+@126
+campione del mondo nel {1}, con sette vittorie in sette partite
+campione del mondo nel {1}, a {2} anni
+campione del mondo nel {1}, dopo {2} anni di attesa
+campione del mondo nel {1}, al {2}
+campione del mondo nel {1}, pur perdendo {2} alla seconda partita
+campione del mondo nel {1}, nel Miracolo di Berna
+campione del mondo nel {1}, battendo {2}, {3}, {4} e {5}
+campione in vari paesi
+campione in vari paesi, anche {1i}
+campione {1i}
+campione {1i} e {2i}, con quattro giganti
+campione {1i}, {2i} e {3i}
+campione d'Europa Under 16 e Under 18
+campione d'Europa Under 19 e Under 21
+campione d'Europa Under 21 da allenatore
+campione di Francia e vincitore della coppa
+campione d'Inghilterra con il piccolo {1}
+campione d'Inghilterra con il {1} del "push and run"
+campione d'Inghilterra con {1} nel {2} e vincitore della coppa nazionale {3i}
+campione d'Italia con il {1} del trio {2}
+campione del mondo Under 17 e Under 20 nello stesso anno
+campione nei tre paesi scandinavi
+campione sudamericano nel {1} con {2}, ancora da giocatore
+capitano
+capitano della Danish Dynamite
+@151
+capitano agli Europei {1}
+capitano dell'argento olimpico del {1}
+capitano della nazionale
+capitano nella semifinale del {1}
+capitano del {1} del double e
+capitano del {1} negli anni {2}
+capitano {1g}
+capitano {1g} in due Mondiali
+capitano nel {1}
+capitano del Wunderteam degli anni {1}
+capitano del quarto titolo mondiale
+capitano del titolo del {1}
+capitano del titolo del {1} e Pallone d'Oro
+cinque Mondiali con cinque nazionali diverse
+cinque campionati americani
+cinque titoli
+cinque volte vincitore della Champions League da allenatore
+cinque volte campione del Messico, con tre club
+cinque volte campione sovietico con {1}, la squadra dei tenenti
+ha qualificato la squadra agli Europei {1} vincendo tutte le partite
+ha portato il paese al primo Mondiale della sua storia, superando {1} e {2}
+ha qualificato i sauditi per il {1}
+ha qualificato i sauditi senza perdere
+ha qualificato {1}
+ha qualificato {1} con comodo
+@176
+ha qualificato {1} con margine
+ha qualificato {1} dopo {2} anni, con otto vittorie in otto partite
+ha qualificato {1} dopo {2} anni, in quella partita
+ha qualificato {1} {2i}
+ha qualificato {1} ai Mondiali
+ha qualificato {1} alla Coppa d'Africa
+ha qualificato {1} ai Mondiali {2}
+ha qualificato {1} agli Europei {2}
+ha qualificato {1} agli Europei senza perdere una partita
+ha qualificato {1} al suo primo Mondiale
+ha qualificato {1} al primo Mondiale in {2} anni
+ha qualificato {1} a due Mondiali
+ha qualificato {1} a due Europei di fila
+ha qualificato {1} per il {2}
+ha qualificato {1} per il {2} con margine
+ha qualificato {1} per il {2} senza perdere
+ha qualificato {1} senza perdere un punto
+collezionista di titoli {1i}, con {2} e {3}, e {4i}
+guida la piccola {1} e vive di scoprire giocatori bravi ed economici
+guida l'Under 21 {1g}
+ha guidato la commissione dell'oro olimpico del {1}
+ha guidato l'oro olimpico del {1}
+ha guidato la prima partita ufficiale {1g}
+ha guidato {1} nelle qualificazioni {2}
+ha condotto le qualificazioni finché il cuore non l'ha costretto a fermarsi
+@201
+ha condotto i sauditi nelle qualificazioni
+conosce la casa come pochi
+conosce ogni giocatore del gruppo
+detto {1}
+conosciuto nel calcio saudita dai tempi dell'{1}
+ha conquistato il primo Mondiale {1g}
+controllore di volo
+ha convocato {1} per la prima volta
+fuoriclasse
+fuoriclasse del {1}
+fuoriclasse di {1} e {2}
+fuoriclasse del {1} negli anni {2}, fratello di {3}
+fuoriclasse del {1}, campione del Belgio
+fuoriclasse del {1}
+fuoriclasse del quadrato magico del {1}
+fuoriclasse degli anni {1}
+fuoriclasse degli anni {1}, due volte finalista della Copa América
+fuoriclasse jugoslavo
+creatore della Danish Dynamite
+ha creato il {1}
+cervello del {1}
+ha lasciato {1} di Eusébio fuori dai Mondiali giocando palla a terra
+scopritore di talenti: è stato lui a lanciare {1} in nazionale
+scopritore di {1}
+ha riportato {1} ai Mondiali
+@226
+dieci anni a scegliere la nazionale
+diciotto titoli scozzesi
+diciotto vittorie in {1} partite
+ha guidato la nazionale al Sudamericano straordinario del {1}
+ha guidato l'Under 23
+ha guidato {1}
+ha guidato {1} in quattro Mondiali
+ha guidato {1} alle Olimpiadi {2} e {3}
+ha guidato {1} alla fine degli anni {2}
+non ha bisogno di presentazioni
+divide la panchina
+ha diviso la nazionale
+nel gruppo campione olimpico del {1}
+due gol {1d} nella partita inaugurale
+due titoli europei, con {1} e {2}
+vincitore della Copa América {1}
+le frasi migliori del calcio sono sue
+cinque titoli
+quattro Mondiali da giocatore
+due Mondiali
+due Coppe UEFA {1i}
+due medaglie olimpiche con la nazionale femminile
+due volte Pallone d'Oro
+dà lezione agli altri allenatori
+tiene conferenze con l'interprete
+@251
+eletto miglior giocatore della storia del {1}
+ha eliminato {1}
+ha eliminato {1} e {2} per arrivare ai Mondiali
+ha eliminato {1} {2i}
+ha eliminato {1} nello spareggio, per {2} a {3}
+nel {1} ha ottenuto la prima vittoria {2g} ai Mondiali
+nel {1} ha reso {2} la prima nazionale di fuori dalle isole britanniche a battere {3}
+sceglie la formazione {1g} dal primo Mondiale
+scozzese che ha giocato {1i} negli anni {2}
+scozzese giramondo d'Europa
+sceglie la nazionale francese dagli anni {1}
+slovacco che ha ringiovanito la nazionale austriaca
+spagnolo dai grandi baffi
+presente in quattro Mondiali di fila
+ex attaccante della nazionale nigeriana
+ex assistente di {1} a {2} e {3}
+ex capitano
+ex capitano della nazionale
+ex capitano della nazionale {1g}
+ex capitano {1g}
+ex capitano {1g} e dell'{2}
+ex portiere
+ex portiere della nazionale inglese
+ex giocatore
+ex nazionale, vive {1i}
+@276
+ex giocatore del {1}
+ex giocatore, ex arbitro e giornalista
+ex centrocampista della nazionale e del {1} campione
+ex ala del {1}
+ex maestro di scuola
+ex allenatore del {1}
+parla di overlapping e polivalenza
+gli è mancato solo il posto ai Mondiali
+famoso per la marcatura a zona
+fa miracoli con squadre piccole {1i}
+ha fatto carriera al {1}
+ha segnato cinque gol in una sola partita con {1}
+ha reso il {1} una squadra che gioca bene
+ha trasformato {1} nei {2}
+ha portato in Europa il piccolo {1}
+ha segnato {1d}
+ha fatto la storia del {1}
+ha fatto la storia di {1} e {2}
+ha segnato i due gol {1g} nella semifinale del {2}
+ha avuto successo con {1} prima di arrivare in nazionale
+ha segnato tre gol ai Mondiali {1}, da giocatore
+ha fatto attaccare il {1} senza paura
+ha portato {1} a battere {2} {3i}
+ha battuto {3} per {1} a {2}
+ha battuto {3} per {1} a {2} {4i}
+@301
+anni senza perdere con l'università di {1}
+fuori dai Mondiali {1} solo per differenza reti
+figlio del fuoriclasse {1}
+finalista di Champions League
+finalista della Champions asiatica
+finalista di Coppa UEFA
+finalista di Coppa dei Campioni
+finalista di Coppa dei Campioni nel {1} con {2}
+è stato assistente di {1}
+è stato capo della polizia di Budapest
+nella commissione dell'argento olimpico del {1}
+è stato goleador dell'{1}
+è stato portiere, arbitro e dirigente prima di scegliere la nazionale
+è stato l'assistente di {1} in due Mondiali
+è stato uno dei grandi fuoriclasse d'Europa negli anni {1}, con {2}
+è stato arbitro internazionale e scrive di calcio
+{1} anni da terzino del {2}
+formatosi come centrocampista nel {1}
+formatore di giocatori nel calcio peruviano
+formatore di giovani
+formatore di allenatori
+formatore di varie generazioni nel calcio greco
+francese che ha girato i club del sud {1g}
+fondatore e difensore dell'{1}
+ha vinto la Copa América {1} da allenatore
+@326
+ha vinto la Copa América {1} e la Confederations Cup {2}
+ha vinto la Copa América {1} e la Confederations Cup {2}
+ha vinto la Coppa Internazionale {1}, travolgendo {2} {3i}
+ha vinto la Copa Río Branco {1} {2i}, contro i campioni del mondo
+ha vinto la Coppa di Lega {1i}
+ha vinto la Coppa delle Nazioni {1} battendo {2}
+ha vinto la coppa nazionale {1i}
+ha vinto la coppa nazionale {1i} con il piccolo {2}
+ha vinto la Libertadores
+ha vinto la Coppa delle Coppe
+ha vinto da giocatore e da allenatore
+ha battuto {1}
+ha battuto {1} due volte per arrivare ai Mondiali
+ha battuto {1} e {2} nello stesso Mondiale
+ha battuto {1} {2i} per arrivare ai Mondiali
+ha battuto {1} in quello del {2}
+ha battuto {1} alle Olimpiadi {2} e ha vinto la Champions asiatica
+ha battuto {1} per {2} a {3}
+ha battuto {1}, campione del mondo, {2i}
+ha vinto l'Intercontinentale
+ha vinto i Giochi Panamericani {1} con una squadra tutta di gaúchos
+ha vinto il girone {1g}
+ha vinto il girone di {1} e {2}
+ha vinto i sei titoli del {1}
+ha vinto i tre titoli {1g}
+@351
+ha vinto tutto
+ha vinto {1} delle {2} amichevoli dirette in nazionale
+goleador dei {1}
+goleador di {1} e {2}
+goleador della {2} arrivato al {1}
+goleador storico del {1}
+goleador che ha girato tutta l'Europa
+portiere
+portiere due volte vincitore della Libertadores
+portiere campione olimpico
+portiere di quattro Mondiali
+portiere del {1}
+portiere del {1}
+portiere leggendario del {1}
+portiere leggendario, campione sudamericano
+ha travolto {1} per {2} a {3} {4i}
+ha travolto {1} per {2} a {3} nelle qualificazioni
+ama le squadre che giocano bene
+eroe della Copa América {1} da giocatore
+ungherese che ha aiutato {1} nel bronzo olimpico del {2}
+ungherese che gira il mondo e vince dove passa
+inglese dell'{1}
+inglese che ha contribuito a creare il Wunderteam {1g}
+inglese che ha insegnato il passaggio corto all'Europa centrale
+inglese che ha reso l'{1} la migliore squadra {2g}
+@376
+ha inventato il WM
+ha inventato il centravanti arretrato
+ha inventato il catenaccio, con un uomo libero dietro
+fratello di {1}
+italiano che ha preparato la squadra per le qualificazioni
+italiano che ha lavorato al {1}
+jugoslavo di nascita
+gioca e allena: ex nazionale svizzero
+usa il calcio da tavolo per spiegare la tattica
+giocatore della prima nazionale brasiliana
+ha giocato i Mondiali {1}
+ha giocato i Mondiali {1} con {2}
+ha giocato le Olimpiadi di Berlino
+ha giocato nel {1}
+ha giocato nell'{1} e persino nella nazionale italiana
+ha giocato in {1} e {2}, due squadre di Budapest
+ha giocato con {1} e in due Olimpiadi
+ha giocato nella nazionale austriaca degli anni {1} e assistito {2}
+ha giocato per tre nazionali
+ha giocato tre Mondiali con {1}
+ha giocato {1} volte con {2}
+giornalista e pioniere del calcio svedese
+ha già guidato la nazionale
+ha già guidato la nazionale in due Mondiali
+è stato portiere e arbitro
+@401
+ha già portato tre nazionali ai Mondiali
+ha già allenato {1}
+ha lanciato {1} in nazionale
+lasciò {1} nel {2} per giocare con {3} libera
+terzino grintoso del {1} e della nazionale in due Mondiali
+terzino vicecampione del mondo
+leggenda {1g}: campione d'Asia nel {2} e tre volte vincitore della Coppa del Golfo
+ha riportato il paese ai Mondiali
+ha riportato il paese ai Mondiali dopo {1} anni di assenza
+ha portato il piccolo {1} in prima divisione
+ha guidato la squadra nelle qualificazioni senza perdere
+ha portato tre nazionali diverse agli ottavi in tre Mondiali di fila
+ha portato il {1} dalla quarta divisione al secondo posto in Inghilterra
+ha portato l'{1} dalla quarta divisione all'Europa League
+ha portato il {1} dalla seconda divisione alla Champions League
+ha portato l'{1} in Champions League e {2} ai Mondiali {3}
+ha portato l'{1} alla fase a gironi della Champions League
+ha portato il {1} alla semifinale di Coppa UEFA
+ha portato il {1}, dall'Artico, alla semifinale di Europa League
+ha portato {1} a cinque tornei di fila
+ha portato {1} a due Mondiali di fila
+ha portato {1} a un Europeo e a un Mondiale
+ha portato {1} al {2} e {3} al {4}
+ha portato {1} al quinto posto
+ha portato {1} ai Giochi Olimpici {2}
+@426
+ha riportato {1} ai Mondiali
+ha portato {1} e {2} ai Mondiali
+ha portato {1} ai Mondiali
+ha portato {1} ai Mondiali {2}
+ha portato {1} ai Mondiali {2} e al bronzo olimpico
+ha portato {1} ai Mondiali dopo {2} partite
+ha portato {1} ai Mondiali e il Fulham a una finale europea
+ha portato {1} agli Europei {2}
+ha portato {1} alla finale di Gold Cup e ai quarti di Copa América
+ha portato {1} alla finale del Sudamericano {2}, {3i}
+ha portato {1} alla finale olimpica del {2}
+ha portato {1} al primo Mondiale
+ha portato {1} al primo Europeo
+ha portato {1} allo spareggio per il {2}
+ha portato {1} in semifinale
+ha portato {1} alle Olimpiadi {2}
+ha portato {1} agli ottavi
+ha portato {1} agli ottavi dei Mondiali {2}, sempre all'attacco
+ha portato {1} agli ottavi del {2} senza subire gol
+ha portato {1} ai quarti
+ha portato {1} ai quarti di Coppa d'Africa nel {2}
+ha portato {1} ai quarti in due Mondiali
+ha portato {1} ai quarti nel {2} e all'argento olimpico nel {3}
+ha portato {1} ai quarti nel {2}, in dieci
+ha portato {1} ai quarti di Coppa d'Asia
+@451
+miglior marcatore della storia della nazionale egiziana
+miglior marcatore della storia del campionato jugoslavo
+il più grande bulgaro prima di {1}
+il più grande idolo del calcio panamense
+più di cento gol in nazionale
+più di cento partite in carica e la prima vittoria messicana ai Mondiali
+più di {1} anni di panchina
+marca bene e subisce pochi gol
+ha marcato {1}
+campione del Marocco
+massaggiatore e allenatore del {1}
+centrocampista della {1} vincitrice della Coppa delle Coppe
+metà della nazionale si allena con lui
+metodico persino nell'allenare i terzini
+militare di carriera
+ha costruito la base {1g} del {2}
+ha costruito la squadra del {1}, che incantò il mondo e cadde contro {2}
+ha costruito {1}
+ha costruito il giovane {1} degli anni {2}
+ha costruito lo {1} che comanda {2i}
+pluricampione
+pluricampione d'Algeria
+pluricampione d'Argentina
+pluricampione di Colombia
+pluricampione con {1}, {2}
+@476
+pluricampione del Paraguay
+pluricampione con {1}
+pluricampione sovietico
+medico ed ex giocatore dell'{1}
+medico e professore
+nato a Budapest, fa parte della minoranza ungherese {2g}
+nessun altro ha due titoli
+nessuno ne ha di più
+nove volte campione di Bulgaria con {1}, consecutive
+nove vittorie in {1} partite
+mai un allenatore così giovane ai Mondiali
+imbattuto nelle quattro partite in nazionale
+lo Stregone Bianco del calcio africano
+il Re del calcio
+lo stregone {1}
+l'uomo del Miracolo di Berna: campione del mondo
+il miglior giocatore belga del secolo, quattro volte Scarpa d'Oro
+il miglior giocatore d'Asia
+il miglior giocatore messicano della storia
+il più vincente del paese: tre volte campione
+il più grande idolo del calcio messicano negli anni {1}
+il padre del Calcio Totale
+il padre del Wunderteam, rimasto {1} partite senza perdere
+il padre del calcio egiziano
+il padre del tiki-taka in nazionale
+@501
+il primo a vincere da giocatore e da allenatore
+il primo allenatore della storia della nazionale messicana
+il primo allenatore della nazionale
+il professore inglese che ha contribuito a creare il Wunderteam
+il professore inglese che ha contribuito a creare il Wunderteam {1g}
+il saudita chiamato ogni volta che il posto è vacante
+l'allenatore degli allenatori
+otto vittorie in otto partite nelle qualificazioni europee
+undici anni alla guida dell'Under 21
+oro ai Giochi Panamericani {1} con i giovani {2g}
+oro olimpico
+oro olimpico {1i}
+padre della scuola di formazione del calcio francese
+padre di {1}
+padre del Calcio Totale
+padre del catenaccio
+ha superato le qualificazioni subendo un solo gol
+ha superato il girone della morte
+{1} anni al {2}
+ha chiesto che lo lasciassero sognare
+cinque volte campione con {1}, {2}
+ala {1g} campione del Sudamerica
+portoghese nato in Mozambico
+argento olimpico
+argento olimpico {1i}
+@526
+argento olimpico nel {1} da allenatore
+preparatore atletico del terzo titolo
+presidente dell'{1}
+presidente del {1}, cinque volte campione d'Italia
+primo campione d'Europa con un club olandese, il {1}
+primo campione d'Europa, nel {1},
+primo cileno a giocare in Europa
+primo congolese a brillare {1i}, allo {2}
+primo allenatore britannico campione d'Europa
+primo allenatore della storia della nazionale cubana
+primo allenatore della nazionale
+professore di calcio a Filadelfia
+professore di allenatori
+professore di allenatori {1i}
+professore di allenatori {1i}
+promette la coppa
+promise che {1} sarebbe stata campione del mondo
+ha portato {1} al secondo posto del ranking FIFA
+quarti di finale
+quarti di finale alle Olimpiadi {1} e il posto del paese ai Mondiali
+quarto posto
+quarto posto in due Mondiali
+quarto posto ai Mondiali {1}, il miglior risultato del paese
+quarto posto ai Mondiali {1}, il migliore {2g}
+quarto posto ai Mondiali {1}, con l'ossatura della {2}
+@551
+quarto posto ai Mondiali {1}, dopo aver eliminato {2}
+quattro Mondiali con quattro nazionali, e {1} come quinta
+quattro Mondiali da allenatore
+quattro titoli nazionali di fila con {1} all'inizio del decennio
+quinto posto
+re di Roma da giocatore
+riserva di {1} ai Mondiali {2}
+ha girato l'Europa
+ha girato tutto il Golfo
+imbattuto ai Mondiali {1}
+ha retto la squadra quando il capo finì in ospedale
+sei titoli italiani e una Coppa dei Campioni
+semifinale degli Europei {1}, persa con la monetina contro {2}
+semifinalista
+semifinalista di Champions League
+semifinalista ai Mondiali {1}, il primo africano ad arrivarci
+semifinalista agli Europei {1}, in casa
+semifinalista ai Mondiali Under 20 del {1}
+sovietico che ha aiutato a qualificare {1}
+ha portato il {1} dalla quarta divisione alla Serie A
+ha portato {1} in Premier League
+simbolo del {1}
+simbolo della {1}, giocatore dei Mondiali {2}
+simbolo del {1}, la squadra della grinta
+si è fermato solo {1i}
+@576
+pensa solo ad attaccare
+solo cinque gol subiti nelle qualificazioni
+arbitra anche partite
+allena anche il basket
+è anche giornalista
+è anche musicista
+ha il compito di ripetere la squadra vicecampione del mondo
+ha {1} anni
+terzo
+terzo nel {1} da giocatore
+terzo posto
+terzo posto ai Mondiali {1} da giocatore
+terzo posto ai Mondiali {1}, il migliore della storia {2g}
+terzo posto ai Mondiali {1}, con {2} capocannoniere
+terzo posto ai Mondiali {1}, in casa
+è arrivato terzo alla Confederations Cup {1}
+ha tirato fuori il Grêmio dalla Série B
+ha ridato un titolo al {1} nel {2}, dopo quasi {3} anni
+ha preso il {1} in seconda divisione e l'ha fatto campione d'Inghilterra
+ha eliminato {1}
+ha eliminato {1} dai Mondiali
+ha eliminato {1} dai Mondiali dentro la {2}
+ha interrotto {2} anni {1g} senza Mondiali
+tutti ricordano solo {1}
+lavora con i dati al {1}
+@601
+lavora senza contratto fisso
+ha portato il {1} in Coppa UEFA
+ha trasformato {1} in una potenza
+chiamato a insegnare il WM ai francesi
+allenatore di piccoli club della costa
+ha allenato {1}
+ha allenato {1} per otto anni
+ha allenato l'{1}, terzo in Inghilterra nel {2}
+tredici gol in un solo Mondiale
+tre volte campione d'Austria e finalista europeo
+tre volte vincitore della Copa América negli anni {1}
+tre volte campione d'Europa, l'ultima
+ha portato la marcatura a zona e il pressing in nazionale
+tre Champions League e uno scaffale di campionati
+tre Mondiali da allenatore
+tre anni in carica e {1} partite, molte contro europee più forti
+tre volte Pallone d'Oro
+tre volte Pallone d'Oro ed eroe degli Europei {1}
+tre volte Scarpa d'Oro
+tre volte campione del Messico, due con {1} e una
+tutto allo stesso tempo
+allenatore della nazionale
+allenatore dell'Under 21
+allenatore del {1}
+allenatore {1g} ai Mondiali
+@626
+allenatore di ferro
+uno dei grandi attaccanti ungheresi d'inizio secolo, con {1}
+uno dei più grandi attaccanti della storia {1g}
+uno dei padri del libero {1i}
+uno dei pionieri del calcio coreano
+una delle menti più rispettate d'Europa
+uruguaiano di Colonia, ex giocatore del {2}
+uruguaiano che ha guidato l'inizio della campagna
+va e viene: ha già portato {1} a due Mondiali
+va al posto di {1}, che non ha avuto il permesso dal lavoro
+viene dalle giovanili della nazionale
+ha vinto
+ha vinto le sei partite di qualificazione
+ha vinto quattro delle sette partite
+ha battuto {1}
+ha battuto {1} per {2} a {3} nella Copa Roca {4}
+ha battuto {1}, futura campione
+vicecampione d'Africa da allenatore
+vicecampione d'Africa nel {1} senza subire gol né perdere su azione
+finalista della Copa América {1}, all'esordio {2g}
+finalista della Confederations Cup {1}, dopo aver battuto {2}
+finalista degli Europei {1}, al golden gol
+vicecampione d'Europa nel {1}, con {2}
+argento ai Giochi Panamericani {1}, con una squadra di gaúchos
+vicecampione del mondo nel {1} da giocatore
+@651
+vicecampione del mondo nel {1}, con la squadra rimasta quattro anni senza perdere
+vicecampione del mondo nel {1}, ai rigori
+vicecampione in due Mondiali da giocatore
+vicecampione in due Europei di fila
+vive {1i} dal {2}
+è tornato dal {1} per guidare la nazionale
+è tornato per una partita
+difensore campione di Germania
+difensore campione del mondo
+difensore campione sudamericano con {1}
+difensore centrale dell'{1}
+difensore ai Mondiali {1}
+difensore della nazionale ai Mondiali {1}, uno dei migliori del mondo
+difensore della nazionale negli anni {1}
+difensore della nazionale negli anni {1} e {2}
+difensore di quattro Mondiali
+difensore dello {1} campione del Belgio e della nazionale
+difensore della {1} vincitrice della Coppa delle Fiere
+difensore del {1} pluricampione
+difensore {1g}
+difensore {1g} che ha fatto carriera {2i}
+difensore del terzo posto
+{1} del {2}
+{1}, due volte campione d'Europa
+{1}, fuoriclasse del {2}
+@676
+{1}, difensore dei Mondiali {2} e {3}
+{1} partite in nazionale da giocatore
+=
+è l'allenatore del {1}
+è anche il presidente della federazione
+idolo del {1}
+idolo del {1} da giocatore
+idolo dell'{1}, campione da giocatore e da allenatore
+idolo di tutto il paese
+idolo e allenatore del {1}

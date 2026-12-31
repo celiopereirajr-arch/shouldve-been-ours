@@ -2,7 +2,6 @@
 Paulo César Carpegiani|2018
 Sven-Göran Eriksson|2019
 Alberto Zaccheroni|2019
-Marcello Lippi|2019
 Pim Verbeek|2019
 Paulo Roberto Falcão|2016
 Matjaž Kek|9999

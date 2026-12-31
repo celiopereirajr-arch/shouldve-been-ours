@@ -1,0 +1,750 @@
+[formas]
+n
+[paises]
+Duitsland|Angola|Argentinië|Algerije|Saoedi-Arabië|Australië|Bolivia|Brazilië|Bulgarije|België|Kaapverdië|Kameroen|Canada|Qatar|Chili|China|Colombia|Congo|Zuid-Korea|Noord-Korea|Costa Rica|Ivoorkust|Kroatië|Curaçao|Denemarken|Egypte|El Salvador|Ecuador|Schotland|Slowakije|Slovenië|Spanje|de Verenigde Staten|Frankrijk|Wales|Ghana|Griekenland|Haïti|Nederland|Honduras|Hongarije|Engeland|Irak|Ierland|Iran|IJsland|Italië|Joegoslavië|Jamaica|Japan|Jordanië|Koeweit|Mali|Marokko|Mexico|Nigeria|Noorwegen|Nieuw-Zeeland|Panama|Paraguay|Peru|Polen|Portugal|Roemenië|Rusland|Senegal|Zweden|Zwitserland|Servië|Tsjecho-Slowakije|Togo|Trinidad en Tobago|Tunesië|Turkije|Oekraïne|de Sovjet-Unie|Uruguay|Oezbekistan|Zambia|Zuid-Afrika|Oostenrijk
+[nac]
+Duitser|Amerikaan|Argentijn|Australiër|Oostenrijker|Belg|Braziliaan|Bosniër|Colombiaan|Kroaat|Deen|Schot|Slowaak|Sloveen|Spanjaard|Fransman|Welshman|Griek|Nederlander|Hongaar|Engelsman|Iraniër|Irakees|Ier|Israëliër|Italiaan|Joegoslaaf|Marokkaan|Nigeriaan|Noor|Paraguayaan|Pool|Portugees|Roemeen|Sovjetburger|Zweed|Serviër|Tsjech|Tsjecho-Slowaak|Uruguayaan
+[tit]
+kampioen|kampioen van Afrika|Afrikaans kampioen onder 20|winnaar van het British Home Championship|kampioen van Rio|winnaar van de Champions League|winnaar van de CONCACAF Champions Cup|winnaar van de Copa América|winnaar van de Copa América Centenario|winnaar van de League Cup|winnaar van de UEFA Cup|kampioen van Europa|kampioen van Europa en de wereld|winnaar van de Libertadores|winnaar van de Europa League|kampioen van Oceanië|winnaar van de Europacup II|winnaar van de Copa Sudamericana|winnaar van de Europese Supercup|kampioen van de Amerikaanse competitie|kampioen van Azië|kampioen van de Cariben|wereldkampioen|Europees kampioen onder 18|Europees kampioen onder 21|wereldkampioen onder 17|wereldkampioen onder 20|Pan-Amerikaans kampioen|kampioen van São Paulo|Zuid-Amerikaans kampioen|kampioen van {}
+[vice]
+tweede|tweede van {}|tweede van Afrika|verliezend finalist van de Copa América|tweede van Europa|verliezend finalist van de Libertadores|tweede van Azië|vicewereldkampioen|tweede op het EK onder 21|tweede op het WK onder 20
+[comp]
+op het WK {}|op het EK {}|op de Copa América {}|op de Afrika Cup {}|op de Azië Cup {}|op de Gold Cup {}|op de Confederations Cup {}|op het Zuid-Amerikaans kampioenschap {}|op de Olympische Spelen {}|op de Golf Cup {}
+[regra]
+campeão da Europa com {c} e {p}=kampioen van Europa met {1} en met {2}
+campeão em {p} com {c} e {p}=kampioen in {1} met {2} en in {3}
+n2=tweemaal {}
+n3=driemaal {}
+n4=viermaal {}
+nn=# keer {}
+W1=met {1}
+W2=met {1} en {2}
+T1=in {1}
+T2=in {1} en {2}
+T3=in {1}, {2} en {3}
+A=na {1} jaar
+V=tegen {1}
+e= en 
+de={0} van {1}
+ce= en 
+cv=, 
+v@=tweede
+1@=winnaar
+E foi=en zo gebeurde het
+[apel]
+De Tovenaar|Het Haantje|Het Genie|De Keizer|Der Kaiser|De Maestro|De Prins van het Park|Koning Midas|De Donder|de Kleine Generaal|de Professor|de Tank van Rapid Wien|De Goede Reus|De Blonde Bizon|De Tovenaar van het grote Inter
+[cid]
+in Boedapest|op Wembley|in San Francisco|in Melbourne|in Tokio|in Rome|in La Paz|in Buenos Aires|in Montevideo|in Warschau|in Breslau|in Barcelona|in Moskou|in Seoul|in Sydney|in Leipzig|in Ljubljana
+[nuc]
+advocaat
+nu {1}
+eerder vicewereldkampioen
+=
+=
+=
+=
+ster, eigenaar
+tandarts
+dokter
+=
+ingenieur
+voetbalgeleerde
+voetbalgeleerde, traint spelhervattingen als geen ander
+speelt, fluit en traint
+journalist
+=
+=
+=
+arts
+=
+=
+=
+leraar
+=
+@26
+heeft net de Internationale Cup gewonnen met een monsterzege op {1}
+is net kampioen van Duitsland geworden met een jonge ploeg die alleen kan aanvallen
+is net kampioen van Duitsland geworden met {1}, tegen alle verwachtingen in
+Duitser van geboorte, ober {1i}
+Duitser die zijn loopbaan aan Afrika wijdde
+Duitser die {1} jaar bij {2} bleef
+Duitser die op bijna alle continenten trainde
+Duitser die op vier continenten werkte
+vóór hem stelde een commissie de ploeg op
+leerde van {1}, wiens assistent hij was
+Argentijn die carrière maakte in Europa
+Argentijn die sinds {2} in {1} werkt
+architect die het vak nooit uitoefende
+topscorer
+topscorer van {1} en viermaal winnaar van de Copa América
+topscorer van Duitsland in {1} met {2}
+topscorer van Spanje met {1}
+topscorer in de Amerikaanse competities van de jaren {1}
+neemt waar terwijl {1} herstelt van München
+begon in het jaar van de titel in de Azië Cup
+nam het halverwege de Afrika Cup {1} over
+nam het halverwege de kwalificatie over en bracht {1} naar het eerste WK
+aanvaller, tweemaal kampioen van Duitsland in de jaren {1}
+aanvaller en wereldkampioen
+strenge Oostenrijker, kampioen van Duitsland met {1} {2}
+@51
+maker van dat prachtdoelpunt
+vader van de {1}-{2} tegen {3} {4i}
+assistent van {1}
+assistent van {1} bij twee Afrikaanse titels
+assistent van {1} in de hele kwalificatie
+assistent van {1} bij de drie Afrikaanse titels
+assistent van {1}, {2}
+assistent bij {1}
+assistent in de campagne van {1}
+tweemaal kampioen van Oostenrijk als trainer van {1}
+tweemaal kampioen van Brazilië met {1}, kampioen
+tweemaal kampioen van Rio als trainer van {1}
+tweemaal kampioen met {1}, dat sinds {2} niet meer had gewonnen
+tweemaal kampioen van Europa als speler
+tweemaal wereldkampioen als speler
+winnaar van de Gouden Bal
+Afrikaans voetballer van het jaar
+Braziliaan van geboorte
+Braziliaan die op de bank zat bij het wonder van {1}
+rechterhand van {1} bij {2}
+brons op de Olympische Spelen {1}, de eerste medaille van het Bulgaarse voetbal
+olympisch brons
+olympisch brons {1i}
+olympisch brons in {1} als speler
+olympisch brons in {1}, na uitschakeling van {2} voor de ogen van {3}
+@76
+landstitel en beker
+landstitel en beker met {1} in {2}, en de Europacup II
+landstitel en beker in hetzelfde jaar
+kampioen van Afrika als speler
+kampioen van Afrika als speler en als trainer
+kampioen van Afrika als trainer
+kampioen van Duitsland en bekerwinnaar
+kampioen van Argentinië met het {1} van {2}, dat op muziek speelde
+kampioen van Australië met Central Coast en {1}
+kampioen van België met {1}, dat {2} duels ongeslagen bleef
+kampioen van Rio met de vier grote clubs van de stad
+kampioen van Chili met Universidad de Chile
+kampioen van Chili met {1}, dat {2} duels ongeslagen bleef
+kampioen van Chili met {1}, {2}
+kampioen van Chili in {1} met het Ballet Azul van Universidad de Chile
+ongeslagen kampioen van Chili
+kampioen met {1} in {2} en bekerwinnaar
+winnaar van de Champions League en kampioen van Engeland
+winnaar van de Champions League met drie verschillende clubs
+winnaar van de Copa América {1} en de Libertadores
+winnaar van de Copa América {1}, in {2}
+winnaar van de Copa América en de Confederations Cup
+winnaar van de Gold Cup {1} en achtste finale
+winnaar van de Gold Cup en de Nations League
+bekerwinnaar in {1}
+@101
+bekerwinnaar in {1} in {2} als speler van {3}
+kampioen van Europa met {1} en landskampioen in drie landen
+kampioen van Europa in {1} en winnaar van de Confederations Cup
+kampioen van Europa in {1} en van Afrika
+kampioen van Europa in {1}, op het laatste moment opgeroepen
+kampioen van Europa in {1}, met de stift van {2}
+kampioen van Europa in {1}, met zeven zeges in zeven duels
+kampioen van Europa in {1}, de eerste titel van {2} in dertig jaar
+kampioen van Europa met het nationale elftal in {1} en met {2}
+kampioen van Europa met twee verschillende clubs
+winnaar van de Libertadores met {1} en bekerwinnaar in {2}
+winnaar van de Libertadores en de wereldbeker
+winnaar van de Europacup II met {1} en kampioen van België
+winnaar van de Recopa en de Copa Sudamericana
+winnaar van de Europacup II en de Supercup
+winnaar van de Copa Sudamericana met Universidad de Chile
+kampioen van Azië met de Saoedi's
+winnaar van alles
+winnaar van de Mundialito en de wereldbeker
+wereldkampioen als aanvoerder en als trainer
+wereldkampioen als speler
+wereldkampioen in {1} en winnaar van de Confederations Cup
+wereldkampioen in {1} en kampioen van Europa
+wereldkampioen in {1} en olympisch kampioen
+wereldkampioen in {1}, met een {2}-{3} onderweg
+@126
+wereldkampioen in {1}, met zeven zeges in zeven duels
+wereldkampioen in {1}, op zijn {2}e
+wereldkampioen in {1}, na {2} jaar wachten
+wereldkampioen in {1}, in {2}
+wereldkampioen in {1}, ook al viel {2} in het tweede duel weg
+wereldkampioen in {1}, bij het Wonder van Bern
+wereldkampioen in {1}, met zeges op {2}, {3}, {4} en {5}
+kampioen in verschillende landen
+kampioen in verschillende landen, ook in {1}
+kampioen in {1}
+kampioen in {1} en {2}, met vier topclubs
+kampioen in {1}, {2} en {3}
+Europees kampioen onder 16 en onder 18
+Europees kampioen onder 19 en onder 21
+Europees kampioen onder 21 als trainer
+kampioen van Frankrijk en bekerwinnaar
+kampioen van Engeland met het kleine {1}
+kampioen van Engeland met het 'push and run' van {1}
+kampioen van Engeland met {1} in {2} en bekerwinnaar in {3}
+kampioen van Italië met het {1} van het trio {2}
+wereldkampioen onder 17 en onder 20 in hetzelfde jaar
+kampioen in de drie Scandinavische landen
+Zuid-Amerikaans kampioen in {1} met {2}, nog als speler
+aanvoerder
+aanvoerder van Danish Dynamite
+@151
+aanvoerder op het EK {1}
+aanvoerder bij het olympisch zilver van {1}
+aanvoerder van het nationale elftal
+aanvoerder in de halve finale van {1}
+aanvoerder van {1} bij de dubbel en
+aanvoerder van {1} in de jaren {2}
+aanvoerder van {1}
+aanvoerder van {1} op twee WK's
+aanvoerder in {1}
+aanvoerder van het Wunderteam van de jaren {1}
+aanvoerder bij de vierde wereldtitel
+aanvoerder bij de titel van {1}
+aanvoerder bij de titel van {1} en winnaar van de Gouden Bal
+vijf WK's met vijf verschillende landen
+vijf Amerikaanse titels
+vijf titels
+vijf keer winnaar van de Champions League als trainer
+vijf keer kampioen van Mexico, met drie clubs
+vijf keer Sovjetkampioen met {1}, het team van de luitenants
+bracht de ploeg naar het EK {1} door alle duels te winnen
+bracht het land naar het eerste WK uit zijn geschiedenis, ten koste van {1} en {2}
+bracht de Saoedi's naar het WK van {1}
+plaatste de Saoedi's ongeslagen
+plaatste {1}
+plaatste {1} met gemak
+@176
+plaatste {1} ruimschoots
+plaatste {1} na {2} jaar, met acht zeges in acht duels
+plaatste {1} na {2} jaar, in dat ene duel
+plaatste {1} {2i}
+plaatste {1} voor het WK
+plaatste {1} voor de Afrika Cup
+plaatste {1} voor het WK {2}
+plaatste {1} voor het EK {2}
+plaatste {1} ongeslagen voor het EK
+plaatste {1} voor het eerste WK
+plaatste {1} voor het eerste WK in {2} jaar
+plaatste {1} voor twee WK's
+plaatste {1} voor twee EK's op rij
+plaatste {1} voor {2}
+plaatste {1} ruimschoots voor {2}
+plaatste {1} ongeslagen voor {2}
+plaatste {1} zonder puntverlies
+verzamelaar van titels in {1}, met {2} en {3}, en in {4}
+leidt het kleine {1} en leeft van het vinden van goede, goedkope spelers
+leidt {1} onder 21
+leidde de commissie bij het olympisch goud van {1}
+leidde de ploeg naar het olympisch goud van {1}
+leidde het eerste officiële duel van {1}
+leidde {1} in de kwalificatie voor {2}
+leidde de kwalificatie tot zijn hart hem dwong te stoppen
+@201
+leidde de Saoedi's in de kwalificatie
+kent het huis als geen ander
+kent elke speler van de groep
+bekend als {1}
+bekend in het Saoedische voetbal sinds {1}
+bereikte het eerste WK van {1}
+luchtverkeersleider
+riep {1} voor het eerst op
+ster
+ster van {1}
+ster van {1} en {2}
+ster van {1} in de jaren {2}, broer van {3}
+ster van {1}, kampioen van België
+ster van {1}
+ster van het magische vierkant van {1}
+ster van de jaren {1}
+ster van de jaren {1}, tweemaal verliezend finalist van de Copa América
+Joegoslavische ster
+schepper van Danish Dynamite
+schiep het {1}
+brein van {1}
+hield het {1} van Eusébio van het WK, met voetbal over de grond
+talentontdekker: hij was het die {1} in het nationale elftal bracht
+ontdekker van {1}
+bracht {1} terug op het WK
+@226
+kiest al tien jaar het nationale elftal
+achttien Schotse titels
+achttien zeges in {1} duels
+leidde het nationale elftal op het extra Zuid-Amerikaans kampioenschap van {1}
+leidde het elftal onder 23
+leidde {1}
+leidde {1} op vier WK's
+leidde {1} op de Olympische Spelen van {2} en {3}
+leidde {1} eind jaren {2}
+behoeft geen introductie
+deelt de bank
+deelde het nationale elftal
+in de selectie van olympisch kampioen {1}
+twee doelpunten tegen {1} in het openingsduel
+twee Europese titels, met {1} en {2}
+winnaar van de Copa América {1}
+heeft de beste uitspraken van het voetbal
+vijf titels
+vier WK's als speler
+twee WK's
+twee UEFA Cups in {1}
+twee olympische medailles met de vrouwen
+tweemaal winnaar van de Gouden Bal
+geeft les aan de andere trainers
+geeft lezingen met een tolk
+@251
+gekozen tot beste speler uit de geschiedenis van {1}
+schakelde {1} uit
+schakelde {1} en {2} uit op weg naar het WK
+schakelde {1} {2i} uit
+schakelde {1} uit in de beslissingswedstrijd, met {2}-{3}
+behaalde in {1} de eerste WK-zege van {2}
+maakte van {2} in {1} het eerste land van buiten de eilanden dat {3} versloeg
+stelt {1} op sinds het eerste WK
+Schot die in de jaren {2} in {1} speelde
+Schot die door Europa trok
+kiest het Franse elftal sinds de jaren {1}
+Slowaak die het Oostenrijkse elftal verjongde
+Spanjaard met de grote snor
+was op vier WK's op rij
+oud-aanvaller van Nigeria
+oud-assistent van {1} bij {2} en {3}
+oud-aanvoerder
+oud-aanvoerder van het nationale elftal
+oud-aanvoerder van het elftal van {1}
+oud-aanvoerder van {1}
+oud-aanvoerder van {1} en {2}
+oud-keeper
+oud-keeper van Engeland
+oud-speler
+oud-international, woont in {1}
+@276
+oud-speler van {1}
+oud-speler, oud-scheidsrechter en journalist
+oud-middenvelder van het nationale elftal en van kampioen {1}
+oud-vleugelspeler van {1}
+oud-schoolmeester
+oud-trainer van {1}
+praat over overlapping en veelzijdigheid
+alleen een WK ontbrak nog
+beroemd om de zonedekking
+verricht wonderen met kleine clubs in {1}
+maakte carrière bij {1}
+maakte vijf doelpunten in één duel voor {1}
+maakte van {1} een ploeg die mooi voetbalt
+maakte van {1} de {2}
+bracht het kleine {1} Europa in
+scoorde tegen {1}
+schreef geschiedenis bij {1}
+schreef geschiedenis bij {1} en {2}
+maakte beide doelpunten van {1} in de halve finale van {2}
+had succes met {1} voordat hij bondscoach werd
+maakte drie doelpunten op het WK {1}, als speler
+liet {1} zonder angst aanvallen
+liet {1} winnen van {2} {3i}
+versloeg {3} met {1}-{2}
+versloeg {3} met {1}-{2} {4i}
+@301
+bleef jarenlang ongeslagen met de universiteit {1}
+miste het WK {1} alleen op doelsaldo
+zoon van de ster {1}
+finalist van de Champions League
+finalist van de Aziatische Champions League
+finalist van de UEFA Cup
+finalist van de Europacup I
+finalist van de Europacup I in {1} met {2}
+was assistent van {1}
+was politiechef van Boedapest
+zat in de staf bij het olympisch zilver van {1}
+was doelpuntenmaker van {1}
+was keeper, scheidsrechter en bestuurder voordat hij het elftal koos
+was de assistent van {1} op twee WK's
+was een van de grote sterren van Europa in de jaren {1}, bij {2}
+was internationaal scheidsrechter en schrijft over voetbal
+{1} jaar vleugelverdediger bij {2}
+opgeleid als middenvelder bij {1}
+opleider van spelers in het Peruaanse voetbal
+opleider van jeugd
+opleider van trainers
+opleider van meerdere generaties in het Griekse voetbal
+Fransman die langs de clubs in het zuiden van {1} trok
+oprichter en verdediger van {1}
+won de Copa América {1} als trainer
+@326
+won de Copa América {1} en de Confederations Cup {2}
+won de Copa América {1} en de Confederations Cup {2}
+won de Internationale Cup {1}, met een monsterzege op {2} {3i}
+won de Copa Río Branco {1} {2i}, tegen de wereldkampioen
+won de League Cup van {1}
+won de Nations Cup {1} ten koste van {2}
+won de beker van {1}
+won de beker van {1} met het kleine {2}
+won de Libertadores
+won de Europacup II
+won als speler en als trainer
+versloeg {1}
+versloeg {1} tweemaal op weg naar het WK
+versloeg {1} en {2} op hetzelfde WK
+versloeg {1} {2i} op weg naar het WK
+versloeg {1} op dat van {2}
+versloeg {1} op de Olympische Spelen {2} en won de Aziatische Champions League
+versloeg {1} met {2}-{3}
+versloeg wereldkampioen {1} {2i}
+won de wereldbeker
+won de Pan-Amerikaanse Spelen {1} met een ploeg van alleen gaúchos
+won de groep met {1}
+won de groep met {1} en {2}
+won de zes prijzen van {1}
+won de drie prijzen van {1}
+@351
+won alles
+won {1} van de {2} oefenduels als bondscoach
+doelpuntenmaker van {1}
+doelpuntenmaker van {1} en {2}
+doelpuntenmaker van {1} die bij {2} kwam
+historische topscorer van {1}
+doelpuntenmaker die door heel Europa trok
+keeper
+keeper en tweemaal winnaar van de Libertadores
+keeper en olympisch kampioen
+keeper op vier WK's
+keeper van {1}
+keeper van {1}
+legendarische keeper van {1}
+legendarische keeper, Zuid-Amerikaans kampioen
+versloeg {1} met {2}-{3} {4i}
+versloeg {1} met {2}-{3} in de kwalificatie
+houdt van ploegen die mooi voetballen
+held van de Copa América {1} als speler
+Hongaar die {1} hielp aan olympisch brons in {2}
+Hongaar die de wereld rondtrekt en overal wint
+Engelsman van {1}
+Engelsman die het Wunderteam van {1} hielp opbouwen
+Engelsman die Midden-Europa de korte pass leerde
+Engelsman die van {1} de beste ploeg van {2} maakte
+@376
+bedacht het WM-systeem
+bedacht de teruggetrokken spits
+bedacht de grendel, met een vrije man achterin
+broer van {1}
+Italiaan die de ploeg klaarstoomde voor de kwalificatie
+Italiaan die bij {1} werkte
+Joegoslaaf van geboorte
+speelt en traint: oud-international van Zwitserland
+gebruikt tafelvoetbal om tactiek uit te leggen
+speler van het eerste Braziliaanse elftal
+speelde het WK {1}
+speelde het WK {1} voor {2}
+speelde op de Olympische Spelen in Berlijn
+speelde bij {1}
+speelde bij {1} en zelfs voor Italië
+speelde bij {1} en {2}, twee clubs uit Boedapest
+speelde voor {1} en op twee Olympische Spelen
+speelde in de jaren {1} voor Oostenrijk en assisteerde {2}
+speelde voor drie landen
+speelde drie WK's voor {1}
+speelde {1} keer voor {2}
+journalist en pionier van het Zweedse voetbal
+leidde het nationale elftal al eens
+leidde het nationale elftal al op twee WK's
+was al keeper en scheidsrechter
+@401
+bracht al drie landen naar het WK
+trainde al {1}
+liet {1} debuteren in het nationale elftal
+verliet {1} in {2} om voor het vrije {3} te spelen
+strijdlustige vleugelverdediger van {1} en van het elftal op twee WK's
+vleugelverdediger en vicewereldkampioen
+legende van {1}: kampioen van Azië in {2} en driemaal winnaar van de Golf Cup
+bracht het land terug op het WK
+bracht het land terug op het WK na {1} jaar afwezigheid
+bracht het kleine {1} naar de hoogste divisie
+leidde de ploeg ongeslagen door de kwalificatie
+bracht drie verschillende landen naar de achtste finales op drie WK's op rij
+bracht {1} van de vierde divisie naar de tweede plaats in Engeland
+bracht {1} van de vierde divisie naar de Europa League
+bracht {1} van de tweede divisie naar de Champions League
+bracht {1} naar de Champions League en {2} naar het WK {3}
+bracht {1} naar de groepsfase van de Champions League
+bracht {1} naar de halve finale van de UEFA Cup
+bracht {1}, uit het poolgebied, naar de halve finale van de Europa League
+bracht {1} naar vijf toernooien op rij
+bracht {1} naar twee WK's op rij
+bracht {1} naar een EK en een WK
+bracht {1} naar het WK van {2} en {3} naar dat van {4}
+bracht {1} naar de vijfde plaats
+bracht {1} naar de Olympische Spelen {2}
+@426
+bracht {1} terug op het WK
+bracht {1} en {2} naar het WK
+bracht {1} naar het WK
+bracht {1} naar het WK {2}
+bracht {1} naar het WK {2} en olympisch brons
+bracht {1} na {2} duels naar het WK
+bracht {1} naar het WK en Fulham naar een Europese finale
+bracht {1} naar het EK {2}
+bracht {1} naar de finale van de Gold Cup en de kwartfinale van de Copa América
+bracht {1} naar de finale van het Zuid-Amerikaans kampioenschap {2}, {3i}
+bracht {1} naar de olympische finale van {2}
+bracht {1} naar het eerste WK
+bracht {1} naar het eerste EK
+bracht {1} naar de play-offs voor {2}
+bracht {1} naar de halve finale
+bracht {1} naar de Olympische Spelen {2}
+bracht {1} naar de achtste finales
+bracht {1} naar de achtste finales van het WK {2}, altijd in de aanval
+bracht {1} naar de achtste finales van {2} zonder tegendoelpunt
+bracht {1} naar de kwartfinale
+bracht {1} naar de kwartfinale van de Afrika Cup {2}
+bracht {1} naar de kwartfinale op twee WK's
+bracht {1} naar de kwartfinale in {2} en olympisch zilver in {3}
+bracht {1} naar de kwartfinale in {2}, met tien man
+bracht {1} naar de kwartfinale van de Azië Cup
+@451
+topscorer aller tijden van Egypte
+topscorer aller tijden van de Joegoslavische competitie
+grootste Bulgaarse speler vóór {1}
+grootste idool van het Panamese voetbal
+meer dan honderd interlanddoelpunten
+meer dan honderd duels als bondscoach en de eerste Mexicaanse WK-zege
+meer dan {1} jaar op de bank
+verdedigt goed en krijgt weinig doelpunten tegen
+dekte {1}
+kampioen van Marokko
+masseur en trainer van {1}
+middenvelder van {1}, winnaar van de Europacup II
+de helft van het nationale elftal traint bij hem
+methodisch, zelfs in de training van de vleugelverdedigers
+beroepsmilitair
+bouwde de basis van het {1} van {2}
+bouwde de ploeg van {1}, die de wereld betoverde en strandde tegen {2}
+bouwde {1} op
+bouwde het jonge {1} van de jaren {2} op
+bouwde het {1} dat de baas is in {2}
+veelvoudig kampioen
+veelvoudig kampioen van Algerije
+veelvoudig kampioen van Argentinië
+veelvoudig kampioen van Colombia
+veelvoudig kampioen met {1}, {2}
+@476
+veelvoudig kampioen van Paraguay
+veelvoudig kampioen met {1}
+veelvoudig Sovjetkampioen
+arts en oud-speler van {1}
+arts en leraar
+geboren in Boedapest, hoort bij de Hongaarse minderheid in {2}
+niemand anders heeft twee titels
+niemand heeft er meer
+negen keer op rij kampioen van Bulgarije met {1}
+negen zeges in {1} duels
+nooit was een trainer op een WK zo jong
+ongeslagen in zijn vier interlands
+de Witte Tovenaar van het Afrikaanse voetbal
+de Koning van het voetbal
+de tovenaar {1}
+de man van het Wonder van Bern: wereldkampioen
+de beste Belgische speler van de eeuw, viermaal Gouden Schoen
+de beste speler van Azië
+de beste Mexicaanse speler uit de geschiedenis
+de succesvolste van het land: driemaal kampioen
+het grootste idool van het Mexicaanse voetbal in de jaren {1}
+de vader van het Totaalvoetbal
+de vader van het Wunderteam, dat {1} duels ongeslagen bleef
+de vader van het Egyptische voetbal
+de vader van het tiki-taka in het nationale elftal
+@501
+de eerste die won als speler en als trainer
+de eerste trainer uit de geschiedenis van Mexico
+de eerste bondscoach
+de Engelse leermeester die het Wunderteam hielp opbouwen
+de Engelse leermeester die het Wunderteam van {1} hielp opbouwen
+de Saoedi die altijd wordt gebeld als de post vrij is
+de trainer der trainers
+acht zeges in acht duels in de EK-kwalificatie
+elf jaar trainer van onder 21
+goud op de Pan-Amerikaanse Spelen {1} met de jongeren van {2}
+olympisch goud
+olympisch goud {1i}
+vader van de Franse jeugdopleiding
+vader van {1}
+vader van het Totaalvoetbal
+vader van de grendel
+kwam door de kwalificatie met één tegendoelpunt
+overleefde de Poule des Doods
+zat {1} jaar bij {2}
+vroeg of ze hem wilden laten dromen
+vijf keer kampioen met {1}, {2}
+vleugelspeler van {1}, kampioen van Zuid-Amerika
+Portugees, geboren in Mozambique
+olympisch zilver
+olympisch zilver {1i}
+@526
+olympisch zilver in {1} als trainer
+conditietrainer bij de derde wereldtitel
+voorzitter van {1}
+voorzitter van {1}, vijf keer kampioen van Italië
+eerste kampioen van Europa met een Nederlandse club, {1}
+eerste kampioen van Europa, in {1},
+eerste Chileen die in Europa speelde
+eerste Congolees die schitterde in {1}, bij {2}
+eerste Britse trainer die kampioen van Europa werd
+eerste trainer uit de geschiedenis van Cuba
+eerste bondscoach
+voetballeraar in Philadelphia
+opleider van trainers
+opleider van trainers {1i}
+opleider van trainers in {1}
+belooft de beker
+beloofde dat {1} wereldkampioen zou worden
+bracht {1} naar de tweede plaats op de FIFA-ranglijst
+kwartfinale
+kwartfinale op de Olympische Spelen {1} en het WK-ticket van het land
+vierde plaats
+vierde plaats op twee WK's
+vierde plaats op het WK {1}, het beste resultaat van het land
+vierde plaats op het WK {1}, de beste van {2}
+vierde plaats op het WK {1}, met de kern van {2}
+@551
+vierde plaats op het WK {1}, na uitschakeling van {2}
+vier WK's met vier landen, en {1} als vijfde
+vier WK's als trainer
+vier landstitels op rij met {1} aan het begin van het decennium
+vijfde plaats
+koning van Rome als speler
+reserve van {1} op het WK {2}
+trok door Europa
+trok door de hele Golf
+bleef ongeslagen op het WK {1}
+hield de ploeg overeind toen de baas in het ziekenhuis lag
+zes Italiaanse titels en een Europacup I
+halve finale van het EK {1}, verloren door de toss tegen {2}
+halvefinalist
+halvefinalist van de Champions League
+halvefinalist op het WK {1}, de eerste Afrikaan die zo ver kwam
+halvefinalist op het EK {1}, in eigen land
+halvefinalist op het WK onder 20 van {1}
+Sovjetburger die {1} hielp zich te plaatsen
+bracht {1} van de vierde divisie naar de Serie A
+bracht {1} naar de Premier League
+symbool van {1}
+symbool van {1}, speler op het WK {2}
+symbool van {1}, de ploeg met de grinta
+strandde pas tegen {1}
+@576
+denkt alleen aan aanvallen
+maar vijf tegendoelpunten in de kwalificatie
+fluit ook wedstrijden
+traint ook basketbal
+is ook journalist
+is ook muzikant
+moet het succes evenaren van de vicewereldkampioen
+is {1} jaar oud
+derde
+derde in {1} als speler
+derde plaats
+derde plaats op het WK {1} als speler
+derde plaats op het WK {1}, de beste uit de geschiedenis van {2}
+derde plaats op het WK {1}, met {2} als topscorer
+derde plaats op het WK {1}, in eigen land
+werd derde op de Confederations Cup {1}
+haalde Grêmio uit de Série B
+bezorgde {1} in {2} weer een titel, na bijna {3} jaar
+haalde {1} uit de tweede divisie en maakte er de kampioen van Engeland van
+schakelde {1} uit
+knikkerde {1} uit het WK
+knikkerde {1} uit het WK in de {2}
+maakte een eind aan {2} jaar zonder WK voor {1}
+iedereen herinnert zich alleen {1}
+werkt met data bij {1}
+@601
+werkt zonder vast contract
+bracht {1} de UEFA Cup in
+maakte van {1} een grootmacht
+gehaald om de Fransen het WM-systeem te leren
+trainer van kleine clubs aan de kust
+trainde {1}
+trainde {1} acht jaar lang
+trainde {1}, derde van Engeland in {2}
+dertien doelpunten op één WK
+driemaal kampioen van Oostenrijk en Europees finalist
+driemaal winnaar van de Copa América in de jaren {1}
+driemaal kampioen van Europa, de laatste keer
+bracht zonedekking en pressing in het nationale elftal
+drie Champions Leagues en een plank vol landstitels
+drie WK's als trainer
+drie jaar in functie en {1} duels, vaak tegen sterkere Europeanen
+driemaal winnaar van de Gouden Bal
+driemaal winnaar van de Gouden Bal en held van het EK {1}
+driemaal Gouden Schoen
+driemaal kampioen van Mexico, tweemaal met {1} en eenmaal
+alles tegelijk
+bondscoach
+trainer van onder 21
+trainer van {1}
+trainer van {1} op WK's
+@626
+strenge trainer
+een van de grote Hongaarse aanvallers van het begin van de eeuw, bij {1}
+een van de beste aanvallers uit de geschiedenis van {1}
+een van de vaders van de libero in {1}
+een van de pioniers van het Koreaanse voetbal
+een van de meest gerespecteerde koppen van Europa
+Uruguayaan uit Colonia, oud-speler van {2}
+Uruguayaan die het begin van de campagne leidde
+komt en gaat: bracht {1} al naar twee WK's
+gaat in plaats van {1}, die geen vrij kreeg van zijn werk
+komt uit de jeugd van de bond
+won
+won de zes kwalificatieduels
+won vier van de zeven duels
+versloeg {1}
+versloeg {1} met {2}-{3} in de Copa Roca {4}
+versloeg {1}, de latere kampioen
+tweede van Afrika als trainer
+tweede van Afrika in {1} zonder tegendoelpunt en zonder nederlaag in de speeltijd
+verliezend finalist van de Copa América {1}, bij het debuut van {2}
+verliezend finalist van de Confederations Cup {1}, na een zege op {2}
+tweede op het EK {1}, door een golden goal
+tweede van Europa in {1}, met {2}
+zilver op de Pan-Amerikaanse Spelen {1}, met een gaúcho-ploeg
+vicewereldkampioen in {1} als speler
+@651
+vicewereldkampioen in {1}, met de ploeg die vier jaar ongeslagen bleef
+vicewereldkampioen in {1}, na strafschoppen
+tweede op twee WK's als speler
+tweede op twee EK's op rij
+woont sinds {2} in {1}
+keerde terug van {1} om bondscoach te worden
+keerde voor één duel terug
+verdediger en kampioen van Duitsland
+verdediger en wereldkampioen
+verdediger en Zuid-Amerikaans kampioen met {1}
+centrale verdediger van {1}
+verdediger op het WK {1}
+verdediger van het elftal op het WK {1}, een van de besten ter wereld
+verdediger van het nationale elftal in de jaren {1}
+verdediger van het nationale elftal in de jaren {1} en {2}
+verdediger op vier WK's
+verdediger van {1}, kampioen van België, en van het nationale elftal
+verdediger van {1}, winnaar van de Jaarbeursstedenbeker
+verdediger van veelvoudig kampioen {1}
+verdediger van {1}
+verdediger van {1} die carrière maakte in {2}
+verdediger van de nummer drie
+{1} van {2}
+{1}, tweemaal kampioen van Europa
+{1}, ster van {2}
+@676
+{1}, verdediger op de WK's van {2} en {3}
+{1} interlands als speler
+=
+is de trainer van {1}
+is ook voorzitter van de bond
+idool van {1}
+idool van {1} als speler
+idool van {1}, kampioen als speler en als trainer
+idool van het hele land
+idool en trainer van {1}

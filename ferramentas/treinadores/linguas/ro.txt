@@ -1,0 +1,755 @@
+[formas]
+n/g/i
+[paises]
+Germania/Germaniei/în Germania|Angola/Angolei/în Angola|Argentina/Argentinei/în Argentina|Algeria/Algeriei/în Algeria|Arabia Saudită/Arabiei Saudite/în Arabia Saudită|Australia/Australiei/în Australia|Bolivia/Boliviei/în Bolivia|Brazilia/Braziliei/în Brazilia|Bulgaria/Bulgariei/în Bulgaria|Belgia/Belgiei/în Belgia|Capul Verde/Capului Verde/în Capul Verde|Camerunul/Camerunului/în Camerun|Canada/Canadei/în Canada|Qatarul/Qatarului/în Qatar|Chile/Republicii Chile/în Chile|China/Chinei/în China|Columbia/Columbiei/în Columbia|Congo/Republicii Congo/în Congo|Coreea de Sud/Coreei de Sud/în Coreea de Sud|Coreea de Nord/Coreei de Nord/în Coreea de Nord|Costa Rica/Costa Ricăi/în Costa Rica|Coasta de Fildeș/Coastei de Fildeș/în Coasta de Fildeș|Croația/Croației/în Croația|Curaçao/statului Curaçao/în Curaçao|Danemarca/Danemarcei/în Danemarca|Egiptul/Egiptului/în Egipt|El Salvador/statului El Salvador/în El Salvador|Ecuadorul/Ecuadorului/în Ecuador|Scoția/Scoției/în Scoția|Slovacia/Slovaciei/în Slovacia|Slovenia/Sloveniei/în Slovenia|Spania/Spaniei/în Spania|Statele Unite/Statelor Unite/în Statele Unite|Franța/Franței/în Franța|Țara Galilor/Țării Galilor/în Țara Galilor|Ghana/Ghanei/în Ghana|Grecia/Greciei/în Grecia|Haiti/statului Haiti/în Haiti|Olanda/Olandei/în Olanda|Hondurasul/Hondurasului/în Honduras|Ungaria/Ungariei/în Ungaria|Anglia/Angliei/în Anglia|Irakul/Irakului/în Irak|Irlanda/Irlandei/în Irlanda|Iranul/Iranului/în Iran|Islanda/Islandei/în Islanda|Italia/Italiei/în Italia|Iugoslavia/Iugoslaviei/în Iugoslavia|Jamaica/Jamaicăi/în Jamaica|Japonia/Japoniei/în Japonia|Iordania/Iordaniei/în Iordania|Kuweitul/Kuweitului/în Kuweit|Mali/statului Mali/în Mali|Marocul/Marocului/în Maroc|Mexicul/Mexicului/în Mexic|Nigeria/Nigeriei/în Nigeria|Norvegia/Norvegiei/în Norvegia|Noua Zeelandă/Noii Zeelande/în Noua Zeelandă|Panama/statului Panama/în Panama|Paraguayul/Paraguayului/în Paraguay|Peru/statului Peru/în Peru|Polonia/Poloniei/în Polonia|Portugalia/Portugaliei/în Portugalia|România/României/în România|Rusia/Rusiei/în Rusia|Senegalul/Senegalului/în Senegal|Suedia/Suediei/în Suedia|Elveția/Elveției/în Elveția|Serbia/Serbiei/în Serbia|Cehoslovacia/Cehoslovaciei/în Cehoslovacia|Togo/statului Togo/în Togo|Trinidad și Tobago/statului Trinidad și Tobago/în Trinidad și Tobago|Tunisia/Tunisiei/în Tunisia|Turcia/Turciei/în Turcia|Ucraina/Ucrainei/în Ucraina|Uniunea Sovietică/Uniunii Sovietice/în Uniunea Sovietică|Uruguayul/Uruguayului/în Uruguay|Uzbekistanul/Uzbekistanului/în Uzbekistan|Zambia/Zambiei/în Zambia|Africa de Sud/Africii de Sud/în Africa de Sud|Austria/Austriei/în Austria
+[nac]
+german|american|argentinian|australian|austriac|belgian|brazilian|bosniac|columbian|croat|danez|scoțian|slovac|sloven|spaniol|francez|galez|grec|olandez|maghiar|englez|iranian|irakian|irlandez|israelian|italian|iugoslav|marocan|nigerian|norvegian|paraguayan|polonez|portughez|român|sovietic|suedez|sârb|ceh|cehoslovac|uruguayan
+[tit]
+campion|campion al Africii|campion al Africii sub 20 de ani|câștigător al Campionatului Britanic|campion la Rio|câștigător al Ligii Campionilor|câștigător al Cupei Campionilor CONCACAF|câștigător al Copei América|câștigător al Copei América Centenario|câștigător al Cupei Ligii|câștigător al Cupei UEFA|campion al Europei|campion al Europei și al lumii|câștigător al Cupei Libertadores|câștigător al Europa League|campion al Oceaniei|câștigător al Cupei Cupelor|câștigător al Copei Sudamericana|câștigător al Supercupei Europei|campion al ligii americane|campion al Asiei|campion al Caraibelor|campion mondial|campion european sub 18 ani|campion european sub 21 de ani|campion mondial sub 17 ani|campion mondial sub 20 de ani|campion panamerican|campion la São Paulo|campion al Americii de Sud|campion {i}
+[vice]
+vicecampion|vicecampion {i}|vicecampion al Africii|finalist al Copei América|vicecampion al Europei|finalist al Cupei Libertadores|vicecampion al Asiei|vicecampion mondial|vicecampion european sub 21 de ani|vicecampion mondial sub 20 de ani
+[comp]
+la Mondialul din {}|la Euro {}|la Copa América {}|la Cupa Africii {}|la Cupa Asiei {}|la Cupa de Aur {}|la Cupa Confederațiilor {}|la Campionatul Sud-American din {}|la Olimpiada din {}|la Cupa Golfului {}
+[regra]
+campeão da Europa com {c} e {p}=campion al Europei cu {1} și cu {2}
+campeão em {p} com {c} e {p}=campion {1i} cu {2} și {3i}
+lg=ro
+n2=de două ori {}
+n3=de trei ori {}
+n4=de patru ori {}
+n5=de cinci ori {}
+n6=de șase ori {}
+n8=de opt ori {}
+n9=de nouă ori {}
+nn=de # ori {}
+W1=cu {1}
+W2=cu {1} și {2}
+T1=în {1}
+T2=în {1} și {2}
+T3=în {1}, {2} și {3}
+A=după {1} de ani
+V=împotriva {1g}
+e= și 
+de={0} al lui {1}
+ce= și 
+cv=, 
+v@=locul doi
+1@=câștigător
+E foi=și așa a fost
+[apel]
+Vrăjitorul|Cocoșelul|Geniul|Împăratul|Kaiserul|Maestrul|Prințul Parcului|Regele Midas|Tunetul|Micul General|Profesorul|Tancul de la Rapid Viena|Uriașul Bun|Zimbrul Blond|Magicianul marelui Inter
+[cid]
+la Budapesta|pe Wembley|la San Francisco|la Melbourne|la Tokyo|la Roma|la La Paz|la Buenos Aires|la Montevideo|la Varșovia|la Breslau|la Barcelona|la Moscova|la Seul|la Sydney|la Leipzig|la Ljubljana
+[nuc]
+avocat
+acum, {1}
+înainte, vicecampion mondial
+=
+=
+=
+=
+vedetă, patron
+dentist
+doctor
+=
+inginer
+om de carte al fotbalului
+om de carte al fotbalului, pregătește fazele fixe ca nimeni altul
+joacă, arbitrează și antrenează
+jurnalist
+=
+=
+=
+medic
+=
+=
+=
+profesor
+=
+@26
+tocmai a câștigat Cupa Internațională zdrobind {1}
+tocmai a devenit campion al Germaniei cu o echipă tânără care știe doar să atace
+tocmai a devenit campion al Germaniei cu {1}, împotriva tuturor pronosticurilor
+german la origine, chelner {1i}
+german care și-a dedicat cariera Africii
+german care a stat {1} ani la {2}
+german care a antrenat pe aproape toate continentele
+german care a lucrat pe patru continente
+înaintea lui, echipa era aleasă de o comisie
+a învățat de la {1}, căruia i-a fost ajutor
+argentinian care a făcut carieră în Europa
+argentinian care lucrează {1i} din {2}
+arhitect care nu a profesat niciodată
+golgheter
+golgheter în {1} și de patru ori câștigător al Copei América
+golgheterul Germaniei în {1} cu {2}
+golgheterul Spaniei cu {1}
+golgheter în campionatele americane din anii {1}
+conduce echipa cât timp {1} se reface după München
+a venit în anul titlului din Cupa Asiei
+a venit în timpul Cupei Africii {1}
+a venit în timpul preliminariilor și a dus {1} la primul Mondial
+atacant, de două ori campion al Germaniei în anii {1}
+atacant campion mondial
+austriac dur, campion al Germaniei cu {1} {2}
+@51
+autorul acelui super-gol
+autorul scorului de {1}-{2} cu {3} {4i}
+secundul lui {1}
+secundul lui {1} la două titluri africane
+secundul lui {1} în toată campania de calificare
+secundul lui {1} la cele trei titluri africane
+secundul lui {1}, {2}
+secund la naționala {1g}
+secund în campania din {1}
+de două ori campion al Austriei ca antrenor la {1}
+de două ori campion al Braziliei cu {1}, campion
+de două ori campion la Rio ca antrenor la {1}
+de două ori campion cu {1}, care nu mai câștigase din {2}
+de două ori campion al Europei ca jucător
+de două ori campion mondial ca jucător
+Balonul de Aur
+Balonul de Aur african
+brazilian la origine
+brazilian aflat pe bancă la miracolul de la {1}
+mâna dreaptă a lui {1} la {2}
+bronz la Olimpiada din {1}, prima medalie a fotbalului bulgar
+bronz olimpic
+bronz olimpic {1i}
+bronz olimpic în {1} ca jucător
+bronz olimpic în {1}, după ce a eliminat {2} sub ochii lui {3}
+@76
+campionat și cupă
+campionat și cupă cu {1} în {2}, plus Cupa Cupelor
+campionat și cupă în același an
+campion al Africii ca jucător
+campion al Africii ca jucător și ca antrenor
+campion al Africii ca antrenor
+campion și câștigător al cupei în Germania
+campion în Argentina cu {1} din {2}, care juca după note
+campion în Australia cu Central Coast și {1}
+campion în Belgia cu {1}, echipa celor {2} de meciuri fără înfrângere
+campion la Rio cu toate cele patru mari cluburi ale orașului
+campion în Chile cu Universidad de Chile
+campion în Chile cu {1}, neînvinsă {2} de meciuri
+campion în Chile cu {1}, {2}
+campion în Chile în {1} cu Ballet Azul de la Universidad de Chile
+campion neînvins în Chile
+campion cu {1} în {2} și câștigător al cupei
+câștigător al Ligii Campionilor și campion al Angliei
+câștigător al Ligii Campionilor cu trei cluburi diferite
+câștigător al Copei América {1} și al Cupei Libertadores
+câștigător al Copei América {1}, pe {2}
+câștigător al Copei América și al Cupei Confederațiilor
+câștigător al Cupei de Aur {1} și optimi de finală
+câștigător al Cupei de Aur și al Ligii Națiunilor
+câștigător al Cupei {1g}
+@101
+câștigător al Cupei {1g} în {2} ca jucător la {3}
+campion al Europei cu {1} și campion național în trei țări
+campion al Europei în {1} și câștigător al Cupei Confederațiilor
+campion al Europei în {1} și al Africii
+campion al Europei în {1}, chemat în ultima clipă
+campion al Europei în {1}, cu scăriță de la {2}
+campion al Europei în {1}, cu șapte victorii în șapte meciuri
+campion al Europei în {1}, primul titlu pentru {2} în treizeci de ani
+campion al Europei cu naționala în {1} și cu {2}
+campion al Europei cu două cluburi diferite
+câștigător al Cupei Libertadores cu {1} și al Cupei {2g}
+câștigător al Cupei Libertadores și campion mondial
+câștigător al Cupei Cupelor cu {1} și campion al Belgiei
+câștigător al Recopei și al Copei Sudamericana
+câștigător al Cupei Cupelor și al Supercupei
+câștigător al Copei Sudamericana cu Universidad de Chile
+campion al Asiei cu saudiții
+câștigător a tot ce se putea
+câștigător al Mundialito și campion mondial
+campion mondial ca jucător-căpitan și ca antrenor
+campion mondial ca jucător
+campion mondial în {1} și câștigător al Cupei Confederațiilor
+campion mondial în {1} și al Europei
+campion mondial în {1} și olimpic
+campion mondial în {1}, cu un {2}-{3} pe parcurs
+@126
+campion mondial în {1}, cu șapte victorii în șapte meciuri
+campion mondial în {1}, la {2} de ani
+campion mondial în {1}, după {2} de ani de așteptare
+campion mondial în {1}, pe {2}
+campion mondial în {1}, chiar dacă l-a pierdut pe {2} în al doilea meci
+campion mondial în {1}, la Miracolul de la Berna
+campion mondial în {1}, învingând {2}, {3}, {4} și {5}
+campion în mai multe țări
+campion în mai multe țări, inclusiv {1i}
+campion {1i}
+campion {1i} și {2i}, cu patru cluburi uriașe
+campion {1i}, {2i} și {3i}
+campion european sub 16 și sub 18 ani
+campion european sub 19 și sub 21 de ani
+campion european sub 21 de ani ca antrenor
+campion și câștigător al cupei în Franța
+campion al Angliei cu micuța {1}
+campion al Angliei cu {1} și stilul „push and run”
+campion al Angliei cu {1} în {2} și câștigător al Cupei {3g}
+campion al Italiei cu {1} a trioului {2}
+campion mondial sub 17 și sub 20 de ani în același an
+campion în toate cele trei țări scandinave
+campion al Americii de Sud în {1} cu {2}, încă jucător
+căpitan
+căpitanul echipei Danish Dynamite
+@151
+căpitan la Euro {1}
+căpitan la argintul olimpic din {1}
+căpitanul naționalei
+căpitan în semifinala din {1}
+căpitan la {1}, echipa dublei, și
+căpitan la {1} în anii {2}
+căpitanul {1g}
+căpitanul {1g} la două Mondiale
+căpitan în {1}
+căpitanul Wunderteamului din anii {1}
+căpitan la al patrulea titlu mondial
+căpitan la titlul din {1}
+căpitan la titlul din {1} și Balonul de Aur
+cinci Mondiale cu cinci naționale diferite
+cinci titluri americane
+cinci titluri
+de cinci ori câștigător al Ligii Campionilor ca antrenor
+de cinci ori campion în Mexic, cu trei cluburi
+de cinci ori campion sovietic cu {1}, echipa locotenenților
+a calificat echipa la Euro {1} câștigând toate meciurile
+a dus țara la primul Mondial din istorie, trecând de {1} și {2}
+i-a calificat pe saudiți la Mondialul din {1}
+i-a calificat pe saudiți fără înfrângere
+a calificat {1}
+a calificat {1} lejer
+@176
+a calificat {1} fără emoții
+a calificat {1} după {2} de ani, cu opt victorii în opt meciuri
+a calificat {1} după {2} de ani, în acel meci
+a calificat {1} {2i}
+a calificat {1} la Mondial
+a calificat {1} la Cupa Africii
+a calificat {1} la Mondialul din {2}
+a calificat {1} la Euro {2}
+a calificat {1} la Euro fără niciun meci pierdut
+a calificat {1} la primul Mondial
+a calificat {1} la primul Mondial în {2} de ani
+a calificat {1} la două Mondiale
+a calificat {1} la două Euro la rând
+a calificat {1} la Mondialul din {2}
+a calificat {1} fără emoții la Mondialul din {2}
+a calificat {1} fără înfrângere la Mondialul din {2}
+a calificat {1} fără niciun punct pierdut
+colecționar de titluri {1i}, cu {2} și {3}, și {4i}
+conduce mica {1} și trăiește din descoperirea jucătorilor buni și ieftini
+conduce naționala sub 21 de ani a {1g}
+a condus comisia aurului olimpic din {1}
+a condus echipa la aurul olimpic din {1}
+a condus primul meci oficial al {1g}
+a condus {1} în preliminariile din {2}
+a condus preliminariile până când inima l-a obligat să se oprească
+@201
+i-a condus pe saudiți în preliminarii
+cunoaște casa ca puțini alții
+cunoaște fiecare jucător din lot
+cunoscut ca {1}
+cunoscut în fotbalul saudit de pe vremea lui {1}
+a obținut primul Mondial al {1g}
+controlor de trafic aerian
+l-a convocat pe {1} pentru prima dată
+vedetă
+vedetă la {1}
+vedetă la {1} și {2}
+vedetă la {1} în anii {2}, fratele lui {3}
+vedetă la {1}, campion al Belgiei
+vedetă în {1}
+vedetă a careului magic din {1}
+vedetă a anilor {1}
+vedetă a anilor {1}, de două ori finalist al Copei América
+vedetă iugoslavă
+creatorul echipei Danish Dynamite
+a creat {1}
+creierul echipei {1}
+a lăsat {1} lui Eusébio în afara Mondialului jucând cu mingea la picior
+descoperitor de talente: el l-a lansat pe {1} la națională
+descoperitorul lui {1}
+a readus {1} la Mondial
+@226
+zece ani la selecția naționalei
+optsprezece titluri scoțiene
+optsprezece victorii în {1} de meciuri
+a condus naționala la Campionatul Sud-American suplimentar din {1}
+a condus naționala sub 23 de ani
+a condus {1}
+a condus {1} la patru Mondiale
+a condus {1} la Olimpiadele din {2} și {3}
+a condus {1} la sfârșitul anilor {2}
+nu are nevoie de prezentare
+împarte banca
+a împărțit naționala
+în lotul campion olimpic din {1}
+două goluri cu {1} în meciul de deschidere
+două titluri europene, cu {1} și {2}
+câștigător al Copei América {1}
+autorul celor mai bune vorbe din fotbal
+cinci titluri
+patru Mondiale ca jucător
+două Mondiale
+două Cupe UEFA {1i}
+două medalii olimpice cu naționala feminină
+de două ori Balonul de Aur
+le predă celorlalți antrenori
+ține conferințe cu translator
+@251
+ales cel mai bun jucător din istoria clubului {1}
+a eliminat {1}
+a eliminat {1} și {2} în drumul spre Mondial
+a eliminat {1} {2i}
+a eliminat {1} în meciul de baraj, cu {2}-{3}
+în {1} a obținut prima victorie a {2g} la un Mondial
+în {1} a făcut din {2} prima națională din afara insulelor care învinge {3}
+alege echipa {1g} de la primul Mondial
+scoțian care a jucat {1i} în anii {2}
+scoțian care a cutreierat Europa
+alege naționala Franței din anii {1}
+slovac care a întinerit naționala Austriei
+spaniolul cu mustață mare
+prezent la patru Mondiale la rând
+fost atacant al naționalei Nigeriei
+fost secund al lui {1} la {2} și {3}
+fost căpitan
+fost căpitan al naționalei
+fost căpitan al naționalei {1g}
+fost căpitan al {1g}
+fost căpitan al {1g} și la {2}
+fost portar
+fost portar al naționalei Angliei
+fost jucător
+fost internațional, trăiește {1i}
+@276
+fost jucător la {1}
+fost jucător, fost arbitru și jurnalist
+fost mijlocaș al naționalei și al campioanei {1}
+fostă extremă la {1}
+fost învățător
+fost antrenor la {1}
+vorbește despre overlapping și polivalență
+i-a lipsit doar calificarea la un Mondial
+faimos pentru apărarea în zonă
+face minuni cu echipe mici {1i}
+a făcut carieră la {1}
+a marcat cinci goluri într-un singur meci pentru {1}
+a făcut din {1} o echipă care joacă frumos
+a făcut din {1} {2}
+a dus micuța {1} în Europa
+a marcat împotriva {1g}
+a scris istorie la {1}
+a scris istorie la {1} și {2}
+a marcat ambele goluri ale {1g} în semifinala din {2}
+a avut succes cu {1} înainte de a ajunge la națională
+a marcat trei goluri la Mondialul din {1}, ca jucător
+a făcut {1} să atace fără teamă
+a dus {1} la victoria cu {2} {3i}
+a învins {3} cu {1}-{2}
+a învins {3} cu {1}-{2} {4i}
+@301
+ani întregi neînvins cu universitatea {1}
+a ratat Mondialul din {1} doar la golaveraj
+fiul vedetei {1}
+finalist al Ligii Campionilor
+finalist al Ligii Campionilor Asiei
+finalist al Cupei UEFA
+finalist al Cupei Campionilor Europeni
+finalist al Cupei Campionilor Europeni în {1} cu {2}
+a fost secundul lui {1}
+a fost șeful poliției din Budapesta
+în stafful argintului olimpic din {1}
+a fost golgheter la {1}
+a fost portar, arbitru și conducător înainte de a alege naționala
+a fost secundul lui {1} la două Mondiale
+una dintre marile vedete ale Europei în anii {1}, la {2}
+a fost arbitru internațional și scrie despre fotbal
+{1} ani fundaș lateral la {2}
+format ca mijlocaș la {1}
+formator de jucători în fotbalul peruan
+formator de tineri
+formator de antrenori
+formator al mai multor generații în fotbalul grec
+francez care a trecut pe la cluburile din sudul {1g}
+fondator și fundaș la {1}
+a câștigat Copa América {1} ca antrenor
+@326
+a câștigat Copa América {1} și Cupa Confederațiilor {2}
+a câștigat Copa América {1} și Cupa Confederațiilor {2}
+a câștigat Cupa Internațională {1}, zdrobind {2} {3i}
+a câștigat Copa Río Branco {1} {2i}, cu campioana mondială
+a câștigat Cupa Ligii {1i}
+a câștigat Cupa Națiunilor {1} în fața {2g}
+a câștigat Cupa {1g}
+a câștigat Cupa {1g} cu micuța {2}
+a câștigat Cupa Libertadores
+a câștigat Cupa Cupelor
+a câștigat ca jucător și ca antrenor
+a învins {1}
+a învins {1} de două ori în drumul spre Mondial
+a învins {1} și {2} la același Mondial
+a învins {1} {2i} în drumul spre Mondial
+a învins {1} la cel din {2}
+a învins {1} la Olimpiada din {2} și a câștigat Liga Campionilor Asiei
+a învins {1} cu {2}-{3}
+a învins {1}, campioana mondială, {2i}
+a câștigat Cupa Intercontinentală
+a câștigat Jocurile Panamericane {1} cu o echipă numai de gaúchos
+a câștigat grupa cu {1}
+a câștigat grupa cu {1} și {2}
+a câștigat cele șase trofee din {1}
+a câștigat cele trei trofee {1i}
+@351
+a câștigat tot
+a câștigat {1} din cele {2} amicale cu naționala
+golgheter la {1}
+golgheter la {1} și {2}
+golgheter la {1} ajuns la {2}
+golgheter istoric la {1}
+golgheter care a cutreierat Europa
+portar
+portar, de două ori câștigător al Cupei Libertadores
+portar campion olimpic
+portar la patru Mondiale
+portar la {1}
+portar în {1}
+portar legendar la {1}
+portar legendar, campion al Americii de Sud
+a zdrobit {1} cu {2}-{3} {4i}
+a zdrobit {1} cu {2}-{3} în preliminarii
+îi plac echipele care joacă frumos
+eroul Copei América {1} ca jucător
+maghiar care a ajutat {1} la bronzul olimpic din {2}
+maghiar care cutreieră lumea și câștigă pe unde trece
+englez de la {1}
+englez care a ajutat la crearea Wunderteamului {1g}
+englez care a învățat Europa Centrală pasa scurtă
+englez care a făcut din {1} cea mai bună echipă din {2}
+@376
+a inventat sistemul WM
+a inventat atacantul central retras
+a inventat zăvorul, cu un om liber în spate
+fratele lui {1}
+italian care a pregătit echipa pentru preliminarii
+italian care a lucrat la {1}
+iugoslav la origine
+joacă și antrenează: fost internațional elvețian
+folosește fotbalul de masă ca să explice tactica
+jucător al primei naționale a Braziliei
+a jucat la Mondialul din {1}
+a jucat la Mondialul din {1} pentru {2}
+a jucat la Olimpiada de la Berlin
+a jucat la {1}
+a jucat la {1} și chiar la naționala Italiei
+a jucat la {1} și {2}, două echipe din Budapesta
+a jucat pentru {1} și la două Olimpiade
+a jucat la naționala Austriei în anii {1} și a fost secundul lui {2}
+a jucat pentru trei naționale
+a jucat trei Mondiale pentru {1}
+a jucat de {1} ori pentru {2}
+jurnalist și pionier al fotbalului suedez
+a mai condus naționala
+a condus deja naționala la două Mondiale
+a fost portar și arbitru
+@401
+a dus deja trei naționale la Mondial
+a antrenat {1}
+l-a lansat pe {1} la națională
+a părăsit {1} în {2} ca să joace pentru {3} liberă
+fundaș lateral luptător la {1} și la națională, la două Mondiale
+fundaș lateral vicecampion mondial
+legendă a {1g}: campion al Asiei în {2} și de trei ori câștigător al Cupei Golfului
+a readus țara la Mondial
+a readus țara la Mondial după {1} ani de absență
+a dus micuța {1} în prima ligă
+a trecut cu echipa prin preliminarii fără înfrângere
+a dus trei naționale diferite în optimi la trei Mondiale la rând
+a dus {1} din liga a patra pe locul doi în Anglia
+a dus {1} din liga a patra în Europa League
+a dus {1} din liga a doua în Liga Campionilor
+a dus {1} în Liga Campionilor și {2} la Mondialul din {3}
+a dus {1} în grupele Ligii Campionilor
+a dus {1} în semifinala Cupei UEFA
+a dus {1}, de la Cercul Polar, în semifinala Europa League
+a dus {1} la cinci turnee la rând
+a dus {1} la două Mondiale la rând
+a dus {1} la un Euro și la un Mondial
+a dus {1} la Mondialul din {2} și {3} la cel din {4}
+a dus {1} pe locul cinci
+a dus {1} la Jocurile Olimpice din {2}
+@426
+a readus {1} la Mondial
+a dus {1} și {2} la Mondial
+a dus {1} la Mondial
+a dus {1} la Mondialul din {2}
+a dus {1} la Mondialul din {2} și la bronzul olimpic
+a dus {1} la Mondial după {2} meciuri
+a dus {1} la Mondial și Fulham într-o finală europeană
+a dus {1} la Euro {2}
+a dus {1} în finala Cupei de Aur și în sferturile Copei América
+a dus {1} în finala Campionatului Sud-American din {2}, {3i}
+a dus {1} în finala olimpică din {2}
+a dus {1} la primul Mondial
+a dus {1} la primul Euro
+a dus {1} la barajul pentru {2}
+a dus {1} în semifinală
+a dus {1} la Olimpiada din {2}
+a dus {1} în optimi
+a dus {1} în optimile Mondialului din {2}, mereu în atac
+a dus {1} în optimile din {2} fără gol primit
+a dus {1} în sferturi
+a dus {1} în sferturile Cupei Africii {2}
+a dus {1} în sferturi la două Mondiale
+a dus {1} în sferturi în {2} și la argintul olimpic în {3}
+a dus {1} în sferturi în {2}, în zece oameni
+a dus {1} în sferturile Cupei Asiei
+@451
+cel mai bun marcator din istoria naționalei Egiptului
+cel mai bun marcator din istoria campionatului iugoslav
+cea mai mare vedetă bulgară înainte de {1}
+cel mai mare idol al fotbalului panamez
+peste o sută de goluri la națională
+peste o sută de meciuri în funcție și prima victorie a Mexicului la un Mondial
+peste {1} de ani pe bancă
+se apără bine și primește puține goluri
+l-a marcat pe {1}
+campion al Marocului
+maseur și antrenor la {1}
+mijlocaș la {1}, câștigătoarea Cupei Cupelor
+jumătate din națională se antrenează cu el
+metodic chiar și la antrenamentul fundașilor laterali
+militar de carieră
+a construit baza {1g} din {2}
+a construit echipa din {1}, care a încântat lumea și a căzut în fața {2g}
+a construit {1}
+a construit tânăra echipă {1} din anii {2}
+a construit echipa {1} care domină {2i}
+multiplu campion
+multiplu campion al Algeriei
+multiplu campion al Argentinei
+multiplu campion al Columbiei
+multiplu campion cu {1}, {2}
+@476
+multiplu campion al Paraguayului
+multiplu campion cu {1}
+multiplu campion sovietic
+medic și fost jucător la {1}
+medic și profesor
+născut la Budapesta, face parte din minoritatea maghiară din {2}
+nimeni altcineva nu are două titluri
+nimeni nu are mai multe
+de nouă ori la rând campion al Bulgariei cu {1}
+nouă victorii în {1} meciuri
+niciodată n-a fost un antrenor atât de tânăr la un Mondial
+neînvins în cele patru meciuri la națională
+Vrăjitorul Alb al fotbalului african
+Regele Fotbalului
+vrăjitorul {1}
+omul Miracolului de la Berna: campion mondial
+cel mai bun jucător belgian al secolului, de patru ori Gheata de Aur
+cel mai bun jucător al Asiei
+cel mai bun jucător mexican din istorie
+cel mai titrat din țară: de trei ori campion
+cel mai mare idol al fotbalului mexican din anii {1}
+părintele Fotbalului Total
+părintele Wunderteamului, neînvins {1} meciuri
+părintele fotbalului egiptean
+părintele tiki-taka la națională
+@501
+primul care a câștigat ca jucător și ca antrenor
+primul antrenor din istoria naționalei Mexicului
+primul antrenor al naționalei
+profesorul englez care a ajutat la crearea Wunderteamului
+profesorul englez care a ajutat la crearea Wunderteamului {1g}
+sauditul chemat de fiecare dată când postul e liber
+antrenorul antrenorilor
+opt victorii în opt meciuri în preliminariile Euro
+unsprezece ani la conducerea naționalei sub 21 de ani
+aur la Jocurile Panamericane {1} cu tinerii {2g}
+aur olimpic
+aur olimpic {1i}
+părintele școlii franceze de fotbal
+tatăl lui {1}
+părintele Fotbalului Total
+părintele zăvorului
+a trecut de preliminarii cu un singur gol primit
+a trecut de Grupa Morții
+{1} ani la {2}
+a cerut să fie lăsat să viseze
+de cinci ori campion cu {1}, {2}
+extremă a {1g} campioană a Americii de Sud
+portughez născut în Mozambic
+argint olimpic
+argint olimpic {1i}
+@526
+argint olimpic în {1} ca antrenor
+preparator fizic la al treilea titlu
+președintele clubului {1}
+președintele clubului {1}, de cinci ori campion al Italiei
+primul campion al Europei cu un club olandez, {1}
+primul campion al Europei, în {1},
+primul chilian care a jucat în Europa
+primul congolez care a strălucit {1i}, la {2}
+primul antrenor britanic campion al Europei
+primul antrenor din istoria naționalei Cubei
+primul antrenor al naționalei
+profesor de fotbal la Philadelphia
+profesor de antrenori
+profesor de antrenori {1i}
+profesor de antrenori {1i}
+promite trofeul
+a promis că {1} va fi campioană mondială
+a dus {1} pe locul doi în clasamentul FIFA
+sferturi de finală
+sferturi de finală la Olimpiada din {1} și calificarea țării la Mondial
+locul patru
+locul patru la două Mondiale
+locul patru la Mondialul din {1}, cea mai bună performanță a țării
+locul patru la Mondialul din {1}, cea mai bună clasare a {2g}
+locul patru la Mondialul din {1}, cu scheletul echipei {2}
+@551
+locul patru la Mondialul din {1}, după ce a eliminat {2}
+patru Mondiale cu patru naționale, iar {1} e a cincea
+patru Mondiale ca antrenor
+patru titluri naționale la rând cu {1} la începutul deceniului
+locul cinci
+regele Romei ca jucător
+rezerva lui {1} la Mondialul din {2}
+a cutreierat Europa
+a cutreierat tot Golful
+neînvins la Mondialul din {1}
+a ținut echipa când șeful a ajuns la spital
+șase titluri italiene și o Cupă a Campionilor Europeni
+semifinala Euro {1}, pierdută la monedă cu {2}
+semifinalist
+semifinalist al Ligii Campionilor
+semifinalist la Mondialul din {1}, primul african ajuns acolo
+semifinalist la Euro {1}, acasă
+semifinalist la Mondialul sub 20 de ani din {1}
+sovietic care a ajutat la calificarea {1g}
+a dus {1} din liga a patra în Serie A
+a dus {1} în Premier League
+simbolul clubului {1}
+simbolul clubului {1}, jucător la Mondialul din {2}
+simbolul clubului {1}, echipa cu spirit de luptă
+oprit doar de {1}
+@576
+se gândește doar la atac
+doar cinci goluri primite în preliminarii
+arbitrează și meciuri
+antrenează și baschet
+este și jurnalist
+este și muzician
+are misiunea de a repeta echipa vicecampioană mondială
+are {1} de ani
+locul trei
+locul trei în {1} ca jucător
+locul trei
+locul trei la Mondialul din {1} ca jucător
+locul trei la Mondialul din {1}, cea mai bună clasare din istoria {2g}
+locul trei la Mondialul din {1}, cu {2} golgheter
+locul trei la Mondialul din {1}, acasă
+a terminat pe locul trei la Cupa Confederațiilor {1}
+a scos-o pe Grêmio din Série B
+a pus capăt secetei de titluri la {1} în {2}, după aproape {3} de ani
+a scos {1} din liga a doua și a făcut-o campioană a Angliei
+a eliminat {1}
+a eliminat {1} de la Mondial
+a eliminat {1} de la Mondial chiar pe {2}
+a încheiat cei {2} de ani fără Mondial ai {1g}
+toată lumea își amintește doar de {1}
+lucrează cu date la {1}
+@601
+lucrează fără contract fix
+a făcut din {1} o echipă de Cupa UEFA
+a făcut din {1} o forță
+adus să-i învețe pe francezi sistemul WM
+antrenor de cluburi mici de pe litoral
+a antrenat {1}
+a antrenat {1} opt ani
+a antrenat {1}, locul trei în Anglia în {2}
+treisprezece goluri la un singur Mondial
+de trei ori campion al Austriei și finalist european
+de trei ori câștigător al Copei América în anii {1}
+de trei ori campion al Europei, ultima dată
+a adus apărarea în zonă și presingul la națională
+trei Ligi ale Campionilor și un raft de campionate
+trei Mondiale ca antrenor
+trei ani în funcție și {1} de meciuri, multe cu europeni mai puternici
+de trei ori Balonul de Aur
+de trei ori Balonul de Aur și eroul Euro {1}
+de trei ori Gheata de Aur
+de trei ori campion în Mexic, de două ori cu {1} și o dată
+totul în același timp
+antrenorul naționalei
+antrenorul naționalei sub 21 de ani
+antrenor la {1}
+antrenorul {1g} la Mondiale
+@626
+antrenor dur
+unul dintre marii atacanți maghiari de la începutul secolului, la {1}
+unul dintre cei mai buni atacanți din istoria {1g}
+unul dintre părinții liberoului {1i}
+unul dintre pionierii fotbalului coreean
+una dintre cele mai respectate minți din Europa
+uruguayan din Colonia, fost jucător la {2}
+uruguayan care a condus începutul campaniei
+pleacă și revine: a dus deja {1} la două Mondiale
+merge în locul lui {1}, care n-a primit liber de la serviciu
+vine de la juniorii naționalei
+a câștigat
+a câștigat toate cele șase meciuri din preliminarii
+a câștigat patru din cele șapte meciuri
+a învins {1}
+a învins {1} cu {2}-{3} în Copa Roca {4}
+a învins {1}, viitoarea campioană
+vicecampion al Africii ca antrenor
+vicecampion al Africii în {1} fără gol primit și fără înfrângere în timpul de joc
+finalist al Copei América {1}, la debutul {2g}
+finalist al Cupei Confederațiilor {1}, după ce a învins {2}
+finalist la Euro {1}, la golul de aur
+vicecampion al Europei în {1}, cu {2}
+argint la Jocurile Panamericane {1}, cu o echipă de gaúchos
+vicecampion mondial în {1} ca jucător
+@651
+vicecampion mondial în {1}, cu echipa neînvinsă patru ani
+vicecampion mondial în {1}, la penaltyuri
+vicecampion la două Mondiale ca jucător
+vicecampion la două Euro la rând
+trăiește {1i} din {2}
+s-a întors de la {1} ca să conducă naționala
+a revenit pentru un meci
+fundaș campion al Germaniei
+fundaș campion mondial
+fundaș campion al Americii de Sud cu {1}
+fundaș central la {1}
+fundaș la Mondialul din {1}
+fundașul naționalei la Mondialul din {1}, unul dintre cei mai buni din lume
+fundașul naționalei în anii {1}
+fundașul naționalei în anii {1} și {2}
+fundaș la patru Mondiale
+fundaș la {1}, campioana Belgiei, și la națională
+fundaș la {1}, câștigătoarea Cupei Orașelor Târguri
+fundaș la multipla campioană {1}
+fundaș al {1g}
+fundaș al {1g} care a făcut carieră {2i}
+fundaș la locul trei
+{1} din {2}
+{1}, de două ori campion al Europei
+{1}, vedetă la {2}
+@676
+{1}, fundaș la Mondialele din {2} și {3}
+{1} de meciuri la națională ca jucător
+=
+este antrenor la {1}
+este și președintele federației
+idol la {1}
+idol la {1} ca jucător
+idol la {1}, campion ca jucător și ca antrenor
+idolul întregii țări
+idol și antrenor la {1}
