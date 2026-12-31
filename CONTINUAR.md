@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.5** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.5.1** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -64,7 +64,9 @@ Em `ferramentas/treinadores/`:
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
 - Rever a dificuldade geral: ele disse "depois".
 
-**Para mais tarde:** contas e carreiras guardadas na nuvem; troféus.
+**Escopo fechado na 11.5.1** (31/12/2026): tudo o que foi combinado está no jogo. Daqui em diante, só correções e sugestões dos jogadores, salvo pedido novo.
+
+**Para mais tarde, só quando for pedido:** dificuldade geral; contas e carreiras guardadas na nuvem; troféus.
 
 ## Cuidados com fontes
 
