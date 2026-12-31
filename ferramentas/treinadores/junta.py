@@ -13,7 +13,7 @@ r=json.load(open(D+'reais.json'));r={y:{t:list(dict.fromkeys(c(n) for n in v)) f
 # outras línguas: xx1.txt + xx2.txt na ordem de textos_pt.txt e xx70.txt para 1970 e os três últimos
 import os
 EX=['Bicampeão da Europa com o Nottingham Forest.','Campeão com o Bayern e com o Borussia Mönchengladbach.','Faz milagre com time pequeno na Ucrânia.'];TR={'en':EN}
-for g2 in 'es it de nl pl cs hu ro ru ar ja zh hi id'.split():
+for g2 in 'es fr it de nl pl cs hu ro ru ar ja zh hi id'.split():
     if os.path.exists(g2+'70.txt'):
         v=L(g2+'1.txt')+L(g2+'2.txt')+L(g2+'70.txt');assert len(v)==len(pt+p7+EX),(g2,len(v));TR[g2]=dict(zip(pt+p7+EX,v))
 sp=lambda t:len(re.split(r'(?<=[.!?。！？।؟])\s*(?=\S)',t))

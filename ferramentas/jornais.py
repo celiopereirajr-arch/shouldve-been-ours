@@ -6,9 +6,9 @@ V=json.loads(re.sub(r'([{,])(\d{4}):',r'\1"\2":',re.search(r'const VESP=(\{.*?\]
 MAR={'fr':['Quinze dias de mar até Montevidéo','A delegação atravessa o Atlantico no «Conte Verde», e os players fazem gymnastica no convés.'],'sh':['O seleccionado embarca em Marselha','Segue no vapor «Florida», longe das outras delegações da Europa.']}
 TELE=['Italia, Hespanha, Allemanha e Inglaterra não mandam quadros ao certamen.','A FIFA offerece uma taça ao vencedor.']
 P={};mk=lambda t:sorted(re.findall(r'\{\w+\}',t))
-BASE={'esC':'es','esM':'es','esE':'es','enG':'en','enU':'en','deD':'de'}
+BASE={'fr':'fr','esC':'es','esM':'es','esE':'es','enG':'en','enU':'en','deD':'de'}
 TAG={'esE':'es-ES','es':'es-AR','esC':'es-CL','esM':'es-MX','enG':'en-GB','enU':'en-US','deD':'de','ptP':'pt-PT','ptA':'pt-AO','sh':'sr-Latn','sr':'sr-Cyrl','no':'nb','zh':'zh-Hans','bs':'bs'}
-IDI={f[:2] for f in os.listdir('.') if re.fullmatch(r'..\.txt',f)}
+IDI={f[:2] for f in os.listdir('idiomas') if re.fullmatch(r'..\.txt',f)}
 for arq in 'ab':
   cur=None
   for l in open(J+arq+'.txt').read().split('\n'):

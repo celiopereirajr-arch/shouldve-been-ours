@@ -1,0 +1,1162 @@
+#menu
+Langue
+Toutes les Coupes du monde, de 1930 à 2026.
+Comme ça aurait dû se passer.
+Tout est sauvegardé. Vous reprenez au même endroit.
+Continuer
+Nouvelle partie
+Charger une partie
+{1} sauvegardées
+Supprimer une partie
+Comment jouer
+J'ai le code d'une carrière
+Recherche des parties de votre compte…
+Crédits
+Jeu original de fans, sans lien avec la FIFA ni avec les fédérations.
+Thème
+Clair
+Sombre
+Version {1}
+Créé par {n1}
+Réseaux du créateur
+GitHub de {n1}
+LinkedIn de {n1}
+Retour
+Récupérer une carrière
+Nom du directeur
+Sélection
+Commencer en
+Mode
+Normal
+Difficile
+Vous voyez la force de chaque joueur et pouvez demander des suggestions.
+Vous ne voyez la force de personne et il n'y a pas de suggestions. Seul compte ce que vous savez du football.
+Commencer la carrière
+Code de la carrière
+Collez le code ici
+Ouvrir une carrière depuis un fichier
+{1} (1 Coupe du monde)
+{1} ({2} Coupes du monde)
+Copie sauvegardée
+Dernière fois : {1}
+Touchez encore pour supprimer
+Supprimer
+Histoire
+Coach
+1 titre ({n1})
+{1} titres ({n2})
+1 Coupe du monde jouée
+{1} Coupes du monde jouées
+Première Coupe du monde
+#ajuda
+Bienvenue, coach !
+Choisissez un pays et menez-le à travers toutes les Coupes du monde. Voici comment :
+Choisissez la sélection et l'année
+Entrez dans <b>Nouvelle partie</b>, choisissez et touchez <b>Commencer la carrière</b>.
+Convoquez les joueurs
+Touchez chaque nom que vous voulez emmener. Si vous préférez, la <b>Suggestion de l'adjoint</b> fait la liste pour vous. À la fin, <b>Valider la liste</b>.
+Préparez l'équipe
+Vous avez trois semaines pour vous entraîner ou jouer des matchs amicaux. Dans <b>Équipe</b>, choisissez qui débute.
+Jouez la Coupe du monde
+Dans <b>Match</b>, touchez <b>Jouer maintenant</b>. Vous pouvez faire une pause à tout moment pour changer l'équipe.
+Compris, on joue
+#config
+Réglages
+Retour au jeu
+Son
+Activé
+Désactivé
+Son : activé
+Son : désactivé
+Mode difficile
+Si vous en sortez, vous ne pourrez y revenir qu'à la prochaine liste.
+Touchez encore pour confirmer
+Passer en mode normal
+Image d'époque
+Comme à l'époque : noir et blanc jusqu'en 1966, couleur à partir de 1970.
+Comme à l'époque
+Toujours en couleur
+Emporter la carrière ailleurs
+Le jeu sauvegarde tout seul à chaque action.
+Dernière copie : {1}.
+aucune pour l'instant
+sur cet appareil
+sur votre compte, à {1}
+sur cet appareil seulement (le compte n'a pas répondu)
+Générer et copier
+Charger un code
+Enregistrer dans un fichier
+Ouvrir un fichier
+Plusieurs carrières
+Elles sont toutes dans le menu principal : touchez Continuer pour en reprendre une, sans aucun code.
+Vous pouvez en avoir jusqu'à {1}.
+Une copie enregistre cet instant, pour y revenir quand vous voulez.
+Enregistrer une copie de cet instant
+Retour au menu principal
+Retour au menu
+#convocacao
+Coupe du monde {1}
+Coupe du monde {1}, {2}
+Liste
+difficile
+{1} sélections.
+Vous convoquez {1} joueurs, avec {2} par match.
+Vous convoquez {1} joueurs et il n'y a pas de remplacements.
+{1} joueurs convoqués sur {2}
+{1} gardiens, {2} défenseurs, {3} milieux, {4} attaquants
+Tous
+Gardien
+Défense
+Milieu
+Attaque
+Toute la défense
+Tout le milieu
+Toute l'attaque
+Gardiens
+Défenseurs
+Milieux
+Attaquants
+Gardien de but
+Milieu de terrain
+Attaquant
+Voir les postes précédents
+Voir plus de postes
+Passer en mode difficile
+Mode difficile : ni forces ni suggestions. Choisissez d'après ce que vous savez d'eux.
+Suggestion de l'adjoint
+Effacer
+{1} ans
+âge inconnu
+piston
+{1} et {2} avec vous
+Il manque quelqu'un ? Ajoutez un joueur
+Nom
+Poste
+Année de naissance
+Force à son apogée
+Ajouter
+Valider la liste
+Il en manque {1}
+Vous en avez {1} de trop
+Défenseur central
+Défenseurs centraux
+Arrière gauche
+Arrières gauches
+Arrière droit
+Arrières droits
+Milieu défensif
+Milieux défensifs
+Milieu central
+Milieux centraux
+Milieu offensif
+Milieux offensifs
+Milieu gauche
+Milieux gauches
+Milieu droit
+Milieux droits
+Ailier gauche
+Ailiers gauches
+Ailier droit
+Ailiers droits
+Second attaquant
+Seconds attaquants
+Intérieur avancé
+Intérieurs avancés
+Avant-centre
+Avants-centres
+Les sigles pleins ont déjà un titulaire dans votre liste.
+#siglas
+G
+D
+M
+A
+DC
+DG
+DD
+MDF
+MC
+MOC
+MG
+MD
+AG
+AD
+SA
+IA
+AC
+PTG
+PTD
+#contagens
+1 match
+{1} matchs
+1 but
+{1} buts
+1 remplacement
+{1} remplacements
+1 remplacement autorisé
+{1} remplacements autorisés
+1 semaine
+{1} semaines
+1 titre
+{1} titres
+1 victoire
+{1} victoires
+1 nul
+{1} nuls
+1 défaite
+{1} défaites
+1 but marqué
+{1} buts marqués
+#derrotas
+D
+#time
+Équipe
+Match
+Bilan
+Mondial
+Effectif
+Composition
+Schéma
+Attitude
+Défensive
+Équilibrée
+Offensive
+{1} en carré
+{1} en losange
+{1} avec MOC
+{1} avec milieux
+Aligner les meilleurs, fatigue comprise
+Mode difficile : l'adjoint n'aligne que les premiers que vous avez convoqués à chaque poste. Le reste vous revient.
+Touchez un joueur puis un autre, sur le terrain ou sur le banc, pour les échanger. Le schéma suit le poste de celui qui entre.
+sélectionné.
+Peut aussi jouer {1}.
+{1} et {2}
+Touchez celui avec qui l'échanger.
+Banc
+est {1}
+force {1}
+énergie {1} %
+Sous la menace : encore un jaune et il est suspendu
+Suspendu
+Blessé
+absent au prochain match
+absent pour les {1} prochains matchs
+forfait pour la Coupe du monde
+Blessure légère : il peut jouer en serrant les dents ou se reposer {1}
+#copa
+Groupes
+Phase finale
+Buteurs
+Personne n'a encore marqué dans cette Coupe du monde.
+Groupe {n1}
+Poule finale
+2e tour, {1}
+Match d'appui
+Match d'appui, {1}
+{1}, match rejoué
+Seizièmes de finale
+Huitièmes de finale
+Quarts de finale
+Demi-finale
+Match pour la 3e place
+Finale
+J
+V
+N
+Buts
+Pts
+Match d'appui : {1} {2} - {3} {4}
+Tirs au but : {1} - {2}
+Tirage au sort : {1}
+vous passez
+qualifié : {1}
+En prolongation
+Match rejoué, après {1} - {2}
+Matchs
+#historia
+Directeur des sélections : {n1}
+Vos parcours apparaîtront ici quand vous aurez terminé la première Coupe du monde.
+Parcours
+Pays
+En une seule Coupe du monde
+Plus de matchs
+Expulsions dans cette Coupe du monde : {1} en {2} matchs
+Plus de titres
+Qui a gagné le plus de Coupes du monde
+Aucun titre pour l'instant
+Champion : {1}.
+{1}V {2}N {3}D, buts {4}:{5}
+Revoir {1}
+Plus de matchs avec votre sélection
+Coupes du monde : {1}
+Pas encore de matchs.
+Personne n'a encore marqué.
+Pays les plus titrés
+Aucune Coupe du monde n'est encore terminée.
+Plus de buts en une seule Coupe du monde
+Voir plus
+Voir plus ({1} restants)
+Buteurs de toutes les Coupes du monde
+Dans les Coupes du monde approximatives, on ne compte parmi les vôtres que le meilleur buteur de chacune et ceux qu'on peut déduire du total.
+Approximatif en {1} : dans ces Coupes du monde, jouées avant l'existence de ce classement, il manque les buts des adversaires contre vous et ceux des matchs que votre parcours a changés.
+Les vôtres : {n1}
+Les leurs : {n1}
+Les matchs de cette Coupe du monde n'ont pas été conservés, car elle a été jouée avant l'existence de ce registre.
+Convoqués
+Ceux qui y étaient
+Russie et Union soviétique
+Tchéquie et Tchécoslovaquie
+Serbie et Yougoslavie
+RD Congo et Zaïre
+espoir jusqu'à {1}
+espoir
+Espoirs
+{n1} joue mieux que ce qu'on attendait.
+{n1} ressent le poids de la Coupe du monde.
+Carrières
+Ce que cette Coupe du monde a changé
+{n1} a été bon et sort grandi de la Coupe du monde.
+{n1} a été bon dans une équipe décevante.
+{n1} a souffert, mais il a appris avec l'équipe.
+{n1} a senti la pression et repart en baisse.
+{n1} a vécu le parcours depuis le banc et a pris du métier.
+{n1} n'a pas été retenu et a perdu son élan.
+{n1} n'a pas été retenu et a répondu en club.
+Les carrières que vous avez changées : les jeunes que vous avez emmenés, fait jouer ou laissés de côté.
+Aucune carrière n'a encore changé à cause de vous.
+#preparacao
+Préparation
+Préparation, {1}
+Plus qu'une semaine avant l'entrée en lice.
+Encore {1} avant l'entrée en lice.
+Choisissez comment utiliser celle-ci.
+Match amical : {1} {2} - {3} {4}
+Jouer un match amical : {1}
+Soude l'équipe plus que n'importe quel entraînement, mais fatigue et peut blesser quelqu'un.
+Entraînement collectif
+Améliore la cohésion
+Préparation physique
+L'équipe se fatigue moins pendant la Coupe du monde
+Travailler les tirs au but
+Améliore les tirs jusqu'à la fin de la Coupe du monde
+Donner du repos
+Remonte le moral et repose tout le monde
+État de l'équipe
+Cohésion
+Moral
+Énergie des titulaires
+excellent
+bon
+correct
+bas
+Fatigués :
+Suspendus :
+{1} est absent : blessé depuis le match {2} - {3}.
+{1} est absent : il est arrivé blessé à la Coupe du monde.
+{1} est absent : suspendu après le match {2} - {3}.
+{1} est absent : écarté du groupe après le match {2} - {3}.
+{n1}. Ils rendent moins et se blessent plus. Travaillez la récupération ou ménagez-les.
+Avant de commencer :
+Gardez votre chemin.
+Votre carrière n'est enregistrée que dans ce navigateur. Revenez toujours au même endroit et gardez le code dans vos notes ou sur WhatsApp : avec lui, vous récupérez tout.
+Copier le code de la carrière
+Forfait sur blessure
+{n1} ne sera pas rétabli à temps pour la Coupe du monde. Vous pouvez en appeler un autre jusqu'à l'entrée en lice.
+{n1} peut manquer une bonne partie de la Coupe du monde. Attendez-le ou appelez-en un autre jusqu'à l'entrée en lice.
+En appeler un autre
+Qui prend la place de {n1} ?
+Appeler {n1}
+{n1} est forfait. {n2} le remplace.
+Forfaits sur blessure
+{n1} a laissé sa place à {n2}
+Incertains
+Jouer en serrant les dents ?
+Blessure légère
+Il rend moins, se fatigue plus vite et, environ 1 match sur 5, la blessure s'aggrave.
+Dans de rares cas, la Coupe du monde est finie pour lui.
+Jouer quand même
+Modifier l'équipe
+Votre effectif
+Touchez un poste pour voir qui vous pouvez appeler pour l'occuper.
+Personne de métier
+Peuvent aussi le faire :
+Ceux que vous pouvez appeler
+#proximo
+{1}, deux jours plus tard
+vs {1}
+Le premier match s'est terminé sur {1} - {2}.
+Jouer maintenant
+Absents
+Entraînement d'avant-match
+Fait : {1}.
+Récupérer
+10 % d'énergie en plus pour tous
+Souder l'équipe
+Équipe mieux réglée
+Travailler l'attaque
+Plus de danger au prochain match
+Travailler la défense
+Moins de frayeurs au prochain match
+Valable jusqu'à la fin de la Coupe du monde
+{1}, attitude défensive.
+{1}, attitude équilibrée.
+{1}, attitude offensive.
+Sans remplacements : ceux qui débutent vont jusqu'au bout.
+L'adversaire
+À surveiller : {n1}.
+L'observateur
+{n1} souffre sur son côté et laisse de l'espace.
+Les couloirs sont leur point faible.
+Le milieu est leur secteur le plus faible.
+Leur défense est lourde et se trompe quand elle n'a pas le temps de réfléchir.
+Ils attaquent en nombre et laissent du champ dans leur dos.
+Presque tout passe par {n1}.
+Chez eux, le danger vient des côtés.
+Chez eux, le danger vient de l'axe, avec des une-deux et des frappes de loin.
+Ils semblent plus forts que nous : jouer ouvert est un risque.
+Ce qui a pesé dans le match
+{n1} n'a pas laissé jouer {n2}.
+{n1} a fini le match sans jambes.
+{n1} a joué hors de son poste.
+#resumo
+Champion
+Vice-champion
+3e place
+4e place
+Éliminé au 2e tour
+Éliminé en phase de groupes
+Éliminé : {1}
+Coupe du monde {2} : {1} champion !
+Champion du monde {1} : {2}.
+{1}, {2} et {3}, avec {4} et {5} encaissés.
+Votre meilleur buteur a été {n1}, avec {2}.
+Le meilleur buteur de la Coupe du monde a été {n1} ({2}), avec {3}.
+Dans la réalité : {1}, champion.
+Dans la réalité : {1}, finaliste. Champion : {2}.
+Dans la réalité : {1}, élimination à ce stade : {2}. Champion : {3}.
+Dans la réalité : {1}, parcours jusqu'à ce stade : {2}. Champion : {3}.
+phase de groupes
+2e tour
+Fin de la carrière
+Vous êtes allé du début à la fin de la liste des Coupes du monde. Votre chemin est dans Histoire.
+Voir l'histoire
+Pas de participation en {2} : {1}.
+Aller à la Coupe du monde {1}
+Voir la Coupe du monde complète
+#partida
+Actualités filmées, {1}
+À la radio, {1}
+Télévision, noir et blanc, {1}
+Télévision en couleur, {1}
+Par satellite, {1}
+En direct, {1}
+En direct, HD, {1}
+Tirs au but
+Fin
+Mi-temps
+Pause et changements
+Commencer la 2e mi-temps
+Commencer la prolongation
+Reprendre le match
+Lent
+Rapide
+Absent au prochain match
+Voir les actions et les autres matchs
+Actions
+Autres matchs du jour
+{n1} (csc)
+{n1} (s.p.)
+Vous n'avez plus de remplacements.
+À cette époque, il n'y a pas de remplacements.
+Vous pouvez changer le schéma, les postes sur le terrain et l'attitude.
+sort. Choisissez qui entre, ou touchez un autre joueur sur le terrain pour qu'ils échangent leurs postes.
+Touchez celui qui sort, puis celui qui entre.
+Une barre courte, c'est un joueur fatigué.
+Sort
+Entre
+touchez le terrain
+touchez le banc
+Confirmer le remplacement
+Annuler
+Défaire : {1}
+échange de postes
+schéma {1}
+{n1} pour {n2}
+qui entre ?
+vide
+Schéma sur le terrain
+Banc : {1} à faire
+passe en {1}
+hors de son poste
+Penalty pour vous !
+Votre tir
+Qui tire ?
+Tirer
+Penalty : {1}.
+Il place le ballon, prend son élan et court
+Le gardien arrête !
+{n1} arrête !
+Tir de {n1}, {2}
+À côté !
+But !
+Tirs
+● marqué, ○ manqué
+Pile ou face ?
+Toujours l'égalité, et les tirs au but n'existent pas encore : c'est la pièce qui décide.
+Face
+Pile
+Tirage au sort
+Vous avez choisi face. La pièce est en l'air
+Vous avez choisi pile. La pièce est en l'air
+C'est face !
+C'est pile !
+Vainqueur : {1}.
+Si l'égalité persiste, la pièce décide. Les tirs au but n'existent pas encore.
+Si l'égalité persiste, le match sera rejoué.
+Vitesse
+#lances
+{1}' But, {2} : {n3}
+{1}' But sur penalty, {2} : {n3}
+{1}' Penalty : {2} !
+{1}' Expulsé : {n2} ({3})
+{1}' Deuxième avertissement, expulsé : {n2} ({3})
+{1}' Deuxième jaune, expulsé : {n2} ({3})
+{1}' Avertissement : {n2} ({3})
+{1}' Jaune : {n2} ({3})
+{n1} expulsé
+{1} : ils ne sont plus que {2}. Modifiez l'équipe avant de continuer.
+{1} : ils ne sont plus que {2}. Est-ce votre heure d'attaquer ?
+La commission décidera s'il joue le prochain match.
+Il manquera le prochain match.
+{1}' Blessure : {n2} sort, {n3} entre ({4})
+{1}' Blessure : {n2} sort ({3})
+{1}' Blessure : {n2} sort, un de moins pour {3}
+{n1} blessé
+Absent pour {1}.
+Choisissez qui prend sa place.
+Vous n'avez plus de remplacements : vous restez à {1}.
+{1}' Remplacement, {2} : {n3} entre, {n4} sort
+{1}' Remplacement : {n2} entre, {n3} sort
+Fin du temps réglementaire. Place à la prolongation.
+But en or ! C'est fini.
+Toujours l'égalité. Qualifié : {1}, grâce à un meilleur parcours en groupe.
+Toujours l'égalité. Le match sera rejoué dans deux jours.
+Toujours l'égalité, et on s'en remet au sort. La pièce désigne : {1}.
+Séance de tirs au but
+{1}' {n2} manque le penalty ({3})
+Vainqueur aux tirs au but : {1}, {2} à {3}
+But en cours de vérification.
+L'arbitre attend la réponse.
+But confirmé !
+But annulé !
+Hors-jeu !
+Main dans l'action.
+Penalty possible : {1}.
+L'arbitre va revoir l'action sur l'écran.
+Penalty !
+Pas de penalty. Le jeu continue.
+Carton rouge possible pour {n1}.
+Carton rouge !
+Deuxième jaune !
+Ce ne sera qu'un jaune.
+{1}' But annulé, {2} : {n3}
+{1}' VAR : pas de penalty, {2}
+Le but de {n1} ne compte pas.
+La Coupe du monde est finie pour lui.
+Vous pourrez en appeler un autre après le match.
+S'il reste sur le terrain, il rend moins et cela peut s'aggraver.
+S'il sort, vous restez à {1}.
+Le laisser sur le terrain
+Le sortir
+{1}' Blessure : {n2} ({3})
+{1}' Blessure aggravée : {n2} sort ({3})
+{1}' Sort blessé : {n2} ({3})
+{1}' {n2} reste sur le terrain, blessé
+La blessure de {n1} s'est aggravée
+#avisos
+Vous avez déjà {1} carrières enregistrées. Supprimez-en une pour faire de la place.
+Carrière chargée, à côté des autres.
+Ce navigateur n'a plus de place pour sauvegarder. Copiez le code de cette carrière.
+Il n'y a pas assez de joueurs en état de jouer.
+Je n'ai remplacé que les indisponibles. Le reste est comme vous l'aviez laissé.
+Carrière supprimée.
+Ce navigateur n'a pas de place pour une carrière de plus.
+Copie enregistrée. Elle est dans le menu principal, dans Charger une partie.
+Liste complète. Retirez d'abord quelqu'un.
+La liste de l'adjoint est prête. Changez qui vous voulez.
+Écrivez le nom du joueur.
+Avec cette année, il n'avait pas l'âge pour cette Coupe du monde.
+{n1} est déjà dans la liste.
+Emmenez au moins 2 gardiens.
+Il manque un gardien.
+Semaine terminée.
+La préparation est finie. Place au premier match.
+Composition refaite avec les joueurs les plus en forme.
+Ce joueur ne peut pas jouer.
+{n1} entre : l'équipe passe en {2}.
+{n1} dépanne : il n'y avait pas de place à son poste.
+Choisissez d'abord un joueur du terrain pour couvrir cette place.
+Postes échangés, sans utiliser de remplacement.
+Maintenant en {1}, sans utiliser de remplacement.
+Annulé : {1}.
+{n1} entre, {n2} sort.
+Maintenant en {1}.
+La commission a pardonné à {n1} : il peut jouer le prochain match.
+Mode difficile activé. La liste repart de zéro.
+Vous êtes revenu en mode normal.
+Code copié. Collez-le maintenant dans vos notes ou dans un message à vous-même.
+Code copié.
+Copiez le texte de l'encadré.
+Ce code n'est pas celui d'une carrière valide.
+Carrière enregistrée dans les téléchargements.
+Ce fichier n'est pas celui d'une carrière valide.
+Ce navigateur ne sauvegarde pas tout seul. Avant de partir : touchez l'engrenage, puis Enregistrer dans un fichier.
+#paises
+Angleterre
+Écosse
+Pays de Galles
+Irlande du Nord
+Allemagne de l'Ouest
+Allemagne de l'Est
+Union soviétique
+Tchécoslovaquie
+Yougoslavie
+Serbie-et-Monténégro
+Zaïre
+Indes néerlandaises
+Corée du Sud et Japon
+États-Unis, Mexique et Canada
+#anos
+La première de toutes. Les sélections européennes sont venues en bateau.
+Il n'y a pas encore de cartons. L'arbitre avertit de vive voix, note le nom dans son carnet et, s'il le faut, montre la sortie.
+Deux arrières, trois demis et cinq avants : la pyramide, c'est ainsi que presque tout le monde joue.
+Élimination directe dès le premier jour. Le champion de 1930 a préféré ne pas venir.
+Certains font reculer deux avants pour aider le milieu. En Italie, on appelle cela le Metodo.
+L'Europe est au bord de la guerre. L'Autriche n'a plus de sélection, et la Suède passe sans jouer.
+Le masseur du Brésil est un Argentin, Carlos Volante. Il a ensuite joué à Flamengo, et son nom de famille est devenu un nom de poste.
+La Suisse garde un homme en plus derrière la défense. C'est le verrou.
+La première depuis la guerre. Aucune finale n'est prévue : le titre sort d'une poule de quatre.
+Ademir joue plus haut que les autres intérieurs. Au Brésil, cela prend un nom : ponta-de-lança.
+Au Brésil, un demi recule et un intérieur avance. Le WM se retrouve de travers, et on l'appelle la diagonale.
+La première avec des matchs à la télévision. En groupe, un nul mène à la prolongation.
+Chaque joueur a désormais un numéro fixe dans le dos, du premier au dernier match.
+Un demi est descendu en défense, qui en compte maintenant trois. Et des avants-centres reculent, sans que personne sache qui doit les marquer.
+Été suédois, jours sans fin et 16 sélections.
+La ligne de quatre distingue les centraux des latéraux. À partir d'ici, votre liste aussi.
+Le Chili reçoit la Coupe du monde deux ans après le grand tremblement de terre.
+L'ailier gauche du Brésil revient aider au milieu. Le 4-2-4 devient un 4-3-3 sans changer personne.
+Le trophée a été volé en mars. C'est un chien nommé Pickles qui l'a retrouvé.
+Certains commencent à se passer d'ailiers pour garnir le milieu. Le 4-1-3-2 entre dans la liste des schémas.
+La télévision prend des couleurs. Les cartons et les remplacements font leurs débuts.
+Le ballon a reçu des pièces noires pour bien se voir sur les téléviseurs en noir et blanc.
+Le milieu se partage entre ceux qui récupèrent et ceux qui créent : la liste distingue les milieux défensifs et offensifs, et le 4-4-2 gagne des variantes.
+Nouveau trophée, et le deuxième tour se joue désormais en groupes.
+Aux Pays-Bas, personne ne garde son poste : si le latéral monte, un autre couvre. Et le pressing commence dans le camp adverse.
+Une pluie de papiers tombe des tribunes.
+Au Brésil, on parle d'overlapping et de point futur : le latéral passe à l'extérieur, et le ballon va là où il sera.
+Il y a maintenant 24 sélections.
+Le Brésil joue sans ailier droit. Le couloir reste vide, et vient qui veut.
+Le Mexique reçoit à nouveau, à la place de la Colombie. Altitude et soleil de midi.
+Avec trois centraux derrière, certains latéraux deviennent pistons : ils défendent autant qu'ils jouent au milieu, le long de la ligne. Le 3-5-2 peut se jouer avec pistons ou avec milieux.
+Le mur de Berlin est tombé il y a quelques mois.
+Des équipes jouent avec trois centraux et un libéro : deux marquent, un reste en couverture.
+La victoire vaut désormais 3 points. Préparez l'équipe à la chaleur.
+Les noms apparaissent au dos des maillots, et les arbitres ne sont plus seulement en noir.
+Le même 4-4-2, de deux façons. En Europe, à plat ; au Brésil, avec deux milieux défensifs et deux meneurs dans l'axe.
+Il y a 32 sélections, et le but en or décide des prolongations.
+Deux milieux défensifs, trois milieux offensifs et un seul attaquant : le 4-2-3-1 commence à se répandre.
+La première en Asie et la première avec deux pays hôtes.
+Le Brésil ajoute un troisième central pour libérer les latéraux, qui deviennent pistons.
+Le but en or, c'est fini : la prolongation se joue jusqu'au bout.
+Beaucoup d'équipes ne laissent plus qu'un attaquant devant et remplissent le milieu.
+La première en Afrique. Il y aura des vuvuzelas.
+Le 4-2-3-1 n'est plus une nouveauté : c'est devenu le schéma à la mode.
+Désormais, la technologie confirme que le ballon est entré.
+Les trois centraux, qu'on croyait d'un autre temps, sont de retour.
+L'arbitrage vidéo fait ses débuts. Il y a un remplacement de plus en prolongation.
+Corners et coups francs se répètent comme des combinaisons. Le coup de pied arrêté est devenu une arme.
+Une Coupe du monde en novembre, avec cinq remplacements par match.
+Les équipes défendent plus groupées, avec peu de mètres entre le premier et le dernier homme.
+Il y a 48 sélections et trois pays. Un nouveau tour apparaît, les seizièmes de finale.
+Il y a une pause fraîcheur au milieu de chaque mi-temps. Pour les entraîneurs, c'est une causerie de plus.
+#desfalques
+{1} est absent : il a pris un tacle de Liebrich à la cheville, contre l'Allemagne.
+{1} est absent : il s'est cassé la jambe dans un choc avec Vavá, contre le Brésil.
+{1} est absent : il s'est fait une élongation à la cuisse, contre la Tchécoslovaquie.
+{1} est absent : 14 points de suture à la jambe après un tacle de Bonnel, contre la France.
+{1} est absent : il s'est luxé l'épaule contre l'Italie et a joué jusqu'au bout avec le bras en écharpe.
+{1} est absent : contrôle antidopage positif.
+{1} est absent : il s'est blessé au coude contre la France.
+{1} est absent : percuté par le gardien Schumacher, il a perdu trois dents.
+{1} est absent : il s'est blessé au pied contre la Pologne.
+{1} est absent : il a attrapé une infection intestinale.
+{1} est absent : il s'est luxé l'épaule contre le Maroc.
+{1} est absent : il s'est cassé la jambe contre l'Union soviétique.
+{1} est absent : deuxième carton jaune pour une main.
+{1} est absent : il a été opéré du genou.
+{1} est absent : il a donné un coup de coude à {2}.
+{1} est absent : un coup de coude de Leonardo lui a fracturé le visage.
+{1} est absent : il a cassé le nez de Luis Enrique d'un coup de coude que l'arbitre n'a pas vu.
+{1} est absent : il a fait un geste obscène à ses propres supporters et a été renvoyé chez lui.
+{1} est absent : il a marché sur Fuad Amin, de l'Arabie saoudite.
+{1} est absent : il a été expulsé pour avoir touché Bilić, tombé en se tenant le visage.
+{1} est absent : il s'est blessé à la cuisse peu avant la Coupe du monde.
+{1} est absent : il a participé aux deux buts du renversement contre l'Angleterre, puis a été expulsé pour un tacle sur Danny Mills.
+{1} est absent : deuxième carton jaune pour une faute qui a stoppé une contre-attaque de la Corée du Sud.
+{1} est absent : il s'est blessé au genou dès la première minute contre la Suède.
+{1} est absent : deuxième carton jaune sur une action où Keita a fait semblant d'être touché au visage.
+{1} est absent : il a insulté le sélectionneur et a été renvoyé chez lui.
+{1} est absent : il a sauvé de la main un but tout fait du Ghana à la dernière seconde. Le Ghana a manqué le penalty et l'Uruguay est passé.
+{1} est absent : deuxième carton jaune pour avoir gêné le dégagement du gardien Ospina.
+{1} est absent : un coup de genou de Zúñiga dans le dos lui a fracturé une vertèbre.
+{1} est absent : il a mordu l'épaule de Chiellini dans la surface, contre l'Italie.
+{1} est absent : il a agressé un dirigeant et a été renvoyé chez lui.
+{1} est absent : il a refusé d'entrer en jeu contre le Nigeria et a été renvoyé chez lui.
+{1} est absent : il s'est blessé à l'épaule en finale de la Ligue des champions.
+{1} est absent : il s'est tordu la cheville.
+{1} est absent : brouillé avec le sélectionneur, il a été écarté.
+{1} est absent : il s'est cassé la jambe sur un tacle de Madibo, contre le Qatar.
+{1} est absent : il s'est cassé le bras en fêtant la victoire sur le Mexique.
+{1} est absent : il a donné un coup de poing à Cruz dans la mêlée d'après-match contre l'Argentine, et la télévision a tout filmé.
+{1} est absent : il a donné un coup de tête à Müller, assis par terre, et a été expulsé.
+{1} est absent : il a donné sans raison apparente un coup de coude dans le dos de Mandžukić et a été expulsé.
+{1} est absent : entré en jeu contre l'Allemagne, il a été expulsé quatre minutes plus tard.
+{1} est absent : il a été expulsé au bout de 56 secondes contre l'Écosse, l'expulsion la plus rapide des Coupes du monde.
+{1} est absent : il a reçu son deuxième carton jaune et a pleuré sur le terrain, car il ne pouvait plus jouer une finale.
+{1} est absent : il a été expulsé contre le Nigeria le jour de ses 28 ans.
+{1} est absent : deuxième carton jaune contre la Bulgarie. La même année, suspendu, il avait déjà manqué la finale de la Ligue des champions.
+{1} est absent : il a marqué trois buts à la Belgique, mais a reçu son deuxième jaune contre l'Union soviétique.
+{1} est absent : deuxième carton jaune en marquant Zico, contre le Brésil.
+{1} est absent : il a fauché Neeskens par derrière et a été le premier Brésilien à voir le carton rouge en Coupe du monde.
+{1} est absent : il a vu le premier carton rouge de l'histoire des Coupes du monde, contre l'Allemagne de l'Ouest.
+{1} est absent : il a été expulsé pour un tacle dur sur Bresciano, contre l'Australie.
+{1} est absent : il s'est blessé contre la Tchéquie. Materazzi l'a remplacé et a marqué.
+{1} est absent : il a marqué les deux buts contre le Portugal et est sorti blessé, soutenu par Cristiano Ronaldo.
+{1} est absent : il s'est blessé en fêtant un but contre l'Angleterre.
+{1} est absent : il a été expulsé à la troisième minute pour avoir bloqué un tir du bras, contre le Japon.
+{1} est absent : il a jeté le ballon en direction de l'arbitre et a été expulsé, contre le Maroc.
+{1} est absent : blessé à l'échauffement, il a tenté de jouer contre la Russie et n'a tenu qu'une demi-heure.
+{1} est absent : il s'est cassé la cheville contre la Corée du Sud.
+{1} est absent : Rijkaard lui a craché dessus, et les deux ont été expulsés.
+{1} est absent : il a touché le ballon de la main hors de la surface, contre la Norvège, et a été le premier gardien expulsé en Coupe du monde.
+{1} est absent : il a été expulsé pour un coup de pied à l'arbitre qu'il n'avait pas donné.
+{1} est absent : il a été expulsé contre l'Argentine. Six minutes plus tard, son frère a marqué le but de la victoire.
+{1} est absent : il a fauché Caniggia si fort qu'il en a perdu sa chaussure, et a été expulsé.
+{1} est absent : il a marqué contre le Mexique et a été expulsé juste après.
+{1} est absent : il a provoqué un penalty, marqué le but égalisateur et été expulsé, le tout contre le Danemark.
+{1} est absent : il a envoyé le ballon dans les jambes de Rivaldo, tombé en se tenant le visage, et a été expulsé. Rivaldo n'a eu qu'une amende.
+{1} est absent : il a été expulsé contre la Grèce et a reçu plus de mille menaces de mort.
+{1} est absent : il a arrêté le ballon du bras sur la ligne, contre le Ghana, et a été expulsé.
+{1} est absent : il a fait une main contre les Pays-Bas et a été le premier des quatre expulsés du match.
+{1} est absent : il a été l'un des quatre expulsés du match contre les Pays-Bas, record pour un match de Coupe du monde.
+{1} est absent : entré à la fin contre le Portugal, il a reçu deux jaunes en quelques minutes.
+{1} est absent : il est sorti de sa surface et a percuté Taremi, contre l'Iran.
+{1} est absent : il a été le premier expulsé d'une Coupe du monde pour s'être couvert la bouche en discutant avec un adversaire.
+{1} est absent : deux matchs de suspension pour un tacle haut sur Gallardo, contre le Mexique.
+{1} est absent : il s'est bloqué le dos contre la Serbie. Le médecin a soupçonné le matelas de l'hôtel.
+{1} est absent : il s'est blessé à la cuisse contre la Belgique.
+{1} est absent : le Real Madrid a demandé par lettre qu'il ne joue pas la finale, à cause de sa cuisse. Il a déchiré la lettre.
+{1} est absent : il s'est cassé un os du pied en avril, dans un match contre Chelsea.
+{1} est absent : il a marqué le premier but contre les États-Unis et est sorti sur une civière, touché à la cuisse.
+#ideias
+À la mode de l'époque
+Milieux en retrait
+L'homme en plus
+Avant-centre en retrait
+Ligne de quatre
+Ailier qui redescend
+Équipe sans ailiers
+L'ombre du crack
+Ménager les titulaires
+Latéral qui attaque
+Central qui relance
+Tout le monde change de place
+Le schéma de l'époque, chacun à sa place et presque toujours les mêmes onze.
+Trois attaquants au lieu de cinq et deux hommes de plus au milieu.
+Un milieu au centre de la défense et l'équipe regroupée.
+Un milieu à la place de l'avant-centre.
+Quatre défenseurs, deux milieux et quatre attaquants.
+Un attaquant qui joue au milieu, avec trois ou plus devant lui.
+Quatre ou plus au milieu, tous milieux de métier, et aucun ailier.
+Un bon marqueur sur la route de leur crack.
+La moitié de l'équipe changée en phase de groupes, en pensant à la suite.
+Un défenseur qui joue au milieu, avec la charnière en place derrière lui.
+Un milieu en défense centrale, sans que l'équipe se ferme.
+Quatre hommes qui changent de poste pendant le match.
+Quand un seul homme décide du match, quelqu'un peut passer l'après-midi à ses côtés.
+Une Coupe du monde se gagne à la fin. Tous les matchs ne demandent pas les mêmes onze.
+Les défenseurs aussi ont des jambes pour courir vers l'avant.
+Et si la première passe venait de celui qui sait passer ?
+Si personne ne garde sa place, qui vont-ils marquer ?
+Leur côté le plus faible n'a pas été exploité.
+Au milieu, ce sont eux qui ont commandé.
+Il y avait de l'espace dans leur dos, et personne ne l'a attaqué.
+Leur défense a toujours eu le temps de relancer.
+Personne ne s'est mis en travers de sa route.
+Nos côtés sont restés découverts.
+Près de notre surface, l'un d'eux était toujours libre.
+Nouvelle carte
+Bronze
+Argent
+Or
+Platine
+À la mode
+Ce qui faisait la différence à l'époque
+En avance sur son temps
+En avance sur son temps, et avec des résultats
+Niveau {1} sur 10
+L'équipe grandit avec vous. Chaque carte, objectif atteint et titre vous fait progresser.
+{1} cartes sur {2}
+Personne ne dit comment on fait : essayez sur le terrain, répétez et voyez ce que l'équipe apprend. Ce que vous découvrez reste ici pour les prochaines carrières.
+Carnet
+Ce que l'équipe est en train d'apprendre
+le sait par cœur
+y est presque
+commence à comprendre
+est perdue
+L'équipe est encore perdue :
+L'équipe commence à comprendre :
+C'est déjà bien, mais il manque un match de Coupe du monde sans défaite :
+Nous avons attaqué là où ils souffrent.
+Nous leur avons fermé la route.
+Objectif :
+Gagner un match
+Passer le premier tour
+Finir parmi les huit premiers
+Finir parmi les quatre premiers
+Atteindre la finale
+Finir dans les deux premiers
+Par la force, c'est la sélection n° {1} de cette Coupe du monde.
+Objectif dépassé !
+Objectif atteint.
+Objectif manqué.
+#sugestoes
+Le nom rejoint aussi la liste de suggestions du jeu, sans dire qui l'a envoyé.
+#moral
+Catastrophique
+Mauvais
+Ébranlé
+Neutre
+Bon
+Excellent
+Parfait
+victoire de l'équipe
+victoire contre un favori
+défaite de l'équipe
+défaite contre une équipe plus faible
+a marqué
+{1} matchs sans entrer en jeu
+a manqué un penalty
+a été expulsé
+joue hors de son poste
+a remplacé un blessé et a gagné
+repos pendant la préparation
+La tête basse :
+#hidratacao
+Pause fraîcheur
+{1}' Pause fraîcheur
+L'adversaire revient plus offensif.
+L'adversaire revient plus regroupé.
+L'adversaire n'a pas changé d'attitude.
+Les plus fatigués
+En 2026, l'arbitre arrête tous les matchs au milieu de chaque mi-temps.
+Arrêter le jeu
+Continuer sans pause
+#jovens
+{n1} a explosé : il est au sommet.
+{n1} se libère.
+{n1} perd confiance.
+comme il est arrivé au rassemblement
+#treinador70
+Notes
+Notes de l'adversaire
+homme du match
+moyenne
+grand match
+match faible
+porté par la confiance du titre
+sort d'une bonne Coupe du monde
+porte encore le poids de la dernière Coupe du monde
+la sélection arrive plus forte
+la sélection arrive plus faible
+Le climat du groupe
+Champions en titre, avec {1} de ce groupe : ils arrivent confiants.
+La dernière Coupe du monde s'est bien passée, et {1} de ce groupe sont encore là.
+La dernière Coupe du monde pèse encore : {1} de ce groupe sont toujours là.
+Groupe presque tout neuf : il arrive sans poids ni élan.
+Par la force, l'équipe arrive meilleure qu'à la dernière Coupe du monde.
+Par la force, l'équipe arrive moins bonne qu'à la dernière Coupe du monde.
+Archives
+Jeunes
+Sélections
+Coupes du monde disputées
+Titres
+Carrières précédentes
+incomplète
+Consulter
+Quand vous recommencerez une carrière, celle qui s'achève sera gardée ici, entière. Le carnet, les cartes et le niveau vous suivent.
+Recommencer une carrière
+Le carnet, les cartes et votre niveau vous suivent. L'équipe repart de zéro, et l'histoire des Coupes du monde aussi.
+Cette carrière n'est pas encore terminée.
+Elle ira aux Archives comme incomplète et vous ne pourrez plus la continuer.
+La carrière que vous avez terminée va entière aux Archives.
+Cette carrière n'a encore aucune Coupe du monde terminée.
+Elle ne sera donc pas gardée aux Archives.
+Commencer une nouvelle carrière
+Avec le même directeur, une autre sélection ou une autre année. La carrière actuelle ira aux Archives, dans Histoire.
+Carrière archivée
+Consultation seulement.
+Retour aux Archives
+Impossible d'ouvrir cette carrière.
+Nouvelle carrière, même directeur.
+Carrière n° {1}
+#zebras
+nul au goût de victoire
+nul au goût de défaite
+qualification contre toute attente
+Leur moral
+#formacao
+Leur composition probable :
+D'après les journaux et ceux qui les ont vus jouer.
+D'après ce que l'observateur a vu des tribunes.
+Avec des films et des rapports des derniers matchs.
+Avec des vidéos des derniers matchs.
+Avec la vidéo et les données de chaque joueur.
+Certitude : {1} %
+L'observateur en a trouvé {1} sur 11.
+#olheiro2
+Qui joue
+Où il joue
+avec libéro
+Sur les 11, l'observateur a trouvé {1} noms et, parmi eux, {2} à la bonne place.
+Ce qu'ils savent de nous
+Rien
+Peu
+Un peu
+Beaucoup
+Par cœur
+Ils savaient déjà comment nous jouons.
+Nous avons changé, et ils ne s'y attendaient pas.
+Médaille : {1}
+Ranger dans le carnet
+#lesionados
+Blessés :
+#versao
+Une nouvelle version du jeu est disponible.
+Mettre à jour
+#abas
+1 joueur
+{1} joueurs
+1 joue encore
+{1} jouent encore
+tous retraités
+déjà retraité
+Retraité
+Génération {1}
+Composition, schéma et attitude.
+Le prochain adversaire, l'observateur et l'entraînement.
+Le bilan de cette Coupe du monde.
+Groupes, matchs et phase finale de cette Coupe du monde.
+Vos convoqués, un par un.
+Vos parcours, les records et le carnet.
+Le déroulé de chaque Coupe du monde que vous avez jouée.
+Les titres de chaque sélection, avec leur histoire.
+Les meilleurs buteurs de toutes les Coupes du monde.
+Les joueurs qui ont gagné le plus de Coupes du monde.
+Qui a marqué le plus de buts en une seule Coupe du monde.
+Les jeunes que vous avez changés, par génération.
+Les cartes tactiques que vous avez déjà découvertes.
+Vos carrières précédentes.
+Qui a le plus joué pour vous.
+#noticia
+{1} : tous débutants
+{1} : les champions reviennent
+{1} : du sang neuf
+{1} : l'ossature reste
+{1} : jeunesse et expérience
+Il n'y a jamais eu de Coupe du monde : c'est la première pour tout le monde.
+Personne dans cette liste n'a joué de Coupe du monde.
+Le groupe qui a gagné la dernière Coupe du monde part défendre son titre.
+La liste compte beaucoup de nouveaux visages.
+Le sélectionneur fait confiance à ceux qu'il connaît.
+Le sélectionneur mêle ceux qui y sont déjà allés et ceux qui vont débuter.
+reviennent de la Coupe du monde {1}
+revient de la Coupe du monde {1}
+vont à leur première Coupe du monde
+va à sa première Coupe du monde
+sont de retour, après avoir manqué {1}
+est de retour, après avoir manqué {1}
+{n1} va disputer sa {2}e Coupe du monde.
+Édition du matin
+Photo de notre envoyé spécial
+Nouvelles
+à l'instant
+La nouvelle de la liste
+#outra
+sont déjà allés à la Coupe du monde avec une autre sélection
+est déjà allé à la Coupe du monde avec une autre sélection
+#rever
+À revoir :
+Ce qu'on a dit de chaque liste.
+Les nouvelles apparaîtront ici quand vous aurez validé une liste.
+#mar30
+L'équipe brésilienne part pour Montevideo
+Nos joueurs embarquent sur le « Conte Verde ». Sur le même paquebot voyagent déjà Français, Belges et Roumains.
+Quinze jours de mer jusqu'à Montevideo
+La délégation traverse l'Atlantique sur le « Conte Verde », et les joueurs font leur gymnastique sur le pont.
+L'équipe embarque à Marseille
+Elle voyage sur le paquebot « Florida », loin des autres délégations d'Europe.
+Montevideo attend les délégations
+Le pays fête le centenaire de sa Constitution, et les travaux du grand stade ne s'arrêtent pas.
+De New York au Río de la Plata
+Américains et Mexicains font par mer le long voyage jusqu'à Montevideo.
+L'équipe part pour Montevideo
+Treize pays disputent en Uruguay le Championnat du monde de football.
+Télégrammes
+L'Italie, l'Espagne, l'Allemagne et l'Angleterre n'envoient pas d'équipe au tournoi.
+La FIFA offre une coupe au vainqueur.
+Les joueurs
+Les convoqués
+Le sélectionneur a changé tout le groupe.
+La sélection n'était plus allée à une Coupe du monde depuis {1}.
+#est1
+{1} : la première Coupe du monde
+#vesp
+L'Uruguay ne vient pas
+Il a refusé l'invitation, en réponse aux Européens qui ne sont pas allés à Montevideo en 1930. Et cette fois, qui perd le premier match rentre chez lui.
+Entraînements à bord du « Conte Biancamano »
+Onze jours de mer jusqu'en Italie, avec gymnastique sur le pont. Qui perd le premier match rentre chez lui.
+L'Autriche et l'Espagne manquent à l'appel
+L'Autriche a été annexée à l'Allemagne et s'est retirée. L'Espagne, en pleine guerre civile, n'envoie pas d'équipe non plus.
+La radio retransmettra les matchs
+Le speaker Gagliano Netto voyage sur l'« Arlanza » avec la délégation et parlera en direct de France.
+Le plus grand stade du monde
+Rio se hâte de finir le Stade municipal. Les échafaudages sont encore debout.
+La Coupe du monde arrive à la télévision
+Pour la première fois, quelques pays d'Europe verront les matchs chez eux, au moment même où ils se jouent.
+Nouveau maillot
+Le blanc s'en va, le jaune arrive : le dessin a gagné le concours d'un journal.
+Les Soviétiques arrivent
+C'est la première de l'Union soviétique. Et, pour la première fois, les quatre équipes britanniques seront réunies.
+Le Chili est resté debout
+Deux ans après le grand tremblement de terre, le pays a préparé ses stades et attend seize sélections.
+La coupe est retrouvée !
+Volée dans une exposition à Londres, elle a été retrouvée par un chien, Pickles, au pied d'une haie.
+En direct, par satellite
+Cette Coupe du monde arrive à la télévision à l'heure du match. Et l'arbitre a deux cartons en poche : un jaune et un rouge.
+Les deux Allemagnes dans le même groupe
+Le tirage a fixé la rencontre à Hambourg. Un nouveau trophée est aussi en jeu.
+Deux nouveaux visages en Argentine
+L'Iran et la Tunisie vont jouer leur première Coupe du monde. Il y a seize sélections dans cinq villes.
+Elles sont maintenant 24
+La Coupe du monde d'Espagne compte huit sélections de plus. Algérie, Cameroun, Honduras, Koweït et Nouvelle-Zélande débutent.
+Encore le Mexique
+La Colombie a renoncé à l'organiser, et la Coupe du monde est revenue aux Mexicains, huit mois après le tremblement de terre.
+L'Italie fait peau neuve
+Douze villes accueillent les matchs, avec des stades neufs à Turin et à Bari. Costa Rica, Irlande et Émirats arabes unis débutent.
+La victoire vaut trois points
+La règle est nouvelle en Coupe du monde. Et les maillots portent le nom du joueur dans le dos.
+Trente-deux sélections
+C'est la plus grande Coupe du monde à ce jour. En prolongation, le premier qui marque gagne : c'est le but en or.
+La Coupe du monde à l'autre bout du monde
+Pour la première fois en Asie et avec deux hôtes, la Corée du Sud et le Japon. En Amérique, les matchs seront en pleine nuit.
+La fête sur les places
+Les villes allemandes installent des écrans géants pour ceux qui n'ont pas de billet. Il y a douze villes hôtes, et la finale sera à Berlin.
+La première Coupe du monde en Afrique
+L'Afrique du Sud reçoit le monde au son des vuvuzelas.
+Un œil électronique sur la ligne de but
+Des caméras signalent à l'arbitre si le ballon est entré. Et il a un spray pour marquer la place du mur.
+Voici la VAR
+Pour la première fois en Coupe du monde, l'arbitre pourra revoir l'action sur un écran.
+Une Coupe du monde en novembre
+La chaleur du Qatar a chassé les matchs de l'été. Chaque sélection emmène jusqu'à 26 joueurs.
+Elles sont maintenant 48
+Trois pays se partagent l'organisation : États-Unis, Mexique et Canada. Il y aura 104 matchs.
+#trad
+Traduire
+Voir l'original
+#recorde
+{n1} : record de Coupes du monde
+{n1} en est à sa {2}e Coupe du monde. Personne n'en a disputé autant pour le pays.
+#volta50
+Douze ans sans Coupe du monde
+La guerre a emporté les tournois de 1942 et de 1946, et toute une génération n'a pas pu jouer.
+De retour après {1} ans
+#ideias97
+Libéro qui relance
+Un homme en couverture, ballon au pied, sans que l'équipe se ferme.
+Certains sont nés pour jouer sans marquer personne.
+Équipe d'athlètes
+Préparation physique pendant au moins deux semaines avant l'entrée en lice.
+Celui qui court en seconde mi-temps a commencé à courir bien avant.
+Pressing dans leur camp
+Attitude offensive presque tout le match, avec une équipe pleine de souffle.
+Le meilleur endroit pour voler le ballon, c'est près de leur but.
+Ailier faux pied
+Un droitier excentré à gauche, ou un gaucher à droite.
+D'un côté, on centre. De l'autre, on repique.
+Récupérateur qui organise
+Un milieu créateur qui joue devant la défense.
+La première passe décide de la façon dont l'attaque commence.
+Regroupés et rapides
+Attitude défensive, avec quelqu'un d'excentré devant pour courir.
+Avoir le ballon, ce n'est pas toujours avoir le match.
+Pistons libérés
+Trois centraux derrière et les deux latéraux qui jouent au milieu.
+Avec un homme de plus derrière, celui qui court sur le côté n'a plus peur de monter.
+Un seul devant
+Cinq au milieu et un attaquant tout seul.
+Le but peut aussi venir de ceux qui arrivent de derrière.
+Passes et placement
+Cinq milieux de métier ou plus, bien rodés, sans se fermer.
+Tant que le ballon est à nous, eux ne font que courir.
+Bloc court
+Deux lignes de quatre, sans libéro, avec la défense travaillée avant le match.
+Dix hommes peuvent bouger comme un seul. Mais cela se travaille.
+Jeu répété
+Entraînement collectif pendant au moins deux semaines et le même schéma toute la Coupe du monde.
+Et si chaque entraînement était déjà un morceau du match ?
+Perdu, aussitôt repris
+Attitude offensive et jambes jeunes : milieu et attaque de 26 ans de moyenne au maximum.
+Les premières secondes sans ballon sont les meilleures pour le reprendre.
+Latéral intérieur
+Un latéral qui joue à l'intérieur, comme un homme de plus au milieu.
+Le latéral n'est pas obligé d'habiter le couloir.
+Un banc qui décide
+Utiliser tous les remplacements du match.
+Aujourd'hui, onze ne suffisent plus pour gagner un match.
+Défense et couverture
+Espace et mouvement
+Méthode et ballon
+Corps et pressing
+Noms liés à l'idée :
+Libéro :
+aucun
+Il reste en couverture, derrière la ligne. Tous les centraux ne font pas l'affaire.
+n'a jamais joué là
+a le profil d'un libéro
+a déjà joué libéro
+#pe
+droitier
+gaucher
+ambidextre
+#tecnicos
+Directeur des sélections
+Qui va diriger l'équipe ?
+Sélectionneur
+Le sélectionneur
+Sélectionneurs
+Changer
+Choisir le sélectionneur
+Il manque quelqu'un ?
+Nom du sélectionneur
+Choisir celui-ci
+Écrivez le nom du sélectionneur.
+{n1} prend la tête de la sélection.
+Qui a gagné le plus de Coupes du monde sur le banc et qui a dirigé chaque sélection.
+Qui a dirigé chaque sélection
+Les sélectionneurs apparaîtront ici quand la première Coupe du monde sera terminée.
+Champion du monde avec vous en {1}.
+Vice-champion du monde avec vous en {1}.
+Troisième place avec vous en {1}.
+Quatrième place avec vous en {1}.
+A dirigé votre sélection en {1}.

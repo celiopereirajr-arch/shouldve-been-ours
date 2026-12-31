@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.5.1** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.6** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -51,7 +51,7 @@ Resumo do que foi decidido até a versão **11.5.1** (31/12/2026). O jogo está 
 
 Em `ferramentas/treinadores/`:
 - `textos_pt.txt` (+ `1970.json`): os textos em português. `en*.txt` e `es*.txt`: traduções escritas inteiras, na mesma ordem.
-- `linguas/<língua>.txt`: as outras 13, em pedaços. `corta.py` corta o texto em português (dá a lista `nucleos.txt`), `compoe.py <língua>` monta as frases e aponta ano errado ou falta de texto.
+- `linguas/<língua>.txt`: as outras 14, em pedaços. `corta.py` corta o texto em português (dá a lista `nucleos.txt`), `compoe.py <língua>` monta as frases e aponta ano errado ou falta de texto.
 - `junta.py` gera tudo em `dados/treinadores/`. Usa `/tmp/rascunho.json`, copiado por `preparar.sh`.
 - Texto novo em português: rodar `corta.py`, pôr os pedaços novos na mesma posição em cada `linguas/*.txt`, rodar `compoe.py` para as 13 e `junta.py`.
 - Cada tradução tem que ter o mesmo número de frases do português: o jogo esconde as frases sobre Copas que o jogador já viveu.
@@ -59,7 +59,7 @@ Em `ferramentas/treinadores/`:
 
 ## O que falta
 
-- As 13 línguas de 11.2 foram conferidas por amostra, não por quem fala a língua.
+- O francês entrou na 11.6. Ele e as 13 línguas de 11.2 foram conferidos por amostra, não por quem fala a língua.
 
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
 - Rever a dificuldade geral: ele disse "depois".
