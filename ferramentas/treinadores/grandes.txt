@@ -107,7 +107,7 @@ Paraguay|1986|Luis Cubilla|Uruguaio, campeão da Libertadores e do mundo com o O
 Argentina|1958|José María Minella|Multicampeão argentino com o River.
 Argentina|1958|Victorio Spinetto|Símbolo do Vélez, o time da garra.
 Brazil|1930|Ramón Platero|Uruguaio, campeão carioca com o Fluminense e com o Vasco.
-France|1954|Albert Batteux|Bicampeão francês com o Reims.
+France|1954|Albert Batteux|Campeão francês com o Reims em 1953.
 Italy|1950|Alfredo Foni|Campeão do mundo como jogador em 1938.
 Soviet Union|1958|Mikhail Yakushin|Multicampeão soviético com o Dínamo de Moscou de Yashin.
 Soviet Union|1958|Boris Arkadyev|Cinco vezes campeão soviético com o CDKA, o time dos tenentes.

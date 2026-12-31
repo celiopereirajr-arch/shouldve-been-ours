@@ -131,7 +131,7 @@
     "Raoul Caudron",
     "c",
     "1930",
-    null
+    "Vai no lugar de Barreau, que não conseguiu folga no trabalho."
    ],
    [
     "Hugo Meisl",
@@ -293,7 +293,7 @@
     "Carlo Carcano",
     "a",
     "1928 a 1929",
-    "Bicampeão italiano com a Juventus e a caminho de mais."
+    "Tetracampeão italiano com a Juventus."
    ],
    [
     "Augusto Rangone",
@@ -430,16 +430,16 @@
     "Inglês, trazido para ensinar o WM aos franceses."
    ],
    [
+    "Raoul Caudron",
+    "a",
+    "1930",
+    "Vai no lugar de Barreau, que não conseguiu folga no trabalho."
+   ],
+   [
     "Peter Farmer",
     "a",
     "1928",
     "Escocês que rodou a Europa. Dirigiu a França em 1928."
-   ],
-   [
-    "Jimmy Hogan",
-    "m",
-    "",
-    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Sweden": [
@@ -450,16 +450,16 @@
     "Bronze olímpico em 1924."
    ],
    [
+    "Jimmy Hogan",
+    "m",
+    "",
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
+   ],
+   [
     "Árpád Weisz",
     "m",
     "",
     "Húngaro, campeão italiano com a Inter em 1930."
-   ],
-   [
-    "Jack Reynolds",
-    "m",
-    "",
-    "Inglês que transformou o Ajax no melhor time da Holanda."
    ]
   ],
   "Switzerland": [
@@ -476,10 +476,10 @@
     "O professor inglês que ajudou a criar o Wunderteam da Áustria."
    ],
    [
-    "Árpád Weisz",
+    "Jack Reynolds",
     "m",
     "",
-    "Húngaro, campeão italiano com a Inter em 1930."
+    "Inglês que transformou o Ajax no melhor time da Holanda."
    ]
   ],
   "United States": [
@@ -550,16 +550,16 @@
     null
    ],
    [
+    "Árpád Weisz",
+    "m",
+    "",
+    "Húngaro, campeão italiano com a Inter em 1930."
+   ],
+   [
     "Jack Reynolds",
     "m",
     "",
     "Inglês que transformou o Ajax no melhor time da Holanda."
-   ],
-   [
-    "Jimmy Hogan",
-    "m",
-    "",
-    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ],
   "Egypt": [
@@ -567,7 +567,7 @@
     "James McCrae",
     "c",
     "1934",
-    null
+    "Escocês que jogou na Inglaterra nos anos 20."
    ],
    [
     "Hussein Hegazi",
@@ -576,10 +576,10 @@
     "O pai do futebol egípcio. Jogou na Inglaterra e em duas Olimpíadas."
    ],
    [
-    "Árpád Weisz",
+    "Jimmy Hogan",
     "m",
     "",
-    "Húngaro, campeão italiano com a Inter em 1930."
+    "Inglês que ajudou a criar o Wunderteam da Áustria."
    ]
   ]
  },
@@ -718,10 +718,10 @@
     "Escolhe a seleção francesa desde os anos 20. Também é músico."
    ],
    [
-    "Peter Farmer",
+    "Raoul Caudron",
     "a",
-    "1928",
-    "Escocês que rodou a Europa. Dirigiu a França em 1928."
+    "1930",
+    "Vai no lugar de Barreau, que não conseguiu folga no trabalho."
    ]
   ],
   "Sweden": [
@@ -943,7 +943,7 @@
     "Luis Pasarín",
     "c",
     "1946",
-    "Campeão espanhol com o Valencia."
+    "Campeão espanhol com o Valencia em 1947."
    ],
    [
     "Guillermo Eizaguirre",
@@ -989,7 +989,7 @@
     "Octavio Vial",
     "c",
     "1950",
-    null
+    "La Pulga. Foi goleador do América."
    ]
   ],
   "Uruguay": [
@@ -1095,7 +1095,7 @@
     "Tom Whittaker",
     "m",
     "",
-    "Inglês, campeão com o Arsenal em 1948."
+    "Inglês, campeão com o Arsenal em 1948 e da copa em 1950."
    ]
   ],
   "Yugoslavia": [
@@ -1135,7 +1135,7 @@
     "Tom Whittaker",
     "m",
     "",
-    "Inglês, campeão com o Arsenal em 1948."
+    "Inglês, campeão com o Arsenal em 1948 e da copa em 1950."
    ]
   ],
   "Bolivia": [
@@ -1254,10 +1254,10 @@
     "O maior ídolo do futebol mexicano nos anos 40."
    ],
    [
-    "Rafael Garza Gutiérrez",
+    "Octavio Vial",
     "a",
-    "1934 a 1938, 1949",
-    "Récord. Fundador e zagueiro do América."
+    "1950",
+    "La Pulga. Foi goleador do América."
    ]
   ],
   "Uruguay": [
@@ -1317,7 +1317,7 @@
     "Albert Batteux",
     "m",
     "",
-    "Bicampeão francês com o Reims."
+    "Campeão francês com o Reims em 1953."
    ]
   ],
   "Switzerland": [
@@ -1377,7 +1377,7 @@
     "Albert Batteux",
     "m",
     "",
-    "Francês, bicampeão com o Reims."
+    "Francês, campeão com o Reims em 1953."
    ]
   ],
   "Scotland": [
@@ -1437,7 +1437,7 @@
     "Albert Batteux",
     "m",
     "",
-    "Francês, bicampeão com o Reims."
+    "Francês, campeão com o Reims em 1953."
    ]
   ],
   "Turkey": [
@@ -1445,7 +1445,7 @@
     "Sandro Puppo",
     "c",
     "1952 a 1954",
-    null
+    "Italiano, do grupo campeão olímpico de 1936."
    ],
    [
     "Gündüz Kılıç",
@@ -1565,7 +1565,7 @@
     "Antonio López Herranz",
     "c",
     "1952 a 1954, 1956 a 1958",
-    "Espanhol, tricampeão mexicano com o León."
+    "Espanhol, duas vezes campeão mexicano com o León."
    ],
    [
     "Ignacio Trelles",
@@ -1602,12 +1602,6 @@
   ],
   "France": [
    [
-    "Jules Bigot",
-    "c",
-    "1954 a 1956",
-    "Campeão francês com o Lille em 1954."
-   ],
-   [
     "Albert Batteux",
     "c",
     "1955 a 1958",
@@ -1618,6 +1612,12 @@
     "a",
     "1951 a 1954",
     "Fez do Nîmes um time que joga bonito."
+   ],
+   [
+    "Luis Carniglia",
+    "m",
+    "",
+    "Argentino, campeão da Europa com o Real Madrid em 1958."
    ]
   ],
   "Sweden": [
@@ -1634,10 +1634,10 @@
     "Inglês. Ouro olímpico em 1948 e terceiro na Copa de 1950."
    ],
    [
-    "Luis Carniglia",
+    "José Villalonga",
     "m",
     "",
-    "Argentino, campeão da Europa com o Real Madrid em 1958."
+    "Espanhol, bicampeão da Europa com o Real Madrid."
    ]
   ],
   "Yugoslavia": [
@@ -1654,10 +1654,10 @@
     "Jogou a Copa de 1930. Prata olímpica em 1948 como técnico."
    ],
    [
-    "José Villalonga",
+    "Béla Guttmann",
     "m",
     "",
-    "Espanhol, bicampeão da Europa com o Real Madrid."
+    "Húngaro, campeão paulista com o São Paulo em 1957."
    ]
   ],
   "Scotland": [
@@ -1671,7 +1671,7 @@
     "Dawson Walker",
     "c",
     "1958",
-    null
+    "Massagista e treinador do Nottingham Forest. Assume enquanto Busby se recupera de Munique."
    ],
    [
     "Andy Beattie",
@@ -1714,10 +1714,10 @@
     "O Bruxo. Campeão da Copa América de 1953 e tri carioca com o Flamengo."
    ],
    [
-    "Béla Guttmann",
+    "Helenio Herrera",
     "m",
     "",
-    "Húngaro, campeão paulista com o São Paulo em 1957."
+    "Argentino, duas vezes campeão espanhol com o Atlético de Madrid."
    ]
   ],
   "Soviet Union": [
@@ -1754,10 +1754,10 @@
     "Campeão com o Dukla de Masopust."
    ],
    [
-    "Helenio Herrera",
+    "Luis Carniglia",
     "m",
     "",
-    "Argentino, duas vezes campeão espanhol com o Atlético de Madrid."
+    "Argentino, campeão da Europa com o Real Madrid em 1958."
    ]
   ],
   "Northern Ireland": [
@@ -1768,16 +1768,16 @@
     "Craque dos anos 40. Tirou a Itália da Copa de 1958."
    ],
    [
-    "Luis Carniglia",
-    "m",
-    "",
-    "Argentino, campeão da Europa com o Real Madrid em 1958."
-   ],
-   [
     "José Villalonga",
     "m",
     "",
     "Espanhol, bicampeão da Europa com o Real Madrid."
+   ],
+   [
+    "Béla Guttmann",
+    "m",
+    "",
+    "Húngaro, campeão paulista com o São Paulo em 1957."
    ]
   ],
   "Wales": [
@@ -1794,10 +1794,10 @@
     "Ex-capitão de Gales e do Arsenal."
    ],
    [
-    "Béla Guttmann",
+    "Helenio Herrera",
     "m",
     "",
-    "Húngaro, campeão paulista com o São Paulo em 1957."
+    "Argentino, duas vezes campeão espanhol com o Atlético de Madrid."
    ]
   ],
   "West Germany": [
@@ -1951,7 +1951,7 @@
     "Juan Carlos Lorenzo",
     "c",
     "1962",
-    null
+    "El Toto. Argentino que fez carreira na Europa."
    ]
   ],
   "Mexico": [
@@ -1971,7 +1971,7 @@
     "Antonio López Herranz",
     "a",
     "1952 a 1954, 1956 a 1958",
-    "Espanhol, tricampeão mexicano com o León."
+    "Espanhol, duas vezes campeão mexicano com o León."
    ]
   ],
   "Uruguay": [
@@ -2051,7 +2051,7 @@
     "Prvoslav Mihajlović",
     "c",
     "1961 a 1962",
-    null
+    "Jogou a Copa de 1950 pela Iugoslávia."
    ]
   ],
   "Colombia": [
@@ -2350,10 +2350,10 @@
     "Terceiro lugar na Copa de 1958. Multicampeão com o Reims."
    ],
    [
-    "Jules Bigot",
+    "Pierre Pibarot",
     "a",
-    "1954 a 1956",
-    "Campeão francês com o Lille em 1954."
+    "1951 a 1954",
+    "Fez do Nîmes um time que joga bonito."
    ]
   ],
   "Switzerland": [
@@ -2441,7 +2441,7 @@
     "Myung Rye-hyun",
     "c",
     "1964 a 1966",
-    null
+    "Ganhou da Austrália duas vezes para chegar à Copa."
    ],
    [
     "Nereo Rocco",
@@ -2589,7 +2589,7 @@
     "Roberto Porta",
     "c",
     "1973 a 1974",
-    null
+    "Jogou na Inter e até na seleção italiana."
    ],
    [
     "Juan Hohberg",
@@ -2925,13 +2925,13 @@
     "Ignacio Trelles",
     "c",
     "1957 a 1969, 1975 a 1976",
-    "Dono do maior número de títulos mexicanos, com quatro clubes."
+    "Cinco vezes campeão mexicano, com três clubes."
    ],
    [
     "José Antonio Roca",
     "c",
     "1977 a 1978",
-    "Campeão mexicano com o América em 1976."
+    "Campeão da Copa do México com o América em 1974."
    ],
    [
     "Javier de la Torre",
@@ -3373,7 +3373,7 @@
     "Georg Schmidt",
     "c",
     "1982",
-    null
+    "Divide o banco com Felix Latzke."
    ],
    [
     "Felix Latzke",
@@ -3473,7 +3473,7 @@
     "Mahieddine Khalef",
     "c",
     "1979 a 1982",
-    "Multicampeão argelino com o JS Kabylie. Vice africano em 1980."
+    "Multicampeão argelino com o JS Kabylie."
    ],
    [
     "Evgeni Rogov",
@@ -3747,13 +3747,13 @@
     "Raúl Cárdenas",
     "a",
     "1968 a 1970, 1979 a 1981",
-    "Levou o México às quartas em 1970. Tricampeão com o Cruz Azul."
+    "Levou o México às quartas em 1970. Seis vezes campeão, com o Cruz Azul e o América."
    ],
    [
     "José Antonio Roca",
     "a",
     "1977 a 1978",
-    "Campeão mexicano com o América em 1976."
+    "Campeão da Copa do México com o América em 1974."
    ]
   ],
   "Uruguay": [
@@ -3770,10 +3770,10 @@
     "Goleiro de 1950. Campeão do Mundialito e do mundo com o Peñarol."
    ],
    [
-    "Hugo Bagnulo",
+    "Roberto Porta",
     "a",
-    "1955 a 1957, 1970 a 1973",
-    "Campeão da Libertadores e do mundo com o Peñarol em 1982."
+    "1973 a 1974",
+    "Jogou na Inter e até na seleção italiana."
    ]
   ],
   "England": [
@@ -4013,7 +4013,7 @@
     "Mahieddine Khalef",
     "a",
     "1979 a 1982",
-    "Multicampeão argelino com o JS Kabylie. Vice africano em 1980."
+    "Multicampeão argelino com o JS Kabylie."
    ]
   ],
   "Canada": [
@@ -4372,10 +4372,10 @@
     "Jogou a Copa de 1978 pela Áustria."
    ],
    [
-    "Felix Latzke",
+    "Georg Schmidt",
     "a",
     "1982",
-    "Dividiu a seleção com Georg Schmidt."
+    "Divide o banco com Felix Latzke."
    ]
   ],
   "Cameroon": [
@@ -5799,7 +5799,7 @@
     "Robert Waseige",
     "c",
     "1999 a 2002",
-    null
+    "Classificou a Bélgica para a Copa de 2002."
    ],
    [
     "Paul Van Himst",
@@ -6599,7 +6599,7 @@
     "Gilbert Gress",
     "a",
     "1998 a 1999",
-    "Francês, bicampeão suíço com o Neuchâtel Xamax."
+    "Francês, campeão na França com o Strasbourg e na Suíça com o Neuchâtel Xamax."
    ],
    [
     "Rolf Fringer",
@@ -7267,7 +7267,7 @@
     "Gilbert Gress",
     "a",
     "1998 a 1999",
-    "Francês, bicampeão suíço com o Neuchâtel Xamax."
+    "Francês, campeão na França com o Strasbourg e na Suíça com o Neuchâtel Xamax."
    ]
   ],
   "United States": [
@@ -7661,7 +7661,7 @@
     "Kim Jong-hun",
     "c",
     "2008 a 2010",
-    null
+    "Classificou a Coreia do Norte depois de 44 anos."
    ],
    [
     "José Mourinho",
@@ -9419,7 +9419,7 @@
     "Jalel Kadri",
     "c",
     "2022",
-    null
+    "Classificou a Tunísia para a Copa de 2022."
    ],
    [
     "Pep Guardiola",
