@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "Il n'a pas encore joué de Coupe du monde avec vous.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Cartons, blessures et penaltys comptent à partir de la Coupe du monde {1}.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' Le gardien {n2} est monté dans la surface !",
+ "{1}' {n2} vai para o gol": "{1}' {n2} va dans les buts",
+ "Derrubou o atacante na área: é pênalti.": "Il a fauché l'attaquant dans la surface : c'est penalty.",
  "D (derrotas)": "D"
 }

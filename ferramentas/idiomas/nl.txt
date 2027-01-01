@@ -1169,3 +1169,6 @@ Strafschopgoals
 Hij heeft nog geen WK met jou gespeeld.
 Kaarten, blessures en strafschoppen tellen vanaf het WK {1}.
 {1}' Doelman {n2} is mee naar voren gegaan, het strafschopgebied in!
+#goleiro
+{1}' {n2} gaat op doel staan
+Hij haalde de aanvaller neer in het strafschopgebied: strafschop.

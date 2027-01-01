@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "इसने अभी तक आपके साथ कोई विश्व कप नहीं खेला है।",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "कार्ड, चोटें और पेनल्टी {1} विश्व कप से गिनी जाती हैं।",
  "{1}' O goleiro {n2} foi para a área!": "{1}' गोलकीपर {n2} विपक्षी बॉक्स में पहुँच गया!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} गोल में जाता है",
+ "Derrubou o atacante na área: é pênalti.": "उसने बॉक्स में फ़ॉरवर्ड को गिराया: पेनल्टी है।",
  "D (derrotas)": "हा"
 }

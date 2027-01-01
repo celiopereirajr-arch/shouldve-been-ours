@@ -1169,3 +1169,6 @@ Gol penalti
 Belum pernah bermain di Piala Dunia bersama Anda.
 Kartu, cedera, dan penalti dihitung mulai Piala Dunia {1}.
 {1}' Kiper {n2} maju ke kotak penalti lawan!
+#goleiro
+{1}' {n2} menjadi kiper
+Ia menjatuhkan penyerang di kotak penalti: penalti.

@@ -1169,3 +1169,6 @@ Goluri din penalty
 Încă nu a jucat la un Mondial cu tine.
 Cartonașele, accidentările și penaltyurile se numără de la Mondialul din {1}.
 {1}' Portarul {n2} a urcat în careu!
+#goleiro
+{1}' {n2} intră în poartă
+L-a doborât pe atacant în careu: este penalty.

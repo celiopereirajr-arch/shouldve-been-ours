@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "لم يلعب معك كأس عالم بعد.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "تُحتسب البطاقات والإصابات وركلات الجزاء ابتداءً من كأس العالم {1}.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' الحارس {n2} تقدّم إلى منطقة الجزاء!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} يقف في المرمى",
+ "Derrubou o atacante na área: é pênalti.": "أسقط المهاجم داخل المنطقة: ركلة جزاء.",
  "D (derrotas)": "خ"
 }

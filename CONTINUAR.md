@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.7.2** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.8** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -58,6 +58,15 @@ Resumo do que foi decidido até a versão **11.7.2** (01/01/2027). O jogo está 
 
 **Projeto**
 - Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
+
+## Goleiro machucado ou expulso (11.8)
+
+- O sorteio de cartões e lesões agora inclui o goleiro, com peso menor (`GAM` amarelo, `GVE` vermelho direto, `GLE` lesão). É uma repartição entre os 11: o total por jogo não muda.
+- Medido nas Copas de 1970 a 2022 (base Fjelstul, 764 jogos): 65 amarelos de goleiro, um quarto da taxa de um jogador de linha; três expulsos, todos direto (Pagliuca 1994, Khune 2010, Hennessey 2022), só o Khune com pênalti; em 2026, nenhum. Goleiro não leva segundo amarelo.
+- `ultimoG`: pênalti com goleiro expulso. `G.pf` guarda quem cobra; a cobrança só vem depois da pausa, com tempo de pôr o goleiro reserva.
+- O gol nunca fica vazio: `noGol` manda alguém da linha; `golCheio` confere a cada minuto e antes da disputa; `semGoleiro` cuida da expulsão (o adversário tira um da frente e põe o reserva, se tiver troca).
+- Quem está no gol sem ser goleiro rende 45% (`eff`), também nos pênaltis.
+- Teste: `ferramentas/testes/goleiros.py`.
 
 ## Técnicos: como mexer nos textos
 

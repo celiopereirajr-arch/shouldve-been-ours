@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "Még nem játszott veled világbajnokságon.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "A lapok, sérülések és tizenegyesek a(z) {1}. évi világbajnokságtól számítanak.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' {n2} kapus felment a tizenhatoson belülre!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} beáll a kapuba",
+ "Derrubou o atacante na área: é pênalti.": "Felrúgta a csatárt a tizenhatoson belül: tizenegyes.",
  "D (derrotas)": "V"
 }

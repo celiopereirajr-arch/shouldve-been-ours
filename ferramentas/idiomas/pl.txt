@@ -1169,3 +1169,6 @@ Gole z karnych
 Nie zagrał jeszcze z tobą na mundialu.
 Kartki, kontuzje i karne liczą się od mundialu {1}.
 {1}' Bramkarz {n2} pobiegł w pole karne rywala!
+#goleiro
+{1}' {n2} staje w bramce
+Powalił napastnika w polu karnym: jest rzut karny.

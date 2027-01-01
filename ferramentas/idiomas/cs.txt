@@ -1169,3 +1169,6 @@ Góly z penalt
 S tebou ještě žádné mistrovství světa nehrál.
 Karty, zranění a penalty se počítají od mistrovství světa {1}.
 {1}' Brankář {n2} šel do soupeřova vápna!
+#goleiro
+{1}' {n2} jde do branky
+Srazil útočníka ve vápně: je to penalta.

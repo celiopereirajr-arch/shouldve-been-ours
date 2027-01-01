@@ -1169,3 +1169,6 @@ Elfmetertore
 Er hat noch keine WM mit dir gespielt.
 Karten, Verletzungen und Elfmeter zählen ab der WM {1}.
 {1}' Torwart {n2} ist mit in den Strafraum gegangen!
+#goleiro
+{1}' {n2} geht ins Tor
+Er hat den Stürmer im Strafraum gefoult: Es gibt Elfmeter.

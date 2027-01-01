@@ -1169,3 +1169,6 @@ Goles de penalti
 Todavía no ha jugado un Mundial contigo.
 Las tarjetas, lesiones y penaltis cuentan a partir del Mundial de {1}.
 {1}' ¡El portero {n2} se fue al área rival!
+#goleiro
+{1}' {n2} se pone de portero
+Derribó al delantero en el área: es penalti.

@@ -1169,3 +1169,6 @@ Gólok tizenegyesből
 Még nem játszott veled világbajnokságon.
 A lapok, sérülések és tizenegyesek a(z) {1}. évi világbajnokságtól számítanak.
 {1}' {n2} kapus felment a tizenhatoson belülre!
+#goleiro
+{1}' {n2} beáll a kapuba
+Felrúgta a csatárt a tizenhatoson belül: tizenegyes.

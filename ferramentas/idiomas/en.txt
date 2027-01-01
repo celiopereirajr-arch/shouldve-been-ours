@@ -1169,3 +1169,6 @@ Penalty goals
 He has not played a World Cup with you yet.
 Cards, injuries and penalties count from the {1} World Cup onwards.
 {1}' Goalkeeper {n2} has gone up into the box!
+#goleiro
+{1}' {n2} goes in goal
+He brought down the striker in the box: it's a penalty.

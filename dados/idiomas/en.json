@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "He has not played a World Cup with you yet.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Cards, injuries and penalties count from the {1} World Cup onwards.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' Goalkeeper {n2} has gone up into the box!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} goes in goal",
+ "Derrubou o atacante na área: é pênalti.": "He brought down the striker in the box: it's a penalty.",
  "D (derrotas)": "L"
 }

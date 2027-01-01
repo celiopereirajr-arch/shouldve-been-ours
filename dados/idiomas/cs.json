@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "S tebou ještě žádné mistrovství světa nehrál.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Karty, zranění a penalty se počítají od mistrovství světa {1}.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' Brankář {n2} šel do soupeřova vápna!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} jde do branky",
+ "Derrubou o atacante na área: é pênalti.": "Srazil útočníka ve vápně: je to penalta.",
  "D (derrotas)": "P"
 }

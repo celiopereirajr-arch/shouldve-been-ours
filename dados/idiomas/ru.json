@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "Ещё не играл с вами на чемпионате мира.",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Карточки, травмы и пенальти считаются с чемпионата мира {1} года.",
  "{1}' O goleiro {n2} foi para a área!": "{1}' Вратарь {n2} побежал в чужую штрафную!",
+ "{1}' {n2} vai para o gol": "{1}' {n2} встаёт в ворота",
+ "Derrubou o atacante na área: é pênalti.": "Сбил нападающего в штрафной: пенальти.",
  "D (derrotas)": "П"
 }

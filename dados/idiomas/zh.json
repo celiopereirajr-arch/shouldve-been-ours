@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "还没有随你踢过世界杯。",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "黄牌、红牌、受伤和点球从{1}年世界杯开始统计。",
  "{1}' O goleiro {n2} foi para a área!": "{1}' 门将{n2}冲进了对方禁区！",
+ "{1}' {n2} vai para o gol": "{1}' {n2}去守门",
+ "Derrubou o atacante na área: é pênalti.": "他在禁区内放倒了前锋：点球。",
  "D (derrotas)": "负"
 }

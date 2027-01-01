@@ -1167,3 +1167,6 @@ Gols de pênalti
 Ainda não jogou uma Copa com você.
 Cartões, lesões e pênaltis contam a partir da Copa de {1}.
 {1}' O goleiro {n2} foi para a área!
+#goleiro
+{1}' {n2} vai para o gol
+Derrubou o atacante na área: é pênalti.

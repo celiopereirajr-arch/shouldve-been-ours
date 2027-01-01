@@ -1125,5 +1125,7 @@
  "Ainda não jogou uma Copa com você.": "まだあなたとワールドカップを戦っていません。",
  "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "カード、負傷、PKは{1}年大会から数えています。",
  "{1}' O goleiro {n2} foi para a área!": "{1}' GKの{n2}がゴール前まで上がった！",
+ "{1}' {n2} vai para o gol": "{1}' {n2}がゴールを守る",
+ "Derrubou o atacante na área: é pênalti.": "エリア内で相手FWを倒した。PKだ。",
  "D (derrotas)": "敗"
 }
