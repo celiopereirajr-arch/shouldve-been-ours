@@ -90,6 +90,11 @@ for(const f of fs.readdirSync(R+'dados/idiomas').filter(f=>f.endsWith('.json')&&
 avisos.slice(0,20).forEach(a=>console.warn('aviso:',a));
 if(erros.length){console.error(`\n${erros.length} erro(s). O site não foi alterado.\n- `+erros.join('\n- '));process.exit(1)}
 
+// ---------- tendências: dados/tendencias.json. De -2 a 2 em cada uma; quem não aparece é neutro. Cada jogador vira um número só, em base 5
+const TEND={};for(const p of le('tendencias.json').jogadores){const q=`tendencias.json: ${p.nome} (${p.id})`;if(!J.has(p.id))mal(q+' não existe');else if(J.get(p.id).nome!==p.nome)avisos.push(`${q}: o id é de ${J.get(p.id).nome}`);if(TEND[p.id]!=null)mal(q+' aparece duas vezes');
+  for(const k in p)if(!['id','nome','cartoes','gols','lesoes','penaltis'].includes(k))mal(`${q}: não conheço o campo "${k}"`);TEND[p.id]=['cartoes','gols','lesoes','penaltis'].reduce((a,k,n)=>{const v=p[k]??0;if(!(Number.isInteger(v)&&v>=-2&&v<=2))mal(`${q}: ${k} tem de ser um número inteiro de -2 a 2`);return a+(v+2)*5**n},0)}
+if(erros.length){console.error(`\n${erros.length} erro(s). O site não foi alterado.\n- `+erros.slice(0,40).join('\n- '));process.exit(1)}
+
 // ---------- técnicos: dados/treinadores/. opcoes.json (quem pode ser escolhido em cada Copa), reais.json (quem dirigiu de verdade), fim.json (último ano no banco) e textos-<língua>.json (as traduções; a língua que ainda não tem usa o inglês)
 const TL=fs.readdirSync(R+'dados/treinadores').map(f=>/^textos-(\w\w)\.json$/.exec(f)?.[1]).filter(Boolean),TEC={t:[],x:Object.fromEntries(TL.map(g=>[g,[]])),l:{},r:le('treinadores/reais.json'),f:le('treinadores/fim.json')};
 {const O=le('treinadores/opcoes.json'),E=Object.fromEntries(TL.map(g=>[g,le(`treinadores/textos-${g}.json`)])),k=new Map();if(!E.en)mal('treinadores: falta textos-en.json');for(const c of COPAS){const y=c[0],o=TEC.l[y]={};for(const[s]of c[3]){const l=O[y]?.[s];if(!l||l.length<3){mal(`treinadores/opcoes.json: ${s} em ${y} precisa de pelo menos 3 técnicos`);continue}if(!TEC.r[y]?.[s]?.length)mal(`treinadores/reais.json: falta o técnico de ${s} em ${y}`);
@@ -100,7 +105,7 @@ const j=JSON.stringify,cj=(n,v)=>`const ${n}=${j(v)};\n`;
 const dados=cj('PJ',pl.map(i=>{const p=J.get(i);return`${p.nome}|${p.nasc||0}|${p.linha}`}).join('\n'))+cj('COPAS',COPAS)
   +cj('EXTRA',ex.map(i=>{const p=J.get(i);return[p.pais,p.nome,p.nasc||0,p.linha,p.forca,p.de||0,p.ate||0,p.mesmo??-1]}))
   +cj('ESTR',Object.fromEntries(pares('auge',pl).map(i=>[i,J.get(i).auge])))+cj('TB',Object.fromEntries(pares('tambem').map(i=>{const p=J.get(i);return[i,p.tambem.map(s=>L[s]).join('')]})))+cj('SBP',pl.map(letra).join(''))+cj('SBX',ex.map(letra).join(''))+cj('PEP',pl.map(i=>PE[J.get(i).pe]||'.').join(''))+cj('PEX',ex.map(i=>PE[J.get(i).pe]||'.').join(''))
-  +cj('ALAS',pares('ala'))+cj('PONT',ids.filter(i=>{const p=J.get(i);return p.linha==='M'&&(p.posicao==='PE'||p.posicao==='PD')}))
+  +cj('TEND',TEND)+cj('ALAS',pares('ala'))+cj('PONT',ids.filter(i=>{const p=J.get(i);return p.linha==='M'&&(p.posicao==='PE'||p.posicao==='PD')}))
   +cj('NOT',{...Object.fromEntries(['papel','fone'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/noticia/${n}.webp`).toString('base64')])),letra:'data:font/woff2;base64,'+fs.readFileSync(R+'arte/noticia/gazeta.woff2').toString('base64')})
   +cj('PENS',Object.fromEntries(['gol','parado','alto','raso','salto','agarra','caido','bola'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltis/${n}.webp`).toString('base64')])))
   +cj('PENSB',Object.fromEntries(['parado','alto','raso','salto','agarra','caido'].map(n=>[n,'data:image/webp;base64,'+fs.readFileSync(R+`arte/penaltisb/${n}.webp`).toString('base64')])))

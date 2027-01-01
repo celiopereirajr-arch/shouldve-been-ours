@@ -1160,3 +1160,12 @@ Verliezend WK-finalist met jou in {1}.
 Derde met jou in {1}.
 Vierde met jou in {1}.
 Coachte jouw team in {1}.
+#ficha
+Gele kaarten
+Waarschuwingen
+Uitsluitingen
+Blessures
+Strafschopgoals
+Hij heeft nog geen WK met jou gespeeld.
+Kaarten, blessures en strafschoppen tellen vanaf het WK {1}.
+{1}' Doelman {n2} is mee naar voren gegaan, het strafschopgebied in!

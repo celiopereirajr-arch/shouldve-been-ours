@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Třetí místo s tebou: {1}.",
  "Quarto lugar com você em {1}.": "Čtvrté místo s tebou: {1}.",
  "Dirigiu a sua seleção em {1}.": "Vedl tvoji reprezentaci: {1}.",
+ "Amarelos": "Žluté karty",
+ "Advertências": "Napomenutí",
+ "Expulsões": "Vyloučení",
+ "Lesões": "Zranění",
+ "Gols de pênalti": "Góly z penalt",
+ "Ainda não jogou uma Copa com você.": "S tebou ještě žádné mistrovství světa nehrál.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Karty, zranění a penalty se počítají od mistrovství světa {1}.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Brankář {n2} šel do soupeřova vápna!",
  "D (derrotas)": "P"
 }

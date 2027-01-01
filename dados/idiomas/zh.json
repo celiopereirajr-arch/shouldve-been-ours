@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "与你一起获得第三名：{1}。",
  "Quarto lugar com você em {1}.": "与你一起获得第四名：{1}。",
  "Dirigiu a sua seleção em {1}.": "执教过你的国家队：{1}。",
+ "Amarelos": "黄牌",
+ "Advertências": "警告",
+ "Expulsões": "被罚下",
+ "Lesões": "受伤",
+ "Gols de pênalti": "点球进球",
+ "Ainda não jogou uma Copa com você.": "还没有随你踢过世界杯。",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "黄牌、红牌、受伤和点球从{1}年世界杯开始统计。",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' 门将{n2}冲进了对方禁区！",
  "D (derrotas)": "负"
 }

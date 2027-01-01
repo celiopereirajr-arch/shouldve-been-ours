@@ -1160,3 +1160,12 @@ Világbajnoki ezüstérmes veled: {1}.
 Harmadik hely veled: {1}.
 Negyedik hely veled: {1}.
 A válogatottadat irányította: {1}.
+#ficha
+Sárga lapok
+Figyelmeztetések
+Kiállítások
+Sérülések
+Gólok tizenegyesből
+Még nem játszott veled világbajnokságon.
+A lapok, sérülések és tizenegyesek a(z) {1}. évi világbajnokságtól számítanak.
+{1}' {n2} kapus felment a tizenhatoson belülre!

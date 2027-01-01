@@ -103,6 +103,10 @@ Jogo original de fãs, sem ligação com a FIFA nem com as federações.
 Conferência: openfootball (jogos, convocados e escalações de 1930 a 2026) e martj42/international_results.
 Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são estimativas.
 
+## Tendências
+
+`dados/tendencias.json` guarda, pelo `id`, o que a carreira real diz de cada jogador em quatro pontos: `cartoes`, `gols`, `lesoes` e `penaltis`, de -2 a 2, comparando com os da mesma posição e época. Quem não aparece é neutro. Para corrigir, mude só o número, com fonte. Os dados vêm do Transfermarkt compilado por salimt, das notas do CM 97/98 e 01/02, da RSSSF, da IFFHS, da Sports Illustrated e dos jogos das Copas.
+
 ## Línguas
 
 O jogo é escrito em português e traduzido na hora de aparecer na tela, para 16 línguas. As carreiras são guardadas sempre em português, por isso dá para trocar de língua no meio.

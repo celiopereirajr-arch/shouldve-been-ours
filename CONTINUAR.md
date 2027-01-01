@@ -1,12 +1,12 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.6** (31/12/2026). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.7** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
 1. `ferramentas/preparar.sh`, uma vez por computador novo.
 2. Mexer em `fonte/index.html` (o jogo) ou em `dados/`. Subir `const VERSAO` em `fonte/index.html`.
-3. Frase nova na tela: entra em `ferramentas/idiomas/pt.txt` e, **na mesma linha e seção**, nos outros 15 arquivos.
+3. Frase nova na tela: entra em `ferramentas/idiomas/pt.txt` e, **na mesma linha e seção**, nos outros 16 arquivos.
 4. `ferramentas/montar-tudo.sh` e `ferramentas/testar.sh`. Olhar também a tela no celular (390 e 320 de largura), nos temas claro e escuro, e em árabe (da direita para a esquerda).
 5. Commit na `main` e push. O Vercel publica sozinho em cerca de um minuto; conferir `/versao.json`.
 6. Publicar no artefato `index.html` e `dados.js` de `/home/claude/copa/g/`.
@@ -33,6 +33,17 @@ Resumo do que foi decidido até a versão **11.6** (31/12/2026). O jogo está no
 - Ordem das posições: G LD ZAG LE ALD VOL ALE MD MC ME MO PD PE SA CA.
 - O botão de líbero fica.
 - "Lateral por dentro" (11.5): é só o **lateral invertido**. Lateral de origem escalado na LE ou LD, de pé trocado (destro na esquerda, canhoto na direita), com o ponta do mesmo lado de pé natural. Não pede posição alternativa no meio. Lateral escalado de volante ou meia é meia: não conta. Rende 20% a mais que o normal da época. Só conta pé conhecido (`invertido`).
+
+**Tendências e ficha (11.7)**
+- Cada jogador tem quatro tendências escondidas, de -2 a 2, em `dados/tendencias.json` (por `id`): cartões, gols, lesões e pênaltis. Quem não aparece é neutro. Nunca são mostradas nem explicadas, nem em "Como se joga".
+- Valem só nos jogos de quem joga, para os dois times. Os outros jogos seguem como na vida real.
+- **Equilíbrio:** nada é vantagem de graça e o total da Copa não muda. Cartões e estilo são comparados com o grupo real da própria seleção, cada um contando os jogos que começou (`medT`): o time de verdade joga como sempre jogou, e a escolha de quem joga é que muda o estilo. Lesões se comparam com a Copa inteira.
+- Estilo (`tendencias`): mais artilheiros, mais gols dos dois lados. A diferença cresce com a raiz do total, e a chance de ganhar fica igual. Não copiar as somas de ataque e defesa do FP: lá o motor é outro.
+- Sarrafeiro defende um pouco melhor (`PAGA`), na medida das expulsões a mais **daquela Copa**. Uma expulsão custa uns 0,2 ponto por jogo.
+- Pênalti (`bat`): a tendência manda e a força desempata; a posição não conta. O aproveitamento de cada Copa fica onde estava (`bate`). No modo difícil a lista não vem em ordem, para não entregar.
+- Goleiro artilheiro: nível 2 é só o Rogério Ceni. Goleiro na área: mata-mata de 1998 em diante, perdendo por um, 1% por minuto no fim.
+- Ficha: toca-se no nome onde isso ainda não fazia nada (Elenco, notas, História, jogador escolhido no campo). Só conta Copas, só o que aconteceu no jogo. Antes de 1970, advertências.
+- Como foram calculadas: `ferramentas/tendencias/` (só consulta, usa bases que não estão no Git). Medir de novo: `ferramentas/testes/tendencias.py`.
 
 **Técnicos (Diretor de Seleções)**
 - O técnico escolhido não muda nada em campo: só história, jornal e ranking.
@@ -64,7 +75,7 @@ Em `ferramentas/treinadores/`:
 **Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
 - Rever a dificuldade geral: ele disse "depois".
 
-**Escopo fechado na 11.5.1** (31/12/2026): tudo o que foi combinado está no jogo. Daqui em diante, só correções e sugestões dos jogadores, salvo pedido novo.
+**Escopo fechado na 11.5.1** (31/12/2026): tudo o que foi combinado está no jogo. Daqui em diante, só correções e sugestões dos jogadores, salvo pedido novo. A 11.7 (tendências e ficha) foi pedido novo.
 
 **Para mais tarde, só quando for pedido:** dificuldade geral; contas e carreiras guardadas na nuvem; troféus.
 

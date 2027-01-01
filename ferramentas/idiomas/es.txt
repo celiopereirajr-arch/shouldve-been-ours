@@ -1160,3 +1160,12 @@ Subcampeón del mundo contigo en {1}.
 Tercer puesto contigo en {1}.
 Cuarto puesto contigo en {1}.
 Dirigió a tu selección en {1}.
+#ficha
+Amarillas
+Amonestaciones
+Expulsiones
+Lesiones
+Goles de penalti
+Todavía no ha jugado un Mundial contigo.
+Las tarjetas, lesiones y penaltis cuentan a partir del Mundial de {1}.
+{1}' ¡El portero {n2} se fue al área rival!

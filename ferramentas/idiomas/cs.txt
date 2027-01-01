@@ -1160,3 +1160,12 @@ Vicemistr světa s tebou: {1}.
 Třetí místo s tebou: {1}.
 Čtvrté místo s tebou: {1}.
 Vedl tvoji reprezentaci: {1}.
+#ficha
+Žluté karty
+Napomenutí
+Vyloučení
+Zranění
+Góly z penalt
+S tebou ještě žádné mistrovství světa nehrál.
+Karty, zranění a penalty se počítají od mistrovství světa {1}.
+{1}' Brankář {n2} šel do soupeřova vápna!

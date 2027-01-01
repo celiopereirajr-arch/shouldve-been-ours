@@ -1160,3 +1160,12 @@ Runner-up dunia bersamamu pada {1}.
 Peringkat ketiga bersamamu pada {1}.
 Peringkat keempat bersamamu pada {1}.
 Melatih timmu pada {1}.
+#ficha
+Kartu kuning
+Peringatan
+Pengusiran
+Cedera
+Gol penalti
+Belum pernah bermain di Piala Dunia bersama Anda.
+Kartu, cedera, dan penalti dihitung mulai Piala Dunia {1}.
+{1}' Kiper {n2} maju ke kotak penalti lawan!

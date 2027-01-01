@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Третье место с вами: {1}.",
  "Quarto lugar com você em {1}.": "Четвёртое место с вами: {1}.",
  "Dirigiu a sua seleção em {1}.": "Руководил вашей сборной: {1}.",
+ "Amarelos": "Жёлтые карточки",
+ "Advertências": "Предупреждения",
+ "Expulsões": "Удаления",
+ "Lesões": "Травмы",
+ "Gols de pênalti": "Голы с пенальти",
+ "Ainda não jogou uma Copa com você.": "Ещё не играл с вами на чемпионате мира.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Карточки, травмы и пенальти считаются с чемпионата мира {1} года.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Вратарь {n2} побежал в чужую штрафную!",
  "D (derrotas)": "П"
 }

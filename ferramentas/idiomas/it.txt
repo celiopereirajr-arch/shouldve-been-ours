@@ -1160,3 +1160,12 @@ Vicecampione del mondo con te nel {1}.
 Terzo posto con te nel {1}.
 Quarto posto con te nel {1}.
 Ha guidato la tua nazionale nel {1}.
+#ficha
+Ammonizioni
+Richiami
+Espulsioni
+Infortuni
+Gol su rigore
+Non ha ancora giocato un Mondiale con te.
+Cartellini, infortuni e rigori contano dal Mondiale {1} in poi.
+{1}' Il portiere {n2} è salito in area!

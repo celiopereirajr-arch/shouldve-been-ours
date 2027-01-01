@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Third place with you in {1}.",
  "Quarto lugar com você em {1}.": "Fourth place with you in {1}.",
  "Dirigiu a sua seleção em {1}.": "Coached your team in {1}.",
+ "Amarelos": "Yellow cards",
+ "Advertências": "Cautions",
+ "Expulsões": "Sendings-off",
+ "Lesões": "Injuries",
+ "Gols de pênalti": "Penalty goals",
+ "Ainda não jogou uma Copa com você.": "He has not played a World Cup with you yet.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Cards, injuries and penalties count from the {1} World Cup onwards.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Goalkeeper {n2} has gone up into the box!",
  "D (derrotas)": "L"
 }

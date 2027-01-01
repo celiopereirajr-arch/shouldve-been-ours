@@ -1160,3 +1160,12 @@ Vicecampion mondial cu tine în {1}.
 Locul al treilea cu tine în {1}.
 Locul al patrulea cu tine în {1}.
 A condus naționala ta în {1}.
+#ficha
+Cartonașe galbene
+Avertismente
+Eliminări
+Accidentări
+Goluri din penalty
+Încă nu a jucat la un Mondial cu tine.
+Cartonașele, accidentările și penaltyurile se numără de la Mondialul din {1}.
+{1}' Portarul {n2} a urcat în careu!

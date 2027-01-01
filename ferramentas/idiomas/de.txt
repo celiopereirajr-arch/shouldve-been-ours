@@ -1160,3 +1160,12 @@ Vizeweltmeister mit dir: {1}.
 Dritter Platz mit dir: {1}.
 Vierter Platz mit dir: {1}.
 Trainierte dein Team: {1}.
+#ficha
+Gelbe Karten
+Verwarnungen
+Platzverweise
+Verletzungen
+Elfmetertore
+Er hat noch keine WM mit dir gespielt.
+Karten, Verletzungen und Elfmeter zählen ab der WM {1}.
+{1}' Torwart {n2} ist mit in den Strafraum gegangen!

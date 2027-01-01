@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "あなたと共に3位（{1}）。",
  "Quarto lugar com você em {1}.": "あなたと共に4位（{1}）。",
  "Dirigiu a sua seleção em {1}.": "あなたの代表を指揮（{1}）。",
+ "Amarelos": "イエローカード",
+ "Advertências": "警告",
+ "Expulsões": "退場",
+ "Lesões": "負傷",
+ "Gols de pênalti": "PKでの得点",
+ "Ainda não jogou uma Copa com você.": "まだあなたとワールドカップを戦っていません。",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "カード、負傷、PKは{1}年大会から数えています。",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' GKの{n2}がゴール前まで上がった！",
  "D (derrotas)": "敗"
 }

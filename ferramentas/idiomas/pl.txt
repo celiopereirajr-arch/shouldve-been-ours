@@ -1160,3 +1160,12 @@ Wicemistrz świata z tobą: {1}.
 Trzecie miejsce z tobą: {1}.
 Czwarte miejsce z tobą: {1}.
 Prowadził twoją reprezentację: {1}.
+#ficha
+Żółte kartki
+Napomnienia
+Wykluczenia
+Kontuzje
+Gole z karnych
+Nie zagrał jeszcze z tobą na mundialu.
+Kartki, kontuzje i karne liczą się od mundialu {1}.
+{1}' Bramkarz {n2} pobiegł w pole karne rywala!

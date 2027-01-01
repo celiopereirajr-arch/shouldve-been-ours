@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "आपके साथ तीसरा स्थान: {1}।",
  "Quarto lugar com você em {1}.": "आपके साथ चौथा स्थान: {1}।",
  "Dirigiu a sua seleção em {1}.": "आपकी टीम के कोच रहे: {1}।",
+ "Amarelos": "पीले कार्ड",
+ "Advertências": "चेतावनियाँ",
+ "Expulsões": "निष्कासन",
+ "Lesões": "चोटें",
+ "Gols de pênalti": "पेनल्टी से गोल",
+ "Ainda não jogou uma Copa com você.": "इसने अभी तक आपके साथ कोई विश्व कप नहीं खेला है।",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "कार्ड, चोटें और पेनल्टी {1} विश्व कप से गिनी जाती हैं।",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' गोलकीपर {n2} विपक्षी बॉक्स में पहुँच गया!",
  "D (derrotas)": "हा"
 }

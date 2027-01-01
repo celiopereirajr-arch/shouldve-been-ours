@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Peringkat ketiga bersamamu pada {1}.",
  "Quarto lugar com você em {1}.": "Peringkat keempat bersamamu pada {1}.",
  "Dirigiu a sua seleção em {1}.": "Melatih timmu pada {1}.",
+ "Amarelos": "Kartu kuning",
+ "Advertências": "Peringatan",
+ "Expulsões": "Pengusiran",
+ "Lesões": "Cedera",
+ "Gols de pênalti": "Gol penalti",
+ "Ainda não jogou uma Copa com você.": "Belum pernah bermain di Piala Dunia bersama Anda.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Kartu, cedera, dan penalti dihitung mulai Piala Dunia {1}.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Kiper {n2} maju ke kotak penalti lawan!",
  "D (derrotas)": "K"
 }

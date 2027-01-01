@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Terzo posto con te nel {1}.",
  "Quarto lugar com você em {1}.": "Quarto posto con te nel {1}.",
  "Dirigiu a sua seleção em {1}.": "Ha guidato la tua nazionale nel {1}.",
+ "Amarelos": "Ammonizioni",
+ "Advertências": "Richiami",
+ "Expulsões": "Espulsioni",
+ "Lesões": "Infortuni",
+ "Gols de pênalti": "Gol su rigore",
+ "Ainda não jogou uma Copa com você.": "Non ha ancora giocato un Mondiale con te.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Cartellini, infortuni e rigori contano dal Mondiale {1} in poi.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Il portiere {n2} è salito in area!",
  "D (derrotas)": "P"
 }

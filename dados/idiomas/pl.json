@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Trzecie miejsce z tobą: {1}.",
  "Quarto lugar com você em {1}.": "Czwarte miejsce z tobą: {1}.",
  "Dirigiu a sua seleção em {1}.": "Prowadził twoją reprezentację: {1}.",
+ "Amarelos": "Żółte kartki",
+ "Advertências": "Napomnienia",
+ "Expulsões": "Wykluczenia",
+ "Lesões": "Kontuzje",
+ "Gols de pênalti": "Gole z karnych",
+ "Ainda não jogou uma Copa com você.": "Nie zagrał jeszcze z tobą na mundialu.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "Kartki, kontuzje i karne liczą się od mundialu {1}.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' Bramkarz {n2} pobiegł w pole karne rywala!",
  "D (derrotas)": "P"
 }

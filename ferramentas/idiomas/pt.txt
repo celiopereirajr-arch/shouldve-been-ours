@@ -1158,3 +1158,12 @@ Vice do mundo com você em {1}.
 Terceiro lugar com você em {1}.
 Quarto lugar com você em {1}.
 Dirigiu a sua seleção em {1}.
+#ficha
+Amarelos
+Advertências
+Expulsões
+Lesões
+Gols de pênalti
+Ainda não jogou uma Copa com você.
+Cartões, lesões e pênaltis contam a partir da Copa de {1}.
+{1}' O goleiro {n2} foi para a área!

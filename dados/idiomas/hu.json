@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "Harmadik hely veled: {1}.",
  "Quarto lugar com você em {1}.": "Negyedik hely veled: {1}.",
  "Dirigiu a sua seleção em {1}.": "A válogatottadat irányította: {1}.",
+ "Amarelos": "Sárga lapok",
+ "Advertências": "Figyelmeztetések",
+ "Expulsões": "Kiállítások",
+ "Lesões": "Sérülések",
+ "Gols de pênalti": "Gólok tizenegyesből",
+ "Ainda não jogou uma Copa com você.": "Még nem játszott veled világbajnokságon.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "A lapok, sérülések és tizenegyesek a(z) {1}. évi világbajnokságtól számítanak.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' {n2} kapus felment a tizenhatoson belülre!",
  "D (derrotas)": "V"
 }

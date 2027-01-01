@@ -1117,5 +1117,13 @@
  "Terceiro lugar com você em {1}.": "المركز الثالث معك: {1}.",
  "Quarto lugar com você em {1}.": "المركز الرابع معك: {1}.",
  "Dirigiu a sua seleção em {1}.": "درب منتخبك: {1}.",
+ "Amarelos": "بطاقات صفراء",
+ "Advertências": "إنذارات",
+ "Expulsões": "حالات الطرد",
+ "Lesões": "إصابات",
+ "Gols de pênalti": "أهداف من ركلات جزاء",
+ "Ainda não jogou uma Copa com você.": "لم يلعب معك كأس عالم بعد.",
+ "Cartões, lesões e pênaltis contam a partir da Copa de {1}.": "تُحتسب البطاقات والإصابات وركلات الجزاء ابتداءً من كأس العالم {1}.",
+ "{1}' O goleiro {n2} foi para a área!": "{1}' الحارس {n2} تقدّم إلى منطقة الجزاء!",
  "D (derrotas)": "خ"
 }
