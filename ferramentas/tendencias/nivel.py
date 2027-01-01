@@ -82,7 +82,7 @@ for z in L:
     if not f or c[(f['nome'],f['nasc'],f['linha'])]>1:continue
     if 'penaltis' in f:z['p_']=f['penaltis'];z['ps']='F'
     # Nota alta no FIFA não basta: quem nunca converteu um pênalti em muitos jogos não é batedor, e quem converteu poucos não é dos melhores
-    if z.get('ps')=='F' and M(z) and z['a']['j']>=150 and z['p_']>0:z['p_']=min(z['p_'],2 if z['a']['p']>=8 else 1 if z['a']['p']>=2 else 0)
+    if z.get('ps')=='F' and M(z) and z['a']['j']>=150 and z['p_']>0:z['p_']=min(z['p_'],2 if z['a']['p']>=5 else 1 if z['a']['p']>=1 else 0)
     for k,n in(('c_','cartoes'),('g_','gols'),('l_','lesoes')):
         if k not in z and n in f:z[k]=f[n];z[k[0]+'s']='F'
 # 6. Sem carreira achada: o que fizeram nas Copas de verdade, com exigência estatística. Quatro jogos não fazem um artilheiro nem um sarrafeiro
