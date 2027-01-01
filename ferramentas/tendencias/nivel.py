@@ -81,10 +81,11 @@ for z in L:
     f=z['fp']
     if not f or c[(f['nome'],f['nasc'],f['linha'])]>1:continue
     if 'penaltis' in f:z['p_']=f['penaltis'];z['ps']='F'
-    # Nota alta no FIFA não basta: quem nunca converteu um pênalti em muitos jogos não é batedor, e quem converteu poucos não é dos melhores
-    if z.get('ps')=='F' and M(z) and z['a']['j']>=150 and z['p_']>0:z['p_']=min(z['p_'],2 if z['a']['p']>=5 else 1 if z['a']['p']>=1 else 0)
     for k,n in(('c_','cartoes'),('g_','gols'),('l_','lesoes')):
         if k not in z and n in f:z[k]=f[n];z[k[0]+'s']='F'
+# Nota alta no FIFA ou no CM não basta: quem nunca converteu um pênalti em muitos jogos não é batedor, e quem converteu poucos não é dos melhores. Só contam jogos em torneios que têm os pênaltis registrados
+for z in L:
+    if z['g']!='G' and z.get('ps') in('F','N') and z['a'] and z['jp']>=150 and z['p_']>0:z['p_']=min(z['p_'],2 if z['a']['p']>=5 else 1 if z['a']['p']>=1 else 0)
 # 6. Sem carreira achada: o que fizeram nas Copas de verdade, com exigência estatística. Quatro jogos não fazem um artilheiro nem um sarrafeiro
 ap=collections.Counter();gl=collections.Counter();ve=collections.Counter();am=collections.Counter();aj=collections.Counter();aE=collections.Counter()
 jog=collections.defaultdict(list)

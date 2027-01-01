@@ -30,6 +30,11 @@ for x in csv.DictReader(open(D+'th/player_performances.csv')):
     i=x['player_id'];a=A[i];j=f(x['nb_on_pitch']);a['j']+=j;JA[i][yy(x['season_name'])]+=j
     for k,c in(('g','goals'),('a','assists'),('r','direct_red_cards'),('r2','second_yellow_cards'),('p','penalty_goals'),('ca','yellow_cards')):a[k]+=f(x[c])
     a['gc']+=f(x['goals_conceded'])+f(x['clean_sheets'])
+# Nem todo torneio tem os pênaltis registrados (no México de 1995 a 2004, quase nenhum). JP: jogos de cada um em torneios e épocas em que eles aparecem
+TP=collections.defaultdict(lambda:[0,0]);JK=collections.defaultdict(list)
+for x in csv.DictReader(open(D+'th/player_performances.csv')):
+    k=(x['competition_id'],yy(x['season_name'])//5);TP[k][0]+=f(x['goals']);TP[k][1]+=f(x['penalty_goals']);JK[x['player_id']].append((k,f(x['nb_on_pitch'])))
+JP={i:sum(j for k,j in l if TP[k][0]>=50 and TP[k][1]/TP[k][0]>=.03) for i,l in JK.items()}
 NAC=collections.Counter()
 for x in csv.DictReader(open(T+'player_national_performances/player_national_performances.csv')):NAC[x['player_id']]=max(NAC[x['player_id']],f(x['matches']))
 PGK=lambda i:'oalkeeper' in P[i]['pos']
@@ -85,7 +90,7 @@ if __name__=='__main__':
     for p in json.load(open('/home/claude/fala-professor/dados/tendencias.json'))['jogadores']:[FP.setdefault(w,[]).append(p) for w in set(nz(p['nome']).split())]
     o=[];c=collections.Counter()
     for p in SB:
-        i=tm(p);q=dict(id=p['id'],nome=p['nome'],pais=p['pais'],nasc=p['nasc'] or 0,linha=p['linha'],pos=p.get('posicao'),al=p.get('mesmo'),irmao=p.get('irmao'),forca=max([p.get('auge',0),p.get('forca',0)]+list((p.get('notas') or {}).values())),tm=i,a=dict(A[i]) if i and i in A else None,ja=dict(JA[i]) if i and i in A else None,cm=cm(p),c98=c98(p))
+        i=tm(p);q=dict(id=p['id'],nome=p['nome'],pais=p['pais'],nasc=p['nasc'] or 0,linha=p['linha'],pos=p.get('posicao'),al=p.get('mesmo'),irmao=p.get('irmao'),forca=max([p.get('auge',0),p.get('forca',0)]+list((p.get('notas') or {}).values())),tm=i,a=dict(A[i]) if i and i in A else None,ja=dict(JA[i]) if i and i in A else None,jp=JP.get(i,0) if i else 0,cm=cm(p),c98=c98(p))
         t=set(nz(p['nome']).split());l=[z for w in t for z in FP.get(w,[]) if abs(z['nasc']-q['nasc'])<=1 and(z['linha']=='G')==(p['linha']=='G') and(set(nz(z['nome']).split())<=t or t<=set(nz(z['nome']).split()))];l=list({z['nome']+str(z['nasc']):z for z in l}.values())
         # Nome de uma palavra só no outro jogo (Ronaldo, Silva) só vale se aqui ele também for conhecido assim, ou se for o sobrenome e a linha for a mesma
         l=[z for z in l if nz(z['nome'])==nz(p['nome']) or len(nz(z['nome']).split())>1 or nz(z['nome'])==nz(p['nome']).split()[-1] and z['linha']==p['linha'] and z['nasc']==q['nasc']];q['fp']=l[0] if len(l)==1 else None

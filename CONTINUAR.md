@@ -1,6 +1,6 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.7.1** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.7.2** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -41,6 +41,7 @@ Resumo do que foi decidido até a versão **11.7.1** (01/01/2027). O jogo está 
 - Estilo (`tendencias`): mais artilheiros, mais gols dos dois lados. A diferença cresce com a raiz do total, e a chance de ganhar fica igual. Não copiar as somas de ataque e defesa do FP: lá o motor é outro.
 - Sarrafeiro defende um pouco melhor (`PAGA`), na medida das expulsões a mais **daquela Copa**. Uma expulsão custa uns 0,2 ponto por jogo.
 - Pênalti (`bat`): a tendência manda e a força desempata; a posição não conta. O aproveitamento de cada Copa fica onde estava (`bate`). A lista vem do melhor para o pior também no modo difícil, sem avisar: quem descobrir, mérito dele.
+- Batedor só por nota (FIFA ou CM) precisa de prova: com 150 jogos ou mais em torneios que registram pênaltis, nenhum convertido vira 0 e de 1 a 4 fica no máximo 1. A base quase não registra pênaltis no México de 1995 a 2004: lá, zero não prova nada.
 - Goleiro artilheiro: nível 2 é só o Rogério Ceni. Goleiro na área: mata-mata de 1998 em diante, perdendo por um, 1% por minuto no fim.
 - Ficha: toca-se no nome onde isso ainda não fazia nada (Elenco, notas, História, jogador escolhido no campo). Só conta Copas, só o que aconteceu no jogo. Antes de 1970, advertências.
 - Como foram calculadas: `ferramentas/tendencias/` (só consulta, usa bases que não estão no Git). Medir de novo: `ferramentas/testes/tendencias.py`.
