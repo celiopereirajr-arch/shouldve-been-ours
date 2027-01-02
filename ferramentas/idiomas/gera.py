@@ -11,8 +11,8 @@ def sec(f):
         elif x.strip():o[k].append(x)
     return o
 P=sec('pt.txt');mk=lambda s:sorted(re.findall(r'\{n?\d\}',s))
-for f in sorted(glob.glob('??.txt')):
-    g=f[:2]
+for f in sorted(glob.glob('??.txt')+['pt-PT.txt']):
+    g=f[:-4]
     if g=='pt':continue
     S=sec(f);out={};bad=0
     for k in P:

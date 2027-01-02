@@ -109,7 +109,7 @@ Os programas usados estão em `arquivo/ferramentas/forcas/`. As forças são est
 
 ## Línguas
 
-O jogo é escrito em português e traduzido na hora de aparecer na tela, para 16 línguas. As carreiras são guardadas sempre em português, por isso dá para trocar de língua no meio.
+O jogo é escrito em português e traduzido na hora de aparecer na tela, para 17 línguas, entre elas o português de Portugal. As bandeiras do seletor são do [flag-icons](https://github.com/lipis/flag-icons) (MIT). As carreiras são guardadas sempre em português, por isso dá para trocar de língua no meio.
 
 - `dados/idiomas/pt.json`: a lista das frases do jogo.
 - `dados/idiomas/<língua>.json`: cada frase em português e a sua tradução.

@@ -1,12 +1,12 @@
 # Para continuar o Should've Been Ours
 
-Resumo do que foi decidido até a versão **11.8** (01/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **11.9** (02/01/2027). O jogo está no ar em https://shouldvebeenours.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
 1. `ferramentas/preparar.sh`, uma vez por computador novo.
 2. Mexer em `fonte/index.html` (o jogo) ou em `dados/`. Subir `const VERSAO` em `fonte/index.html`.
-3. Frase nova na tela: entra em `ferramentas/idiomas/pt.txt` e, **na mesma linha e seção**, nos outros 16 arquivos.
+3. Frase nova na tela: entra em `ferramentas/idiomas/pt.txt` e, **na mesma linha e seção**, nos outros 17 arquivos.
 4. `ferramentas/montar-tudo.sh` e `ferramentas/testar.sh`. Olhar também a tela no celular (390 e 320 de largura), nos temas claro e escuro, e em árabe (da direita para a esquerda).
 5. Commit na `main` e push. O Vercel publica sozinho em cerca de um minuto; conferir `/versao.json`.
 6. Publicar no artefato `index.html` e `dados.js` de `/home/claude/copa/g/`.
@@ -58,6 +58,13 @@ Resumo do que foi decidido até a versão **11.8** (01/01/2027). O jogo está no
 
 **Projeto**
 - Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
+
+## Português de Portugal e bandeiras (11.9)
+
+- Língua nova, `pt-PT` (`ferramentas/idiomas/pt-PT.txt`), com o vocabulário de lá: guarda-redes, defesa direito, médio centro, extremo, ponta de lança, equipe, Mundial. Siglas: GR, DC, DE, DD, MDC, MC, MOC, ME, MD, EE, ED, SA, AI (o nosso ponta-de-lança antigo), PL (o nosso centroavante), AE e AD.
+- Os textos dos técnicos vêm de `ferramentas/treinadores/ptpt.py`, que converte os daqui e grava `textos-pt-PT.json`. Texto novo de técnico: rodar de novo e reler o resultado.
+- O seletor mostra a bandeira de cada língua (`arte/linguas/`, do flag-icons, licença MIT). Português do Brasil e de Portugal aparecem os dois como "Português"; só a bandeira muda. São imagens porque o Windows não mostra bandeiras em emoji.
+- Navegador em português que não seja o do Brasil abre em `pt-PT`, se a pessoa nunca escolheu a língua nem tem carreira salva.
 
 ## Goleiro machucado ou expulso (11.8)
 
